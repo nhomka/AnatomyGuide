@@ -86,10 +86,14 @@ def main(src: str, dst: str) -> None:
     index: dict[str, dict] = {}
     cur_id: str | None = None
     buf: list[str] = []
+    in_long_string = False  # inside a multi-line """...""" literal
     with open(src, encoding="utf-8", errors="replace") as fh:
         for line in fh:
-            m = HEAD.match(line)
-            if m or (line and not line[0].isspace() and line.strip()):
+            starts_long = in_long_string
+            if line.count('"""') % 2 == 1:
+                in_long_string = not in_long_string
+            m = None if starts_long else HEAD.match(line)
+            if m or (not starts_long and line and not line[0].isspace() and line.strip()):
                 if cur_id is not None:
                     index[f"FMA:{cur_id}"] = parse_block(cur_id, "".join(buf))
                 cur_id = m.group(1) if m else None

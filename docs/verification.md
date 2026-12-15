@@ -11,6 +11,12 @@ A node, edge or attribute may carry `status: verified` only when it has
 sources**. `tools/validate.py` enforces this in CI, so a pull request that
 breaks the rule cannot pass.
 
+- **Ontologies are not enough for most facts.** FMA + Uberon may verify a
+  node's identity and coarse containment (`part_of`, `member_of_system`,
+  `located_in`). Every other edge (innervation, blood supply, passes through,
+  branch of...) and every attribute also needs a checked **text** source
+  (textbook or review article). Uberon was partly seeded from the FMA, so the
+  two are not fully independent for detailed relations.
 - **Checked** means the citation has `checked_on` (a date) and `checked_by`
   (who checked). A citation without them is a *pointer*: it says where a
   reader can look, and it does not count toward the rule.

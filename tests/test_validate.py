@@ -80,3 +80,12 @@ def test_part_of_cycle(tmp_path, monkeypatch):
     e = lambda f, t: {"type": "part_of", "from": f, "to": t, "status": "unverified", "citations": []}
     doc = {"nodes": [node("ag:a"), node("ag:b")], "edges": [e("ag:a", "ag:b"), e("ag:b", "ag:a")]}
     assert any("cycle" in x for x in run(tmp_path, monkeypatch, doc))
+
+
+def test_ontologies_alone_cannot_verify_innervation(tmp_path, monkeypatch):
+    onto = [{"source": "fma", **CHECKED}, {"source": "uberon", **CHECKED}]
+    doc = {"nodes": [node("ag:a"), node("ag:b")],
+           "edges": [{"type": "innervated_by", "from": "ag:a", "to": "ag:b", "status": "verified", "citations": onto}]}
+    assert any("no checked text source" in e for e in run(tmp_path, monkeypatch, doc))
+    doc["edges"][0]["type"] = "part_of"
+    assert run(tmp_path, monkeypatch, doc) == []

@@ -1,0 +1,267 @@
+# Generated from ontology checks on 2026-12-15, then hand-reviewed. Edit by hand from now on.
+file_notes: Organ systems (the 11 OpenStax systems plus CNS and PNS as nervous-system subdivisions).
+nodes:
+- id: ag:integumentary_system
+  kind: system
+  name: Integumentary system
+  xrefs:
+    fma: FMA:72979
+    uberon: UBERON:0002416
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:72979 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002416 xref FMA:72979
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:skeletal_system
+  kind: system
+  name: Skeletal system
+  xrefs:
+    fma: FMA:23881
+    uberon: UBERON:0001434
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23881 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001434 xref FMA:23881
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:muscular_system
+  kind: system
+  name: Muscular system
+  synonyms:
+  - Entire musculature
+  xrefs:
+    fma: FMA:72954
+    uberon: UBERON:0000383
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:72954 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000383 xref FMA:72954
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:nervous_system
+  kind: system
+  name: Nervous system
+  xrefs:
+    fma: FMA:7157
+    uberon: UBERON:0001016
+    ta98: A14.0.00.000
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7157 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001016 xref FMA:7157
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:central_nervous_system
+  kind: system
+  name: Central nervous system
+  synonyms:
+  - CNS
+  - Neuraxis
+  xrefs:
+    fma: FMA:55675
+    uberon: UBERON:0001017
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55675 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001017 xref FMA:55675
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:peripheral_nervous_system
+  kind: system
+  name: Peripheral nervous system
+  synonyms:
+  - PNS
+  xrefs:
+    fma: FMA:9903
+    uberon: UBERON:0000010
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9903 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000010 xref FMA:9903
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:endocrine_system
+  kind: system
+  name: Endocrine system
+  xrefs:
+    fma: FMA:9668
+    uberon: UBERON:0000949
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9668 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000949 xref FMA:9668
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:cardiovascular_system
+  kind: system
+  name: Cardiovascular system
+  xrefs:
+    fma: FMA:7161
+    uberon: UBERON:0004535
+    ta98: A12.0.00.000
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7161 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004535 xref FMA:7161
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:lymphatic_system
+  kind: system
+  name: Lymphatic system
+  xrefs:
+    fma: FMA:7162
+    uberon: UBERON:0006558
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7162 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006558 xref FMA:7162
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:respiratory_system
+  kind: system
+  name: Respiratory system
+  xrefs:
+    fma: FMA:7158
+    uberon: UBERON:0001004
+    ta98: A06.0.00.000
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7158 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001004 xref FMA:7158
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:digestive_system
+  kind: system
+  name: Digestive system
+  synonyms:
+  - Alimentary system
+  xrefs:
+    fma: FMA:7152
+    uberon: UBERON:0001007
+    ta98: A05.0.00.000
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7152 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001007 xref FMA:7152
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:urinary_system
+  kind: system
+  name: Urinary system
+  xrefs:
+    fma: FMA:7159
+    uberon: UBERON:0001008
+    ta98: A08.0.00.000
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7159 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001008 xref FMA:7159
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:reproductive_system
+  kind: system
+  name: Reproductive system
+  synonyms:
+  - Genital system
+  xrefs:
+    fma: FMA:7160
+    uberon: UBERON:0000990
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7160 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000990 xref FMA:7160
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:central_nervous_system
+  to: ag:nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55675 -> FMA:7157: regional_part_of Nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001017 -> UBERON:0001016: part_of nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:peripheral_nervous_system
+  to: ag:nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9903 -> FMA:7157: regional_part_of Nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000010 -> UBERON:0001016: part_of nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine

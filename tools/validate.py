@@ -21,6 +21,12 @@ def main() -> int:
     if "--warnings" in sys.argv:
         for w in report.warnings:
             print(f"warning {w}")
+    if report.no_primary:
+        print(f"note    {len(report.no_primary)} verified items have no primary-text pointer yet "
+              "(Gray's/Moore/Netter/First Aid); run with --no-primary to list them")
+        if "--no-primary" in sys.argv:
+            for w in report.no_primary:
+                print(f"        {w}")
     nodes = Counter(n["status"] for n in ds.nodes.values())
     edges = Counter(e["status"] for e in ds.edges)
     print(

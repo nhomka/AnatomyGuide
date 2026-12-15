@@ -54,6 +54,7 @@ SUBTYPES = {
 class Report:
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
+    no_primary: list[str] = field(default_factory=list)  # verified items with no Gray's/Moore/Netter/First Aid pointer
 
     def err(self, where: str, msg: str) -> None:
         self.errors.append(f"{where}: {msg}")
@@ -116,9 +117,17 @@ def load(report: Report) -> Dataset:
     return Dataset(sources, nodes, edges, origin)
 
 
-def _check_citations(ds: Dataset, report: Report, where: str, status: str, cits: list[dict]) -> None:
+# Claims that two ontologies (FMA + Uberon) may verify on their own: identity
+# (node citations) and coarse containment. Every other edge type and every
+# attribute also needs a checked text source (textbook or review article).
+ONTOLOGY_SUFFICIENT_EDGES = {"part_of", "member_of_system", "located_in"}
+
+
+def _check_citations(ds: Dataset, report: Report, where: str, status: str, cits: list[dict],
+                     needs_text: bool = False) -> None:
     today = dt.date.today()
     groups: set[str] = set()
+    text_checked = False
     for c in cits:
         src = ds.sources.get(c["source"])
         if src is None:
@@ -139,15 +148,20 @@ def _check_citations(ds: Dataset, report: Report, where: str, status: str, cits:
             if src["access"] == "paywalled" and not by.startswith("human:"):
                 report.err(where, f"{c['source']} is paywalled; only a human check may set checked_on")
             groups.add(src["independence_group"])
+            if src["kind"] not in ("ontology", "terminology"):
+                text_checked = True
     if status == "verified" and len(groups) < 2:
         report.err(
             where,
             f"status is verified but only {len(groups)} independent checked source(s); "
             "need 2 (see docs/verification.md)",
         )
-    if status == "verified" and not any(ds.sources[c["source"]]["kind"] == "primary_text"
+    if status == "verified" and needs_text and not text_checked:
+        report.err(where, "status is verified but no checked text source (ontologies alone verify only "
+                          "identity and part_of/member_of_system/located_in)")
+    if status == "verified" and not any(ds.sources[c["source"]]["kind"] in ("primary_text", "atlas")
                                         for c in cits if c["source"] in ds.sources):
-        report.warn(where, "verified without a primary-text pointer (Gray's/Moore/Netter/First Aid)")
+        report.no_primary.append(where)
 
 
 def validate(ds: Dataset, report: Report) -> None:
@@ -156,7 +170,8 @@ def validate(ds: Dataset, report: Report) -> None:
         where = f"{ds.origin[id(n)]} node {nid}"
         _check_citations(ds, report, where, n["status"], n["citations"])
         for a in n.get("attributes", []):
-            _check_citations(ds, report, f"{where} attribute {a['key']}", a["status"], a["citations"])
+            _check_citations(ds, report, f"{where} attribute {a['key']}", a["status"], a["citations"],
+                             needs_text=True)
             if a["status"] == "verified" and n["status"] != "verified":
                 report.err(where, f"attribute {a['key']} is verified but its node is not")
         st = n.get("subtype")
@@ -191,7 +206,8 @@ def validate(ds: Dataset, report: Report) -> None:
             report.err(where, f"'{e['type']}' cannot start at a {a['kind']}")
         if kinds_to and b["kind"] not in kinds_to:
             report.err(where, f"'{e['type']}' cannot end at a {b['kind']}")
-        _check_citations(ds, report, where, e["status"], e["citations"])
+        _check_citations(ds, report, where, e["status"], e["citations"],
+                         needs_text=e["type"] not in ONTOLOGY_SUFFICIENT_EDGES)
         if e["status"] == "verified":
             for end in (a, b):
                 if end["status"] != "verified":
