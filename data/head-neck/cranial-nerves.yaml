@@ -1,0 +1,1285 @@
+# Generated 2026-12-15 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: 'Cranial nerves I-XII and the trigeminal divisions: identity, number, modality, system, skull openings,
+  clinical signs.'
+nodes:
+- id: ag:olfactory_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Olfactory nerve
+  synonyms:
+  - CN I
+  xrefs:
+    fma: FMA:46787
+    uberon: UBERON:0001579
+    ta98: A14.2.01.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46787 'Olfactory nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001579 xref FMA:46787
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 1
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:46787 synonym 'First cranial nerve'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row I
+  - key: modality
+    value: sensory
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely sensory'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (S)
+- id: ag:optic_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Optic nerve
+  synonyms:
+  - CN II
+  xrefs:
+    fma: FMA:50863
+    uberon: UBERON:0000941
+    ta98: A14.2.01.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50863 'Optic nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000941 xref FMA:50863
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 2
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50863 synonym 'Optic nerve [II]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row II
+  - key: modality
+    value: sensory
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely sensory'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (S)
+- id: ag:oculomotor_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Oculomotor nerve
+  synonyms:
+  - CN III
+  xrefs:
+    fma: FMA:50864
+    uberon: UBERON:0001643
+    ta98: A14.2.01.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50864 'Oculomotor nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001643 xref FMA:50864
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 3
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50864 synonym 'Oculomotor nerve [III]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row III
+  - key: modality
+    value: motor
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely efferent'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (M)
+- id: ag:trochlear_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Trochlear nerve
+  synonyms:
+  - CN IV
+  xrefs:
+    fma: FMA:50865
+    uberon: UBERON:0001644
+    ta98: A14.2.01.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50865 'Trochlear nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001644 xref FMA:50865
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 4
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50865 synonym 'Fourth cranial nerve'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row IV
+  - key: modality
+    value: motor
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely efferent'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (M)
+- id: ag:trigeminal_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Trigeminal nerve
+  synonyms:
+  - CN V
+  xrefs:
+    fma: FMA:50866
+    uberon: UBERON:0001645
+    ta98: A14.2.01.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50866 'Trigeminal nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001645 xref FMA:50866
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 5
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50866 synonym 'Fifth cranial nerve'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row V
+  - key: modality
+    value: mixed
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'mixed'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (B)
+- id: ag:abducens_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Abducens nerve
+  synonyms:
+  - Abducent nerve
+  - CN VI
+  xrefs:
+    fma: FMA:50867
+    uberon: UBERON:0001646
+    ta98: A14.2.01.098
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50867 'Abducens nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001646 xref FMA:50867
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 6
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50867 synonym 'Abducens nerve [VI]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row VI
+  - key: modality
+    value: motor
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely efferent'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (M)
+- id: ag:facial_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Facial nerve
+  synonyms:
+  - CN VII
+  xrefs:
+    fma: FMA:50868
+    uberon: UBERON:0001647
+    ta98: A14.2.01.099
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50868 'Facial nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001647 xref FMA:50868
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 7
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50868 synonym 'Facial nerve [VII]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row VII
+  - key: modality
+    value: mixed
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'mixed'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (B)
+  - key: lesion_sign
+    value: An upper motor neuron (supranuclear) lesion spares the forehead; a lower motor neuron lesion paralyzes
+      all facial muscles on the same side.
+    status: unverified
+    citations:
+    - source: statpearls
+      locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part,
+        Structure and Function
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: Supranuclear Lesion and Nuclear or Infranuclear Lesion sections
+    note: OpenStax 16.3 does not state the forehead distinction; needs a second source.
+  - key: fiber_components
+    value:
+    - motor to muscles of facial expression and stapedius
+    - taste from anterior two-thirds of tongue
+    - parasympathetic to lacrimal, submandibular and sublingual glands
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part,
+        Structure and Function
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: Structure and Function
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: '''Motor – face, Taste''; superior salivatory nucleus and pterygopalatine ganglion (autonomic)'
+    note: OpenStax supports motor, taste and autonomic components in general terms; gland targets are from StatPearls.
+- id: ag:vestibulocochlear_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Vestibulocochlear nerve
+  synonyms:
+  - Acoustic nerve
+  - CN VIII
+  xrefs:
+    fma: FMA:50869
+    uberon: UBERON:0001648
+    ta98: A14.2.01.121
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50869 'Vestibulocochlear nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001648 xref FMA:50869
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 8
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50869 synonym 'Eighth cranial nerve'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row VIII
+  - key: modality
+    value: sensory
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely sensory'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (S)
+- id: ag:glossopharyngeal_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Glossopharyngeal nerve
+  synonyms:
+  - CN IX
+  xrefs:
+    fma: FMA:50870
+    uberon: UBERON:0001649
+    ta98: A14.2.01.135
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50870 'Glossopharyngeal nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001649 xref FMA:50870
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 9
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50870 synonym 'Glossopharyngeal nerve [IX]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row IX
+  - key: modality
+    value: mixed
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'mixed'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (B)
+- id: ag:vagus_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Vagus nerve
+  synonyms:
+  - CN X
+  xrefs:
+    fma: FMA:5731
+    uberon: UBERON:0001759
+    ta98: A14.2.01.153
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5731 'Vagus nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001759 xref FMA:5731
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 10
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:5731 synonym 'Tenth cranial nerve'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row X
+  - key: modality
+    value: mixed
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'mixed'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (B)
+- id: ag:accessory_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Accessory nerve
+  synonyms:
+  - Spinal accessory nerve
+  - CN XI
+  xrefs:
+    fma: FMA:6720
+    uberon: UBERON:0002019
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6720 'Spinal accessory nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002019 xref FMA:6720
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 11
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:6720 synonym 'Accessory nerve [XI]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row XI
+  - key: modality
+    value: motor
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely efferent'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (M)
+  - key: clinical_test
+    value: Shoulder shrug and head turning against resistance (trapezius and sternocleidomastoid).
+    status: unverified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-15'
+      checked_by: claude
+    note: One source so far.
+  review_note: 'TA98 code not set: FMA attaches two codes (A14.2.01.184, A14.2.01.186) to this class; pick one from
+    TA itself.'
+- id: ag:hypoglossal_nerve
+  kind: structure
+  subtype: cranial_nerve
+  name: Hypoglossal nerve
+  synonyms:
+  - CN XII
+  xrefs:
+    fma: FMA:50871
+    uberon: UBERON:0001650
+    ta98: A14.2.01.191
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50871 'Hypoglossal nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001650 xref FMA:50871
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  attributes:
+  - key: cranial_nerve_number
+    value: 12
+    status: verified
+    citations:
+    - source: fma
+      locator: FMA:50871 synonym 'Hypoglossal nerve [XII]'
+      checked_on: '2026-12-15'
+      checked_by: claude-machine
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: row XII
+  - key: modality
+    value: motor
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: described as 'purely efferent'
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: function code (M)
+  - key: lesion_sign
+    value: With a lower motor neuron lesion the protruded tongue deviates toward the side of the lesion.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: tongue deviates toward the damaged side
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: 'deficient side: tongue deviates toward the damaged side'
+  - key: clinical_test
+    value: Ask the patient to protrude the tongue.
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-15'
+      checked_by: claude
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+      checked_on: '2026-12-15'
+      checked_by: claude
+- id: ag:ophthalmic_nerve
+  kind: structure
+  subtype: nerve
+  name: Ophthalmic nerve
+  synonyms:
+  - V1
+  - Ophthalmic division of trigeminal nerve
+  abbreviation: V1
+  xrefs:
+    fma: FMA:52621
+    uberon: UBERON:0000348
+    ta98: A14.2.01.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52621 'Ophthalmic nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000348 xref FMA:52621
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+- id: ag:maxillary_nerve
+  kind: structure
+  subtype: nerve
+  name: Maxillary nerve
+  synonyms:
+  - V2
+  - Maxillary division of trigeminal nerve
+  abbreviation: V2
+  xrefs:
+    fma: FMA:52724
+    uberon: UBERON:0000377
+    ta98: A14.2.01.037
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52724 'Maxillary nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000377 xref FMA:52724
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+- id: ag:mandibular_nerve
+  kind: structure
+  subtype: nerve
+  name: Mandibular nerve
+  synonyms:
+  - V3
+  - Mandibular division of trigeminal nerve
+  abbreviation: V3
+  xrefs:
+    fma: FMA:52996
+    uberon: UBERON:0000375
+    ta98: A14.2.01.064
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52996 'Mandibular nerve' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000375 xref FMA:52996
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter (confirm chapter number in your edition)
+  attributes:
+  - key: modality
+    value: mixed
+    status: unverified
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+      checked_on: '2026-12-15'
+      checked_by: claude
+      note: '''the only trigeminal nerve branch with a motor component'''
+    note: Only one checked source so far.
+edges:
+- type: member_of_system
+  from: ag:olfactory_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001579 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:optic_nerve
+  to: ag:peripheral_nervous_system
+  status: unverified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+  review_note: Neither the FMA nor Uberon places the optic nerve in the peripheral nervous system (no part-of path),
+    so only OpenStax supports this. Many texts treat the optic nerve as a CNS tract; a human should decide how to
+    classify it.
+- type: member_of_system
+  from: ag:oculomotor_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50864 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001643 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:trochlear_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50865 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001644 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:trigeminal_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50866 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001645 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:abducens_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50867 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001646 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:facial_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50868 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001647 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:vestibulocochlear_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50869 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001648 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:glossopharyngeal_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50870 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001649 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:vagus_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:5731 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001759 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:accessory_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:6720 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002019 -> UBERON:0000010: is_a laryngeal nerve > is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: member_of_system
+  from: ag:hypoglossal_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50871 -> FMA:9903: regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001650 -> UBERON:0000010: is_a cranial nerve > is_a nerve of head region > is_a nerve > part_of
+      peripheral nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: cranial nerves are presented as part of the peripheral nervous system
+- type: branch_of
+  from: ag:ophthalmic_nerve
+  to: ag:trigeminal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52621 branch_of FMA:50866 Trigeminal nerve
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: describes the three divisions V1, V2, V3
+- type: branch_of
+  from: ag:maxillary_nerve
+  to: ag:trigeminal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52724 branch_of FMA:50866 Trigeminal nerve
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: describes the three divisions V1, V2, V3
+- type: branch_of
+  from: ag:mandibular_nerve
+  to: ag:trigeminal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52996 branch_of FMA:50866 Trigeminal nerve
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: describes the three divisions V1, V2, V3
+- type: passes_through
+  from: ag:olfactory_nerve
+  to: ag:cribriform_plate
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''fibers enter the cribriform plate of the ethmoid bone'''
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: olfactory nerve branches pass through the olfactory foramina of the cribriform plate
+- type: passes_through
+  from: ag:optic_nerve
+  to: ag:optic_canal
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: optic canal 'allows for passage of the optic nerve'
+- type: passes_through
+  from: ag:oculomotor_nerve
+  to: ag:superior_orbital_fissure
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Nerves to the eyeball and associated muscles ... pass through this opening'' (nerves described, not
+      named)'
+- type: passes_through
+  from: ag:trochlear_nerve
+  to: ag:superior_orbital_fissure
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Nerves to the eyeball and associated muscles ... pass through this opening'' (nerves described, not
+      named)'
+- type: passes_through
+  from: ag:abducens_nerve
+  to: ag:superior_orbital_fissure
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Nerves to the eyeball and associated muscles ... pass through this opening'' (nerves described, not
+      named)'
+- type: passes_through
+  from: ag:ophthalmic_nerve
+  to: ag:superior_orbital_fissure
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''sensory nerves to the forehead pass through this opening'' (described, not named)'
+- type: passes_through
+  from: ag:maxillary_nerve
+  to: ag:foramen_rotundum
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: exit for 'a major sensory nerve that supplies the cheek, nose, and upper teeth' (described, not named)
+- type: passes_through
+  from: ag:mandibular_nerve
+  to: ag:foramen_ovale
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: passage for 'a major sensory nerve to the lateral head, cheek, chin, and lower teeth' (described, not
+      named)
+- type: passes_through
+  from: ag:facial_nerve
+  to: ag:internal_acoustic_meatus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part, Structure
+      and Function
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: passage for 'the nerve that supplies the muscles of the face' (described, not named)
+- type: passes_through
+  from: ag:facial_nerve
+  to: ag:stylomastoid_foramen
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part, Structure
+      and Function
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''point of exit for the cranial nerve that supplies the facial muscles'''
+- type: passes_through
+  from: ag:vestibulocochlear_nerve
+  to: ag:internal_acoustic_meatus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: passage for 'the nerve from the hearing and equilibrium organs of the inner ear'
+- type: passes_through
+  from: ag:glossopharyngeal_nerve
+  to: ag:jugular_foramen
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    note: says only 'several cranial nerves' exit here, without naming them; does not count
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter / cranial base foramina table
+  review_note: Only StatPearls (one independence group) names IX, X and XI here; OpenStax says 'several cranial
+    nerves'. Check Moore/Gray's/Netter and mark checked_by human, or find a second open source.
+- type: passes_through
+  from: ag:vagus_nerve
+  to: ag:jugular_foramen
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter / cranial base foramina table
+  review_note: Only StatPearls (one independence group) names IX, X and XI here; OpenStax says 'several cranial
+    nerves'. Check Moore/Gray's/Netter and mark checked_by human, or find a second open source.
+- type: passes_through
+  from: ag:accessory_nerve
+  to: ag:jugular_foramen
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: moore-coa-9
+    locator: Cranial nerves summary chapter / cranial base foramina table
+  review_note: Only StatPearls (one independence group) names IX, X and XI here; OpenStax says 'several cranial
+    nerves'. Check Moore/Gray's/Netter and mark checked_by human, or find a second open source.
+- type: passes_through
+  from: ag:hypoglossal_nerve
+  to: ag:hypoglossal_canal
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: canal provides 'passage for an important nerve to the tongue' (described, not named)

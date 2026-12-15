@@ -1,0 +1,655 @@
+# Generated 2026-12-15 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: Muscles supplied by the cranial nerves (extraocular, mastication, tongue, SCM/trapezius, stylopharyngeus).
+nodes:
+- id: ag:superior_rectus
+  kind: structure
+  subtype: muscle
+  name: Superior rectus
+  xrefs:
+    fma: FMA:49035
+    uberon: UBERON:0006323
+    ta98: A15.2.07.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49035 'Superior rectus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006323 xref FMA:49035
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:inferior_rectus
+  kind: structure
+  subtype: muscle
+  name: Inferior rectus
+  xrefs:
+    fma: FMA:49036
+    uberon: UBERON:0006322
+    ta98: A15.2.07.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49036 'Inferior rectus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006322 xref FMA:49036
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:medial_rectus
+  kind: structure
+  subtype: muscle
+  name: Medial rectus
+  xrefs:
+    fma: FMA:49037
+    uberon: UBERON:0001602
+    ta98: A15.2.07.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49037 'Medial rectus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001602 xref FMA:49037
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:lateral_rectus
+  kind: structure
+  subtype: muscle
+  name: Lateral rectus
+  xrefs:
+    fma: FMA:49038
+    uberon: UBERON:0001603
+    ta98: A15.2.07.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49038 'Lateral rectus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001603 xref FMA:49038
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:superior_oblique
+  kind: structure
+  subtype: muscle
+  name: Superior oblique
+  xrefs:
+    fma: FMA:49039
+    uberon: UBERON:0006321
+    ta98: A15.2.07.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49039 'Superior oblique' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006321 xref FMA:49039
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:inferior_oblique
+  kind: structure
+  subtype: muscle
+  name: Inferior oblique
+  xrefs:
+    fma: FMA:49040
+    uberon: UBERON:0006320
+    ta98: A15.2.07.019
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49040 'Inferior oblique' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006320 xref FMA:49040
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:levator_palpebrae_superioris
+  kind: structure
+  subtype: muscle
+  name: Levator palpebrae superioris
+  xrefs:
+    fma: FMA:49041
+    uberon: UBERON:0001604
+    ta98: A15.2.07.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49041 'Levator palpebrae superioris' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001604 xref FMA:49041
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:sternocleidomastoid
+  kind: structure
+  subtype: muscle
+  name: Sternocleidomastoid
+  xrefs:
+    fma: FMA:13407
+    uberon: UBERON:0001128
+    ta98: A04.2.01.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13407 'Sternocleidomastoid' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001128 xref FMA:13407
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:trapezius
+  kind: structure
+  subtype: muscle
+  name: Trapezius
+  xrefs:
+    fma: FMA:9626
+    uberon: UBERON:0002380
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9626 'Trapezius' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002380 xref FMA:9626
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:genioglossus
+  kind: structure
+  subtype: muscle
+  name: Genioglossus
+  xrefs:
+    fma: FMA:46690
+    uberon: UBERON:0001571
+    ta98: A05.1.04.101
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46690 'Genioglossus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001571 xref FMA:46690
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:hyoglossus
+  kind: structure
+  subtype: muscle
+  name: Hyoglossus
+  xrefs:
+    fma: FMA:46691
+    uberon: UBERON:0001572
+    ta98: A05.1.04.102
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46691 'Hyoglossus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001572 xref FMA:46691
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:styloglossus
+  kind: structure
+  subtype: muscle
+  name: Styloglossus
+  xrefs:
+    fma: FMA:46692
+    uberon: UBERON:0001573
+    ta98: A05.1.04.105
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46692 'Styloglossus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001573 xref FMA:46692
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:palatoglossus
+  kind: structure
+  subtype: muscle
+  name: Palatoglossus
+  xrefs:
+    fma: FMA:46697
+    uberon: UBERON:0001574
+    ta98: A05.1.04.110
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46697 'Palatoglossus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001574 xref FMA:46697
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:masseter
+  kind: structure
+  subtype: muscle
+  name: Masseter
+  xrefs:
+    fma: FMA:48996
+    uberon: UBERON:0001597
+    ta98: A04.1.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:48996 'Masseter' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001597 xref FMA:48996
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:temporalis
+  kind: structure
+  subtype: muscle
+  name: Temporalis
+  xrefs:
+    fma: FMA:49006
+    uberon: UBERON:0001598
+    ta98: A04.1.04.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49006 'Temporalis' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001598 xref FMA:49006
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:medial_pterygoid
+  kind: structure
+  subtype: muscle
+  name: Medial pterygoid
+  xrefs:
+    fma: FMA:49011
+    uberon: UBERON:0006718
+    ta98: A04.1.04.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49011 'Medial pterygoid' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006718 xref FMA:49011
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:lateral_pterygoid
+  kind: structure
+  subtype: muscle
+  name: Lateral pterygoid
+  xrefs:
+    fma: FMA:49015
+    uberon: UBERON:0006719
+    ta98: A04.1.04.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49015 'Lateral pterygoid' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006719 xref FMA:49015
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:stylopharyngeus
+  kind: structure
+  subtype: muscle
+  name: Stylopharyngeus
+  xrefs:
+    fma: FMA:46664
+    uberon: UBERON:0008804
+    ta98: A05.3.01.114
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46664 'Stylopharyngeus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008804 xref FMA:46664
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+edges:
+- type: innervated_by
+  from: ag:superior_rectus
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49035 nerve_supply: Nerve to superior rectus > branch_of Superior branch of oculomotor nerve >
+      branch_of Oculomotor nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: 'oculomotor: ''Extraocular muscles (other 4)''; trochlear and abducens supply the other two'
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: oculomotor controls the remaining extraocular muscles
+- type: innervated_by
+  from: ag:inferior_rectus
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49036 nerve_supply: Nerve to inferior rectus > branch_of Inferior branch of oculomotor nerve >
+      branch_of Oculomotor nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: 'oculomotor: ''Extraocular muscles (other 4)'''
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: oculomotor controls the remaining extraocular muscles
+- type: innervated_by
+  from: ag:medial_rectus
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49037 nerve_supply: Nerve to medial rectus > branch_of Inferior branch of oculomotor nerve > branch_of
+      Oculomotor nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: 'oculomotor: ''Extraocular muscles (other 4)'''
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: oculomotor controls the remaining extraocular muscles
+- type: innervated_by
+  from: ag:inferior_oblique
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49040 nerve_supply: Nerve to inferior oblique > branch_of Inferior branch of oculomotor nerve
+      > branch_of Oculomotor nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: names the inferior oblique
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: 'oculomotor: ''Extraocular muscles (other 4)'''
+- type: innervated_by
+  from: ag:levator_palpebrae_superioris
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49041 nerve_supply: Nerve to levator palpebrae superioris > branch_of Superior branch of oculomotor
+      nerve > branch_of Oculomotor nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''skeletal muscle component of the levator palpebrae superioris'''
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:superior_oblique
+  to: ag:trochlear_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49039 nerve_supply: Trochlear nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:lateral_rectus
+  to: ag:abducens_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49038 nerve_supply: Abducens nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:sternocleidomastoid
+  to: ag:accessory_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13407 nerve_supply: Branch of spinal accessory nerve to sternocleidomastoid > branch_of Spinal
+      accessory nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:trapezius
+  to: ag:accessory_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9626 nerve_supply: Branch of spinal accessory nerve to trapezius > branch_of Spinal accessory
+      nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 16.3 The Cranial Nerve Exam
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:genioglossus
+  to: ag:hypoglossal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46690 nerve_supply: Nerve to genioglossus > branch_of Hypoglossal nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: intrinsic and extrinsic tongue muscles except palatoglossus
+- type: innervated_by
+  from: ag:hyoglossus
+  to: ag:hypoglossal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46691 nerve_supply: Nerve to hyoglossus > branch_of Hypoglossal nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: intrinsic and extrinsic tongue muscles except palatoglossus
+- type: innervated_by
+  from: ag:styloglossus
+  to: ag:hypoglossal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46692 nerve_supply: Nerve to styloglossus > branch_of Hypoglossal nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: intrinsic and extrinsic tongue muscles except palatoglossus
+- type: innervated_by
+  from: ag:palatoglossus
+  to: ag:vagus_nerve
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: 'Muscular Branch section: palatoglossus is supplied by the vagus'
+  review_note: No FMA nerve_supply path and only one text source.
+- type: innervated_by
+  from: ag:masseter
+  to: ag:mandibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:48996 nerve_supply: Masseteric nerve proper > branch_of Masseteric nerve > branch_of Mandibular
+      nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:temporalis
+  to: ag:mandibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49006 nerve_supply: Posterior deep temporal nerve > branch_of Mandibular nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:medial_pterygoid
+  to: ag:mandibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49011 nerve_supply: Medial pterygoid nerve > branch_of Mandibular nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:lateral_pterygoid
+  to: ag:mandibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49015 nerve_supply: Lateral pterygoid nerve > branch_of Buccal nerve > branch_of Mandibular nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: innervated_by
+  from: ag:stylopharyngeus
+  to: ag:glossopharyngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46664 nerve_supply: Nerve to stylopharyngeus > branch_of Glossopharyngeal nerve'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: SVE to stylopharyngeus. The same sentence also lists the pharyngeal constrictors, which we do NOT encode
+      (constrictors are usually attributed to the vagus via the pharyngeal plexus); flagged for review

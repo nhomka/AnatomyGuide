@@ -1,0 +1,82 @@
+# Generated 2026-12-15 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: Cranial nerve pathologies. All unverified pending a second source.
+nodes:
+- id: ag:bell_palsy
+  kind: pathology
+  name: Bell palsy
+  depth: boards
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part, Structure
+      and Function
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Bell palsy is an idiopathic form of facial nerve palsy'''
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  review_note: Pathology identity and its links need a second independent source (First Aid pointer awaiting a human
+    check).
+- id: ag:trigeminal_neuralgia
+  kind: pathology
+  name: Trigeminal neuralgia
+  depth: boards
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  review_note: Pathology identity and its links need a second independent source (First Aid pointer awaiting a human
+    check).
+- id: ag:jugular_foramen_syndrome
+  kind: pathology
+  name: Jugular foramen syndrome
+  depth: boards
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Compression or injury at the jugular foramen can lead to jugular foramen syndrome'''
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
+  review_note: Pathology identity and its links need a second independent source (First Aid pointer awaiting a human
+    check).
+edges:
+- type: affects
+  from: ag:bell_palsy
+  to: ag:facial_nerve
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part, Structure
+      and Function
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Bell palsy is an idiopathic form of facial nerve palsy'''
+  review_note: Only one checked source.
+- type: affects
+  from: ag:trigeminal_neuralgia
+  to: ag:trigeminal_nerve
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source.
+- type: affects
+  from: ag:jugular_foramen_syndrome
+  to: ag:jugular_foramen
+  status: unverified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: '''Compression or injury at the jugular foramen can lead to jugular foramen syndrome'''
+  review_note: Only one checked source.
