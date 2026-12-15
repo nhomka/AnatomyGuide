@@ -83,27 +83,23 @@ Tauri wraps the same web app, so choosing web now does not rule out desktop late
 
 ## 4. Data contract (app ← dataset)
 
-Agreed with the dataset workstream on 2026-12-15; the authoritative schema will be
-`schema/dataset.schema.json`. The app relies only on what is listed here.
+The dataset's own docs are the authority for this contract, and this section
+deliberately does not restate their field lists, so the two can't drift:
+[PR 2](https://github.com/nhomka/AnatomyGuide/pull/2), `docs/schema.md`,
+`schema/dataset.schema.json` and `tools/build.py` (which defines the `dist/graph.json`
+format).
 
-**Input:** `dist/graph.json`, produced by `python tools/build.py`. Contains only items
-with `status: verified` (a `--include-unverified` build exists for review tooling and is
-never deployed).
-
-**Nodes**
-- `id`: stable slug, e.g. `ag:hypoglossal_nerve`. This is the primary key. It is
-  deliberately *not* the FMA ID, because not every concept has one and a wrong FMA xref
-  can then be fixed without rekeying the graph.
-- `kind`: `structure | system | region | pathology | physiology`.
-- `name`, `synonyms[]` (including eponyms and Latin/TA names where cited).
-- `xrefs`: e.g. `{ fma: "FMA:50871", ta2: "…" }`.
-- attributes, each with `citations[]` and `status`.
-
-**Edges** (typed, directed, each with `citations[]` and `status`):
-`part_of`, `member_of_system`, `located_in`, `branch_of`, `tributary_of`,
-`innervated_by`, `arterial_supply`, `venous_drainage`, `lymphatic_drainage`,
-`passes_through`, `origin`, `insertion`, `has_function`, `affects` (pathology →
-structure), `related_physiology`.
+What the app relies on, in summary:
+- The app loads `dist/graph.json`, which holds **only verified items**. The
+  `--include-unverified` build is for review tooling and is never deployed.
+- Node ids are stable project slugs (`ag:...`), not FMA IDs. The mesh map joins on
+  `nodes[].xrefs.fma`.
+- Each edge is stored in **one direction only**, and reads as a sentence: *from* `type`
+  *to*. For example, `innervated_by` goes from a structure to a nerve. The app derives the
+  inverses ("has part", "innervates", "branches") in its graph store. Question
+  generators use those derived indexes, for example "what does CN XII innervate?".
+- Edge `qualifiers` (for example `{component: motor}`) are shown in the info panel and
+  used to word questions. They are never dropped silently.
 
 **App-owned file:** `assets/mesh-map.json`, keyed by mesh id:
 
@@ -125,7 +121,7 @@ structure), `related_physiology`.
 ```
 
 (Values above are placeholders showing shape, not data.) The join is mesh → FMA ID or
-TA2 → `xrefs` on a graph node. A mesh with `mapping_status` other than `verified` is
+TA2 → `xrefs.fma` (or `xrefs.ta2`) on a graph node. A mesh with `mapping_status` other than `verified` is
 drawn on the model as context but **never used as a question or answer**.
 
 **Contract tests** (in CI): every `node` in the mesh map exists in `graph.json`; every
