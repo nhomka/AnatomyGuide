@@ -1,0 +1,88 @@
+# Source registry. Every citation in data/ names one of these ids.
+#
+# independence_group: sources in the same group count ONCE toward the
+#   two-source rule. Two StatPearls articles are one group; FMA and an
+#   ontology copied from it would be one group.
+# access: paywalled sources cannot be opened by Claude. Citations to them are
+#   section pointers (checked_on: null) until a human confirms them.
+sources:
+  # --- Primary texts (preferred; paywalled: pointers until a human checks) ---
+  - id: grays-42
+    title: "Gray's Anatomy: The Anatomical Basis of Clinical Practice"
+    authors: Standring S (ed.)
+    edition: "42nd"
+    publisher: Elsevier
+    year: 2020
+    kind: primary_text
+    independence_group: grays
+    access: paywalled
+    notes: A 43rd edition is listed by Elsevier; locators are by chapter/section title so they carry across editions.
+  - id: moore-coa-9
+    title: Moore's Clinically Oriented Anatomy
+    authors: Moore KL, Dalley AF, Agur AMR
+    edition: "9th"
+    publisher: Wolters Kluwer
+    year: 2023
+    kind: primary_text
+    independence_group: moore
+    access: paywalled
+  - id: netter-atlas-8
+    title: Atlas of Human Anatomy
+    authors: Netter FH
+    edition: "8th"
+    publisher: Elsevier
+    year: 2023
+    kind: atlas
+    independence_group: netter
+    access: paywalled
+  - id: first-aid-step1-2026
+    title: First Aid for the USMLE Step 1 2026
+    authors: Le T, Bhushan V, et al.
+    publisher: McGraw Hill
+    year: 2026
+    kind: primary_text
+    independence_group: first-aid
+    access: paywalled
+
+  # --- Open references (Claude can open these and confirm claims) ---
+  - id: fma
+    title: Foundational Model of Anatomy Ontology (OWL)
+    publisher: Structural Informatics Group, University of Washington
+    url: https://raw.githubusercontent.com/nicholsn/fma/master/fma.owl
+    license: CC BY 3.0
+    kind: ontology
+    independence_group: fma
+    access: open
+    notes: >-
+      Mirror of purl.org/sig/ont/fma (direct host blocked from Claude's sandbox).
+      sha256 prefix 488ee742107dcccd as checked 2026-12-15. FMA relations contain
+      known errors (e.g. hypoglossal nerve "branch_of" pulmonary arterial tree),
+      so FMA alone never verifies a relation.
+  - id: uberon
+    title: Uberon multi-species anatomy ontology
+    edition: release 2026-11-05
+    url: https://github.com/obophenotype/uberon/releases/tag/v2026-11-05
+    license: CC BY 3.0
+    kind: ontology
+    independence_group: uberon
+    access: open
+    notes: Independently curated; its FMA xrefs are used to cross-check our FMA ids.
+  - id: statpearls
+    title: StatPearls (NCBI Bookshelf)
+    publisher: StatPearls Publishing
+    url: https://www.ncbi.nlm.nih.gov/books/NBK430685/
+    license: CC BY-NC-ND 4.0
+    kind: review_article
+    independence_group: statpearls
+    access: open
+    notes: Peer-reviewed review articles. Locator holds the article title and its NBK or StatPearls article id.
+  - id: openstax-ap2e
+    title: Anatomy and Physiology 2e
+    authors: Betts JG, et al.
+    publisher: OpenStax, Rice University
+    year: 2022
+    url: https://openstax.org/details/books/anatomy-and-physiology-2e
+    license: CC BY 4.0
+    kind: open_textbook
+    independence_group: openstax
+    access: open

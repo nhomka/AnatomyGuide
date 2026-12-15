@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/nhomka/AnatomyGuide/schema/dataset.schema.json",
+  "title": "AnatomyGuide data file",
+  "description": "One YAML file under data/. A file may hold nodes, edges, or both. The full graph is the union of every file.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "file_notes": {"type": "string", "description": "Free text for reviewers. Not shipped to the app."},
+    "nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}},
+    "edges": {"type": "array", "items": {"$ref": "#/$defs/edge"}}
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^ag:[a-z0-9]+(_[a-z0-9]+)*$",
+      "description": "Stable project id. Never reused or renamed once merged; deprecate instead."
+    },
+    "status": {
+      "enum": ["verified", "unverified", "disputed", "deprecated"],
+      "description": "verified: meets the citation rule (>=2 checked citations from independent sources, enforced by tools/validate.py). unverified: not yet confirmed; excluded from the app build. disputed: checked sources disagree; excluded and listed in the review queue. deprecated: kept so ids stay stable; excluded."
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source"],
+      "properties": {
+        "source": {"type": "string", "description": "Id from data/sources.yaml."},
+        "locator": {"type": "string", "description": "Where in the source: chapter/section, article section, or ontology id."},
+        "checked_on": {"type": ["string", "null"], "format": "date", "description": "Date someone actually opened this source and confirmed the claim. Null or absent = pointer only (not counted toward verification)."},
+        "checked_by": {"type": "string", "description": "Who confirmed it: 'claude' (AI, from the accessed text), 'claude-machine' (scripted check against a downloaded ontology), or 'human:<name>'."},
+        "note": {"type": "string"}
+      }
+    },
+    "citations": {"type": "array", "items": {"$ref": "#/$defs/citation"}},
+    "attribute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "value", "status", "citations"],
+      "properties": {
+        "key": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$", "description": "Attribute name from the vocabulary in docs/schema.md (e.g. fiber_components, nucleus, skull_exit_note, clinical_test)."},
+        "value": {},
+        "status": {"$ref": "#/$defs/status"},
+        "citations": {"$ref": "#/$defs/citations"},
+        "note": {"type": "string"}
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "name", "status", "citations"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {
+          "enum": ["structure", "system", "region", "pathology", "physiology"],
+          "description": "structure: a material anatomical entity (bone, nerve, muscle, foramen, organ...). system: an organ system. region: a body region (head, neck, thorax...). pathology: a disease, lesion or clinical syndrome. physiology: a process or function."
+        },
+        "subtype": {"type": "string", "description": "Finer class, e.g. nerve, cranial_nerve, artery, vein, muscle, bone, foramen, organ, gland, lymph_node. Vocabulary in docs/schema.md."},
+        "name": {"type": "string", "description": "Preferred English name (FMA/TA English where one exists)."},
+        "synonyms": {"type": "array", "items": {"type": "string"}},
+        "abbreviation": {"type": "string"},
+        "xrefs": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fma": {"type": "string", "pattern": "^FMA:[0-9]+$"},
+            "uberon": {"type": "string", "pattern": "^UBERON:[0-9]{7}$"},
+            "ta98": {"type": "string", "pattern": "^A[0-9]{2}\\.[0-9]\\.[0-9]{2}\\.[0-9]{3}[a-z]?$"},
+            "ta2": {"type": "string", "pattern": "^[0-9]{1,5}$"},
+            "mesh": {"type": "string"},
+            "icd10": {"type": "string"},
+            "icd11": {"type": "string"}
+          }
+        },
+        "depth": {
+          "enum": ["foundation", "boards", "detail"],
+          "description": "foundation: intro-course level. boards: USMLE/COMLEX-relevant. detail: beyond boards (reference only)."
+        },
+        "summary": {"type": "string", "description": "One to three sentences in our own words. Every factual claim in it must also appear as a cited edge or attribute."},
+        "status": {"$ref": "#/$defs/status"},
+        "citations": {"$ref": "#/$defs/citations", "description": "Citations for the node's identity: that it exists, is named this, and has these xrefs."},
+        "attributes": {"type": "array", "items": {"$ref": "#/$defs/attribute"}},
+        "review_note": {"type": "string", "description": "Why the item is unverified or disputed, or what a human should check."}
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "from", "to", "status", "citations"],
+      "properties": {
+        "type": {
+          "enum": [
+            "part_of", "member_of_system", "located_in",
+            "branch_of", "tributary_of", "continuous_with",
+            "innervated_by", "arterial_supply", "venous_drainage", "lymphatic_drainage",
+            "passes_through", "origin", "insertion", "articulates_with",
+            "has_function", "affects", "related_physiology"
+          ],
+          "description": "See docs/schema.md for the direction and meaning of every edge type."
+        },
+        "from": {"$ref": "#/$defs/id"},
+        "to": {"$ref": "#/$defs/id"},
+        "qualifiers": {
+          "type": "object",
+          "description": "Typed context, e.g. {fiber: 'GSE'}, {component: 'motor'}, {role: 'primary'}, {side: 'ipsilateral'}.",
+          "additionalProperties": {"type": ["string", "number", "boolean"]}
+        },
+        "status": {"$ref": "#/$defs/status"},
+        "citations": {"$ref": "#/$defs/citations"},
+        "review_note": {"type": "string"}
+      }
+    }
+  }
+}
