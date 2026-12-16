@@ -1,0 +1,215 @@
+{
+  "_about": "Navigation layers and groups for the viewer, assigned from mesh names by the first matching pattern (case-insensitive). These are UI groupings written by Claude on 2026-12-16 to make the model easier to peel apart. They are NOT dataset facts and are never graded. 'file' is the GLB the mesh is stored in.",
+  "rules": [
+    {
+      "file": "nerves",
+      "layer": "senses",
+      "group": "Eye",
+      "match": "eyeball|^cornea|^iris|^lens|^retina|^sclera|vitreous|zonular"
+    },
+    {
+      "file": "nerves",
+      "layer": "senses",
+      "group": "Lacrimal apparatus",
+      "match": "lacrimal|nasolacrimal"
+    },
+    {
+      "file": "nerves",
+      "layer": "senses",
+      "group": "Ear",
+      "match": "auditory tube|tympanic"
+    },
+    {
+      "file": "nerves",
+      "layer": "brain",
+      "group": "Meninges and ventricles",
+      "match": "falx|tentorium|ventricle|aqueduct|choroid|central canal|septum pellucidum"
+    },
+    {
+      "file": "nerves",
+      "layer": "brain",
+      "group": "Cerebellum",
+      "match": "lobule|vermis|culmen|declive|flocculus|lingula of cerebellum|tonsil of cerebellum|cerebellar peduncle"
+    },
+    {
+      "file": "nerves",
+      "layer": "brain",
+      "group": "Forebrain (deep structures)",
+      "match": "thalam|hypothalamus|geniculate|mamillary|habenula|commissure|amygdal|caudate|putamen|pallidus|lentiform|hippocamp|fornix|stria|septal|corpus callosum|optic chiasm|optic tract|septal nuclei"
+    },
+    {
+      "file": "nerves",
+      "layer": "brain",
+      "group": "Brainstem and cranial nerve nuclei",
+      "match": "nucleus|nuclei|medulla|pons|midbrain|olive|peduncle|colliculus|interpeduncular|red nucleus|fasciculus"
+    },
+    {
+      "file": "nerves",
+      "layer": "nerves",
+      "group": "Cranial nerves",
+      "match": "\\((I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)\\)|chorda tympani|cochlear nerve|vestibular nerve"
+    },
+    {
+      "file": "nerves",
+      "layer": "nerves",
+      "group": "Trigeminal divisions and branches",
+      "match": "trigeminal|ophthalmic|maxillary|mandibular|buccal nerve|mental nerve|alveolar|lingual nerve|mylohyoid"
+    },
+    {
+      "file": "nerves",
+      "layer": "nerves",
+      "group": "Brachial plexus and other",
+      "match": "."
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Fasciae",
+      "match": "fascia|aponeurosis"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Extraocular",
+      "match": "rectus muscle|oblique muscle$|superior oblique|levator palpebrae|tendinous ring|trochlea"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Mastication",
+      "match": "masseter|temporalis muscle|pterygoid|temporal fascia"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Tongue and floor of mouth",
+      "match": "glossus|geniohyoid|mylohyoid|digastric|stylohyoid"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Pharynx and palate",
+      "match": "pharyn|palato"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Larynx",
+      "match": "aryten|cricothyroid|crico-aryt|thyro-aryt"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Infrahyoid",
+      "match": "omohyoid|sternohyoid|sternothyroid|thyrohyoid"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Facial expression and scalp",
+      "match": "orbicularis|frontalis|occipitalis|epicranial|temporoparietalis|zygomaticus|risorius|levator (anguli|labii|nasolabialis)|depressor|mentalis|nasalis|procerus|corrugator|bu?ccinator|bucinator|platysma|tarsus"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Superficial neck (SCM, trapezius)",
+      "match": "sternocleidomastoid|trapezius|investing cervical fascia|masseteric fascia"
+    },
+    {
+      "file": "muscles",
+      "layer": "muscles",
+      "group": "Deep neck and back",
+      "match": "."
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Teeth",
+      "match": "incisor|canine|premolar|molar"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Ear ossicles",
+      "match": "malleus|incus|stapes"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Cartilages (larynx and nose)",
+      "match": "cartilage"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Cervical spine",
+      "match": "atlas|axis|vertebra"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Shoulder girdle and ribs",
+      "match": "clavicle|rib"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Hyoid",
+      "match": "hyoid"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Mandible",
+      "match": "^mandible"
+    },
+    {
+      "file": "bones",
+      "layer": "bones",
+      "group": "Skull",
+      "match": "."
+    },
+    {
+      "file": "organs",
+      "layer": "organs",
+      "group": "Glands",
+      "match": "gland|duct|hypophysis"
+    },
+    {
+      "file": "organs",
+      "layer": "organs",
+      "group": "Mouth",
+      "match": "tongue|gingiva|palate"
+    },
+    {
+      "file": "organs",
+      "layer": "organs",
+      "group": "Pharynx, larynx and airway",
+      "match": "."
+    },
+    {
+      "file": "vessels",
+      "layer": "vessels",
+      "group": "Arteries",
+      "match": "arter|aorta|trunk|arch|striate"
+    },
+    {
+      "file": "vessels",
+      "layer": "vessels",
+      "group": "Veins",
+      "match": "."
+    },
+    {
+      "file": "ligaments",
+      "layer": "ligaments",
+      "group": "All",
+      "match": "."
+    },
+    {
+      "file": "lymphatics",
+      "layer": "lymphatics",
+      "group": "All",
+      "match": "."
+    }
+  ]
+}

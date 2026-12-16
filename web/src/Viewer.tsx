@@ -2,32 +2,35 @@ import { Canvas, type ThreeEvent } from '@react-three/fiber';
 import { CameraControls, useGLTF } from '@react-three/drei';
 import { Suspense, useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
-import { LAYERS, type Dataset, type Layer } from './data';
-import { useStore } from './store';
+import { FILES, type Dataset, type Layer, type ModelFile } from './data';
+import { useStore, type LayerMode } from './store';
 
 const BASE = import.meta.env.BASE_URL;
 // Where each layer's GLB is served. A host that can't serve .glb next to the page
 // (the hosted preview) supplies data/model-urls.json to point elsewhere.
-const modelUrls: Partial<Record<Layer, string>> = {};
+const modelUrls: Partial<Record<ModelFile, string>> = {};
 export async function loadModelUrls() {
   try {
     const res = await fetch(`${BASE}data/model-urls.json`);
     if (res.ok) Object.assign(modelUrls, await res.json());
   } catch { /* optional file */ }
 }
-const url = (l: Layer) => modelUrls[l] ?? `${BASE}models/head-neck/${l}.glb`;
+const url = (l: ModelFile) => modelUrls[l] ?? `${BASE}models/head-neck/${l}.glb`;
 
-const LAYER_COLOR: Record<Layer, string> = {
+const LAYER_COLOR: Record<ModelFile, string> = {
   bones: '#e9e1cf', muscles: '#b8524a', nerves: '#f2cf3a', vessels: '#c0392b',
   organs: '#d99a86', ligaments: '#9fb6c9', lymphatics: '#6fae6a',
 };
 const HL = { selected: new THREE.Color('#2f7dff'), hover: new THREE.Color('#5a5a5a'), wrong: new THREE.Color('#ff2d2d'), answer: new THREE.Color('#18c964') };
 
+// These hold the head and neck essentials; vessels, ligaments and lymphatics load when first shown.
+const ALWAYS_LOAD: ModelFile[] = ['bones', 'muscles', 'nerves', 'organs'];
+
 interface Entry { meshes: THREE.Mesh[]; layer: Layer; materials: THREE.MeshStandardMaterial[] }
 export type Registry = Map<string, Entry>;
 
-function LayerModel({ layer, registry }: { layer: Layer; registry: Registry }) {
-  const gltf = useGLTF(url(layer), false, true);
+function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; registry: Registry }) {
+  const gltf = useGLTF(url(file), false, true);
   const scene = useMemo(() => {
     const root = gltf.scene;
     root.traverse((o) => {
@@ -38,22 +41,34 @@ function LayerModel({ layer, registry }: { layer: Layer; registry: Registry }) {
       const materials = meshes.map((m) => {
         // Keep Z-Anatomy's own colour (eyeballs, cartilage, etc.); fall back to the layer colour.
         const orig = (Array.isArray(m.material) ? m.material[0] : m.material) as THREE.MeshStandardMaterial | undefined;
-        const color = orig?.color ? orig.color.clone() : new THREE.Color(LAYER_COLOR[layer]);
+        const color = orig?.color ? orig.color.clone() : new THREE.Color(LAYER_COLOR[file]);
         const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.65, metalness: 0 });
         m.material = mat;
         m.userData.meshId = id;
         return mat;
       });
-      registry.set(id, { meshes, layer, materials });
+      registry.set(id, { meshes, layer: ds.meshes.get(id)?.layer ?? file, materials });
     });
     return root;
-  }, [gltf, layer, registry]);
+  }, [gltf, file, ds, registry]);
   return <primitive object={scene} />;
+}
+
+/** How one mesh is drawn now: its layer's mode, overridden by hidden groups, hidden meshes and isolation. */
+function meshMode(ds: Dataset, id: string, layer: Layer): LayerMode {
+  const st = useStore.getState();
+  const lm = st.layers[layer];
+  if (lm === 'hidden') return 'hidden';
+  if (st.hiddenMeshes.includes(id)) return 'hidden';
+  const group = ds.meshes.get(id)?.group;
+  if (group && st.hiddenGroups.includes(`${layer}/${group}`)) return 'hidden';
+  if (st.isolated && !st.isolated.includes(id)) return 'ghost';
+  return lm;
 }
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated } = useStore();
   useEffect(() => {
     const answerMeshes = new Set(quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
     const wrongMesh = mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
@@ -61,7 +76,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
     if (mode === 'explore' && selectedMesh) selected.add(selectedMesh);
     const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
     for (const [id, e] of registry) {
-      const lm = layers[e.layer];
+      const lm = meshMode(ds, id, e.layer);
       let emissive: THREE.Color | null = null;
       let intensity = 0.55;
       if (answerMeshes.has(id) || goodMesh.has(id)) emissive = HL.answer;
@@ -84,7 +99,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
         mat.needsUpdate = true;
       }
     }
-  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz]);
+  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated]);
   return null;
 }
 
@@ -107,7 +122,7 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
   return null;
 }
 
-export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string) => void }) {
+export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string, alt: boolean) => void }) {
   const registry = useMemo<Registry>(() => new Map(), []);
   const controls = useRef<CameraControls | null>(null);
   const layers = useStore((s) => s.layers);
@@ -118,7 +133,7 @@ export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string) =
     const id = o.userData.meshId as string | undefined;
     if (!id || !o.visible) return null;
     const e = registry.get(id);
-    return e && useStore.getState().layers[e.layer] === 'solid' ? id : null;
+    return e && meshMode(ds, id, e.layer) === 'solid' ? id : null;
   };
   const firstPick = (e: ThreeEvent<PointerEvent | MouseEvent>) => {
     for (const hit of e.intersections) { const id = pickable(hit.object); if (id) return id; }
@@ -145,10 +160,10 @@ export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string) =
           e.stopPropagation();
           if (e.delta > 4) return; // it was a drag to rotate, not a click
           const id = firstPick(e);
-          if (id) onPick(id);
+          if (id) onPick(id, e.altKey || e.shiftKey);
         }}>
-        {LAYERS.map((l) => (layers[l] !== 'hidden' || l === 'bones' || l === 'muscles' || l === 'nerves' || l === 'organs') && (
-          <Suspense key={l} fallback={null}><LayerModel layer={l} registry={registry} /></Suspense>
+        {FILES.map((f) => (ALWAYS_LOAD.includes(f) || layers[f as Layer] !== 'hidden') && (
+          <Suspense key={f} fallback={null}><FileModel file={f} ds={ds} registry={registry} /></Suspense>
         ))}
       </group>
       <Styler ds={ds} registry={registry} />

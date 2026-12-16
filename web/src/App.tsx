@@ -7,8 +7,9 @@ import { Viewer, resetCamera } from './Viewer';
 
 export function App({ ds }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
-  const onPick = (meshId: string) => {
+  const onPick = (meshId: string, alt: boolean) => {
     const st = useStore.getState();
+    if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
     if (st.mode === 'explore') {
       st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
       return;
@@ -19,6 +20,20 @@ export function App({ ds }: { ds: Dataset }) {
     const first = !verdict; // only the first click of a question counts toward the score
     st.setQuiz({ verdict: v, score: first ? { right: score.right + (v.kind === 'wrong' ? 0 : 1), tries: score.tries + 1 } : score });
   };
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
+      const st = useStore.getState();
+      if (e.key === 'Escape') st.showAll();
+      if (st.mode !== 'explore') return;
+      const sel = selectionMeshes(ds);
+      if (!sel.length) return;
+      if (e.key === 'h' || e.key === 'H') st.hideMeshes(sel);
+      if (e.key === 'i' || e.key === 'I') st.set({ isolated: sel });
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [ds]);
   return (
     <div className="app">
       <header>
@@ -29,7 +44,7 @@ export function App({ ds }: { ds: Dataset }) {
         </nav>
       </header>
       <main>
-        <aside className="left"><LayerPanel /><Gaps ds={ds} /></aside>
+        <aside className="left"><LayerPanel ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} />
           <Loading />
@@ -66,24 +81,54 @@ function HoverName({ ds }: { ds: Dataset }) {
 export const prettyMesh = (id: string) => id.replace(/\.l$/, ' (left)').replace(/\.r$/, ' (right)');
 
 const MODES: LayerMode[] = ['solid', 'ghost', 'hidden'];
-function LayerPanel() {
+const LAYER_LABEL: Record<string, string> = { senses: 'Eye and ear', brain: 'Brain' };
+function LayerPanel({ ds }: { ds: Dataset }) {
   const layers = useStore((s) => s.layers);
   const setLayer = useStore((s) => s.setLayer);
+  const hiddenGroups = useStore((s) => s.hiddenGroups);
+  const hiddenMeshes = useStore((s) => s.hiddenMeshes);
+  const isolated = useStore((s) => s.isolated);
+  const [open, setOpen] = useState<string | null>(null);
+  const toggleGroup = (key: string) => {
+    const hg = useStore.getState().hiddenGroups;
+    useStore.getState().set({ hiddenGroups: hg.includes(key) ? hg.filter((g) => g !== key) : [...hg, key] });
+  };
+  const changed = hiddenGroups.length + hiddenMeshes.length + (isolated ? 1 : 0);
   return (
     <div className="panel">
       <h2>Layers</h2>
-      <p className="hint">Ghost layers are see-through and can't be clicked, so you can reach what's underneath.</p>
+      <p className="hint">Ghost layers are see-through and can't be clicked, so you can reach what's underneath. Open a layer to hide groups within it.</p>
       {LAYERS.map((l) => (
-        <div className="layer" key={l}>
-          <span>{l[0].toUpperCase() + l.slice(1)}</span>
-          <div className="seg">
-            {MODES.map((m) => (
-              <button key={m} className={layers[l] === m ? 'on' : ''} onClick={() => setLayer(l, m)}>{m}</button>
-            ))}
+        <div key={l}>
+          <div className="layer">
+            <button className="expander" aria-expanded={open === l} onClick={() => setOpen(open === l ? null : l)}>
+              {open === l ? '▾' : '▸'} {LAYER_LABEL[l] ?? l[0].toUpperCase() + l.slice(1)}
+            </button>
+            <div className="seg">
+              {MODES.map((m) => (
+                <button key={m} className={layers[l] === m ? 'on' : ''} onClick={() => setLayer(l, m)}>{m}</button>
+              ))}
+            </div>
           </div>
+          {open === l && (
+            <div className="groups">
+              {(ds.groups.get(l) ?? []).map((g) => {
+                const key = `${l}/${g}`;
+                return (
+                  <label key={key}><input type="checkbox" checked={!hiddenGroups.includes(key)} onChange={() => toggleGroup(key)} /> {g}</label>
+                );
+              })}
+            </div>
+          )}
         </div>
       ))}
-      <button className="link" onClick={() => useStore.getState().set({ layers: { ...DEFAULT_LAYERS } })}>Reset layers</button>
+      <div className="actions">
+        <button onClick={() => useStore.getState().set({ layers: { ...DEFAULT_LAYERS } })}>Reset layers</button>
+        <button disabled={!changed} onClick={() => useStore.getState().showAll()}>
+          Show all{hiddenMeshes.length ? ` (${hiddenMeshes.length} hidden)` : ''}{isolated ? ' (isolated)' : ''}
+        </button>
+      </div>
+      <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it, <b>Esc</b> shows all again.</p>
     </div>
   );
 }
@@ -139,14 +184,32 @@ function Explore({ ds }: { ds: Dataset }) {
           ))}
         </ul>
       )}
+      {(node || selectedMesh) && <SelectionActions ds={ds} />}
       {node ? <NodeInfo ds={ds} node={node} /> : selectedMesh ? (
         <div className="info">
           <h3>{prettyMesh(selectedMesh)}</h3>
           <p className="muted">This mesh isn't linked to anything in the dataset yet, so there's nothing verified to show about it.</p>
         </div>
       ) : (
-        <p className="hint">Click a structure on the model, or search. Drag to rotate, scroll to zoom, right-drag to pan. {mapped.length} dataset structures are on the model so far.</p>
+        <p className="hint">Click a structure on the model, or search. Drag to rotate, scroll to zoom, right-drag to pan. Alt- or Shift-click peels away whatever is in the way. {mapped.length} dataset structures are on the model so far.</p>
       )}
+    </div>
+  );
+}
+
+/** Meshes of the current selection: the whole structure if it is in the dataset, else the clicked mesh. */
+export function selectionMeshes(ds: Dataset): string[] {
+  const { selectedNode, selectedMesh } = useStore.getState();
+  if (selectedNode) return ds.meshesByNode.get(selectedNode) ?? [];
+  return selectedMesh ? [selectedMesh] : [];
+}
+
+function SelectionActions({ ds }: { ds: Dataset }) {
+  return (
+    <div className="actions">
+      <button onClick={() => useStore.getState().hideMeshes(selectionMeshes(ds))}>Hide (H)</button>
+      <button onClick={() => useStore.getState().set({ isolated: selectionMeshes(ds) })}>Isolate (I)</button>
+      <button onClick={() => useStore.setState((s) => ({ focusToken: s.focusToken + 1 }))}>Zoom to it</button>
     </div>
   );
 }
@@ -215,9 +278,15 @@ function Quiz({ ds }: { ds: Dataset }) {
     const st = useStore.getState();
     const n = pickNext(pool, st.quiz.recent);
     if (!n) return;
-    // Make the target's own layer clickable; leave the rest as they are.
-    const layer = ds.meshLinks.get(ds.meshesByNode.get(n.id)![0])!.layer;
-    if (st.layers[layer] !== 'solid') st.setLayer(layer, 'solid');
+    // Make the target clickable: its layer solid, its group shown, nothing of it hidden.
+    const ids = ds.meshesByNode.get(n.id)!;
+    const info = ds.meshes.get(ids[0])!;
+    if (st.layers[info.layer] !== 'solid') st.setLayer(info.layer, 'solid');
+    st.set({
+      hiddenGroups: st.hiddenGroups.filter((g) => g !== `${info.layer}/${info.group}`),
+      hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
+      isolated: null,
+    });
     st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-10) });
   };
   useEffect(() => { if (!useStore.getState().quiz.target) next(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -240,7 +309,7 @@ function Quiz({ ds }: { ds: Dataset }) {
       {target ? (
         <>
           <p className="prompt">Click the <b>{target.name}</b>{target.synonyms?.find((s) => s.startsWith('CN ')) ? ` (${target.synonyms.find((s) => s.startsWith('CN '))})` : ''}.</p>
-          <p className="hint">Either side counts. Hidden layers stay hidden; if you can't see it, try ghosting the layer on top.</p>
+          <p className="hint">Either side counts. If something is in the way, Alt- or Shift-click it to hide it, or ghost its layer.</p>
           {v?.kind === 'correct' && <p className="ok">Correct: {target.name}.</p>}
           {v?.kind === 'part' && <p className="ok">Correct: you clicked the {v.clicked.name}, which is part of the {target.name} in the dataset.</p>}
           {v?.kind === 'wrong' && !quiz.revealed && (

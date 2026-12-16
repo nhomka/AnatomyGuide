@@ -11,7 +11,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Abducens nerve (VI).r": {
    "node": "ag:abducens_nerve",
@@ -19,7 +19,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Accessory nerve (XI).l": {
    "node": "ag:accessory_nerve",
@@ -27,7 +27,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Accessory nerve (XI).r": {
    "node": "ag:accessory_nerve",
@@ -35,7 +35,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Facial nerve (VII).l": {
    "node": "ag:facial_nerve",
@@ -43,7 +43,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Facial nerve (VII).r": {
    "node": "ag:facial_nerve",
@@ -51,7 +51,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Genioglossus muscle.l": {
    "node": "ag:genioglossus",
@@ -59,7 +59,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Genioglossus muscle.r": {
    "node": "ag:genioglossus",
@@ -67,7 +67,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Glossopharyngeal nerve (IX).l": {
    "node": "ag:glossopharyngeal_nerve",
@@ -75,7 +75,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Glossopharyngeal nerve (IX).r": {
    "node": "ag:glossopharyngeal_nerve",
@@ -83,7 +83,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Hyoglossus muscle.l": {
    "node": "ag:hyoglossus",
@@ -91,7 +91,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Hyoglossus muscle.r": {
    "node": "ag:hyoglossus",
@@ -99,7 +99,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Hypoglossal nerve (XII).l": {
    "node": "ag:hypoglossal_nerve",
@@ -107,7 +107,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Hypoglossal nerve (XII).r": {
    "node": "ag:hypoglossal_nerve",
@@ -115,7 +115,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Inferior oblique muscle.l": {
    "node": "ag:inferior_oblique",
@@ -123,7 +123,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Inferior oblique muscle.r": {
    "node": "ag:inferior_oblique",
@@ -131,7 +131,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Inferior rectus muscle.l": {
    "node": "ag:inferior_rectus",
@@ -139,7 +139,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Inferior rectus muscle.r": {
    "node": "ag:inferior_rectus",
@@ -147,7 +147,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superior head of lateral pterygoid muscle.l": {
    "node": "ag:lateral_pterygoid",
@@ -155,7 +155,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superior head of lateral pterygoid muscle.r": {
    "node": "ag:lateral_pterygoid",
@@ -163,7 +163,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Inferior head of lateral pterygoid muscle.l": {
    "node": "ag:lateral_pterygoid",
@@ -171,7 +171,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Inferior head of lateral pterygoid muscle.r": {
    "node": "ag:lateral_pterygoid",
@@ -179,7 +179,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Lateral rectus muscle.l": {
    "node": "ag:lateral_rectus",
@@ -187,7 +187,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Lateral rectus muscle.r": {
    "node": "ag:lateral_rectus",
@@ -195,7 +195,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Levator palpebrae superioris.l": {
    "node": "ag:levator_palpebrae_superioris",
@@ -203,7 +203,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Levator palpebrae superioris.r": {
    "node": "ag:levator_palpebrae_superioris",
@@ -211,7 +211,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Anterior division of mandibular nerve.l": {
    "node": "ag:mandibular_nerve",
@@ -220,7 +220,7 @@
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Anterior division of mandibular nerve.r": {
    "node": "ag:mandibular_nerve",
@@ -229,7 +229,7 @@
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Posterior division of mandibular nerve.l": {
    "node": "ag:mandibular_nerve",
@@ -238,7 +238,7 @@
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Posterior division of mandibular nerve.r": {
    "node": "ag:mandibular_nerve",
@@ -247,7 +247,7 @@
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Superficial part of masseter.l": {
    "node": "ag:masseter",
@@ -255,7 +255,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superficial part of masseter.r": {
    "node": "ag:masseter",
@@ -263,7 +263,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Deep part of masseter.l": {
    "node": "ag:masseter",
@@ -271,7 +271,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Deep part of masseter.r": {
    "node": "ag:masseter",
@@ -279,7 +279,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Maxillary nerve.l": {
    "node": "ag:maxillary_nerve",
@@ -287,7 +287,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Maxillary nerve.r": {
    "node": "ag:maxillary_nerve",
@@ -295,7 +295,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Medial pterygoid muscle.l": {
    "node": "ag:medial_pterygoid",
@@ -303,7 +303,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Medial pterygoid muscle.r": {
    "node": "ag:medial_pterygoid",
@@ -311,7 +311,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Medial rectus muscle.l": {
    "node": "ag:medial_rectus",
@@ -319,7 +319,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Medial rectus muscle.r": {
    "node": "ag:medial_rectus",
@@ -327,7 +327,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Oculomotor nerve (III).l": {
    "node": "ag:oculomotor_nerve",
@@ -335,7 +335,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Oculomotor nerve (III).r": {
    "node": "ag:oculomotor_nerve",
@@ -343,7 +343,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Olfactory nerve (I).l": {
    "node": "ag:olfactory_nerve",
@@ -351,7 +351,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Olfactory nerve (I).r": {
    "node": "ag:olfactory_nerve",
@@ -359,7 +359,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Ophthalmic nerve.l": {
    "node": "ag:ophthalmic_nerve",
@@ -367,7 +367,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Ophthalmic nerve.r": {
    "node": "ag:ophthalmic_nerve",
@@ -375,7 +375,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Optic nerve (II).l": {
    "node": "ag:optic_nerve",
@@ -383,7 +383,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Optic nerve (II).r": {
    "node": "ag:optic_nerve",
@@ -391,7 +391,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Adenohypophysis": {
    "node": "ag:pituitary_gland",
@@ -399,7 +399,7 @@
    "side": "midline",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "organs"
+   "file": "organs"
   },
   "Neurohypophysis": {
    "node": "ag:pituitary_gland",
@@ -407,7 +407,7 @@
    "side": "midline",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "organs"
+   "file": "organs"
   },
   "Sternocleidomastoid muscle.l": {
    "node": "ag:sternocleidomastoid",
@@ -415,7 +415,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Sternocleidomastoid muscle.r": {
    "node": "ag:sternocleidomastoid",
@@ -423,7 +423,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Stylopharyngeus muscle.l": {
    "node": "ag:stylopharyngeus",
@@ -431,7 +431,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Stylopharyngeus muscle.r": {
    "node": "ag:stylopharyngeus",
@@ -439,7 +439,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superior oblique muscle.l": {
    "node": "ag:superior_oblique",
@@ -447,7 +447,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superior oblique muscle.r": {
    "node": "ag:superior_oblique",
@@ -455,7 +455,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superior rectus muscle.l": {
    "node": "ag:superior_rectus",
@@ -463,7 +463,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Superior rectus muscle.r": {
    "node": "ag:superior_rectus",
@@ -471,7 +471,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Temporalis muscle.l": {
    "node": "ag:temporalis",
@@ -479,7 +479,7 @@
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Temporalis muscle.r": {
    "node": "ag:temporalis",
@@ -487,7 +487,7 @@
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Thyroid gland": {
    "node": "ag:thyroid_gland",
@@ -495,7 +495,7 @@
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "organs"
+   "file": "organs"
   },
   "Trachea": {
    "node": "ag:trachea",
@@ -503,7 +503,7 @@
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "organs"
+   "file": "organs"
   },
   "Descending part of trapezius muscle.l": {
    "node": "ag:trapezius",
@@ -511,7 +511,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Descending part of trapezius muscle.r": {
    "node": "ag:trapezius",
@@ -519,7 +519,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Transverse part of trapezius muscle.l": {
    "node": "ag:trapezius",
@@ -527,7 +527,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Transverse part of trapezius muscle.r": {
    "node": "ag:trapezius",
@@ -535,7 +535,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Ascending part of trapezius muscle.l": {
    "node": "ag:trapezius",
@@ -543,7 +543,7 @@
    "side": "left",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Ascending part of trapezius muscle.r": {
    "node": "ag:trapezius",
@@ -551,7 +551,7 @@
    "side": "right",
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
-   "layer": "muscles"
+   "file": "muscles"
   },
   "Trigeminal nerve (V).l": {
    "node": "ag:trigeminal_nerve",
@@ -559,7 +559,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Trigeminal nerve (V).r": {
    "node": "ag:trigeminal_nerve",
@@ -567,7 +567,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Trochlear nerve (IV).l": {
    "node": "ag:trochlear_nerve",
@@ -575,7 +575,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Trochlear nerve (IV).r": {
    "node": "ag:trochlear_nerve",
@@ -583,7 +583,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Vagus nerve (X).l": {
    "node": "ag:vagus_nerve",
@@ -591,7 +591,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Vagus nerve (X).r": {
    "node": "ag:vagus_nerve",
@@ -599,7 +599,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Vestibulocochlear nerve (VIII).l": {
    "node": "ag:vestibulocochlear_nerve",
@@ -607,7 +607,7 @@
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   },
   "Vestibulocochlear nerve (VIII).r": {
    "node": "ag:vestibulocochlear_nerve",
@@ -615,7 +615,7 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "layer": "nerves"
+   "file": "nerves"
   }
  }
 }

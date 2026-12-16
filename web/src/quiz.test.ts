@@ -5,7 +5,7 @@ import { grade, pickNext, quizPool } from './quiz';
 const node = (id: string, confidence: 'high' | 'moderate' | 'contested' = 'high') =>
   ({ id, kind: 'structure', name: id.slice(3), status: 'verified', confidence });
 const edge = (type: string, from: string, to: string) => ({ type, from, to, status: 'verified', confidence: 'high' as const });
-const link = (n: string) => ({ node: n, fma: null, side: 'left' as const, layer: 'nerves' as const, mapping_method: 'name-exact' as const, mapping_status: 'candidate' as const });
+const link = (n: string) => ({ node: n, fma: null, side: 'left' as const, file: 'nerves' as const, mapping_method: 'name-exact' as const, mapping_status: 'candidate' as const });
 
 const ds = buildDataset(
   {

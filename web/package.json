@@ -10,6 +10,7 @@
     "test": "vitest run",
     "data": "node scripts/sync-data.mjs",
     "assets": "node scripts/extract-head-neck.mjs",
+    "groups": "node scripts/group-meshes.mjs",
     "check": "tsc --noEmit && vitest run"
   },
   "dependencies": {

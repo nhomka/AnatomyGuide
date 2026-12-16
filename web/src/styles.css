@@ -16,7 +16,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
 h1 { font-size: 18px; margin: 0; }
 h1 span { color: var(--muted); font-weight: 400; }
 nav { display: flex; gap: 8px; }
-main { display: grid; grid-template-columns: 250px minmax(0, 1fr) 380px; min-height: 0; }
+main { display: grid; grid-template-columns: 290px minmax(0, 1fr) 380px; min-height: 0; }
 aside { overflow-y: auto; border-right: 1px solid var(--line); }
 aside.right { border-right: 0; border-left: 1px solid var(--line); }
 .panel { padding: 14px 16px; border-bottom: 1px solid var(--line); }
@@ -66,3 +66,8 @@ footer { padding: 6px 16px; font-size: 12px; color: var(--muted); border-top: 1p
   .stage { order: -1; }
   aside, aside.right { border: 0; overflow: visible; }
 }
+.expander { background: none; border: 0; padding: 2px 0; text-align: left; }
+.groups { margin: 2px 0 8px 18px; display: grid; gap: 2px; font-size: 13px; }
+.groups label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.groups input { width: auto; }
+button:disabled { opacity: .45; cursor: default; }

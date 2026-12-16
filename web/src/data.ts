@@ -59,7 +59,7 @@ export interface MeshLink {
   node: string;
   fma: string | null;
   side: 'left' | 'right' | 'midline';
-  layer: Layer;
+  file: ModelFile;
   mapping_method: 'name-exact' | 'name-plus-muscle' | 'name-parts';
   mapping_status: 'candidate' | 'verified' | 'rejected';
   note?: string;
@@ -67,13 +67,17 @@ export interface MeshLink {
 
 export interface MeshInfo {
   id: string;
-  layer: Layer;
+  file: ModelFile; // the GLB it is stored in
+  layer: Layer; // viewer layer and group, from scripts/mesh-groups.json (navigation only)
+  group: string;
   min: [number, number, number];
   max: [number, number, number];
 }
 
-export const LAYERS = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
+export const LAYERS = ['bones', 'muscles', 'nerves', 'brain', 'senses', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
 export type Layer = (typeof LAYERS)[number];
+export const FILES = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
+export type ModelFile = (typeof FILES)[number];
 
 export const SUPPORTED_FORMAT = 2;
 
@@ -86,6 +90,7 @@ export interface Dataset {
   meshLinks: Map<string, MeshLink>;
   meshesByNode: Map<string, string[]>;
   meshes: Map<string, MeshInfo>;
+  groups: Map<Layer, string[]>; // groups per layer, in rule order
   unmapped: { node: string; name: string; subtype: string | null }[];
   meshSource: { repo: string; commit: string };
 }
@@ -128,9 +133,19 @@ export function buildDataset(
     sources: new Map(graph.sources.map((s) => [s.id, s])),
     meshLinks, meshesByNode,
     meshes: new Map(meshes.map((m) => [m.id, m])),
+    groups: groupsByLayer(meshes),
     unmapped: gaps.unmapped,
     meshSource: meshMap.source,
   };
+}
+
+function groupsByLayer(meshes: MeshInfo[]) {
+  const g = new Map<Layer, string[]>();
+  for (const m of meshes) {
+    if (!g.has(m.layer)) g.set(m.layer, []);
+    if (!g.get(m.layer)!.includes(m.group)) g.get(m.layer)!.push(m.group);
+  }
+  return g;
 }
 
 export async function loadDataset(): Promise<Dataset> {
