@@ -1,0 +1,173 @@
+import { Canvas, type ThreeEvent } from '@react-three/fiber';
+import { CameraControls, useGLTF } from '@react-three/drei';
+import { Suspense, useEffect, useMemo, useRef } from 'react';
+import * as THREE from 'three';
+import { LAYERS, type Dataset, type Layer } from './data';
+import { useStore } from './store';
+
+const BASE = import.meta.env.BASE_URL;
+// Where each layer's GLB is served. A host that can't serve .glb next to the page
+// (the hosted preview) supplies data/model-urls.json to point elsewhere.
+const modelUrls: Partial<Record<Layer, string>> = {};
+export async function loadModelUrls() {
+  try {
+    const res = await fetch(`${BASE}data/model-urls.json`);
+    if (res.ok) Object.assign(modelUrls, await res.json());
+  } catch { /* optional file */ }
+}
+const url = (l: Layer) => modelUrls[l] ?? `${BASE}models/head-neck/${l}.glb`;
+
+const LAYER_COLOR: Record<Layer, string> = {
+  bones: '#e9e1cf', muscles: '#b8524a', nerves: '#f2cf3a', vessels: '#c0392b',
+  organs: '#d99a86', ligaments: '#9fb6c9', lymphatics: '#6fae6a',
+};
+const HL = { selected: new THREE.Color('#2f7dff'), hover: new THREE.Color('#5a5a5a'), wrong: new THREE.Color('#ff2d2d'), answer: new THREE.Color('#18c964') };
+
+interface Entry { meshes: THREE.Mesh[]; layer: Layer; materials: THREE.MeshStandardMaterial[] }
+export type Registry = Map<string, Entry>;
+
+function LayerModel({ layer, registry }: { layer: Layer; registry: Registry }) {
+  const gltf = useGLTF(url(layer), false, true);
+  const scene = useMemo(() => {
+    const root = gltf.scene;
+    root.traverse((o) => {
+      const id = o.userData?.za_name as string | undefined;
+      if (!id) return;
+      const meshes: THREE.Mesh[] = [];
+      o.traverse((m) => { if ((m as THREE.Mesh).isMesh) meshes.push(m as THREE.Mesh); });
+      const materials = meshes.map((m) => {
+        // Keep Z-Anatomy's own colour (eyeballs, cartilage, etc.); fall back to the layer colour.
+        const orig = (Array.isArray(m.material) ? m.material[0] : m.material) as THREE.MeshStandardMaterial | undefined;
+        const color = orig?.color ? orig.color.clone() : new THREE.Color(LAYER_COLOR[layer]);
+        const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.65, metalness: 0 });
+        m.material = mat;
+        m.userData.meshId = id;
+        return mat;
+      });
+      registry.set(id, { meshes, layer, materials });
+    });
+    return root;
+  }, [gltf, layer, registry]);
+  return <primitive object={scene} />;
+}
+
+/** Applies layer modes and highlight colours to every registered mesh. */
+function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz } = useStore();
+  useEffect(() => {
+    const answerMeshes = new Set(quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
+    const wrongMesh = mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
+    const selected = new Set(mode === 'explore' && selectedNode ? ds.meshesByNode.get(selectedNode) ?? [] : []);
+    if (mode === 'explore' && selectedMesh) selected.add(selectedMesh);
+    const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
+    for (const [id, e] of registry) {
+      const lm = layers[e.layer];
+      let emissive: THREE.Color | null = null;
+      let intensity = 0.55;
+      if (answerMeshes.has(id) || goodMesh.has(id)) emissive = HL.answer;
+      else if (id === wrongMesh) emissive = HL.wrong;
+      else if (selected.has(id)) emissive = HL.selected;
+      else if (id === hoverMesh && lm === 'solid') { emissive = HL.hover; intensity = 0.4; }
+      const forceShow = emissive && emissive !== HL.hover; // highlighted meshes show even on a ghost or hidden layer
+      const visible = lm !== 'hidden' || !!forceShow;
+      const ghost = lm === 'ghost' && !forceShow;
+      // Highlighted structures are drawn "x-ray" style, on top of whatever covers them.
+      const xray = !!forceShow;
+      e.meshes.forEach((m) => { m.visible = visible; m.renderOrder = xray ? 10 : ghost ? 5 : 0; });
+      for (const mat of e.materials) {
+        mat.transparent = ghost || xray;
+        mat.opacity = ghost ? 0.13 : xray ? 0.92 : 1;
+        mat.depthWrite = !ghost && !xray;
+        mat.depthTest = !xray;
+        mat.emissive.copy(emissive ?? new THREE.Color(0));
+        mat.emissiveIntensity = emissive ? intensity : 0;
+        mat.needsUpdate = true;
+      }
+    }
+  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz]);
+  return null;
+}
+
+/** Frames the camera on the current selection or quiz answer whenever focusToken changes. */
+function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; controls: React.RefObject<CameraControls | null> }) {
+  const focusToken = useStore((s) => s.focusToken);
+  useEffect(() => {
+    if (!focusToken || !controls.current) return;
+    const { mode, selectedNode, selectedMesh, quiz } = useStore.getState();
+    const node = mode === 'quiz' ? quiz.target : selectedNode;
+    const ids = node ? ds.meshesByNode.get(node) ?? [] : selectedMesh ? [selectedMesh] : [];
+    const box = new THREE.Box3();
+    for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
+    if (box.isEmpty()) return;
+    // Small structures: pad so there is some context around them.
+    const size = box.getSize(new THREE.Vector3()).length();
+    const pad = Math.max(0.03, size * 0.25);
+    controls.current.fitToBox(box, true, { paddingTop: pad, paddingBottom: pad, paddingLeft: pad, paddingRight: pad });
+  }, [focusToken, ds, registry, controls]);
+  return null;
+}
+
+export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string) => void }) {
+  const registry = useMemo<Registry>(() => new Map(), []);
+  const controls = useRef<CameraControls | null>(null);
+  const layers = useStore((s) => s.layers);
+  const set = useStore((s) => s.set);
+  const hoverRef = useRef<string | null>(null);
+
+  const pickable = (o: THREE.Object3D) => {
+    const id = o.userData.meshId as string | undefined;
+    if (!id || !o.visible) return null;
+    const e = registry.get(id);
+    return e && useStore.getState().layers[e.layer] === 'solid' ? id : null;
+  };
+  const firstPick = (e: ThreeEvent<PointerEvent | MouseEvent>) => {
+    for (const hit of e.intersections) { const id = pickable(hit.object); if (id) return id; }
+    return null;
+  };
+
+  return (
+    <Canvas camera={{ position: [0.32, 1.6, 0.55], fov: 35, near: 0.005, far: 20 }} dpr={[1, 2]}
+      onPointerMissed={() => { if (useStore.getState().mode === 'explore') useStore.getState().select(null); }}>
+      <color attach="background" args={['#14171c']} />
+      <hemisphereLight args={['#ffffff', '#3a3a44', 1.4]} />
+      <directionalLight position={[1, 3, 2]} intensity={1.6} />
+      <directionalLight position={[-2, 1, -1]} intensity={0.6} />
+      <CameraControls ref={controls} makeDefault minDistance={0.03} maxDistance={2.5} />
+      <SetTarget controls={controls} />
+      <group
+        onPointerMove={(e) => {
+          e.stopPropagation();
+          const id = firstPick(e);
+          if (id !== hoverRef.current) { hoverRef.current = id; set({ hoverMesh: id }); }
+        }}
+        onPointerOut={() => { hoverRef.current = null; set({ hoverMesh: null }); }}
+        onClick={(e) => {
+          e.stopPropagation();
+          if (e.delta > 4) return; // it was a drag to rotate, not a click
+          const id = firstPick(e);
+          if (id) onPick(id);
+        }}>
+        {LAYERS.map((l) => (layers[l] !== 'hidden' || l === 'bones' || l === 'muscles' || l === 'nerves' || l === 'organs') && (
+          <Suspense key={l} fallback={null}><LayerModel layer={l} registry={registry} /></Suspense>
+        ))}
+      </group>
+      <Styler ds={ds} registry={registry} />
+      <Focus ds={ds} registry={registry} controls={controls} />
+    </Canvas>
+  );
+}
+
+/** Starts the camera looking at the head and neck. */
+function SetTarget({ controls }: { controls: React.RefObject<CameraControls | null> }) {
+  useEffect(() => {
+    controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, false);
+    const reset = () => controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, true);
+    window.addEventListener('ag-reset-camera', reset);
+    return () => window.removeEventListener('ag-reset-camera', reset);
+  }, [controls]);
+  return null;
+}
+
+export function resetCamera() {
+  window.dispatchEvent(new Event('ag-reset-camera'));
+}

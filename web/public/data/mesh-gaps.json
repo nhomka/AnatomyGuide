@@ -1,0 +1,59 @@
+{
+ "unmapped": [
+  {
+   "node": "ag:cribriform_plate",
+   "name": "Cribriform plate",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:foramen_ovale",
+   "name": "Foramen ovale",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:foramen_rotundum",
+   "name": "Foramen rotundum",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:hypoglossal_canal",
+   "name": "Hypoglossal canal",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:internal_acoustic_meatus",
+   "name": "Internal acoustic meatus",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:jugular_foramen",
+   "name": "Jugular foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:optic_canal",
+   "name": "Optic canal",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:palatoglossus",
+   "name": "Palatoglossus",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:styloglossus",
+   "name": "Styloglossus",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:stylomastoid_foramen",
+   "name": "Stylomastoid foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:superior_orbital_fissure",
+   "name": "Superior orbital fissure",
+   "subtype": "fissure"
+  }
+ ]
+}

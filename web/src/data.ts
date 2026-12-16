@@ -1,0 +1,196 @@
+// Loads the dataset (graph.json, format_version 2) and the app-owned mesh map,
+// and builds the indexes the viewer, info panel and quiz use.
+
+export type Confidence = 'high' | 'moderate' | 'contested';
+
+export interface Citation {
+  source: string;
+  locator?: string;
+  checked_on?: string;
+  checked_by?: string;
+  note?: string;
+}
+
+export interface Attribute {
+  key: string;
+  value: unknown;
+  status: string;
+  confidence: Confidence;
+  confidence_note?: string;
+  note?: string;
+  citations?: Citation[];
+}
+
+export interface GraphNode {
+  id: string;
+  kind: string;
+  subtype?: string;
+  name: string;
+  synonyms?: string[];
+  xrefs?: Record<string, string>;
+  depth?: string;
+  status: string;
+  confidence: Confidence;
+  confidence_note?: string;
+  citations?: Citation[];
+  attributes?: Attribute[];
+}
+
+export interface GraphEdge {
+  type: string;
+  from: string;
+  to: string;
+  status: string;
+  confidence: Confidence;
+  confidence_note?: string;
+  qualifiers?: Record<string, unknown>;
+  citations?: Citation[];
+}
+
+export interface Source {
+  id: string;
+  title: string;
+  edition?: string;
+  year?: number;
+  url?: string;
+}
+
+export interface MeshLink {
+  node: string;
+  fma: string | null;
+  side: 'left' | 'right' | 'midline';
+  layer: Layer;
+  mapping_method: 'name-exact' | 'name-plus-muscle' | 'name-parts';
+  mapping_status: 'candidate' | 'verified' | 'rejected';
+  note?: string;
+}
+
+export interface MeshInfo {
+  id: string;
+  layer: Layer;
+  min: [number, number, number];
+  max: [number, number, number];
+}
+
+export const LAYERS = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
+export type Layer = (typeof LAYERS)[number];
+
+export const SUPPORTED_FORMAT = 2;
+
+export interface Dataset {
+  nodes: Map<string, GraphNode>;
+  edges: GraphEdge[];
+  out: Map<string, GraphEdge[]>;
+  in: Map<string, GraphEdge[]>;
+  sources: Map<string, Source>;
+  meshLinks: Map<string, MeshLink>;
+  meshesByNode: Map<string, string[]>;
+  meshes: Map<string, MeshInfo>;
+  unmapped: { node: string; name: string; subtype: string | null }[];
+  meshSource: { repo: string; commit: string };
+}
+
+async function getJSON<T>(url: string): Promise<T> {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  return res.json() as Promise<T>;
+}
+
+export function buildDataset(
+  graph: { format_version: number; nodes: GraphNode[]; edges: GraphEdge[]; sources: Source[] },
+  meshMap: { source: { repo: string; commit: string }; meshes: Record<string, MeshLink> },
+  meshes: MeshInfo[],
+  gaps: { unmapped: Dataset['unmapped'] },
+): Dataset {
+  if (graph.format_version !== SUPPORTED_FORMAT) {
+    throw new Error(`graph.json format_version ${graph.format_version} is not supported (expected ${SUPPORTED_FORMAT}).`);
+  }
+  const nodes = new Map(graph.nodes.map((n) => [n.id, n]));
+  const out = new Map<string, GraphEdge[]>();
+  const inc = new Map<string, GraphEdge[]>();
+  for (const e of graph.edges) {
+    if (!out.has(e.from)) out.set(e.from, []);
+    if (!inc.has(e.to)) inc.set(e.to, []);
+    out.get(e.from)!.push(e);
+    inc.get(e.to)!.push(e);
+  }
+  const meshLinks = new Map<string, MeshLink>();
+  const meshesByNode = new Map<string, string[]>();
+  for (const [mesh, link] of Object.entries(meshMap.meshes)) {
+    if (link.mapping_status === 'rejected') continue;
+    if (!nodes.has(link.node)) throw new Error(`mesh-map: ${mesh} points to unknown node ${link.node}`);
+    meshLinks.set(mesh, link);
+    if (!meshesByNode.has(link.node)) meshesByNode.set(link.node, []);
+    meshesByNode.get(link.node)!.push(mesh);
+  }
+  return {
+    nodes, edges: graph.edges, out, in: inc,
+    sources: new Map(graph.sources.map((s) => [s.id, s])),
+    meshLinks, meshesByNode,
+    meshes: new Map(meshes.map((m) => [m.id, m])),
+    unmapped: gaps.unmapped,
+    meshSource: meshMap.source,
+  };
+}
+
+export async function loadDataset(): Promise<Dataset> {
+  const base = import.meta.env.BASE_URL;
+  const [graph, meshMap, meshes, gaps] = await Promise.all([
+    getJSON<Parameters<typeof buildDataset>[0]>(`${base}data/graph.json`),
+    getJSON<Parameters<typeof buildDataset>[1]>(`${base}data/mesh-map.json`),
+    getJSON<MeshInfo[]>(`${base}models/head-neck/meshes.json`),
+    getJSON<Parameters<typeof buildDataset>[3]>(`${base}data/mesh-gaps.json`),
+  ]);
+  return buildDataset(graph, meshMap, meshes, gaps);
+}
+
+/** Is `node` the target, or a branch or part of it (directly or further down)? */
+export function isWithin(ds: Dataset, node: string, target: string): 'exact' | 'part' | null {
+  if (node === target) return 'exact';
+  const seen = new Set<string>([node]);
+  let frontier = [node];
+  while (frontier.length) {
+    const next: string[] = [];
+    for (const n of frontier) {
+      for (const e of ds.out.get(n) ?? []) {
+        if ((e.type === 'branch_of' || e.type === 'part_of') && !seen.has(e.to)) {
+          if (e.to === target) return 'part';
+          seen.add(e.to);
+          next.push(e.to);
+        }
+      }
+    }
+    frontier = next;
+  }
+  return null;
+}
+
+// Each edge is stored in one direction and reads as "from <type> to".
+// These phrases word it from either end for the info panel.
+const PHRASES: Record<string, [string, string]> = {
+  innervated_by: ['Innervated by', 'Innervates'],
+  passes_through: ['Passes through', 'Transmits'],
+  part_of: ['Part of', 'Has part'],
+  branch_of: ['Branch of', 'Branches'],
+  member_of_system: ['Systems', 'Members'],
+  affects: ['Affects', 'Affected by'],
+  supplied_by: ['Arterial supply', 'Supplies'],
+  drained_by: ['Drained by', 'Drains'],
+  located_in: ['Located in', 'Contains'],
+};
+export function edgePhrase(type: string, outgoing: boolean): string {
+  const p = PHRASES[type];
+  if (p) return outgoing ? p[0] : p[1];
+  return outgoing ? type.replace(/_/g, ' ') : `(inverse) ${type.replace(/_/g, ' ')}`;
+}
+
+export function attrLabel(key: string): string {
+  const s = key.replace(/_/g, ' ');
+  return s[0].toUpperCase() + s.slice(1);
+}
+
+export function attrValue(v: unknown): string {
+  if (Array.isArray(v)) return v.map(attrValue).join(', ');
+  if (v && typeof v === 'object') return Object.entries(v).map(([k, x]) => `${k}: ${attrValue(x)}`).join('; ');
+  return String(v);
+}
