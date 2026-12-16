@@ -113,7 +113,9 @@ function splitIntoPieces(doc, node, name) {
   const comps = new Map();
   for (let t = 0; t < tri; t += 3) { const r = find(rep[idx.getScalar(t)]); if (!comps.has(r)) comps.set(r, []); comps.get(r).push(t); }
   if (comps.size < 2) return null;
-  const ordered = [...comps.values()].sort((a, b) => b.length - a.length);
+  // Largest first; equal sizes ordered by height (centroid y, highest first) so both sides number alike.
+  const cy = (tris) => { let s = 0, n = 0; for (const t of tris) for (let j = 0; j < 3; j++) { pos.getElement(idx.getScalar(t + j), v); s += v[1]; n++; } return s / n; };
+  const ordered = [...comps.values()].map((t) => ({ t, y: cy(t) })).sort((a, b) => b.t.length - a.t.length || b.y - a.y).map((o) => o.t);
   const attrs = prim.listSemantics().map((sem) => [sem, prim.getAttribute(sem)]);
   const buffer = doc.getRoot().listBuffers()[0];
   const out = [];

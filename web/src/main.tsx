@@ -3,6 +3,10 @@ import { App } from './App';
 import { loadDataset } from './data';
 import { loadModelUrls } from './Viewer';
 import './styles.css';
+import { useStore } from './store';
+
+// For automated checks and review renders.
+(window as unknown as { __agStore: typeof useStore }).__agStore = useStore;
 
 const root = createRoot(document.getElementById('root')!);
 Promise.all([loadDataset(), loadModelUrls()])
