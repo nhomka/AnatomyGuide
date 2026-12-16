@@ -12,8 +12,16 @@ interface QuizState {
   recent: string[];
 }
 
+export interface IdentifyState {
+  target: string | null;
+  recent: string[];
+  score: { points: number; max: number };
+}
+
+export type Mode = 'explore' | 'quiz' | 'identify';
+
 interface State {
-  mode: 'explore' | 'quiz';
+  mode: Mode;
   layers: Record<Layer, LayerMode>;
   selectedNode: string | null;
   selectedMesh: string | null;
@@ -27,9 +35,11 @@ interface State {
   myLabels: Record<string, string>; // piece labels typed in this browser, by pieceKey; not yet in the repo
   filter: ConfidenceFilter;
   quiz: QuizState;
+  identify: IdentifyState;
   set: (p: Partial<State>) => void;
   setLayer: (l: Layer, m: LayerMode) => void;
   setQuiz: (p: Partial<QuizState>) => void;
+  setIdentify: (p: Partial<IdentifyState>) => void;
   select: (node: string | null, mesh?: string | null, focus?: boolean) => void;
   hideMeshes: (ids: string[]) => void;
   showAll: () => void;
@@ -62,9 +72,11 @@ export const useStore = create<State>((set, get) => ({
   myLabels: loadMyLabels(),
   filter: 'high+moderate',
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [] },
+  identify: { target: null, recent: [], score: { points: 0, max: 0 } },
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
   setQuiz: (p) => set({ quiz: { ...get().quiz, ...p } }),
+  setIdentify: (p) => set({ identify: { ...get().identify, ...p } }),
   select: (node, mesh = null, focus = false) =>
     set({ selectedNode: node, selectedMesh: mesh, focusToken: focus ? get().focusToken + 1 : get().focusToken }),
   hideMeshes: (ids) => set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null }),

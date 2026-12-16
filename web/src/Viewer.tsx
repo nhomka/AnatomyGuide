@@ -68,13 +68,15 @@ function meshMode(ds: Dataset, id: string, layer: Layer): LayerMode {
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated, clipY } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY } = useStore();
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   useEffect(() => {
     const answerMeshes = new Set(quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
     const wrongMesh = mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
     const selected = new Set(mode === 'explore' && selectedNode ? ds.meshesByNode.get(selectedNode) ?? [] : []);
     if (mode === 'explore' && selectedMesh) selected.add(selectedMesh);
+    // Identify: the structure to name is highlighted like a selection.
+    if (mode === 'identify' && identify.target) for (const id of ds.meshesByNode.get(identify.target) ?? []) selected.add(id);
     // A clicked piece of a split nerve stands out from the rest of its nerve.
     const piece = mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
     const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
@@ -107,7 +109,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
         mat.needsUpdate = true;
       }
     }
-  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated, clipY, plane]);
+  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, plane]);
   return null;
 }
 
@@ -116,9 +118,9 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
   const focusToken = useStore((s) => s.focusToken);
   useEffect(() => {
     if (!focusToken || !controls.current) return;
-    const { mode, selectedNode, selectedMesh, quiz } = useStore.getState();
-    const node = mode === 'quiz' ? quiz.target : selectedNode;
-    const ids = node ? ds.meshesByNode.get(node) ?? [] : selectedMesh ? [selectedMesh] : [];
+    const { mode, selectedNode, selectedMesh, quiz, identify } = useStore.getState();
+    const node = mode === 'quiz' ? quiz.target : mode === 'identify' ? identify.target : selectedNode;
+    const ids = node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
     const box = new THREE.Box3();
     for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
     if (box.isEmpty()) return;

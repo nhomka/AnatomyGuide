@@ -6,6 +6,7 @@ import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera } from './Viewer';
 import { PRESETS, applyPreset } from './presets';
 import { CopyLabels, PieceInfo, meshName } from './Pieces';
+import { Identify } from './Identify';
 
 export function App({ ds }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
@@ -16,6 +17,7 @@ export function App({ ds }: { ds: Dataset }) {
       st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
       return;
     }
+    if (st.mode === 'identify') return; // nothing to click: the answer is typed
     const { target, verdict, revealed, score } = st.quiz;
     if (!target || revealed || (verdict && verdict.kind !== 'wrong')) return;
     const v = grade(ds, target, meshId);
@@ -24,7 +26,7 @@ export function App({ ds }: { ds: Dataset }) {
   };
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
       const st = useStore.getState();
       if (e.key === 'Escape') st.showAll();
       if (st.mode !== 'explore') return;
@@ -43,6 +45,7 @@ export function App({ ds }: { ds: Dataset }) {
         <nav>
           <button className={mode === 'explore' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'explore' })}>Explore</button>
           <button className={mode === 'quiz' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'quiz' })}>Find the structure</button>
+          <button className={mode === 'identify' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'identify' })}>Identify</button>
         </nav>
       </header>
       <main>
@@ -53,7 +56,7 @@ export function App({ ds }: { ds: Dataset }) {
           <HoverName ds={ds} />
           <button className="reset" onClick={resetCamera}>Reset view</button>
         </section>
-        <aside className="right">{mode === 'explore' ? <Explore ds={ds} /> : <Quiz ds={ds} />}</aside>
+        <aside className="right">{mode === 'explore' ? <Explore ds={ds} /> : mode === 'quiz' ? <Quiz ds={ds} /> : <Identify ds={ds} />}</aside>
       </main>
       <footer>
         3D meshes: <a href="https://www.z-anatomy.com/" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from{' '}
@@ -75,7 +78,7 @@ function Loading() {
 function HoverName({ ds }: { ds: Dataset }) {
   const hover = useStore((s) => s.hoverMesh);
   const mode = useStore((s) => s.mode);
-  if (!hover || mode === 'quiz') return null;
+  if (!hover || mode !== 'explore') return null; // names would give the answer away
   const link = ds.meshLinks.get(hover);
   const piece = ds.meshes.get(hover)?.parent;
   const mine = useStore.getState().myLabels;
@@ -184,7 +187,7 @@ export function Badge({ c }: { c: Confidence }) {
   return <span className={`badge ${c}`}>{label}</span>;
 }
 
-function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
+export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   const meshes = ds.meshesByNode.get(node) ?? [];
   if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
   const links = meshes.map((m) => ds.meshLinks.get(m)!);

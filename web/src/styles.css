@@ -9,7 +9,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
 button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 button.link { background: none; border: 0; padding: 0 4px; color: #7fb0ff; text-decoration: underline; }
-input, select { font: inherit; font-size: 16px; color: var(--ink); background: #0f1216; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; width: 100%; }
+input, select, textarea { font: inherit; font-size: 16px; color: var(--ink); background: #0f1216; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; width: 100%; }
 a { color: #7fb0ff; }
 .app { display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
 header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
@@ -84,3 +84,5 @@ ul.pieces li { margin: 2px 0; font-size: 13px; }
 .clip input[type=checkbox] { width: auto; }
 .clip input[type=range] { flex: 1 1 100px; padding: 0; }
 pre.labels { font-size: 12px; white-space: pre-wrap; }
+textarea { resize: vertical; }
+.answers li { list-style: none; }
