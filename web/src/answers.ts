@@ -1,23 +1,48 @@
-// Typed-answer checking: names, synonyms, cranial nerve numbers, small typos.
+// Typed-answer checking: names, synonyms, cranial nerve numbers, common
+// abbreviations, generic words left off ("endocrine" for "Endocrine system"),
+// small typos and incomplete names.
 import type { Dataset, GraphNode } from './data';
 
 const ROMAN = ['', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
 
-/** Lower case, no punctuation, "cn 12" -> "cn xii", "m." -> "", "n." -> "nerve", no "the". */
+/** Lower case, no punctuation, "cn 12" -> "cn xii", "Bell's" -> "bell", "n." -> "nerve", no "the" or "muscle". */
 export function normalize(s: string): string {
   let t = ` ${s.toLowerCase()} `
+    .replace(/[’']s\b/g, '')
     .replace(/[’']/g, '')
-    .replace(/\bn\.\s/g, ' nerve ')
+    .replace(/\bn\.?(?=\s|$)/g, ' nerve ')
     .replace(/\bm\.\s/g, ' ')
     .replace(/[^a-z0-9]+/g, ' ');
   t = t.replace(/\b(cn|cranial nerve)\s*(1[0-2]|[1-9])\b/g, (_, __, n) => `cn ${ROMAN[Number(n)]}`);
   t = t.replace(/\bcranial nerve\s+([ivx]+)\b/g, 'cn $1');
   t = t.replace(/\b(the|muscle|muscles|musculus)\b/g, ' ');
-  return t.replace(/\s+/g, ' ').trim();
+  t = t.replace(/\s+/g, ' ').trim();
+  return ABBREVIATIONS[t] ?? t;
 }
+
+// Standard abbreviations, used only to read typed answers. They are not dataset synonyms and
+// never appear as facts; the dataset's own synonyms (CNS, PNS, V1-V3, CN numbers) also count.
+const ABBREVIATIONS: Record<string, string> = {
+  scm: 'sternocleidomastoid',
+  lps: 'levator palpebrae superioris',
+  sof: 'superior orbital fissure',
+  iam: 'internal acoustic meatus',
+  ian: 'inferior alveolar nerve',
+};
+
+// Words that can be left off the end of a name when the rest is unambiguous.
+const GENERIC_TAIL = / (nerve|system|gland|division)$/;
+const GENERIC_WORDS = new Set(['nerve', 'system', 'gland', 'division', 'of', 'cn']);
 
 export function names(n: GraphNode): string[] {
   return [n.name, ...(n.synonyms ?? [])];
+}
+
+/** Every accepted spelling of a node: full names, plus the names without a generic last word. */
+function forms(n: GraphNode): { full: string[]; short: string[] } {
+  const full = names(n).map(normalize);
+  const short = full.map((f) => f.replace(GENERIC_TAIL, '')).filter((f) => f && !full.includes(f));
+  return { full, short };
 }
 
 export function editDistance(a: string, b: string): number {
@@ -37,50 +62,61 @@ const tolerance = (s: string) => (s.length <= 4 ? 0 : s.length <= 8 ? 1 : 2);
 export type Match =
   | { kind: 'exact'; node: GraphNode }
   | { kind: 'close'; node: GraphNode; typed: string } // a near miss: ask "did you mean"
-  | { kind: 'other'; node: GraphNode } // exactly the name of a different structure
+  | { kind: 'partial'; node: GraphNode; typed: string } // part of the name, e.g. "rectus" for "Superior rectus"
+  | { kind: 'other'; node: GraphNode } // the name of a different structure
   | { kind: 'none' };
 
 /** Best match of one typed answer against candidate nodes; `all` is used to spot names of other structures. */
 export function matchAnswer(typed: string, candidates: GraphNode[], all: GraphNode[]): Match {
   const t = normalize(typed);
   if (!t) return { kind: 'none' };
-  for (const c of candidates) if (names(c).some((x) => normalize(x) === t)) return { kind: 'exact', node: c };
-  // a bare name without "nerve" is accepted when it is the only candidate it fits
-  const bare = candidates.filter((c) => names(c).some((x) => normalize(x).replace(/ nerve$/, '') === t));
-  if (bare.length === 1) return { kind: 'exact', node: bare[0] };
-  const other = all.find((o) => !candidates.includes(o) && names(o).some((x) => normalize(x) === t));
-  if (other) return { kind: 'other', node: other };
+  const others = all.filter((o) => !candidates.includes(o));
+  for (const c of candidates) if (forms(c).full.includes(t)) return { kind: 'exact', node: c };
+  const otherFull = others.find((o) => forms(o).full.includes(t));
+  if (otherFull) return { kind: 'other', node: otherFull };
+  // A name without its generic last word counts when only one structure in the whole dataset fits it.
+  const short = all.filter((n) => forms(n).short.includes(t));
+  if (short.length === 1) return candidates.includes(short[0]) ? { kind: 'exact', node: short[0] } : { kind: 'other', node: short[0] };
+  const shortCand = candidates.filter((c) => short.includes(c));
+  if (shortCand.length === 1) return { kind: 'exact', node: shortCand[0] };
+
   let best: { node: GraphNode; d: number } | null = null;
-  for (const c of candidates) for (const x of names(c)) {
-    const full = normalize(x);
-    for (const nx of new Set([full, full.replace(/ nerve$/, '')])) {
+  for (const c of candidates) {
+    const f = forms(c);
+    for (const nx of [...f.full, ...f.short]) {
       const d = editDistance(nx, t);
       if (d <= tolerance(nx) && (!best || d < best.d)) best = { node: c, d };
     }
   }
-  return best ? { kind: 'close', node: best.node, typed } : { kind: 'none' };
-}
+  if (best) return { kind: 'close', node: best.node, typed };
 
-export interface ListResult {
-  hits: GraphNode[];
-  close: { typed: string; node: GraphNode }[];
-  wrong: { typed: string; other?: GraphNode }[];
-  missed: GraphNode[];
-}
-
-/** Grades a comma, semicolon or newline separated list against the expected nodes. */
-export function gradeList(text: string, expected: GraphNode[], ds: Dataset): ListResult {
-  const all = [...ds.nodes.values()];
-  const items = text.split(/[,;\n]|\band\b/).map((s) => s.trim()).filter(Boolean);
-  const hits = new Set<GraphNode>();
-  const close: ListResult['close'] = [];
-  const wrong: ListResult['wrong'] = [];
-  for (const it of items) {
-    const m = matchAnswer(it, expected.filter((e) => !hits.has(e)), all);
-    if (m.kind === 'exact') hits.add(m.node);
-    else if (m.kind === 'close') close.push({ typed: it, node: m.node });
-    else wrong.push({ typed: it, ...(m.kind === 'other' ? { other: m.node } : {}) });
+  // Incomplete names: every typed word is in the name, and at least one is not a generic word.
+  const words = t.split(' ');
+  if (words.some((w) => !GENERIC_WORDS.has(w))) {
+    const part = candidates.find((c) => forms(c).full.some((f) => { const fw = f.split(' '); return fw.length > words.length && words.every((w) => fw.includes(w)); }));
+    if (part) return { kind: 'partial', node: part, typed };
   }
-  const closeNodes = new Set(close.map((c) => c.node));
-  return { hits: [...hits], close, wrong, missed: expected.filter((e) => !hits.has(e) && !closeNodes.has(e)) };
+  return { kind: 'none' };
+}
+
+export type ItemResult =
+  | { typed: string; kind: 'hit'; node: GraphNode }
+  | { typed: string; kind: 'close' | 'partial'; node: GraphNode }
+  | { typed: string; kind: 'other'; node: GraphNode }
+  | { typed: string; kind: 'unknown' };
+
+/** Splits a comma, semicolon, newline or "and" separated list. */
+export const splitList = (text: string) => text.split(/[,;\n]|\band\b|&/).map((s) => s.trim()).filter(Boolean);
+
+/** Grades each typed item against the expected nodes not yet named. */
+export function gradeItems(text: string, expected: GraphNode[], ds: Dataset): ItemResult[] {
+  const all = [...ds.nodes.values()];
+  const open = [...expected];
+  return splitList(text).map((typed): ItemResult => {
+    const m = matchAnswer(typed, open, all);
+    if (m.kind === 'exact') { open.splice(open.indexOf(m.node), 1); return { typed, kind: 'hit', node: m.node }; }
+    if (m.kind === 'close' || m.kind === 'partial') return { typed, kind: m.kind, node: m.node };
+    if (m.kind === 'other') return { typed, kind: 'other', node: m.node };
+    return { typed, kind: 'unknown' };
+  });
 }

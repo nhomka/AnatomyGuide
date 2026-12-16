@@ -2,8 +2,8 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import { buildDataset } from './data';
-import { editDistance, gradeList, matchAnswer, normalize } from './answers';
-import { buildQuestions, checkName, gradeListQuestion, parseCnNumber } from './identify';
+import { editDistance, gradeItems, matchAnswer, normalize } from './answers';
+import { buildQuestions, checkName, gradeAttempt, parseCnNumber } from './identify';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
 const ds = buildDataset(read('data/graph.json'), read('data/mesh-map.json'), read('models/head-neck/meshes.json'), read('data/mesh-gaps.json'));
@@ -32,12 +32,21 @@ describe('normalize and matching', () => {
   it('short names need an exact match', () => {
     expect(matchAnswer('CN XI', [N('ag:hypoglossal_nerve')], [...ds.nodes.values()]).kind).toBe('other');
   });
-  it('grades a list with hits, close, wrong and missed', () => {
-    const r = gradeList('vagus, glosopharyngeal; masseter', [N('ag:vagus_nerve'), N('ag:glossopharyngeal_nerve'), N('ag:accessory_nerve')], ds);
-    expect(r.hits.map((n) => n.id)).toEqual(['ag:vagus_nerve']);
-    expect(r.close.map((c) => c.node.id)).toEqual(['ag:glossopharyngeal_nerve']);
-    expect(r.wrong.map((w) => w.typed)).toEqual(['masseter']);
-    expect(r.missed.map((n) => n.id)).toEqual(['ag:accessory_nerve']);
+  it('grades list items: hit, typo, unknown', () => {
+    const r = gradeItems('vagus, glosopharyngeal; masseter & foo', [N('ag:vagus_nerve'), N('ag:glossopharyngeal_nerve'), N('ag:accessory_nerve')], ds);
+    expect(r.map((x) => x.kind)).toEqual(['hit', 'close', 'other', 'unknown']);
+  });
+  it('accepts a name without its generic last word', () => {
+    const all = [...ds.nodes.values()];
+    expect(matchAnswer('Endocrine', [N('ag:endocrine_system')], all).kind).toBe('exact');
+    expect(matchAnswer('endocrine', [N('ag:respiratory_system')], all)).toMatchObject({ kind: 'other', node: { id: 'ag:endocrine_system' } });
+    expect(matchAnswer("Bell's palsy", [N('ag:bell_palsy')], all).kind).toBe('exact');
+    expect(matchAnswer('SCM', [N('ag:sternocleidomastoid')], all).kind).toBe('exact');
+    expect(matchAnswer('facial n', [N('ag:facial_nerve')], all).kind).toBe('exact');
+  });
+  it('flags an incomplete name', () => {
+    expect(matchAnswer('rectus', [N('ag:superior_rectus')], [...ds.nodes.values()]).kind).toBe('partial');
+    expect(matchAnswer('nerve', [N('ag:facial_nerve')], [...ds.nodes.values()]).kind).toBe('none');
   });
 });
 
@@ -47,8 +56,8 @@ describe('identify questions', () => {
     const q = qs.find((x) => x.id === 'passes_through:in');
     expect(q?.kind).toBe('list');
     if (q?.kind !== 'list') return;
-    const r = gradeListQuestion(ds, q, 'CN IX, vagus and accessory');
-    expect(r.hits.map((n) => n.id).sort()).toEqual(expect.arrayContaining(['ag:accessory_nerve', 'ag:glossopharyngeal_nerve', 'ag:vagus_nerve']));
+    const fb = gradeAttempt(ds, q.expected.map((f) => f.node), 'CN IX, vagus and accessory');
+    expect(fb.map((f) => f.kind)).toEqual(['hit', 'hit', 'hit']);
   });
   it('builds modality and number questions for a cranial nerve', () => {
     const ids = buildQuestions(ds, N('ag:hypoglossal_nerve'), 'high+moderate').map((q) => q.id);
@@ -59,6 +68,14 @@ describe('identify questions', () => {
       if (q.kind === 'list') expect(q.expected.every((f) => f.edge.confidence === 'high')).toBe(true);
       else expect(q.confidence).toBe('high');
     }
+  });
+  it('answers "nervous system" for a cranial nerve with "yes, and"', () => {
+    const q = buildQuestions(ds, N('ag:trochlear_nerve'), 'high+moderate').find((x) => x.id === 'member_of_system:out');
+    if (q?.kind !== 'list') throw new Error('no systems question');
+    expect(q.prompt).toBe('Which body system is it part of?');
+    expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'Nervous system')).toMatchObject([{ kind: 'more', why: 'broader', node: { id: 'ag:peripheral_nervous_system' } }]);
+    expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'peripheral')).toMatchObject([{ kind: 'more', why: 'partial' }]);
+    expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'PNS')[0].kind).toBe('hit');
   });
   it('parses cranial nerve numbers', () => {
     expect(parseCnNumber('12')).toBe(12);

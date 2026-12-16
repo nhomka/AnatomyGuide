@@ -1,7 +1,7 @@
 // Questions for the Identify mode: name the highlighted structure, then answer what the
 // dataset says about it. Pure logic, kept free of React so it can be unit tested.
 import { isWithin, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
-import { gradeList, matchAnswer, normalize, type ListResult, type Match } from './answers';
+import { gradeItems, matchAnswer, normalize, type Match } from './answers';
 import type { ConfidenceFilter } from './quiz';
 
 export const ALLOWED: Record<ConfidenceFilter, Confidence[]> = {
@@ -13,30 +13,33 @@ export const ALLOWED: Record<ConfidenceFilter, Confidence[]> = {
 export interface Fact { node: GraphNode; edge: GraphEdge }
 
 export type Question =
-  | { id: string; kind: 'list'; prompt: string; expected: Fact[]; extra: Fact[] }
+  | { id: string; kind: 'list'; prompt: string; expected: Fact[]; extra: Fact[]; openEnded: boolean }
   | { id: string; kind: 'choice'; prompt: string; options: string[]; answer: string; confidence: Confidence; confidence_note?: string }
   | { id: string; kind: 'number'; prompt: string; answer: number; confidence: Confidence; confidence_note?: string }
   | { id: string; kind: 'recall'; prompt: string; answer: string; confidence: Confidence; confidence_note?: string };
 
-// Which relations become questions, worded from the target's end: [type, outgoing, prompt].
-const EDGE_QUESTIONS: [string, boolean, string][] = [
-  ['branch_of', true, 'What is it a branch of?'],
-  ['part_of', true, 'What is it part of?'],
-  ['member_of_system', true, 'Which body system or systems is it part of?'],
-  ['located_in', true, 'Where is it located?'],
-  ['passes_through', true, 'What opening does it pass through?'],
-  ['passes_through', false, 'What passes through it?'],
-  ['innervated_by', true, 'What nerve innervates it?'],
-  ['innervated_by', false, 'What does it innervate?'],
-  ['branch_of', false, 'Name its branches.'],
-  ['part_of', false, 'Name its parts.'],
-  ['supplied_by', true, 'What is its arterial supply?'],
-  ['drained_by', true, 'What drains it?'],
-  ['affects', false, 'Name a condition that affects it.'],
+// Which relations become questions, worded from the target's end: [type, outgoing, one, many].
+const EDGE_QUESTIONS: [string, boolean, string, string][] = [
+  ['branch_of', true, 'What is it a branch of?', 'What is it a branch of?'],
+  ['part_of', true, 'What is it part of?', 'What is it part of?'],
+  ['member_of_system', true, 'Which body system is it part of?', 'Which body systems is it part of?'],
+  ['located_in', true, 'Where is it located?', 'Where is it located?'],
+  ['passes_through', true, 'What opening does it pass through?', 'Which openings does it pass through?'],
+  ['passes_through', false, 'What passes through it?', 'What passes through it?'],
+  ['innervated_by', true, 'What nerve innervates it?', 'Which nerves innervate it?'],
+  ['innervated_by', false, 'What does it innervate?', 'What does it innervate?'],
+  ['branch_of', false, 'Name its branch.', 'Name its branches.'],
+  ['part_of', false, 'Name its part.', 'Name its parts.'],
+  ['supplied_by', true, 'What is its arterial supply?', 'What is its arterial supply?'],
+  ['drained_by', true, 'What drains it?', 'What drains it?'],
+  ['affects', false, 'Name a condition that affects it.', 'Name the conditions that affect it.'],
 ];
 
+// Lists the dataset is known not to hold in full yet: answers outside them may still be right.
+const OPEN_ENDED = new Set(['innervated_by:in', 'affects:in', 'branch_of:in', 'part_of:in', 'passes_through:in']);
+
 const RECALL: Record<string, string> = {
-  fiber_components: 'What fibre types does it carry?',
+  fiber_components: 'What fiber types does it carry?',
   clinical_test: 'How do you test it at the bedside?',
   lesion_sign: 'What does a lesion look like?',
 };
@@ -48,17 +51,15 @@ const RECALL: Record<string, string> = {
 export function buildQuestions(ds: Dataset, node: GraphNode, filter: ConfidenceFilter): Question[] {
   const ok = (c: Confidence) => ALLOWED[filter].includes(c);
   const qs: Question[] = [];
-  for (const [type, outgoing, prompt] of EDGE_QUESTIONS) {
+  for (const [type, outgoing, one, many] of EDGE_QUESTIONS) {
     const edges = (outgoing ? ds.out.get(node.id) : ds.in.get(node.id))?.filter((e) => e.type === type) ?? [];
     const facts = edges.map((edge) => ({ edge, node: ds.nodes.get(outgoing ? edge.to : edge.from)! })).filter((f) => f.node);
     const expected = facts.filter((f) => ok(f.edge.confidence));
     if (!expected.length) continue;
-    const n = expected.length;
-    qs.push({
-      id: `${type}:${outgoing ? 'out' : 'in'}`, kind: 'list',
-      prompt: n > 1 ? `${prompt} (${n} in the dataset)` : prompt,
-      expected, extra: facts.filter((f) => !ok(f.edge.confidence)),
-    });
+    const id = `${type}:${outgoing ? 'out' : 'in'}`;
+    let prompt = expected.length > 1 ? many : one;
+    if (id === 'innervated_by:in' && expected.every((f) => f.node.subtype === 'muscle')) prompt = expected.length > 1 ? 'Which muscles does it innervate?' : 'Which muscle does it innervate?';
+    qs.push({ id, kind: 'list', prompt, expected, extra: facts.filter((f) => !ok(f.edge.confidence)), openEnded: OPEN_ENDED.has(id) });
   }
   for (const a of node.attributes ?? []) {
     if (!ok(a.confidence)) continue;
@@ -83,27 +84,38 @@ export function parseCnNumber(s: string): number | null {
   return r >= 0 ? r + 1 : null;
 }
 
-/** Name step: is the typed name the target? A part or branch of it doesn't count as the name. */
+/** How a typed structure relates to an expected one. */
+export type Relation = 'broader' | 'narrower' | null;
+export function relation(ds: Dataset, typed: GraphNode, expected: GraphNode): Relation {
+  if (isWithin(ds, expected.id, typed.id) === 'part') return 'broader'; // typed contains the answer
+  if (isWithin(ds, typed.id, expected.id) === 'part') return 'narrower'; // typed is part of the answer
+  return null;
+}
+
+/** Name step: the typed name against the target. */
 export function checkName(ds: Dataset, target: GraphNode, typed: string): Match {
   return matchAnswer(typed, [target], [...ds.nodes.values()]);
 }
 
-export interface GradedList extends ListResult {
-  broader: { typed: string; node: GraphNode }[]; // true but less specific, e.g. "nervous system" for the PNS
-}
+export type Feedback =
+  | { typed: string; kind: 'hit'; node: GraphNode }
+  | { typed: string; kind: 'close'; node: GraphNode } // did you mean
+  | { typed: string; kind: 'more'; node: GraphNode; why: 'broader' | 'narrower' | 'partial'; said?: GraphNode } // yes, and: be more specific
+  | { typed: string; kind: 'unlisted'; said?: GraphNode }; // not among the dataset's answers
 
-export function gradeListQuestion(ds: Dataset, q: Extract<Question, { kind: 'list' }>, text: string): GradedList {
-  const r = gradeList(text, q.expected.map((f) => f.node), ds);
-  const broader: GradedList['broader'] = [];
-  const wrong = r.wrong.filter((w) => {
-    if (w.other && q.expected.some((f) => isWithin(ds, f.node.id, w.other!.id) === 'part')) {
-      broader.push({ typed: w.typed, node: w.other });
-      return false;
+/** Grades one attempt at a list question against the answers not yet named. */
+export function gradeAttempt(ds: Dataset, open: GraphNode[], text: string): Feedback[] {
+  return gradeItems(text, open, ds).map((r): Feedback => {
+    if (r.kind === 'hit') return r;
+    if (r.kind === 'close') return { typed: r.typed, kind: 'close', node: r.node };
+    if (r.kind === 'partial') return { typed: r.typed, kind: 'more', node: r.node, why: 'partial' };
+    if (r.kind === 'other') {
+      for (const e of open) {
+        const rel = relation(ds, r.node, e);
+        if (rel) return { typed: r.typed, kind: 'more', node: e, why: rel, said: r.node };
+      }
+      return { typed: r.typed, kind: 'unlisted', said: r.node };
     }
-    return true;
+    return { typed: r.typed, kind: 'unlisted' };
   });
-  return { ...r, wrong, broader };
 }
-
-/** Points for a list answer: the share of expected items named, close matches count once accepted. */
-export const listPoints = (r: ListResult, expected: number) => (expected ? r.hits.length / expected : 0);

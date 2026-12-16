@@ -4,8 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Dataset, GraphNode } from './data';
 import { useStore } from './store';
 import { pickNext, quizPool, type ConfidenceFilter } from './quiz';
-import { buildQuestions, checkName, gradeListQuestion, listPoints, parseCnNumber, type Fact, type GradedList, type Question } from './identify';
-import type { Match } from './answers';
+import { buildQuestions, checkName, gradeAttempt, parseCnNumber, relation, type Fact, type Feedback, type Question } from './identify';
 import { Badge, NodeInfo } from './App';
 
 export function Identify({ ds }: { ds: Dataset }) {
@@ -48,7 +47,7 @@ export function Identify({ ds }: { ds: Dataset }) {
           <option value="all">All, including contested</option>
         </select>
       </label>
-      <p className="hint">{pool.length} structures in the pool. Answers accept synonyms, CN numbers (CN 12, XII) and small typos. Facts below the filter are never asked; they're shown after the answer, marked "not asked".</p>
+      <p className="hint">{pool.length} structures in the pool. Answers accept synonyms, CN numbers (CN 12, XII), common abbreviations and small typos. A broad or incomplete answer gets a "yes, and" nudge. Facts below the filter are never asked; they're shown after the answer, marked "not asked".</p>
     </div>
   );
 }
@@ -85,33 +84,49 @@ function Round({ ds, target, filter, onScore, onNext }: { ds: Dataset; target: G
   );
 }
 
+type NameFeedback =
+  | { kind: 'close'; node: GraphNode }
+  | { kind: 'more'; text: string }
+  | { kind: 'wrong'; text: string };
+
 function NameStep({ ds, target, onDone }: { ds: Dataset; target: GraphNode; onDone: (points: number) => void }) {
   const [text, setText] = useState('');
-  const [m, setM] = useState<Match | null>(null);
+  const [fb, setFb] = useState<NameFeedback | null>(null);
   const [tries, setTries] = useState(0);
+  const [prompted, setPrompted] = useState(false); // a "yes, and" keeps full credit for the follow-up
+  const credit = (t: number) => (t === 0 || prompted ? 1 : 0.5);
   const check = () => {
-    const r = checkName(ds, target, text);
-    setM(r); setTries(tries + 1);
-    if (r.kind === 'exact') setTimeout(() => onDone(tries === 0 ? 1 : 0.5), 0);
+    const m = checkName(ds, target, text);
+    setTries(tries + 1);
+    if (m.kind === 'exact') { onDone(credit(tries)); return; }
+    if (m.kind === 'close') { setFb({ kind: 'close', node: m.node }); return; }
+    if (m.kind === 'partial') { setPrompted(true); setFb({ kind: 'more', text: `Yes, "${m.typed}" is part of its name. Can you give the full name?` }); return; }
+    if (m.kind === 'other') {
+      const rel = relation(ds, m.node, target);
+      if (rel === 'broader') { setPrompted(true); setFb({ kind: 'more', text: `Yes, it's part of the ${m.node.name}. Which part exactly?` }); return; }
+      if (rel === 'narrower') { setPrompted(true); setFb({ kind: 'more', text: `The ${m.node.name} is part of it, but the highlight is the whole structure. What is it?` }); return; }
+      setFb({ kind: 'wrong', text: `That's the ${m.node.name}, a different structure. Try again.` }); return;
+    }
+    setFb({ kind: 'wrong', text: "That doesn't match anything in the dataset. Try again, or show the answer." });
   };
   return (
     <>
       <p className="prompt">What is the highlighted structure?</p>
-      <form onSubmit={(e) => { e.preventDefault(); check(); }}>
+      <form onSubmit={(e) => { e.preventDefault(); if (text.trim()) check(); }}>
         <input autoFocus type="text" value={text} onChange={(e) => setText(e.target.value)} placeholder="Type its name, e.g. hypoglossal or CN XII" aria-label="Structure name" />
       </form>
-      {m?.kind === 'close' && (
-        <p>Did you mean <b>{m.node.name}</b>?{' '}
-          <button className="link" onClick={() => onDone(tries === 1 ? 1 : 0.5)}>Yes</button>{' '}
-          <button className="link" onClick={() => setM(null)}>No</button></p>
+      {fb?.kind === 'close' && (
+        <p>Did you mean <b>{fb.node.name}</b>?{' '}
+          <button className="link" onClick={() => onDone(credit(tries - 1))}>Yes</button>{' '}
+          <button className="link" onClick={() => setFb(null)}>No</button></p>
       )}
-      {m?.kind === 'other' && <p className="bad">That's the name of the <b>{m.node.name}</b>, a different structure. Try again.</p>}
-      {m?.kind === 'none' && <p className="bad">That doesn't match. Try again, or show the answer.</p>}
+      {fb?.kind === 'more' && <p className="more">{fb.text}</p>}
+      {fb?.kind === 'wrong' && <p className="bad">{fb.text}</p>}
       <div className="actions">
         <button className="primary" disabled={!text.trim()} onClick={check}>Check</button>
         <button onClick={() => onDone(0)}>Show answer</button>
       </div>
-      <p className="hint">The structure is drawn in blue, on top of whatever covers it, on both sides where there are two. Rotate to look at it.{tries > 1 ? ' A right answer after a miss scores half.' : ''}</p>
+      <p className="hint">The structure is drawn in blue, on top of whatever covers it, on both sides where there are two. Rotate to look at it.{tries > 0 && !prompted ? ' A right answer after a miss scores half.' : ''}</p>
     </>
   );
 }
@@ -130,47 +145,79 @@ function FactRow({ f, mark }: { f: Fact; mark: string }) {
   );
 }
 
+function FeedbackLine({ f, onAccept }: { f: Feedback; onAccept: (n: GraphNode) => void }) {
+  if (f.kind === 'hit') return <li className="ok">✓ {f.node.name}</li>;
+  if (f.kind === 'close') return <li>"{f.typed}": did you mean <b>{f.node.name}</b>? <button className="link" onClick={() => onAccept(f.node)}>Yes</button></li>;
+  if (f.kind === 'more') {
+    const text = f.why === 'broader' ? `Yes, it's in the ${f.said!.name}. Can you be more specific?`
+      : f.why === 'narrower' ? `Yes, the ${f.said!.name} is part of an answer. Can you name the whole structure?`
+      : `Yes, "${f.typed}" is part of an answer's name. Can you give the full name?`;
+    return <li className="more">{text}</li>;
+  }
+  return <li className="bad">"{f.typed}"{f.said && normalizeName(f.typed) !== normalizeName(f.said.name) ? ` (${f.said.name})` : ''}: not one of the dataset's answers here.</li>;
+}
+const normalizeName = (s: string) => s.toLowerCase().trim();
+
 function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind: 'list' }>; onDone: (points: number) => void }) {
   const [text, setText] = useState('');
-  const [r, setR] = useState<GradedList | null>(null);
-  const [accepted, setAccepted] = useState<string[]>([]); // close matches the learner confirmed
-  const hitIds = new Set([...(r?.hits ?? []).map((n) => n.id), ...accepted]);
+  const [credit, setCredit] = useState<Record<string, number>>({}); // node id -> points earned
+  const [prompted, setPrompted] = useState<string[]>([]); // answers the learner was nudged toward ("yes, and")
+  const [attempt, setAttempt] = useState(0);
+  const [last, setLast] = useState<Feedback[]>([]);
+  const [finished, setFinished] = useState(false);
+  const open = q.expected.map((f) => f.node).filter((n) => credit[n.id] == null);
+  const award = (ids: string[], a: number, extraPrompted: string[] = []) => {
+    const next = { ...credit };
+    for (const id of ids) next[id] = a === 0 || prompted.includes(id) || extraPrompted.includes(id) ? 1 : 0.5;
+    setCredit(next);
+    if (Object.keys(next).length === q.expected.length) setFinished(true);
+  };
+  const check = () => {
+    if (!text.trim()) return;
+    const fb = gradeAttempt(ds, open, text);
+    const nudged = fb.flatMap((f) => (f.kind === 'more' ? [f.node.id] : []));
+    setPrompted([...prompted, ...nudged]);
+    award(fb.flatMap((f) => (f.kind === 'hit' ? [f.node.id] : [])), attempt);
+    setLast(fb); setAttempt(attempt + 1); setText('');
+  };
+  const total = Object.values(credit).reduce((a, b) => a + b, 0);
   const many = q.expected.length > 1;
   return (
     <>
       <p className="prompt">{q.prompt}</p>
-      {!r ? (
+      {(many || q.openEnded) && <p className="muted">The dataset lists {q.expected.length}{q.openEnded ? ' so far' : ''}.{many ? ' Name as many as you can.' : ''}</p>}
+      {last.length > 0 && (
+        <ul className="feedback">{last.map((f, i) => <FeedbackLine key={i} f={f} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
+      )}
+      {last.some((f) => f.kind === 'unlisted') && q.openEnded && (
+        <p className="hint">The dataset's list here isn't complete yet, so an answer it doesn't list isn't necessarily wrong. It just can't be graded.</p>
+      )}
+      {!finished ? (
         <>
-          <textarea autoFocus rows={many ? 3 : 1} value={text} onChange={(e) => setText(e.target.value)}
-            onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); if (text.trim()) setR(gradeListQuestion(ds, q, text)); } }}
+          {attempt > 0 && open.length > 0 && many && <p className="muted">{q.expected.length - open.length} of {q.expected.length} so far. Add more, or show the answer.</p>}
+          <textarea autoFocus rows={many ? 2 : 1} value={text} onChange={(e) => setText(e.target.value)}
+            onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); check(); } }}
             placeholder={many ? 'Separate answers with commas' : 'Type your answer'} aria-label="Answer" />
           <div className="actions">
-            <button className="primary" disabled={!text.trim()} onClick={() => setR(gradeListQuestion(ds, q, text))}>Check</button>
-            <button onClick={() => setR(gradeListQuestion(ds, q, ''))}>Show answer</button>
+            <button className="primary" disabled={!text.trim()} onClick={check}>Check</button>
+            <button onClick={() => setFinished(true)}>Show answer</button>
           </div>
+          {attempt > 0 && <p className="hint">Answers on a later try score half, except after a "yes, and" nudge.</p>}
         </>
       ) : (
         <>
-          {r.close.filter((c) => !accepted.includes(c.node.id)).map((c) => (
-            <p key={c.typed}>"{c.typed}": did you mean <b>{c.node.name}</b>?{' '}
-              <button className="link" onClick={() => setAccepted([...accepted, c.node.id])}>Yes</button></p>
-          ))}
           <ul className="edges answers">
-            {q.expected.map((f) => <FactRow key={f.node.id} f={f} mark={hitIds.has(f.node.id) ? '✓' : '○'} />)}
+            {q.expected.map((f) => <FactRow key={f.node.id} f={f} mark={credit[f.node.id] != null ? '✓' : '○'} />)}
           </ul>
-          {r.broader.map((b) => <p key={b.typed} className="muted">"{b.typed}" is true but broader: the {b.node.name} contains the answer.</p>)}
-          {r.wrong.length > 0 && (
-            <p className="bad">Not in the dataset for this: {r.wrong.map((w) => w.other ? w.other.name : `"${w.typed}"`).join(', ')}.</p>
-          )}
           {q.extra.length > 0 && (
             <>
               <p className="muted">Also in the dataset, below your confidence filter (not asked):</p>
               <ul className="edges">{q.extra.map((f) => <FactRow key={f.node.id} f={f} mark="·" />)}</ul>
             </>
           )}
-          <p className={hitIds.size === q.expected.length ? 'ok' : 'muted'}>{hitIds.size} of {q.expected.length} named.</p>
+          <p className={total === q.expected.length ? 'ok' : 'muted'}>{Object.keys(credit).length} of {q.expected.length} named{total < Object.keys(credit).length ? ` (${Math.round(total * 10) / 10} points)` : ''}.</p>
           <div className="actions">
-            <button className="primary" autoFocus onClick={() => onDone(listPoints({ ...r, hits: q.expected.filter((f) => hitIds.has(f.node.id)).map((f) => f.node) }, q.expected.length))}>Next question</button>
+            <button className="primary" autoFocus onClick={() => onDone(total / q.expected.length)}>Next question</button>
           </div>
         </>
       )}
