@@ -108,6 +108,8 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (S)
+  confidence_note: Counted as cranial nerve II by convention, but classed in this dataset as part of the central
+    nervous system (a brain tract that develops from the diencephalon). Texts differ on this classification.
 - id: ag:oculomotor_nerve
   kind: structure
   subtype: cranial_nerve
@@ -377,7 +379,7 @@ nodes:
   - key: lesion_sign
     value: An upper motor neuron (supranuclear) lesion spares the forehead; a lower motor neuron lesion paralyzes
       all facial muscles on the same side.
-    status: unverified
+    status: provisional
     citations:
     - source: statpearls
       locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part,
@@ -620,7 +622,7 @@ nodes:
       note: function code (M)
   - key: clinical_test
     value: Shoulder shrug and head turning against resistance (trapezius and sternocleidomastoid).
-    status: unverified
+    status: provisional
     citations:
     - source: openstax-ap2e
       locator: Ch. 16.3 The Cranial Nerve Exam
@@ -786,7 +788,7 @@ nodes:
   attributes:
   - key: modality
     value: mixed
-    status: unverified
+    status: provisional
     citations:
     - source: statpearls
       locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
@@ -812,17 +814,22 @@ edges:
     note: cranial nerves are presented as part of the peripheral nervous system
 - type: member_of_system
   from: ag:optic_nerve
-  to: ag:peripheral_nervous_system
-  status: unverified
+  to: ag:central_nervous_system
+  status: verified
   citations:
-  - source: openstax-ap2e
-    locator: Ch. 13.4 The Peripheral Nervous System, Table 13.3 Cranial Nerves
-    checked_on: '2026-12-15'
-    checked_by: claude
-    note: cranial nerves are presented as part of the peripheral nervous system
-  review_note: Neither the FMA nor Uberon places the optic nerve in the peripheral nervous system (no part-of path),
-    so only OpenStax supports this. Many texts treat the optic nerve as a CNS tract; a human should decide how to
-    classify it.
+  - source: uberon
+    locator: 'UBERON:0000941 -> UBERON:0001017: is_a central nervous system cell part cluster > part_of central
+      nervous system'
+    checked_on: '2026-12-16'
+    checked_by: claude-machine
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-16
+    checked_on: '2026-12-16'
+    checked_by: human:nathan
+    note: 'Classify as CNS: myelinated like a brain tract and develops from the diencephalon'
+  confidence_note: By convention the optic nerve is counted as cranial nerve II, but it is classed here as part
+    of the central nervous system because it is structurally a brain tract that develops from the diencephalon.
+    Texts differ on this classification.
 - type: member_of_system
   from: ag:oculomotor_nerve
   to: ag:peripheral_nervous_system
@@ -1218,7 +1225,7 @@ edges:
 - type: passes_through
   from: ag:glossopharyngeal_nerve
   to: ag:jugular_foramen
-  status: unverified
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
@@ -1228,17 +1235,19 @@ edges:
     locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
     checked_on: '2026-12-15'
     checked_by: claude
-  - source: openstax-ap2e
-    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
-    note: says only 'several cranial nerves' exit here, without naming them; does not count
   - source: moore-coa-9
     locator: Cranial nerves summary chapter / cranial base foramina table
-  review_note: Only StatPearls (one independence group) names IX, X and XI here; OpenStax says 'several cranial
-    nerves'. Check Moore/Gray's/Netter and mark checked_by human, or find a second open source.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-16
+    checked_on: '2026-12-16'
+    checked_by: human:nathan
+    note: IX, X and XI all pass through the jugular foramen
+  - source: grays-42
+    locator: Cranial base / jugular foramen (pointer; Nathan owns a copy)
 - type: passes_through
   from: ag:vagus_nerve
   to: ag:jugular_foramen
-  status: unverified
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
@@ -1250,12 +1259,17 @@ edges:
     checked_by: claude
   - source: moore-coa-9
     locator: Cranial nerves summary chapter / cranial base foramina table
-  review_note: Only StatPearls (one independence group) names IX, X and XI here; OpenStax says 'several cranial
-    nerves'. Check Moore/Gray's/Netter and mark checked_by human, or find a second open source.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-16
+    checked_on: '2026-12-16'
+    checked_by: human:nathan
+    note: IX, X and XI all pass through the jugular foramen
+  - source: grays-42
+    locator: Cranial base / jugular foramen (pointer; Nathan owns a copy)
 - type: passes_through
   from: ag:accessory_nerve
   to: ag:jugular_foramen
-  status: unverified
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve overview (NBK470353; Sonne, Omole, Lopez-Ojeda), per-nerve sections
@@ -1267,8 +1281,13 @@ edges:
     checked_by: claude
   - source: moore-coa-9
     locator: Cranial nerves summary chapter / cranial base foramina table
-  review_note: Only StatPearls (one independence group) names IX, X and XI here; OpenStax says 'several cranial
-    nerves'. Check Moore/Gray's/Netter and mark checked_by human, or find a second open source.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-16
+    checked_on: '2026-12-16'
+    checked_by: human:nathan
+    note: IX, X and XI all pass through the jugular foramen
+  - source: grays-42
+    locator: Cranial base / jugular foramen (pointer; Nathan owns a copy)
 - type: passes_through
   from: ag:hypoglossal_nerve
   to: ag:hypoglossal_canal

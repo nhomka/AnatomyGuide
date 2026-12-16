@@ -5,7 +5,7 @@ nodes:
   kind: pathology
   name: Bell palsy
   depth: boards
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part, Structure
@@ -21,7 +21,7 @@ nodes:
   kind: pathology
   name: Trigeminal neuralgia
   depth: boards
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
@@ -35,7 +35,7 @@ nodes:
   kind: pathology
   name: Jugular foramen syndrome
   depth: boards
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
@@ -50,7 +50,7 @@ edges:
 - type: affects
   from: ag:bell_palsy
   to: ag:facial_nerve
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: Facial nerve article, StatPearls article 20094, sections Intratemporal Part, Extratemporal Part, Structure
@@ -62,7 +62,7 @@ edges:
 - type: affects
   from: ag:trigeminal_neuralgia
   to: ag:trigeminal_nerve
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
@@ -72,7 +72,7 @@ edges:
 - type: affects
   from: ag:jugular_foramen_syndrome
   to: ag:jugular_foramen
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'

@@ -577,7 +577,7 @@ edges:
 - type: innervated_by
   from: ag:palatoglossus
   to: ag:vagus_nerve
-  status: unverified
+  status: provisional
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265

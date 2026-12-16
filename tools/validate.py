@@ -22,7 +22,7 @@ def main() -> int:
         for w in report.warnings:
             print(f"warning {w}")
     if report.no_primary:
-        print(f"note    {len(report.no_primary)} verified items have no primary-text pointer yet "
+        print(f"note    {len(report.no_primary)} shipped items have no primary-text pointer yet "
               "(Gray's/Moore/Netter/First Aid); run with --no-primary to list them")
         if "--no-primary" in sys.argv:
             for w in report.no_primary:

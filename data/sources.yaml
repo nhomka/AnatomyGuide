@@ -16,7 +16,10 @@ sources:
     kind: primary_text
     independence_group: grays
     access: paywalled
-    notes: A 43rd edition is listed by Elsevier; locators are by chapter/section title so they carry across editions.
+    owned_by: [nathan]
+    notes: >-
+      Nathan owns a copy (edition to confirm; a 43rd edition is listed by Elsevier).
+      Locators are by chapter/section title so they carry across editions.
   - id: moore-coa-9
     title: Moore's Clinically Oriented Anatomy
     authors: Moore KL, Dalley AF, Agur AMR
@@ -43,6 +46,18 @@ sources:
     kind: primary_text
     independence_group: first-aid
     access: paywalled
+    owned_by: [nathan]
+
+  # --- Expert review (a person in the project attests to a fact) ---
+  - id: expert-nathan
+    title: Expert review by Nathan (project owner)
+    kind: expert_review
+    independence_group: expert-nathan
+    access: open
+    notes: >-
+      Counts as one independent source. Each citation records the date and
+      what was attested; checked_by must be human:nathan. Used to settle
+      well-established facts and classification choices.
 
   # --- Open references (Claude can open these and confirm claims) ---
   - id: fma

@@ -696,7 +696,7 @@ edges:
 - type: member_of_system
   from: ag:pancreas
   to: ag:endocrine_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists pancreas'
@@ -706,7 +706,7 @@ edges:
 - type: member_of_system
   from: ag:pancreas
   to: ag:digestive_system
-  status: unverified
+  status: provisional
   citations:
   - source: fma
     locator: 'FMA:7198 -> FMA:7152: constitutional_part_of Pancreaticobiliary system > constitutional_part_of Alimentary
@@ -753,7 +753,7 @@ edges:
 - type: member_of_system
   from: ag:thymus
   to: ag:lymphatic_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists thymus'
@@ -763,7 +763,7 @@ edges:
 - type: member_of_system
   from: ag:spleen
   to: ag:lymphatic_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists spleen'
@@ -773,7 +773,7 @@ edges:
 - type: member_of_system
   from: ag:lymph_node
   to: ag:lymphatic_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists lymph
@@ -843,7 +843,7 @@ edges:
 - type: member_of_system
   from: ag:testis
   to: ag:endocrine_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists testis'
@@ -867,7 +867,7 @@ edges:
 - type: member_of_system
   from: ag:ovary
   to: ag:endocrine_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists ovary'
@@ -910,7 +910,7 @@ edges:
 - type: member_of_system
   from: ag:mammary_gland
   to: ag:reproductive_system
-  status: unverified
+  status: provisional
   citations:
   - source: openstax-ap2e
     locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists mammary

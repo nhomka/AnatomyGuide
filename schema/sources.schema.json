@@ -3,28 +3,86 @@
   "title": "AnatomyGuide source registry (data/sources.yaml)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["sources"],
+  "required": [
+    "sources"
+  ],
   "properties": {
     "sources": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "title", "kind", "independence_group", "access"],
+        "required": [
+          "id",
+          "title",
+          "kind",
+          "independence_group",
+          "access"
+        ],
         "properties": {
-          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
-          "title": {"type": "string"},
-          "authors": {"type": "string"},
-          "edition": {"type": "string"},
-          "publisher": {"type": "string"},
-          "year": {"type": "integer"},
-          "url": {"type": "string"},
-          "license": {"type": "string"},
-          "kind": {"enum": ["primary_text", "review_article", "open_textbook", "ontology", "terminology", "atlas"]},
-          "independence_group": {"type": "string", "description": "Sources in the same group count once toward the two-source rule (e.g. two StatPearls articles, or FMA and an ontology derived from it)."},
-          "access": {"enum": ["open", "paywalled"], "description": "paywalled sources cannot be opened by Claude; their citations stay pointers until a human checks them."},
-          "derived_from": {"type": "array", "items": {"type": "string"}},
-          "notes": {"type": "string"}
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "authors": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "url": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "primary_text",
+              "review_article",
+              "open_textbook",
+              "ontology",
+              "terminology",
+              "atlas",
+              "expert_review"
+            ]
+          },
+          "independence_group": {
+            "type": "string",
+            "description": "Sources in the same group count once toward the two-source rule (e.g. two StatPearls articles, or FMA and an ontology derived from it)."
+          },
+          "access": {
+            "enum": [
+              "open",
+              "paywalled"
+            ],
+            "description": "paywalled sources cannot be opened by Claude; their citations stay pointers until a human checks them."
+          },
+          "derived_from": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string"
+          },
+          "owned_by": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "People in the project who own a copy (so pointers can be checked by them)."
+          }
         }
       }
     }

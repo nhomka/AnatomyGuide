@@ -8,7 +8,7 @@ Work is in progress: see open pull requests.
 ## Dataset
 
 The anatomy knowledge graph lives in `data/` as hand-reviewed YAML. Every fact
-carries citations, and only facts confirmed by two independent sources reach
+carries citations and a confidence level (high, moderate, contested); nothing without a checked source reaches
 the app. Start with:
 
 - [docs/verification.md](docs/verification.md): what "verified" means and how to review

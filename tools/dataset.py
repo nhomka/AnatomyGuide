@@ -117,50 +117,70 @@ def load(report: Report) -> Dataset:
     return Dataset(sources, nodes, edges, origin)
 
 
+# Statuses that reach the app build (each tagged with a confidence level).
+SHIPPED = {"verified", "provisional", "disputed"}
+
 # Claims that two ontologies (FMA + Uberon) may verify on their own: identity
 # (node citations) and coarse containment. Every other edge type and every
-# attribute also needs a checked text source (textbook or review article).
+# attribute also needs a checked text source (textbook, review article or expert review).
 ONTOLOGY_SUFFICIENT_EDGES = {"part_of", "member_of_system", "located_in"}
 
 
-def _check_citations(ds: Dataset, report: Report, where: str, status: str, cits: list[dict],
-                     needs_text: bool = False) -> None:
+def confidence_of(status: str) -> str:
+    return {"verified": "high", "provisional": "moderate", "disputed": "contested"}.get(status, "none")
+
+
+def _check_citations(ds: Dataset, report: Report, where: str, item: dict, needs_text: bool = False) -> None:
+    """Enforce the status rules in docs/verification.md for one node, edge or attribute."""
+    status, cits = item["status"], item["citations"]
     today = dt.date.today()
     groups: set[str] = set()
-    text_checked = False
+    text_groups: set[str] = set()
     for c in cits:
         src = ds.sources.get(c["source"])
         if src is None:
             report.err(where, f"unknown source '{c['source']}'")
             continue
         checked = c.get("checked_on")
-        if checked:
-            try:
-                d = dt.date.fromisoformat(str(checked))
-            except ValueError:
-                report.err(where, f"bad checked_on date {checked!r}")
-                continue
-            if d > today:
-                report.err(where, f"checked_on {checked} is in the future")
-            by = c.get("checked_by", "")
-            if not by:
-                report.err(where, f"citation of {c['source']} has checked_on but no checked_by")
-            if src["access"] == "paywalled" and not by.startswith("human:"):
-                report.err(where, f"{c['source']} is paywalled; only a human check may set checked_on")
-            groups.add(src["independence_group"])
-            if src["kind"] not in ("ontology", "terminology"):
-                text_checked = True
-    if status == "verified" and len(groups) < 2:
-        report.err(
-            where,
-            f"status is verified but only {len(groups)} independent checked source(s); "
-            "need 2 (see docs/verification.md)",
-        )
-    if status == "verified" and needs_text and not text_checked:
-        report.err(where, "status is verified but no checked text source (ontologies alone verify only "
-                          "identity and part_of/member_of_system/located_in)")
-    if status == "verified" and not any(ds.sources[c["source"]]["kind"] in ("primary_text", "atlas")
-                                        for c in cits if c["source"] in ds.sources):
+        by = c.get("checked_by", "")
+        if src["kind"] == "expert_review" and not (checked and by.startswith("human:")):
+            report.err(where, f"{c['source']} is an expert review; it needs checked_on and checked_by: human:<name>")
+        if not checked:
+            continue
+        try:
+            d = dt.date.fromisoformat(str(checked))
+        except ValueError:
+            report.err(where, f"bad checked_on date {checked!r}")
+            continue
+        if d > today:
+            report.err(where, f"checked_on {checked} is in the future")
+        if not by:
+            report.err(where, f"citation of {c['source']} has checked_on but no checked_by")
+        if src["access"] == "paywalled" and not by.startswith("human:"):
+            report.err(where, f"{c['source']} is paywalled; only a human check may set checked_on")
+        groups.add(src["independence_group"])
+        if src["kind"] not in ("ontology", "terminology"):
+            text_groups.add(src["independence_group"])
+
+    if status == "verified":
+        if len(groups) < 2:
+            report.err(where, f"status is verified but only {len(groups)} independent checked source(s); "
+                              "need 2 (see docs/verification.md)")
+        elif needs_text and not text_groups:
+            report.err(where, "status is verified but no checked text or expert source (ontologies alone verify "
+                              "only identity and part_of/member_of_system/located_in)")
+    elif status == "provisional":
+        if not groups:
+            report.err(where, "status is provisional but no citation is checked; use unverified")
+        elif len(groups) >= 2 and (text_groups or not needs_text):
+            report.warn(where, "provisional item already meets the verified rule")
+    elif status == "disputed":
+        if not groups:
+            report.err(where, "status is disputed but no citation is checked")
+        if not item.get("confidence_note"):
+            report.err(where, "disputed items need a confidence_note explaining the disagreement")
+    if status in ("verified", "provisional", "disputed") and not any(
+            ds.sources[c["source"]]["kind"] in ("primary_text", "atlas") for c in cits if c["source"] in ds.sources):
         report.no_primary.append(where)
 
 
@@ -168,12 +188,11 @@ def validate(ds: Dataset, report: Report) -> None:
     fma_seen: dict[str, str] = {}
     for nid, n in ds.nodes.items():
         where = f"{ds.origin[id(n)]} node {nid}"
-        _check_citations(ds, report, where, n["status"], n["citations"])
+        _check_citations(ds, report, where, n)
         for a in n.get("attributes", []):
-            _check_citations(ds, report, f"{where} attribute {a['key']}", a["status"], a["citations"],
-                             needs_text=True)
-            if a["status"] == "verified" and n["status"] != "verified":
-                report.err(where, f"attribute {a['key']} is verified but its node is not")
+            _check_citations(ds, report, f"{where} attribute {a['key']}", a, needs_text=True)
+            if a["status"] in SHIPPED and n["status"] not in SHIPPED:
+                report.err(where, f"attribute {a['key']} would ship but its node would not")
         st = n.get("subtype")
         if st and st not in SUBTYPES and n["kind"] == "structure":
             report.warn(where, f"subtype '{st}' not in vocabulary")
@@ -182,8 +201,8 @@ def validate(ds: Dataset, report: Report) -> None:
             if fma in fma_seen:
                 report.err(where, f"FMA id {fma} also used by {fma_seen[fma]}")
             fma_seen[fma] = nid
-        if n["status"] in ("unverified", "disputed") and not n.get("review_note"):
-            report.warn(where, "unverified/disputed without review_note")
+        if n["status"] in ("unverified", "provisional", "disputed") and not n.get("review_note"):
+            report.warn(where, f"{n['status']} without review_note")
 
     seen_edges: set[tuple] = set()
     for e in ds.edges:
@@ -206,14 +225,13 @@ def validate(ds: Dataset, report: Report) -> None:
             report.err(where, f"'{e['type']}' cannot start at a {a['kind']}")
         if kinds_to and b["kind"] not in kinds_to:
             report.err(where, f"'{e['type']}' cannot end at a {b['kind']}")
-        _check_citations(ds, report, where, e["status"], e["citations"],
-                         needs_text=e["type"] not in ONTOLOGY_SUFFICIENT_EDGES)
-        if e["status"] == "verified":
+        _check_citations(ds, report, where, e, needs_text=e["type"] not in ONTOLOGY_SUFFICIENT_EDGES)
+        if e["status"] in SHIPPED:
             for end in (a, b):
-                if end["status"] != "verified":
-                    report.err(where, f"verified edge touches non-verified node {end['id']}")
-        if e["status"] in ("unverified", "disputed") and not e.get("review_note"):
-            report.warn(where, "unverified/disputed without review_note")
+                if end["status"] not in SHIPPED:
+                    report.err(where, f"edge would ship but node {end['id']} would not ({end['status']})")
+        if e["status"] in ("unverified", "provisional", "disputed") and not e.get("review_note"):
+            report.warn(where, f"{e['status']} without review_note")
 
     _check_part_of_cycles(ds, report)
 

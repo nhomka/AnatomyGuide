@@ -10,7 +10,9 @@ Source files are YAML under `data/`, grouped by topic (for example
 (`schema/sources.schema.json`).
 
 `python tools/build.py` compiles everything into `dist/graph.json`, which is
-what the app loads. It contains only verified items.
+what the app loads. It contains verified, provisional and disputed items, each
+with a `confidence` field (`high`, `moderate`, `contested`) that the app must
+show; unverified items never ship (see verification.md). `format_version` is 2.
 
 ## Nodes
 
@@ -24,6 +26,7 @@ what the app loads. It contains only verified items.
 | `depth` | `foundation`, `boards` (USMLE/COMLEX), `detail` |
 | `summary` | 1 to 3 sentences in our own words; every claim must also exist as a cited edge or attribute |
 | `status`, `citations` | Verification of the node's identity (see verification.md) |
+| `confidence_note` | Learner-facing note on a known confidence gap or debate (also on edges and attributes) |
 | `attributes` | Cited key/value facts that are not links to another node |
 
 **Why our own ids instead of FMA ids:** not every node has an FMA id
@@ -84,9 +87,10 @@ Inverses (e.g. "has part", "innervates") are derived by the app, never stored.
 - Node ids are unique; every edge points at existing nodes; an FMA id is used once.
 - Edge endpoints have allowed kinds (e.g. `member_of_system` must end at a system).
 - No cycles in `part_of`, `branch_of`, `tributary_of`.
-- The two-source rule for every verified item; paywalled sources can only be
-  marked checked by a human.
-- A verified edge cannot touch an unverified node.
+- Status rules: verified needs two independent checked sources, provisional
+  needs one, disputed needs a `confidence_note`; paywalled and expert-review
+  sources can only be marked checked by a human.
+- A shipped edge or attribute cannot hang off a node that does not ship.
 
 `tools/verify_xrefs.py` (separate CI job) checks FMA, TA98 and Uberon ids
 against the downloaded ontologies.
