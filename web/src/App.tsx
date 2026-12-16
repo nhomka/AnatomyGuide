@@ -4,6 +4,8 @@ import { LAYERS, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera } from './Viewer';
+import { PRESETS, applyPreset } from './presets';
+import { CopyLabels, PieceInfo, meshName } from './Pieces';
 
 export function App({ ds }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
@@ -44,7 +46,7 @@ export function App({ ds }: { ds: Dataset }) {
         </nav>
       </header>
       <main>
-        <aside className="left"><LayerPanel ds={ds} /><Gaps ds={ds} /></aside>
+        <aside className="left"><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} />
           <Loading />
@@ -75,7 +77,9 @@ function HoverName({ ds }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
   if (!hover || mode === 'quiz') return null;
   const link = ds.meshLinks.get(hover);
-  return <div className="hovername">{link ? ds.nodes.get(link.node)!.name : prettyMesh(hover)}{link ? '' : ' (not in dataset yet)'}</div>;
+  const piece = ds.meshes.get(hover)?.parent;
+  const mine = useStore.getState().myLabels;
+  return <div className="hovername">{link && !piece ? ds.nodes.get(link.node)!.name : meshName(ds, hover, mine)}{link ? '' : ' (not in dataset yet)'}</div>;
 }
 
 export const prettyMesh = (id: string) => id.replace(/\.l$/, ' (left)').replace(/\.r$/, ' (right)');
@@ -128,7 +132,39 @@ function LayerPanel({ ds }: { ds: Dataset }) {
           Show all{hiddenMeshes.length ? ` (${hiddenMeshes.length} hidden)` : ''}{isolated ? ' (isolated)' : ''}
         </button>
       </div>
+      {hiddenMeshes.length > 0 && (
+        <details className="hiddenlist" open={hiddenMeshes.length <= 6}>
+          <summary>Hidden structures ({hiddenMeshes.length})</summary>
+          <ul>
+            {hiddenMeshes.map((id) => (
+              <li key={id}><span>{meshName(ds, id, useStore.getState().myLabels)}</span>
+                <button className="link" onClick={() => useStore.getState().unhide(id)}>show</button></li>
+            ))}
+          </ul>
+        </details>
+      )}
       <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it, <b>Esc</b> shows all again.</p>
+    </div>
+  );
+}
+
+function Presets({ ds }: { ds: Dataset }) {
+  const preset = useStore((s) => s.preset);
+  const clipY = useStore((s) => s.clipY);
+  const p = PRESETS.find((x) => x.id === preset);
+  return (
+    <div className="panel">
+      <h2>Study views</h2>
+      <select value={preset ?? ''} onChange={(e) => { const x = PRESETS.find((q) => q.id === e.target.value); if (x) applyPreset(ds, x); }}>
+        <option value="" disabled>Choose a view…</option>
+        {PRESETS.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
+      </select>
+      {p && <p className="hint">{p.note}</p>}
+      <label className="clip">
+        <input type="checkbox" checked={clipY != null} onChange={(e) => useStore.getState().set({ clipY: e.target.checked ? 1.625 : null })} /> Cut away above
+        <input type="range" min={1.5} max={1.72} step={0.002} value={clipY ?? 1.625} disabled={clipY == null}
+          onChange={(e) => useStore.getState().set({ clipY: Number(e.target.value) })} aria-label="Cut-away height" />
+      </label>
     </div>
   );
 }
@@ -158,7 +194,7 @@ function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   return (
     <div className="mapping">
       <span className={`badge ${reviewed ? 'high' : 'unreviewed'}`}>{reviewed ? 'Mesh label reviewed' : 'Mesh label not yet reviewed'}</span>
-      <span className="muted"> Model: {how} ({meshes.map(prettyMesh).join(', ')}).</span>
+      <span className="muted"> Model: {how} ({[...new Set(meshes.map((m) => ds.meshes.get(m)?.parent ?? m))].map(prettyMesh).join(', ')}).</span>
       {links[0].note && <p className="note">{links[0].note}</p>}
     </div>
   );
@@ -185,9 +221,10 @@ function Explore({ ds }: { ds: Dataset }) {
         </ul>
       )}
       {(node || selectedMesh) && <SelectionActions ds={ds} />}
+      {selectedMesh && ds.meshes.get(selectedMesh)?.parent && <PieceInfo key={selectedMesh} ds={ds} id={selectedMesh} />}
       {node ? <NodeInfo ds={ds} node={node} /> : selectedMesh ? (
         <div className="info">
-          <h3>{prettyMesh(selectedMesh)}</h3>
+          <h3>{meshName(ds, selectedMesh, useStore.getState().myLabels)}</h3>
           <p className="muted">This mesh isn't linked to anything in the dataset yet, so there's nothing verified to show about it.</p>
         </div>
       ) : (
@@ -200,6 +237,7 @@ function Explore({ ds }: { ds: Dataset }) {
 /** Meshes of the current selection: the whole structure if it is in the dataset, else the clicked mesh. */
 export function selectionMeshes(ds: Dataset): string[] {
   const { selectedNode, selectedMesh } = useStore.getState();
+  if (selectedMesh && ds.meshes.get(selectedMesh)?.parent) return [selectedMesh]; // a single nerve piece
   if (selectedNode) return ds.meshesByNode.get(selectedNode) ?? [];
   return selectedMesh ? [selectedMesh] : [];
 }

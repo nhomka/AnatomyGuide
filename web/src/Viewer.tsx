@@ -21,7 +21,7 @@ const LAYER_COLOR: Record<ModelFile, string> = {
   bones: '#e9e1cf', muscles: '#b8524a', nerves: '#f2cf3a', vessels: '#c0392b',
   organs: '#d99a86', ligaments: '#9fb6c9', lymphatics: '#6fae6a',
 };
-const HL = { selected: new THREE.Color('#2f7dff'), hover: new THREE.Color('#5a5a5a'), wrong: new THREE.Color('#ff2d2d'), answer: new THREE.Color('#18c964') };
+const HL = { piece: new THREE.Color('#ff9f1a'), selected: new THREE.Color('#2f7dff'), hover: new THREE.Color('#5a5a5a'), wrong: new THREE.Color('#ff2d2d'), answer: new THREE.Color('#18c964') };
 
 // These hold the head and neck essentials; vessels, ligaments and lymphatics load when first shown.
 const ALWAYS_LOAD: ModelFile[] = ['bones', 'muscles', 'nerves', 'organs'];
@@ -68,12 +68,15 @@ function meshMode(ds: Dataset, id: string, layer: Layer): LayerMode {
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated, clipY } = useStore();
+  const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   useEffect(() => {
     const answerMeshes = new Set(quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
     const wrongMesh = mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
     const selected = new Set(mode === 'explore' && selectedNode ? ds.meshesByNode.get(selectedNode) ?? [] : []);
     if (mode === 'explore' && selectedMesh) selected.add(selectedMesh);
+    // A clicked piece of a split nerve stands out from the rest of its nerve.
+    const piece = mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
     const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
     for (const [id, e] of registry) {
       const lm = meshMode(ds, id, e.layer);
@@ -81,6 +84,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
       let intensity = 0.55;
       if (answerMeshes.has(id) || goodMesh.has(id)) emissive = HL.answer;
       else if (id === wrongMesh) emissive = HL.wrong;
+      else if (id === piece) { emissive = HL.piece; intensity = 0.8; }
       else if (selected.has(id)) emissive = HL.selected;
       else if (id === hoverMesh && lm === 'solid') { emissive = HL.hover; intensity = 0.4; }
       const forceShow = emissive && emissive !== HL.hover; // highlighted meshes show even on a ghost or hidden layer
@@ -94,12 +98,16 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
         mat.opacity = ghost ? 0.13 : xray ? 0.92 : 1;
         mat.depthWrite = !ghost && !xray;
         mat.depthTest = !xray;
+        // Cut-away: clip everything above clipY, except highlighted structures.
+        plane.constant = clipY ?? 0;
+        mat.clippingPlanes = clipY != null && !xray ? [plane] : null;
+        mat.clipShadows = false;
         mat.emissive.copy(emissive ?? new THREE.Color(0));
         mat.emissiveIntensity = emissive ? intensity : 0;
         mat.needsUpdate = true;
       }
     }
-  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated]);
+  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, hiddenGroups, hiddenMeshes, isolated, clipY, plane]);
   return null;
 }
 
@@ -136,19 +144,23 @@ export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string, a
     return e && meshMode(ds, id, e.layer) === 'solid' ? id : null;
   };
   const firstPick = (e: ThreeEvent<PointerEvent | MouseEvent>) => {
-    for (const hit of e.intersections) { const id = pickable(hit.object); if (id) return id; }
+    const clipY = useStore.getState().clipY;
+    for (const hit of e.intersections) {
+      if (clipY != null && hit.point.y > clipY) continue; // that part is cut away
+      const id = pickable(hit.object); if (id) return id;
+    }
     return null;
   };
 
   return (
-    <Canvas camera={{ position: [0.32, 1.6, 0.55], fov: 35, near: 0.005, far: 20 }} dpr={[1, 2]}
+    <Canvas camera={{ position: [0.32, 1.6, 0.55], fov: 35, near: 0.005, far: 20 }} dpr={[1, 2]} gl={{ localClippingEnabled: true }}
       onPointerMissed={() => { if (useStore.getState().mode === 'explore') useStore.getState().select(null); }}>
       <color attach="background" args={['#14171c']} />
       <hemisphereLight args={['#ffffff', '#3a3a44', 1.4]} />
       <directionalLight position={[1, 3, 2]} intensity={1.6} />
       <directionalLight position={[-2, 1, -1]} intensity={0.6} />
       <CameraControls ref={controls} makeDefault minDistance={0.03} maxDistance={2.5} />
-      <SetTarget controls={controls} />
+      <SetTarget controls={controls} registry={registry} />
       <group
         onPointerMove={(e) => {
           e.stopPropagation();
@@ -173,13 +185,25 @@ export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string, a
 }
 
 /** Starts the camera looking at the head and neck. */
-function SetTarget({ controls }: { controls: React.RefObject<CameraControls | null> }) {
+function SetTarget({ controls, registry }: { controls: React.RefObject<CameraControls | null>; registry: Registry }) {
   useEffect(() => {
     controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, false);
     const reset = () => controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, true);
+    // Preset views: look at the focus meshes from a direction.
+    const view = (e: Event) => {
+      const { ids, dir, zoom } = (e as CustomEvent<{ ids: string[]; dir: [number, number, number]; zoom: number }>).detail;
+      const box = new THREE.Box3();
+      for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
+      if (box.isEmpty() || !controls.current) return;
+      const c = box.getCenter(new THREE.Vector3());
+      const r = Math.max(0.03, box.getSize(new THREE.Vector3()).length() / 2);
+      const p = new THREE.Vector3(...dir).normalize().multiplyScalar(r * 3.2 * zoom).add(c);
+      controls.current.setLookAt(p.x, p.y, p.z, c.x, c.y, c.z, true);
+    };
     window.addEventListener('ag-reset-camera', reset);
-    return () => window.removeEventListener('ag-reset-camera', reset);
-  }, [controls]);
+    window.addEventListener('ag-view', view);
+    return () => { window.removeEventListener('ag-reset-camera', reset); window.removeEventListener('ag-view', view); };
+  }, [controls, registry]);
   return null;
 }
 

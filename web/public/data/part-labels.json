@@ -1,0 +1,16 @@
+{
+  "_about": "Names for the pieces that nerve meshes were split into (scripts/extract-head-neck.mjs). Keyed by the source mesh name without its side, plus #piece number; a label applies to both sides. status is 'candidate' until Nathan confirms it on the model. 'suggestions' only fills the label picker in the app.",
+  "labels": {},
+  "suggestions": {
+    "Facial nerve (VII)": ["Motor root", "Nervus intermedius", "Intracranial / intratemporal segment", "Geniculate ganglion", "Greater petrosal nerve", "Nerve to stapedius", "Main trunk (extracranial)", "Posterior auricular nerve", "Branch to posterior belly of digastric", "Branch to stylohyoid", "Temporal branches", "Zygomatic branches", "Buccal branches", "Marginal mandibular branch", "Cervical branch"],
+    "Glossopharyngeal nerve (IX)": ["Rootlets", "Trunk", "Tympanic nerve", "Branch to stylopharyngeus", "Pharyngeal branches", "Carotid sinus branch", "Tonsillar branches", "Lingual branches"],
+    "Vagus nerve (X)": ["Rootlets", "Trunk", "Auricular branch", "Pharyngeal branch", "Superior laryngeal nerve", "Internal laryngeal nerve", "External laryngeal nerve", "Recurrent laryngeal nerve", "Cardiac branches"],
+    "Accessory nerve (XI)": ["Cranial root", "Spinal root", "Trunk", "Branch to sternocleidomastoid", "Branch to trapezius"],
+    "Hypoglossal nerve (XII)": ["Rootlets", "Trunk", "Muscular branches to tongue", "Superior root of ansa cervicalis (C1 fibers)", "Branch to thyrohyoid", "Branch to geniohyoid"],
+    "Oculomotor nerve (III)": ["Trunk", "Superior division", "Inferior division", "Branch to superior rectus", "Branch to levator palpebrae superioris", "Branch to medial rectus", "Branch to inferior rectus", "Branch to inferior oblique", "Parasympathetic root to ciliary ganglion"],
+    "Ophthalmic nerve": ["Trunk", "Frontal nerve", "Supraorbital nerve", "Supratrochlear nerve", "Lacrimal nerve", "Nasociliary nerve", "Tentorial branch"],
+    "Maxillary nerve": ["Trunk", "Infraorbital nerve", "Zygomatic nerve", "Posterior superior alveolar nerves", "Pterygopalatine (ganglionic) branches", "Meningeal branch"],
+    "Inferior alveolar nerve": ["Trunk", "Mental nerve", "Incisive branch", "Inferior dental branches", "Nerve to mylohyoid"],
+    "Olfactory nerve (I)": ["Olfactory fila", "Olfactory bulb", "Olfactory tract"]
+  }
+}

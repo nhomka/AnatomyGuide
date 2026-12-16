@@ -5,117 +5,37 @@
   "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749"
  },
  "meshes": {
-  "Abducens nerve (VI).l": {
-   "node": "ag:abducens_nerve",
-   "fma": "FMA:50867",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Abducens nerve (VI).r": {
-   "node": "ag:abducens_nerve",
-   "fma": "FMA:50867",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Accessory nerve (XI).l": {
-   "node": "ag:accessory_nerve",
-   "fma": "FMA:6720",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Accessory nerve (XI).r": {
-   "node": "ag:accessory_nerve",
-   "fma": "FMA:6720",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Facial nerve (VII).l": {
-   "node": "ag:facial_nerve",
-   "fma": "FMA:50868",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Facial nerve (VII).r": {
-   "node": "ag:facial_nerve",
-   "fma": "FMA:50868",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Genioglossus muscle.l": {
-   "node": "ag:genioglossus",
-   "fma": "FMA:46690",
+  "Stylopharyngeus muscle.l": {
+   "node": "ag:stylopharyngeus",
+   "fma": "FMA:46664",
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
    "file": "muscles"
   },
-  "Genioglossus muscle.r": {
-   "node": "ag:genioglossus",
-   "fma": "FMA:46690",
+  "Stylopharyngeus muscle.r": {
+   "node": "ag:stylopharyngeus",
+   "fma": "FMA:46664",
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
    "file": "muscles"
   },
-  "Glossopharyngeal nerve (IX).l": {
-   "node": "ag:glossopharyngeal_nerve",
-   "fma": "FMA:50870",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Glossopharyngeal nerve (IX).r": {
-   "node": "ag:glossopharyngeal_nerve",
-   "fma": "FMA:50870",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Hyoglossus muscle.l": {
-   "node": "ag:hyoglossus",
-   "fma": "FMA:46691",
+  "Sternocleidomastoid muscle.l": {
+   "node": "ag:sternocleidomastoid",
+   "fma": "FMA:13407",
    "side": "left",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
    "file": "muscles"
   },
-  "Hyoglossus muscle.r": {
-   "node": "ag:hyoglossus",
-   "fma": "FMA:46691",
+  "Sternocleidomastoid muscle.r": {
+   "node": "ag:sternocleidomastoid",
+   "fma": "FMA:13407",
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
    "file": "muscles"
-  },
-  "Hypoglossal nerve (XII).l": {
-   "node": "ag:hypoglossal_nerve",
-   "fma": "FMA:50871",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Hypoglossal nerve (XII).r": {
-   "node": "ag:hypoglossal_nerve",
-   "fma": "FMA:50871",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
   },
   "Inferior oblique muscle.l": {
    "node": "ag:inferior_oblique",
@@ -146,38 +66,6 @@
    "fma": "FMA:49036",
    "side": "right",
    "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Superior head of lateral pterygoid muscle.l": {
-   "node": "ag:lateral_pterygoid",
-   "fma": "FMA:49015",
-   "side": "left",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Superior head of lateral pterygoid muscle.r": {
-   "node": "ag:lateral_pterygoid",
-   "fma": "FMA:49015",
-   "side": "right",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Inferior head of lateral pterygoid muscle.l": {
-   "node": "ag:lateral_pterygoid",
-   "fma": "FMA:49015",
-   "side": "left",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Inferior head of lateral pterygoid muscle.r": {
-   "node": "ag:lateral_pterygoid",
-   "fma": "FMA:49015",
-   "side": "right",
-   "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "file": "muscles"
   },
@@ -213,106 +101,6 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
-  "Anterior division of mandibular nerve.l": {
-   "node": "ag:mandibular_nerve",
-   "fma": "FMA:52996",
-   "side": "left",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "file": "nerves"
-  },
-  "Anterior division of mandibular nerve.r": {
-   "node": "ag:mandibular_nerve",
-   "fma": "FMA:52996",
-   "side": "right",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "file": "nerves"
-  },
-  "Posterior division of mandibular nerve.l": {
-   "node": "ag:mandibular_nerve",
-   "fma": "FMA:52996",
-   "side": "left",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "file": "nerves"
-  },
-  "Posterior division of mandibular nerve.r": {
-   "node": "ag:mandibular_nerve",
-   "fma": "FMA:52996",
-   "side": "right",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
-   "file": "nerves"
-  },
-  "Superficial part of masseter.l": {
-   "node": "ag:masseter",
-   "fma": "FMA:48996",
-   "side": "left",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Superficial part of masseter.r": {
-   "node": "ag:masseter",
-   "fma": "FMA:48996",
-   "side": "right",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Deep part of masseter.l": {
-   "node": "ag:masseter",
-   "fma": "FMA:48996",
-   "side": "left",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Deep part of masseter.r": {
-   "node": "ag:masseter",
-   "fma": "FMA:48996",
-   "side": "right",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Maxillary nerve.l": {
-   "node": "ag:maxillary_nerve",
-   "fma": "FMA:52724",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Maxillary nerve.r": {
-   "node": "ag:maxillary_nerve",
-   "fma": "FMA:52724",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Medial pterygoid muscle.l": {
-   "node": "ag:medial_pterygoid",
-   "fma": "FMA:49011",
-   "side": "left",
-   "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Medial pterygoid muscle.r": {
-   "node": "ag:medial_pterygoid",
-   "fma": "FMA:49011",
-   "side": "right",
-   "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
   "Medial rectus muscle.l": {
    "node": "ag:medial_rectus",
    "fma": "FMA:49037",
@@ -324,118 +112,6 @@
   "Medial rectus muscle.r": {
    "node": "ag:medial_rectus",
    "fma": "FMA:49037",
-   "side": "right",
-   "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Oculomotor nerve (III).l": {
-   "node": "ag:oculomotor_nerve",
-   "fma": "FMA:50864",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Oculomotor nerve (III).r": {
-   "node": "ag:oculomotor_nerve",
-   "fma": "FMA:50864",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Olfactory nerve (I).l": {
-   "node": "ag:olfactory_nerve",
-   "fma": "FMA:46787",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Olfactory nerve (I).r": {
-   "node": "ag:olfactory_nerve",
-   "fma": "FMA:46787",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Ophthalmic nerve.l": {
-   "node": "ag:ophthalmic_nerve",
-   "fma": "FMA:52621",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Ophthalmic nerve.r": {
-   "node": "ag:ophthalmic_nerve",
-   "fma": "FMA:52621",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Optic nerve (II).l": {
-   "node": "ag:optic_nerve",
-   "fma": "FMA:50863",
-   "side": "left",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Optic nerve (II).r": {
-   "node": "ag:optic_nerve",
-   "fma": "FMA:50863",
-   "side": "right",
-   "mapping_method": "name-exact",
-   "mapping_status": "candidate",
-   "file": "nerves"
-  },
-  "Adenohypophysis": {
-   "node": "ag:pituitary_gland",
-   "fma": "FMA:13889",
-   "side": "midline",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "organs"
-  },
-  "Neurohypophysis": {
-   "node": "ag:pituitary_gland",
-   "fma": "FMA:13889",
-   "side": "midline",
-   "mapping_method": "name-parts",
-   "mapping_status": "candidate",
-   "file": "organs"
-  },
-  "Sternocleidomastoid muscle.l": {
-   "node": "ag:sternocleidomastoid",
-   "fma": "FMA:13407",
-   "side": "left",
-   "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Sternocleidomastoid muscle.r": {
-   "node": "ag:sternocleidomastoid",
-   "fma": "FMA:13407",
-   "side": "right",
-   "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Stylopharyngeus muscle.l": {
-   "node": "ag:stylopharyngeus",
-   "fma": "FMA:46664",
-   "side": "left",
-   "mapping_method": "name-plus-muscle",
-   "mapping_status": "candidate",
-   "file": "muscles"
-  },
-  "Stylopharyngeus muscle.r": {
-   "node": "ag:stylopharyngeus",
-   "fma": "FMA:46664",
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
@@ -473,6 +149,86 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Deep part of masseter.l": {
+   "node": "ag:masseter",
+   "fma": "FMA:48996",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Deep part of masseter.r": {
+   "node": "ag:masseter",
+   "fma": "FMA:48996",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Inferior head of lateral pterygoid muscle.l": {
+   "node": "ag:lateral_pterygoid",
+   "fma": "FMA:49015",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Inferior head of lateral pterygoid muscle.r": {
+   "node": "ag:lateral_pterygoid",
+   "fma": "FMA:49015",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Medial pterygoid muscle.l": {
+   "node": "ag:medial_pterygoid",
+   "fma": "FMA:49011",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Medial pterygoid muscle.r": {
+   "node": "ag:medial_pterygoid",
+   "fma": "FMA:49011",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Superficial part of masseter.l": {
+   "node": "ag:masseter",
+   "fma": "FMA:48996",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Superficial part of masseter.r": {
+   "node": "ag:masseter",
+   "fma": "FMA:48996",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Superior head of lateral pterygoid muscle.l": {
+   "node": "ag:lateral_pterygoid",
+   "fma": "FMA:49015",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Superior head of lateral pterygoid muscle.r": {
+   "node": "ag:lateral_pterygoid",
+   "fma": "FMA:49015",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
   "Temporalis muscle.l": {
    "node": "ag:temporalis",
    "fma": "FMA:49006",
@@ -489,21 +245,53 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
-  "Thyroid gland": {
-   "node": "ag:thyroid_gland",
-   "fma": "FMA:9603",
-   "side": "midline",
-   "mapping_method": "name-exact",
+  "Genioglossus muscle.l": {
+   "node": "ag:genioglossus",
+   "fma": "FMA:46690",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "file": "organs"
+   "file": "muscles"
   },
-  "Trachea": {
-   "node": "ag:trachea",
-   "fma": "FMA:7394",
-   "side": "midline",
-   "mapping_method": "name-exact",
+  "Genioglossus muscle.r": {
+   "node": "ag:genioglossus",
+   "fma": "FMA:46690",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
-   "file": "organs"
+   "file": "muscles"
+  },
+  "Hyoglossus muscle.l": {
+   "node": "ag:hyoglossus",
+   "fma": "FMA:46691",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Hyoglossus muscle.r": {
+   "node": "ag:hyoglossus",
+   "fma": "FMA:46691",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Ascending part of trapezius muscle.l": {
+   "node": "ag:trapezius",
+   "fma": "FMA:9626",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Ascending part of trapezius muscle.r": {
+   "node": "ag:trapezius",
+   "fma": "FMA:9626",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "muscles"
   },
   "Descending part of trapezius muscle.l": {
    "node": "ag:trapezius",
@@ -537,37 +325,1317 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
-  "Ascending part of trapezius muscle.l": {
-   "node": "ag:trapezius",
-   "fma": "FMA:9626",
+  "Abducens nerve (VI).l#1": {
+   "node": "ag:abducens_nerve",
+   "fma": "FMA:50867",
    "side": "left",
-   "mapping_method": "name-parts",
+   "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "muscles"
+   "file": "nerves",
+   "piece_of": "Abducens nerve (VI).l"
   },
-  "Ascending part of trapezius muscle.r": {
-   "node": "ag:trapezius",
-   "fma": "FMA:9626",
+  "Abducens nerve (VI).l#2": {
+   "node": "ag:abducens_nerve",
+   "fma": "FMA:50867",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Abducens nerve (VI).l"
+  },
+  "Abducens nerve (VI).r#1": {
+   "node": "ag:abducens_nerve",
+   "fma": "FMA:50867",
    "side": "right",
-   "mapping_method": "name-parts",
+   "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "muscles"
+   "file": "nerves",
+   "piece_of": "Abducens nerve (VI).r"
   },
-  "Trigeminal nerve (V).l": {
-   "node": "ag:trigeminal_nerve",
-   "fma": "FMA:50866",
+  "Abducens nerve (VI).r#2": {
+   "node": "ag:abducens_nerve",
+   "fma": "FMA:50867",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Abducens nerve (VI).r"
+  },
+  "Facial nerve (VII).l#1": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#2": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#3": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#4": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#5": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#6": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#7": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#8": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#9": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#10": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#11": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).l#12": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).l"
+  },
+  "Facial nerve (VII).r#1": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#2": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#3": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#4": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#5": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#6": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#7": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#8": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#9": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#10": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#11": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Facial nerve (VII).r#12": {
+   "node": "ag:facial_nerve",
+   "fma": "FMA:50868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Facial nerve (VII).r"
+  },
+  "Glossopharyngeal nerve (IX).l#1": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).l"
+  },
+  "Glossopharyngeal nerve (IX).l#2": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).l"
+  },
+  "Glossopharyngeal nerve (IX).l#3": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).l"
+  },
+  "Glossopharyngeal nerve (IX).l#4": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).l"
+  },
+  "Glossopharyngeal nerve (IX).l#5": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).l"
+  },
+  "Glossopharyngeal nerve (IX).l#6": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).l"
+  },
+  "Glossopharyngeal nerve (IX).r#1": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).r"
+  },
+  "Glossopharyngeal nerve (IX).r#2": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).r"
+  },
+  "Glossopharyngeal nerve (IX).r#3": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).r"
+  },
+  "Glossopharyngeal nerve (IX).r#4": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).r"
+  },
+  "Glossopharyngeal nerve (IX).r#5": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).r"
+  },
+  "Glossopharyngeal nerve (IX).r#6": {
+   "node": "ag:glossopharyngeal_nerve",
+   "fma": "FMA:50870",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Glossopharyngeal nerve (IX).r"
+  },
+  "Hypoglossal nerve (XII).l#1": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#2": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#3": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#4": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#5": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#6": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#7": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).l#8": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).l"
+  },
+  "Hypoglossal nerve (XII).r#1": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#2": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#3": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#4": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#5": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#6": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#7": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Hypoglossal nerve (XII).r#8": {
+   "node": "ag:hypoglossal_nerve",
+   "fma": "FMA:50871",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Hypoglossal nerve (XII).r"
+  },
+  "Oculomotor nerve (III).l#1": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).l#2": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).l#3": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).l#4": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).l#5": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).l#6": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).l#7": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).l"
+  },
+  "Oculomotor nerve (III).r#1": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Oculomotor nerve (III).r#2": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Oculomotor nerve (III).r#3": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Oculomotor nerve (III).r#4": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Oculomotor nerve (III).r#5": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Oculomotor nerve (III).r#6": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Oculomotor nerve (III).r#7": {
+   "node": "ag:oculomotor_nerve",
+   "fma": "FMA:50864",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Oculomotor nerve (III).r"
+  },
+  "Olfactory nerve (I).l#1": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#2": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#3": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#4": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#5": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#6": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#7": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#8": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#9": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#10": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#11": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#12": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#13": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#14": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#15": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#16": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#17": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#18": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#19": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#20": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#21": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#22": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).l#23": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).l"
+  },
+  "Olfactory nerve (I).r#1": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#2": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#3": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#4": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#5": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#6": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#7": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#8": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#9": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#10": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#11": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#12": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#13": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#14": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#15": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#16": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#17": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#18": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#19": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#20": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#21": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#22": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Olfactory nerve (I).r#23": {
+   "node": "ag:olfactory_nerve",
+   "fma": "FMA:46787",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Olfactory nerve (I).r"
+  },
+  "Optic nerve (II).l": {
+   "node": "ag:optic_nerve",
+   "fma": "FMA:50863",
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "nerves"
   },
-  "Trigeminal nerve (V).r": {
+  "Optic nerve (II).r": {
+   "node": "ag:optic_nerve",
+   "fma": "FMA:50863",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Maxillary nerve.l#1": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.l"
+  },
+  "Maxillary nerve.l#2": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.l"
+  },
+  "Maxillary nerve.l#3": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.l"
+  },
+  "Maxillary nerve.l#4": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.l"
+  },
+  "Maxillary nerve.l#5": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.l"
+  },
+  "Ophthalmic nerve.l#1": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.l"
+  },
+  "Ophthalmic nerve.l#2": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.l"
+  },
+  "Ophthalmic nerve.l#3": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.l"
+  },
+  "Ophthalmic nerve.l#4": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.l"
+  },
+  "Ophthalmic nerve.l#5": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.l"
+  },
+  "Trigeminal nerve (V).l#1": {
+   "node": "ag:trigeminal_nerve",
+   "fma": "FMA:50866",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Trigeminal nerve (V).l"
+  },
+  "Trigeminal nerve (V).l#2": {
+   "node": "ag:trigeminal_nerve",
+   "fma": "FMA:50866",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Trigeminal nerve (V).l"
+  },
+  "Maxillary nerve.r#1": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.r"
+  },
+  "Maxillary nerve.r#2": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.r"
+  },
+  "Maxillary nerve.r#3": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.r"
+  },
+  "Maxillary nerve.r#4": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.r"
+  },
+  "Maxillary nerve.r#5": {
+   "node": "ag:maxillary_nerve",
+   "fma": "FMA:52724",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Maxillary nerve.r"
+  },
+  "Ophthalmic nerve.r#1": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.r"
+  },
+  "Ophthalmic nerve.r#2": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.r"
+  },
+  "Ophthalmic nerve.r#3": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.r"
+  },
+  "Ophthalmic nerve.r#4": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.r"
+  },
+  "Ophthalmic nerve.r#5": {
+   "node": "ag:ophthalmic_nerve",
+   "fma": "FMA:52621",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Ophthalmic nerve.r"
+  },
+  "Anterior division of mandibular nerve.l": {
+   "node": "ag:mandibular_nerve",
+   "fma": "FMA:52996",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
+   "file": "nerves"
+  },
+  "Anterior division of mandibular nerve.r": {
+   "node": "ag:mandibular_nerve",
+   "fma": "FMA:52996",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
+   "file": "nerves"
+  },
+  "Posterior division of mandibular nerve.l": {
+   "node": "ag:mandibular_nerve",
+   "fma": "FMA:52996",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
+   "file": "nerves"
+  },
+  "Posterior division of mandibular nerve.r": {
+   "node": "ag:mandibular_nerve",
+   "fma": "FMA:52996",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
+   "file": "nerves"
+  },
+  "Trigeminal nerve (V).r#1": {
    "node": "ag:trigeminal_nerve",
    "fma": "FMA:50866",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "nerves"
+   "file": "nerves",
+   "piece_of": "Trigeminal nerve (V).r"
+  },
+  "Trigeminal nerve (V).r#2": {
+   "node": "ag:trigeminal_nerve",
+   "fma": "FMA:50866",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Trigeminal nerve (V).r"
   },
   "Trochlear nerve (IV).l": {
    "node": "ag:trochlear_nerve",
@@ -585,37 +1653,415 @@
    "mapping_status": "candidate",
    "file": "nerves"
   },
-  "Vagus nerve (X).l": {
+  "Vagus nerve (X).l#1": {
    "node": "ag:vagus_nerve",
    "fma": "FMA:5731",
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "nerves"
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
   },
-  "Vagus nerve (X).r": {
+  "Vagus nerve (X).l#2": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
+  },
+  "Vagus nerve (X).l#3": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
+  },
+  "Vagus nerve (X).l#4": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
+  },
+  "Vagus nerve (X).l#5": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
+  },
+  "Vagus nerve (X).l#6": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
+  },
+  "Vagus nerve (X).l#7": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).l"
+  },
+  "Vagus nerve (X).r#1": {
    "node": "ag:vagus_nerve",
    "fma": "FMA:5731",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "nerves"
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
   },
-  "Vestibulocochlear nerve (VIII).l": {
+  "Vagus nerve (X).r#2": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#3": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#4": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#5": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#6": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#7": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#8": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#9": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#10": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#11": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#12": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#13": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#14": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#15": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#16": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#17": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#18": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vagus nerve (X).r#19": {
+   "node": "ag:vagus_nerve",
+   "fma": "FMA:5731",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vagus nerve (X).r"
+  },
+  "Vestibulocochlear nerve (VIII).l#1": {
    "node": "ag:vestibulocochlear_nerve",
    "fma": "FMA:50869",
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "nerves"
+   "file": "nerves",
+   "piece_of": "Vestibulocochlear nerve (VIII).l"
   },
-  "Vestibulocochlear nerve (VIII).r": {
+  "Vestibulocochlear nerve (VIII).l#2": {
+   "node": "ag:vestibulocochlear_nerve",
+   "fma": "FMA:50869",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vestibulocochlear nerve (VIII).l"
+  },
+  "Vestibulocochlear nerve (VIII).r#1": {
    "node": "ag:vestibulocochlear_nerve",
    "fma": "FMA:50869",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
-   "file": "nerves"
+   "file": "nerves",
+   "piece_of": "Vestibulocochlear nerve (VIII).r"
+  },
+  "Vestibulocochlear nerve (VIII).r#2": {
+   "node": "ag:vestibulocochlear_nerve",
+   "fma": "FMA:50869",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Vestibulocochlear nerve (VIII).r"
+  },
+  "Accessory nerve (XI).l#1": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).l"
+  },
+  "Accessory nerve (XI).l#2": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).l"
+  },
+  "Accessory nerve (XI).l#3": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).l"
+  },
+  "Accessory nerve (XI).l#4": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).l"
+  },
+  "Accessory nerve (XI).l#5": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).l"
+  },
+  "Accessory nerve (XI).l#6": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).l"
+  },
+  "Accessory nerve (XI).r#1": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).r"
+  },
+  "Accessory nerve (XI).r#2": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).r"
+  },
+  "Accessory nerve (XI).r#3": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).r"
+  },
+  "Accessory nerve (XI).r#4": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).r"
+  },
+  "Accessory nerve (XI).r#5": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).r"
+  },
+  "Accessory nerve (XI).r#6": {
+   "node": "ag:accessory_nerve",
+   "fma": "FMA:6720",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Accessory nerve (XI).r"
+  },
+  "Adenohypophysis": {
+   "node": "ag:pituitary_gland",
+   "fma": "FMA:13889",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Neurohypophysis": {
+   "node": "ag:pituitary_gland",
+   "fma": "FMA:13889",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Thyroid gland": {
+   "node": "ag:thyroid_gland",
+   "fma": "FMA:9603",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Trachea": {
+   "node": "ag:trachea",
+   "fma": "FMA:7394",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
   }
  }
 }

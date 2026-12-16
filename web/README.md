@@ -23,7 +23,15 @@ Then open http://localhost:5173. Everything the page needs (dataset snapshot, me
 - **Find the structure:** "Click the hypoglossal nerve". Either side counts. Clicking a
   branch or part of the target (by `branch_of` / `part_of` in the dataset) also counts.
   The filter chooses which confidence levels can be asked (default high + moderate).
-- **Layers:** each layer is solid, ghost (see-through and not clickable) or hidden.
+- **Layers and groups:** each layer is solid, ghost (see-through and not clickable) or
+  hidden, and opens into groups (`scripts/mesh-groups.json`, navigation only).
+  Alt/Shift-click hides a structure; the hidden list unhides them one at a time.
+- **Study views:** presets such as the interior cranial base (with a cut-away plane),
+  orbit, mastication, facial nerve, tongue, brainstem and neck (`src/presets.ts`).
+- **Nerve pieces:** the source draws each nerve as one object made of several separate
+  tubes. `npm run assets` splits cranial nerves into those pieces (numbered by size) so each
+  can be clicked. Pieces get names only from `public/data/part-labels.json`, which starts
+  empty; the app lets a reviewer name pieces locally and copy the labels out.
 
 ## Where the data comes from
 

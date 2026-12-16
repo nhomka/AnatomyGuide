@@ -71,3 +71,16 @@ footer { padding: 6px 16px; font-size: 12px; color: var(--muted); border-top: 1p
 .groups label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
 .groups input { width: auto; }
 button:disabled { opacity: .45; cursor: default; }
+.piece { border: 1px solid #ff9f1a55; border-radius: 8px; padding: 8px 10px; margin: 10px 0; }
+.piece h4 { margin-top: 0; color: #ffb24d; }
+.labelform { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.labelform input { flex: 1 1 160px; }
+ul.pieces { list-style: none; padding: 0; }
+ul.pieces li { margin: 2px 0; font-size: 13px; }
+.link.current { font-weight: 700; color: #ffb24d; }
+.hiddenlist ul { list-style: none; padding: 0; font-size: 13px; max-height: 200px; overflow-y: auto; }
+.hiddenlist li { display: flex; justify-content: space-between; gap: 6px; margin: 2px 0; }
+.clip { display: flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 13px; flex-wrap: wrap; }
+.clip input[type=checkbox] { width: auto; }
+.clip input[type=range] { flex: 1 1 100px; padding: 0; }
+pre.labels { font-size: 12px; white-space: pre-wrap; }

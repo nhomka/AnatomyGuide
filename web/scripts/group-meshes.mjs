@@ -10,13 +10,18 @@ const listPath = path.join(here, '..', 'public', 'models', 'head-neck', 'meshes.
 const { rules } = JSON.parse(fs.readFileSync(path.join(here, 'mesh-groups.json'), 'utf8'));
 const compiled = rules.map((r) => ({ ...r, re: new RegExp(r.match, 'i') }));
 
+/** The first rule that matches a mesh (or the mesh a piece was split from) in a GLB file. */
+export function ruleFor(file, id) {
+  const name = id.replace(/#\d+$/, '').replace(/\.(l|r)$/, '');
+  return compiled.find((r) => r.file === file && r.re.test(name));
+}
+
 export function groupMeshes(meshes) {
   return meshes.map((m) => {
     const file = m.file ?? m.layer;
-    const name = m.id.replace(/\.(l|r)$/, '');
-    const rule = compiled.find((r) => r.file === file && r.re.test(name));
+    const rule = ruleFor(file, m.parent ?? m.id);
     if (!rule) throw new Error(`no group rule for ${m.id} in ${file}.glb`);
-    return { id: m.id, file, layer: rule.layer, group: rule.group, min: m.min, max: m.max };
+    return { id: m.id, ...(m.parent ? { parent: m.parent } : {}), file, layer: rule.layer, group: rule.group, min: m.min, max: m.max };
   });
 }
 

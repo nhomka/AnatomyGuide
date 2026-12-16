@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildDataset, isWithin } from './data';
+import { buildDataset, isWithin, pieceKey, pieceNumber, sourceBase } from './data';
 import { grade, pickNext, quizPool } from './quiz';
 
 const node = (id: string, confidence: 'high' | 'moderate' | 'contested' = 'high') =>
@@ -57,5 +57,14 @@ describe('quiz', () => {
   it('does not repeat recent targets', () => {
     const pool = quizPool(ds, 'all');
     for (let i = 0; i < 20; i++) expect(pickNext(pool, ['ag:hypoglossal_nerve', 'ag:trigeminal_nerve'])!.id).toBe('ag:mandibular_nerve');
+  });
+});
+
+describe('piece ids', () => {
+  it('share a label key across sides', () => {
+    expect(pieceKey('Facial nerve (VII).l#3')).toBe('Facial nerve (VII)#3');
+    expect(pieceKey('Facial nerve (VII).r#3')).toBe('Facial nerve (VII)#3');
+    expect(sourceBase('Facial nerve (VII).r#12')).toBe('Facial nerve (VII)');
+    expect(pieceNumber('Facial nerve (VII).r#12')).toBe(12);
   });
 });

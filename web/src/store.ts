@@ -22,6 +22,9 @@ interface State {
   hiddenGroups: string[]; // "layer/group"
   hiddenMeshes: string[];
   isolated: string[] | null; // when set, everything else is ghosted
+  clipY: number | null; // cut away everything above this height
+  preset: string | null;
+  myLabels: Record<string, string>; // piece labels typed in this browser, by pieceKey; not yet in the repo
   filter: ConfidenceFilter;
   quiz: QuizState;
   set: (p: Partial<State>) => void;
@@ -30,6 +33,13 @@ interface State {
   select: (node: string | null, mesh?: string | null, focus?: boolean) => void;
   hideMeshes: (ids: string[]) => void;
   showAll: () => void;
+  unhide: (id: string) => void;
+  setMyLabel: (key: string, label: string) => void;
+}
+
+const LABELS_KEY = 'ag-piece-labels-v1';
+function loadMyLabels(): Record<string, string> {
+  try { return JSON.parse(localStorage.getItem(LABELS_KEY) ?? '{}'); } catch { return {}; }
 }
 
 export const DEFAULT_LAYERS: Record<Layer, LayerMode> = {
@@ -47,6 +57,9 @@ export const useStore = create<State>((set, get) => ({
   hiddenGroups: [],
   hiddenMeshes: [],
   isolated: null,
+  clipY: null,
+  preset: null,
+  myLabels: loadMyLabels(),
   filter: 'high+moderate',
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [] },
   set: (p) => set(p),
@@ -55,7 +68,14 @@ export const useStore = create<State>((set, get) => ({
   select: (node, mesh = null, focus = false) =>
     set({ selectedNode: node, selectedMesh: mesh, focusToken: focus ? get().focusToken + 1 : get().focusToken }),
   hideMeshes: (ids) => set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null }),
-  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null }),
+  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, clipY: null }),
+  unhide: (id) => set({ hiddenMeshes: get().hiddenMeshes.filter((m) => m !== id) }),
+  setMyLabel: (key, label) => {
+    const myLabels = { ...get().myLabels };
+    if (label.trim()) myLabels[key] = label.trim(); else delete myLabels[key];
+    try { localStorage.setItem(LABELS_KEY, JSON.stringify(myLabels)); } catch { /* storage may be unavailable */ }
+    set({ myLabels });
+  },
 }));
 
 export const layerList = LAYERS;

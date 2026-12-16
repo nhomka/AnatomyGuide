@@ -67,6 +67,7 @@ export interface MeshLink {
 
 export interface MeshInfo {
   id: string;
+  parent?: string; // set on a piece split from a fused source mesh
   file: ModelFile; // the GLB it is stored in
   layer: Layer; // viewer layer and group, from scripts/mesh-groups.json (navigation only)
   group: string;
@@ -81,6 +82,14 @@ export type ModelFile = (typeof FILES)[number];
 
 export const SUPPORTED_FORMAT = 2;
 
+export interface PartLabel { label: string; status: 'candidate' | 'verified'; by: string; note?: string }
+export interface PartLabels { labels: Record<string, PartLabel>; suggestions: Record<string, string[]> }
+
+/** "Facial nerve (VII).l#3" -> "Facial nerve (VII)#3": the key a piece label is stored under (both sides). */
+export const pieceKey = (id: string) => id.replace(/\.(l|r)(#\d+)$/, '$2');
+export const sourceBase = (id: string) => id.replace(/#\d+$/, '').replace(/\.(l|r)$/, '');
+export const pieceNumber = (id: string) => Number(id.match(/#(\d+)$/)?.[1] ?? 0);
+
 export interface Dataset {
   nodes: Map<string, GraphNode>;
   edges: GraphEdge[];
@@ -91,6 +100,8 @@ export interface Dataset {
   meshesByNode: Map<string, string[]>;
   meshes: Map<string, MeshInfo>;
   groups: Map<Layer, string[]>; // groups per layer, in rule order
+  pieces: Map<string, string[]>; // source mesh -> its pieces, largest first
+  partLabels: PartLabels;
   unmapped: { node: string; name: string; subtype: string | null }[];
   meshSource: { repo: string; commit: string };
 }
@@ -106,6 +117,7 @@ export function buildDataset(
   meshMap: { source: { repo: string; commit: string }; meshes: Record<string, MeshLink> },
   meshes: MeshInfo[],
   gaps: { unmapped: Dataset['unmapped'] },
+  partLabels: PartLabels = { labels: {}, suggestions: {} },
 ): Dataset {
   if (graph.format_version !== SUPPORTED_FORMAT) {
     throw new Error(`graph.json format_version ${graph.format_version} is not supported (expected ${SUPPORTED_FORMAT}).`);
@@ -134,9 +146,18 @@ export function buildDataset(
     meshLinks, meshesByNode,
     meshes: new Map(meshes.map((m) => [m.id, m])),
     groups: groupsByLayer(meshes),
+    pieces: piecesBySource(meshes),
+    partLabels,
     unmapped: gaps.unmapped,
     meshSource: meshMap.source,
   };
+}
+
+function piecesBySource(meshes: MeshInfo[]) {
+  const p = new Map<string, string[]>();
+  for (const m of meshes) if (m.parent) p.set(m.parent, [...(p.get(m.parent) ?? []), m.id]);
+  for (const v of p.values()) v.sort((a, b) => pieceNumber(a) - pieceNumber(b));
+  return p;
 }
 
 function groupsByLayer(meshes: MeshInfo[]) {
@@ -150,13 +171,14 @@ function groupsByLayer(meshes: MeshInfo[]) {
 
 export async function loadDataset(): Promise<Dataset> {
   const base = import.meta.env.BASE_URL;
-  const [graph, meshMap, meshes, gaps] = await Promise.all([
+  const [graph, meshMap, meshes, gaps, labels] = await Promise.all([
     getJSON<Parameters<typeof buildDataset>[0]>(`${base}data/graph.json`),
     getJSON<Parameters<typeof buildDataset>[1]>(`${base}data/mesh-map.json`),
     getJSON<MeshInfo[]>(`${base}models/head-neck/meshes.json`),
     getJSON<Parameters<typeof buildDataset>[3]>(`${base}data/mesh-gaps.json`),
+    getJSON<PartLabels>(`${base}data/part-labels.json`),
   ]);
-  return buildDataset(graph, meshMap, meshes, gaps);
+  return buildDataset(graph, meshMap, meshes, gaps, labels);
 }
 
 /** Is `node` the target, or a branch or part of it (directly or further down)? */
