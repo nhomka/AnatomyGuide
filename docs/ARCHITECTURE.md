@@ -10,7 +10,7 @@ Facts about third-party sources were checked on 2026-12-15 and are linked in
 
 ```
             ┌───────────────── build time (repo + CI) ─────────────────┐
- data/*.yaml ──► tools/build.py ──► dist/graph.json  (verified facts only)
+ data/*.yaml ──► tools/build.py ──► dist/graph.json  (no unverified items)
                                          │
  Z-Anatomy .blend ─┐                     │
  BodyParts3D OBJ ──┴► tools/assets/ ──► assets/<region>/<layer>.glb
@@ -90,8 +90,27 @@ deliberately does not restate their field lists, so the two can't drift:
 format).
 
 What the app relies on, in summary:
-- The app loads `dist/graph.json`, which holds **only verified items**. The
-  `--include-unverified` build is for review tooling and is never deployed.
+- The app loads `dist/graph.json` (format_version 2). It holds nodes, edges and
+  attributes whose status is verified, provisional or disputed. Each carries a
+  `confidence` level (`high`, `moderate` or `contested`) and may carry a
+  `confidence_note`, a caveat written for the learner (always present on disputed
+  items). **Unverified items never ship.** The `--include-unverified` build is for
+  review tooling and is never deployed.
+- The loader checks `format_version` and refuses to run on a version it doesn't
+  know, so a contract change fails loudly instead of being misread.
+- **How the app uses confidence:**
+  - **Always visible.** Every fact in the info panel, every answer reveal and every
+    "Sources" popover shows a confidence badge. Moderate and contested facts also
+    show the caveat note inline, not hidden behind a click.
+  - **Study filter.** A setting chooses which facts can become questions: "High only",
+    "High + moderate" (default), or "All". Contested facts are never graded as right
+    or wrong by default. They appear in answer reveals as "also reported (contested)"
+    with the caveat note.
+  - **Partial-credit lists** (for example "branches of the ECA") grade only against
+    the items the filter allows. Contested items you name are shown as "contested",
+    not marked wrong.
+  - Progress is tracked per card. If a fact's confidence drops after a dataset update,
+    cards that depend on it are suspended, not deleted.
 - Node ids are stable project slugs (`ag:...`), not FMA IDs. The mesh map joins on
   `nodes[].xrefs.fma`.
 - Each edge is stored in **one direction only**, and reads as a sentence: *from* `type`
@@ -215,7 +234,7 @@ small, tested templates. Nothing is hand-written in the app.
 | Systems | "Which systems is {name} part of?" | Multi-answer | `member_of_system` edges |
 | Parts | "List the {branches / tributaries / contents} of {name}." | Multi-answer; model lights each correct item | `branch_of`, `tributary_of`, `passes_through` |
 | Supply | "Innervation / arterial supply / venous / lymphatic drainage of {name}?" | Multi-answer | corresponding edges |
-| Pathology | "Name conditions affecting {name}" / lesion vignette → structure | Multi-answer or typed | `affects` edges with ≥2 citations |
+| Pathology | "Name conditions affecting {name}" / lesion vignette → structure | Multi-answer or typed | `affects` edges (contested excluded by default) |
 | Physiology | "{name}: function?" | Typed / multiple choice | `has_function`, `related_physiology` |
 
 The Identify mode flows straight into follow-ups (Systems → Parts → Supply →

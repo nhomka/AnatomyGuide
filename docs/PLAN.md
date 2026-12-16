@@ -43,10 +43,11 @@ depth, built on two things:
 ## 2. Principles
 
 1. **Accuracy beats coverage.** A missing fact is acceptable; a wrong fact is not. The app
-   renders only items with `status: verified`. Unverified items exist only in review
-   tooling.
+   never shows unverified items; they exist only in review tooling. Items that ship
+   carry a `confidence` level (high, moderate, contested) and sometimes a caveat note,
+   and the app always shows both (see ARCHITECTURE.md §4).
 2. **The app never invents anatomy.** All facts, names, synonyms and relationships come
-   from the dataset. Question text is generated from templates over verified edges, so
+   from the dataset. Question text is generated from templates over shipped edges, so
    the app cannot state anything the dataset does not.
 3. **The 3D model is data too.** A mesh labelled "hypoglossal nerve" is a factual claim.
    Each mesh-to-node link gets its own verification status (see §4, Phase 2).
@@ -117,16 +118,16 @@ Rough durations assume Claude implements and you review; review turnaround domin
    correct structure.
 2. **Identify:** a structure is highlighted (camera auto-zooms if small, other layers
    fade, a breadcrumb shows its system and region); type its name.
-3. **Relationship recall:** after identifying, follow-up prompts generated from verified
-   edges: "Which systems is it part of?", "What does it innervate?", "Which foramen?",
+3. **Relationship recall:** after identifying, follow-up prompts generated from shipped
+   edges (contested ones excluded by default): "Which systems is it part of?", "What does it innervate?", "Which foramen?",
    "Name associated pathologies." Multi-answer recall with partial credit.
 4. **Parts recall (inverse):** "List the branches of the external carotid artery" or
    "Name the contents of the jugular foramen"; the model highlights each answer as you
    get it.
 5. **Lesion/clinical mode (later in phase):** "Tongue deviates to the left on
-   protrusion: which nerve, which side?" Only from verified pathology edges.
+   protrusion: which nerve, which side?" Only from shipped pathology edges, contested ones excluded.
 - **Exit:** each mode runs on head and neck; question generators have tests showing
-  they never use unverified edges.
+  they never use unverified edges and respect the confidence filter.
 
 ### Phase 5: Spaced repetition and progress
 - FSRS scheduling per card, review queue, daily goal, weak-area view by system/region.
@@ -149,9 +150,9 @@ Rough durations assume Claude implements and you review; review turnaround domin
 | Layer | Mechanism |
 |---|---|
 | Dataset | ≥2 independent citations per fact (primary texts preferred: Gray's, Netter, Moore, First Aid; open references allowed: FMA, TA2, StatPearls, OpenStax). Unverifiable → `status: flagged`, never shipped. |
-| Build | Schema validation; build fails on dangling references, missing citations, or duplicate names. `graph.json` excludes non-verified items. |
+| Build | Schema validation; build fails on dangling references, missing citations, or duplicate names. `graph.json` excludes unverified items; everything shipped carries a confidence level. |
 | 3D mapping | Separate verification status per mesh link; Locate/Identify modes only use meshes whose link is verified by review. |
-| App | Question generators read only from `graph.json` + verified mesh map. Unit tests assert this. Every answer shows its sources. |
+| App | Question generators read only from `graph.json` + verified mesh map, and skip contested items by default. Confidence badges and caveat notes are always shown. Unit tests assert this. Every answer shows its sources. |
 | Feedback | A "Report an error" button on every fact writes a local report you can export; corrections flow back through dataset PRs. |
 
 ---
