@@ -20,6 +20,16 @@ nodes:
     locator: UBERON:0006323 xref FMA:49035
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates and adducts the eye.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.3
 - id: ag:inferior_rectus
   kind: structure
   subtype: muscle
@@ -39,6 +49,21 @@ nodes:
     locator: UBERON:0006322 xref FMA:49036
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the eye.
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.3
+    - source: statpearls
+      locator: Extraocular muscle article, StatPearls article 29709
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''Depression of the eye is normally the function of the inferior rectus'''
 - id: ag:medial_rectus
   kind: structure
   subtype: muscle
@@ -58,6 +83,21 @@ nodes:
     locator: UBERON:0001602 xref FMA:49037
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Adducts the eye.
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.3
+    - source: statpearls
+      locator: Extraocular muscle article, StatPearls article 29709
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''when the medial rectus has adducted the eye'''
 - id: ag:lateral_rectus
   kind: structure
   subtype: muscle
@@ -77,6 +117,16 @@ nodes:
     locator: UBERON:0001603 xref FMA:49038
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Abducts the eye.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.3
 - id: ag:superior_oblique
   kind: structure
   subtype: muscle
@@ -96,6 +146,30 @@ nodes:
     locator: UBERON:0006321 xref FMA:49039
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses and abducts the eye (moves it down and out).
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Table 11.3: moves eyes down and away from the nose'
+    - source: statpearls
+      locator: Extraocular muscle article, StatPearls article 29709
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''move the eye in the down-and-out position'''
+  - key: secondary_action
+    value: Intorts the eye.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Extraocular muscle article, StatPearls article 29709
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''intort the eye'''
 - id: ag:inferior_oblique
   kind: structure
   subtype: muscle
@@ -115,6 +189,16 @@ nodes:
     locator: UBERON:0006320 xref FMA:49040
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates and abducts the eye.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.3
 - id: ag:levator_palpebrae_superioris
   kind: structure
   subtype: muscle
@@ -134,6 +218,21 @@ nodes:
     locator: UBERON:0001604 xref FMA:49041
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the upper eyelid.
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Table 11.3: opens eyes'
+    - source: statpearls
+      locator: Oculomotor (CN III) palsy article, StatPearls article 32867
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: ptosis 'due to paralysis of levator palpebrae superioris'
 - id: ag:sternocleidomastoid
   kind: structure
   subtype: muscle
@@ -153,6 +252,16 @@ nodes:
     locator: UBERON:0001128 xref FMA:13407
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Acting alone, rotates the head to the opposite side; both together flex the neck.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.5
 - id: ag:trapezius
   kind: structure
   subtype: muscle
@@ -190,6 +299,16 @@ nodes:
     locator: UBERON:0001571 xref FMA:46690
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Protrudes the tongue and depresses it.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Figure 11.12: moves the tongue down and sticks it out'
 - id: ag:hyoglossus
   kind: structure
   subtype: muscle
@@ -209,6 +328,16 @@ nodes:
     locator: UBERON:0001572 xref FMA:46691
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses and flattens the tongue.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Figure 11.12: flattens the tongue'
 - id: ag:styloglossus
   kind: structure
   subtype: muscle
@@ -228,6 +357,16 @@ nodes:
     locator: UBERON:0001573 xref FMA:46692
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Retracts and elevates the tongue.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Figure 11.12: moves the tongue up and retracts it'
 - id: ag:palatoglossus
   kind: structure
   subtype: muscle
@@ -247,6 +386,16 @@ nodes:
     locator: UBERON:0001574 xref FMA:46697
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the posterior tongue.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''the palatoglossus, which elevates the posterior portion of the tongue'''
 - id: ag:masseter
   kind: structure
   subtype: muscle
@@ -266,6 +415,21 @@ nodes:
     locator: UBERON:0001597 xref FMA:48996
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the mandible (closes the jaw).
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Table 11.4: closes mouth, elevates mandible'
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''elevate the mandible and approximate the teeth'''
 - id: ag:temporalis
   kind: structure
   subtype: muscle
@@ -285,6 +449,20 @@ nodes:
     locator: UBERON:0001598 xref FMA:49006
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the mandible; posterior fibers retract it.
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Table 11.4: elevates and retracts'
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766
+      checked_on: '2026-12-17'
+      checked_by: claude
 - id: ag:medial_pterygoid
   kind: structure
   subtype: muscle
@@ -304,6 +482,20 @@ nodes:
     locator: UBERON:0006718 xref FMA:49011
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates and protrudes the mandible; assists side-to-side grinding.
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Table 11.4
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766
+      checked_on: '2026-12-17'
+      checked_by: claude
 - id: ag:lateral_pterygoid
   kind: structure
   subtype: muscle
@@ -323,6 +515,21 @@ nodes:
     locator: UBERON:0006719 xref FMA:49015
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses (opens) and protrudes the mandible; side-to-side movement.
+    status: verified
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Table 11.4: opens mouth, pushes jaw forward, side to side'
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''sole muscle of mastication to cause depression of the mandible'''
 - id: ag:stylopharyngeus
   kind: structure
   subtype: muscle
@@ -584,7 +791,13 @@ edges:
     checked_on: '2026-12-15'
     checked_by: claude
     note: 'Muscular Branch section: palatoglossus is supplied by the vagus'
-  review_note: No FMA nerve_supply path and only one text source.
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''The vagus nerve innervates 1 tongue muscle, the palatoglossus'''
+  review_note: Both checked citations are StatPearls (one independence group); FMA has no nerve-supply path. Needs
+    a second independent source.
 - type: innervated_by
   from: ag:masseter
   to: ag:mandibular_nerve

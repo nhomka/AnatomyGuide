@@ -101,3 +101,14 @@ sources:
     kind: open_textbook
     independence_group: openstax
     access: open
+  - id: openstax-ap1e
+    title: Anatomy and Physiology (1st edition)
+    authors: Betts JG, et al.
+    publisher: OpenStax, Rice University
+    year: 2013
+    url: https://openstax.org/details/books/anatomy-and-physiology
+    license: CC BY 4.0
+    kind: open_textbook
+    independence_group: openstax
+    access: open
+    notes: Same independence group as the 2nd edition. Used where the 1st-edition page was the one read (Ch. 11.3 muscle tables).

@@ -1,0 +1,816 @@
+# Generated 2026-12-17 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Glossopharyngeal and vagus branches and targets: pharynx, soft palate, larynx.'
+nodes:
+- id: ag:lesser_petrosal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Lesser petrosal nerve
+  xrefs:
+    fma: FMA:53491
+    ta98: A14.2.01.149
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53491 'Lesser petrosal nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: becomes the lesser petrosal nerve, exits via foramen ovale, synapses in the otic ganglion
+- id: ag:carotid_sinus_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Carotid sinus nerve
+  synonyms:
+  - Carotid branch of glossopharyngeal nerve
+  xrefs:
+    fma: FMA:53488
+    uberon: UBERON:0009009
+    ta98: A14.2.01.146
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53488 'Carotid sinus nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009009 xref FMA:53488
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:carotid_sinus
+  kind: structure
+  subtype: artery
+  name: Carotid sinus
+  xrefs:
+    fma: FMA:50094
+    uberon: UBERON:0003708
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50094 'Carotid sinus' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003708 xref FMA:50094
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:carotid_body
+  kind: structure
+  subtype: organ
+  name: Carotid body
+  xrefs:
+    fma: FMA:50095
+    uberon: UBERON:0001629
+    ta98: A12.2.04.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50095 'Carotid body' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001629 xref FMA:50095
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:pharyngeal_branch_of_vagus_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Pharyngeal branch of vagus nerve
+  xrefs:
+    fma: FMA:6234
+    uberon: UBERON:0000929
+    ta98: A14.2.01.158
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6234 'Pharyngeal branch of vagus nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000929 xref FMA:6234
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: pharyngeal branches of the vagus
+- id: ag:superior_laryngeal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Superior laryngeal nerve
+  abbreviation: SLN
+  xrefs:
+    fma: FMA:6239
+    uberon: UBERON:0011326
+    ta98: A14.2.01.160
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6239 'Superior laryngeal nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011326 xref FMA:6239
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: divides into internal and external branches near the hyoid
+- id: ag:internal_laryngeal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Internal laryngeal nerve
+  synonyms:
+  - Internal branch of superior laryngeal nerve
+  xrefs:
+    fma: FMA:6240
+    ta98: A14.2.01.162
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6240 'Internal laryngeal nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: internal branch of the superior laryngeal nerve
+  attributes:
+  - key: function
+    value: Sensation from the laryngeal mucosa above the vocal folds.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+      checked_on: '2026-12-17'
+      checked_by: claude
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+      checked_on: '2026-12-17'
+      checked_by: claude
+    note: Both StatPearls.
+- id: ag:external_laryngeal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: External laryngeal nerve
+  synonyms:
+  - External branch of superior laryngeal nerve
+  xrefs:
+    fma: FMA:6243
+    ta98: A14.2.01.161
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6243 'External laryngeal nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: external branch of the superior laryngeal nerve
+- id: ag:recurrent_laryngeal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Recurrent laryngeal nerve
+  abbreviation: RLN
+  xrefs:
+    fma: FMA:6246
+    uberon: UBERON:0003716
+    ta98: A14.2.01.166
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6246 'Recurrent laryngeal nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003716 xref FMA:6246
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''The recurrent laryngeal nerves innervate all intrinsic laryngeal muscles except the cricothyroid'''
+  attributes:
+  - key: course
+    value: 'Right: hooks around the right subclavian artery. Left: loops under the aortic arch distal to the ligamentum
+      arteriosum.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: right near the subclavian; left under the aortic arch distal to the ligamentum arteriosum
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+      checked_on: '2026-12-17'
+      checked_by: claude
+    note: Both citations are StatPearls (one independence group).
+  - key: lesion_sign
+    value: Bilateral injury can cause complete loss of airway protection and aspiration risk; unilateral injury
+      does not usually cause hoarseness (per StatPearls).
+    status: disputed
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: Injury section
+    confidence_note: 'Sources disagree on unilateral injury: StatPearls (Laryngeal Nerves) says it does not usually
+      cause hoarseness, while hoarseness is widely taught as the classic sign. Not yet checked against First Aid
+      or Gray''s.'
+- id: ag:levator_veli_palatini
+  kind: structure
+  subtype: muscle
+  name: Levator veli palatini
+  xrefs:
+    fma: FMA:46727
+    uberon: UBERON:0008585
+    ta98: A05.2.01.102
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46727 'Levator veli palatini' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008585 xref FMA:46727
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:palatopharyngeus
+  kind: structure
+  subtype: muscle
+  name: Palatopharyngeus
+  xrefs:
+    fma: FMA:46666
+    uberon: UBERON:0010234
+    ta98: A05.2.01.105
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46666 'Palatopharyngeus' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010234 xref FMA:46666
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:salpingopharyngeus
+  kind: structure
+  subtype: muscle
+  name: Salpingopharyngeus
+  xrefs:
+    fma: FMA:46665
+    uberon: UBERON:0010937
+    ta98: A05.3.01.115
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46665 'Salpingopharyngeus' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010937 xref FMA:46665
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:musculus_uvulae
+  kind: structure
+  subtype: muscle
+  name: Musculus uvulae
+  synonyms:
+  - Uvular muscle
+  xrefs:
+    fma: FMA:46733
+    uberon: UBERON:0010235
+    ta98: A05.2.01.104
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46733 'Uvular muscle' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010235 xref FMA:46733
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:superior_pharyngeal_constrictor
+  kind: structure
+  subtype: muscle
+  name: Superior pharyngeal constrictor
+  xrefs:
+    fma: FMA:46621
+    uberon: UBERON:0006329
+    ta98: A05.3.01.103
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46621 'Superior pharyngeal constrictor' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006329 xref FMA:46621
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:middle_pharyngeal_constrictor
+  kind: structure
+  subtype: muscle
+  name: Middle pharyngeal constrictor
+  xrefs:
+    fma: FMA:46622
+    uberon: UBERON:0010749
+    ta98: A05.3.01.108
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46622 'Middle pharyngeal constrictor' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010749 xref FMA:46622
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:inferior_pharyngeal_constrictor
+  kind: structure
+  subtype: muscle
+  name: Inferior pharyngeal constrictor
+  xrefs:
+    fma: FMA:46623
+    uberon: UBERON:0001570
+    ta98: A05.3.01.111
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46623 'Inferior pharyngeal constrictor' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001570 xref FMA:46623
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:cricothyroid
+  kind: structure
+  subtype: muscle
+  name: Cricothyroid
+  synonyms:
+  - Cricothyroid muscle
+  xrefs:
+    fma: FMA:46417
+    uberon: UBERON:0001566
+    ta98: A06.2.08.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46417 'Cricothyroid muscle' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001566 xref FMA:46417
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:posterior_cricoarytenoid
+  kind: structure
+  subtype: muscle
+  name: Posterior cricoarytenoid
+  synonyms:
+  - Posterior crico-arytenoid
+  xrefs:
+    fma: FMA:46576
+    uberon: UBERON:0008572
+    ta98: A06.2.08.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46576 'Posterior crico-arytenoid' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008572 xref FMA:46576
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: The only abductor of the vocal folds.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: '''the sole vocal cord abductor, the posterior cricoarytenoid muscle'''
+- id: ag:lateral_cricoarytenoid
+  kind: structure
+  subtype: muscle
+  name: Lateral cricoarytenoid
+  synonyms:
+  - Lateral crico-arytenoid
+  xrefs:
+    fma: FMA:46579
+    uberon: UBERON:0008573
+    ta98: A06.2.08.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46579 'Lateral crico-arytenoid' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008573 xref FMA:46579
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:thyroarytenoid
+  kind: structure
+  subtype: muscle
+  name: Thyroarytenoid
+  synonyms:
+  - Thyro-arytenoid
+  xrefs:
+    fma: FMA:46588
+    uberon: UBERON:0008576
+    ta98: A06.2.08.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46588 'Thyro-arytenoid' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008576 xref FMA:46588
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:tensor_veli_palatini
+  kind: structure
+  subtype: muscle
+  name: Tensor veli palatini
+  xrefs:
+    fma: FMA:46730
+    uberon: UBERON:0008586
+    ta98: A05.2.01.103
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46730 'Tensor veli palatini' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008586 xref FMA:46730
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The one soft palate muscle not supplied by the vagus; supplied by the mandibular nerve (V3).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: vagus supplies pharynx and soft palate muscles except tensor veli palatini
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+      checked_on: '2026-12-17'
+      checked_by: claude
+    note: Both StatPearls.
+edges:
+- type: branch_of
+  from: ag:lesser_petrosal_nerve
+  to: ag:glossopharyngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53491 branch_of FMA:50870 (Glossopharyngeal nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+- type: passes_through
+  from: ag:lesser_petrosal_nerve
+  to: ag:foramen_ovale
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''exiting the skull via the foramen ovale'''
+  review_note: Only one independent checked source so far.
+- type: branch_of
+  from: ag:carotid_sinus_nerve
+  to: ag:glossopharyngeal_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:53488 branch_of FMA:50870 (Glossopharyngeal nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  review_note: FMA only; StatPearls describes carotid sinus/body afferents without naming the branch.
+- type: innervated_by
+  from: ag:carotid_sinus
+  to: ag:glossopharyngeal_nerve
+  qualifiers:
+    component: visceral sensory
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''carry sensory information from the carotid sinus and body'''
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:carotid_body
+  to: ag:glossopharyngeal_nerve
+  qualifiers:
+    component: visceral sensory
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''carry sensory information from the carotid sinus and body'''
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:parotid_gland
+  to: ag:glossopharyngeal_nerve
+  qualifiers:
+    fiber: parasympathetic
+    via: otic ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''provide parasympathetic innervation to the parotid glands'' via lesser petrosal nerve and otic ganglion'
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:pharyngeal_part_of_tongue
+  to: ag:glossopharyngeal_nerve
+  qualifiers:
+    component: taste and general sensation
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:54645 nerve_supply: Lingual branch of glossopharyngeal nerve to postsulcal part of tongue'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: taste afferents from the posterior third of the tongue
+- type: branch_of
+  from: ag:pharyngeal_branch_of_vagus_nerve
+  to: ag:vagus_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6234 branch_of FMA:5731 (Vagus nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: pharyngeal branches of the vagus
+- type: branch_of
+  from: ag:superior_laryngeal_nerve
+  to: ag:vagus_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6239 branch_of FMA:5731 (Vagus nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: divides into internal and external branches near the hyoid
+- type: branch_of
+  from: ag:internal_laryngeal_nerve
+  to: ag:superior_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6240 branch_of FMA:6239 (Superior laryngeal nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: internal branch of the superior laryngeal nerve
+- type: branch_of
+  from: ag:external_laryngeal_nerve
+  to: ag:superior_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6243 branch_of FMA:6239 (Superior laryngeal nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: external branch of the superior laryngeal nerve
+- type: branch_of
+  from: ag:recurrent_laryngeal_nerve
+  to: ag:vagus_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6246 branch_of FMA:5731 (Vagus nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''The recurrent laryngeal nerves innervate all intrinsic laryngeal muscles except the cricothyroid'''
+- type: innervated_by
+  from: ag:levator_veli_palatini
+  to: ag:pharyngeal_branch_of_vagus_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: pharyngeal branches supply levator veli palatini
+  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+- type: innervated_by
+  from: ag:palatopharyngeus
+  to: ag:pharyngeal_branch_of_vagus_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: pharyngeal branches supply palatopharyngeus
+  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+- type: innervated_by
+  from: ag:salpingopharyngeus
+  to: ag:pharyngeal_branch_of_vagus_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: pharyngeal branches supply salpingopharyngeus
+  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+- type: innervated_by
+  from: ag:musculus_uvulae
+  to: ag:pharyngeal_branch_of_vagus_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: pharyngeal branches supply 'the uvula'
+  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+- type: innervated_by
+  from: ag:superior_pharyngeal_constrictor
+  to: ag:vagus_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: vagus supplies the muscles of the pharynx and soft palate except tensor veli palatini (constrictors not
+      named)
+  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+- type: innervated_by
+  from: ag:middle_pharyngeal_constrictor
+  to: ag:vagus_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: vagus supplies the muscles of the pharynx (constrictors not named)
+  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+- type: innervated_by
+  from: ag:inferior_pharyngeal_constrictor
+  to: ag:vagus_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46623 nerve_supply: Branch of external laryngeal nerve to inferior pharyngeal constrictor > branch_of
+      External laryngeal nerve > branch_of Superior laryngeal nerve > branch_of Vagus nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: vagus supplies the muscles of the pharynx (constrictors not named)
+- type: innervated_by
+  from: ag:cricothyroid
+  to: ag:external_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46417 nerve_supply: Branch of external laryngeal nerve to cricothyroid muscle > branch_of External
+      laryngeal nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: external branch 'contains motor fibers supplying the cricothyroid muscle'
+- type: innervated_by
+  from: ag:posterior_cricoarytenoid
+  to: ag:recurrent_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46576 nerve_supply: Nerve to posterior crico-arytenoid > branch_of Recurrent laryngeal nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: RLN supplies all intrinsic laryngeal muscles except cricothyroid
+- type: innervated_by
+  from: ag:lateral_cricoarytenoid
+  to: ag:recurrent_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46579 nerve_supply: Nerve to lateral crico-arytenoid > branch_of Recurrent laryngeal nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: RLN supplies all intrinsic laryngeal muscles except cricothyroid
+- type: innervated_by
+  from: ag:thyroarytenoid
+  to: ag:recurrent_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46588 nerve_supply: Nerve to thyroarytenoid > branch_of Recurrent laryngeal nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: RLN supplies all intrinsic laryngeal muscles except cricothyroid
+- type: innervated_by
+  from: ag:tensor_veli_palatini
+  to: ag:mandibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46730 nerve_supply: Nerve to tensor veli palatini > branch_of Mandibular nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: lists tensor veli palatini among V3 branches

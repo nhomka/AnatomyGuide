@@ -52,11 +52,20 @@ Structure subtypes: `bone`, `bone_feature`, `foramen`, `canal`, `fissure`,
 | `lesion_sign` | free text | tongue deviates toward the lesioned side on protrusion |
 | `clinical_test` | free text | ask the patient to protrude the tongue |
 | `classic_presentation` | free text (pathologies) | |
+| `clinical_pearl` | free text (pathologies) | pupil involvement suggests compression |
+| `action`, `secondary_action` | free text (muscles) | elevates the mandible |
+| `function` | free text (nerves) | sensation from the larynx above the vocal folds |
+| `course` | free text | right RLN hooks under the subclavian artery |
+| `bifurcation_level` | free text (arteries) | about C4 |
+| `note_for_learners` | free text: a high-yield contrast or exception | tensor veli palatini is the one palate muscle not supplied by the vagus |
 
 ## Edges
 
 Edges always read **from → to**, as a sentence: *from* `type` *to*.
 Inverses (e.g. "has part", "innervates") are derived by the app, never stored.
+Innervation is recorded against the most specific nerve the sources support
+(e.g. cricothyroid to the external laryngeal nerve), so "what does the vagus
+supply" must follow `branch_of` edges transitively.
 
 | Type | From → To | Reads as |
 |---|---|---|
