@@ -514,6 +514,15 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (B)
+  - key: lesion_sign
+    value: Absent gag reflex.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'palsy sign: ''Absent gag reflex'''
 - id: ag:vagus_nerve
   kind: structure
   subtype: cranial_nerve
@@ -567,6 +576,14 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (B)
+  - key: lesion_sign
+    value: With a unilateral lesion the uvula deviates away from the paralyzed side.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
+      checked_on: '2026-12-17'
+      checked_by: claude
 - id: ag:accessory_nerve
   kind: structure
   subtype: cranial_nerve

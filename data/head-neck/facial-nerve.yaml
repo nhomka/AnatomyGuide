@@ -1,0 +1,641 @@
+# Generated 2026-12-17 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Facial nerve branches and the muscles and glands they supply.
+nodes:
+- id: ag:temporal_branch_of_facial_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Temporal branch of facial nerve
+  xrefs:
+    fma: FMA:53291
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53291 'Temporal branch of facial nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: names the temporal branch among the five terminal branches
+  - source: grays-42
+    locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
+- id: ag:zygomatic_branch_of_facial_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Zygomatic branch of facial nerve
+  xrefs:
+    fma: FMA:53307
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53307 'Zygomatic branch of facial nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: names the zygomatic branch among the five terminal branches
+  - source: grays-42
+    locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
+- id: ag:buccal_branch_of_facial_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Buccal branch of facial nerve
+  xrefs:
+    fma: FMA:53310
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53310 'Buccal branch of facial nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: names the buccal branch among the five terminal branches
+  - source: grays-42
+    locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
+- id: ag:marginal_mandibular_branch_of_facial_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Marginal mandibular branch of facial nerve
+  xrefs:
+    fma: FMA:53365
+    ta98: A14.2.01.113
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53365 'Marginal mandibular branch of facial nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: names the mandibular branch among the five terminal branches
+  - source: grays-42
+    locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
+- id: ag:cervical_branch_of_facial_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Cervical branch of facial nerve
+  xrefs:
+    fma: FMA:53396
+    ta98: A14.2.01.114
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53396 'Cervical branch of facial nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: names the cervical branch among the five terminal branches
+  - source: grays-42
+    locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
+- id: ag:greater_petrosal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Greater petrosal nerve
+  xrefs:
+    fma: FMA:53417
+    ta98: A14.2.01.117
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53417 'Greater petrosal nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: parasympathetic (GVE) fibers to the pterygopalatine ganglion
+- id: ag:nerve_to_stapedius
+  kind: structure
+  subtype: nerve_branch
+  name: Nerve to stapedius
+  synonyms:
+  - Stapedius nerve
+  xrefs:
+    fma: FMA:53275
+    ta98: A14.2.01.101
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53275 'Stapedius nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: motor (SVE) to stapedius
+- id: ag:chorda_tympani
+  kind: structure
+  subtype: nerve_branch
+  name: Chorda tympani
+  xrefs:
+    fma: FMA:53228
+    uberon: UBERON:0009675
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53228 'Chorda tympani' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009675 xref FMA:53228
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: joins the lingual nerve
+- id: ag:posterior_auricular_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Posterior auricular nerve
+  xrefs:
+    fma: FMA:53278
+    uberon: UBERON:0035647
+    ta98: A14.2.01.102
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53278 'Posterior auricular nerve' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035647 xref FMA:53278
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:frontalis
+  kind: structure
+  subtype: muscle
+  name: Frontalis
+  synonyms:
+  - Frontal belly of occipitofrontalis
+  xrefs:
+    fma: FMA:46757
+    uberon: UBERON:0010952
+    ta98: A04.1.03.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46757 'Frontalis' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010952 xref FMA:46757
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Raises the eyebrows.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Figure 11.8: frontal belly raises the eyebrows'
+- id: ag:orbicularis_oculi
+  kind: structure
+  subtype: muscle
+  name: Orbicularis oculi
+  xrefs:
+    fma: FMA:46779
+    uberon: UBERON:0001578
+    ta98: A04.1.03.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46779 'Orbicularis oculi' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001578 xref FMA:46779
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Closes the eyelids.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Table 11.3: closes eyelids'
+- id: ag:orbicularis_oris
+  kind: structure
+  subtype: muscle
+  name: Orbicularis oris
+  xrefs:
+    fma: FMA:46841
+    uberon: UBERON:0010933
+    ta98: A04.1.03.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46841 'Orbicularis oris' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010933 xref FMA:46841
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Closes and shapes the lips.
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Figure 11.8: shapes the lips'
+- id: ag:buccinator
+  kind: structure
+  subtype: muscle
+  name: Buccinator
+  xrefs:
+    fma: FMA:46834
+    uberon: UBERON:0001582
+    ta98: A04.1.03.036
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46834 'Buccinator' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001582 xref FMA:46834
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:zygomaticus_major
+  kind: structure
+  subtype: muscle
+  name: Zygomaticus major
+  xrefs:
+    fma: FMA:46810
+    uberon: UBERON:0008593
+    ta98: A04.1.03.029
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46810 'Zygomaticus major' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008593 xref FMA:46810
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Draws the corner of the mouth up and out (smiling).
+    status: provisional
+    citations:
+    - source: openstax-ap1e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-17'
+      checked_by: claude
+      note: 'Figure 11.8: elevates and laterally moves the corners of the mouth'
+- id: ag:platysma
+  kind: structure
+  subtype: muscle
+  name: Platysma
+  xrefs:
+    fma: FMA:45738
+    uberon: UBERON:0005467
+    ta98: A04.2.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45738 'Platysma' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005467 xref FMA:45738
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:stapedius
+  kind: structure
+  subtype: muscle
+  name: Stapedius
+  xrefs:
+    fma: FMA:49027
+    uberon: UBERON:0001599
+    ta98: A15.3.02.062
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49027 'Stapedius' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001599 xref FMA:49027
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:posterior_belly_of_digastric
+  kind: structure
+  subtype: muscle
+  name: Posterior belly of digastric
+  xrefs:
+    fma: FMA:46303
+    uberon: UBERON:0010944
+    ta98: A04.2.03.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46303 'Posterior belly of digastric' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010944 xref FMA:46303
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:stylohyoid
+  kind: structure
+  subtype: muscle
+  name: Stylohyoid
+  xrefs:
+    fma: FMA:9625
+    uberon: UBERON:0008712
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9625 'Stylohyoid' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008712 xref FMA:9625
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+edges:
+- type: branch_of
+  from: ag:temporal_branch_of_facial_nerve
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53291 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''Usually, five branches can be identified'''
+- type: branch_of
+  from: ag:zygomatic_branch_of_facial_nerve
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53307 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''Usually, five branches can be identified'''
+- type: branch_of
+  from: ag:buccal_branch_of_facial_nerve
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53310 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''Usually, five branches can be identified'''
+- type: branch_of
+  from: ag:marginal_mandibular_branch_of_facial_nerve
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53365 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''Usually, five branches can be identified'''
+- type: branch_of
+  from: ag:cervical_branch_of_facial_nerve
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53396 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''Usually, five branches can be identified'''
+- type: branch_of
+  from: ag:greater_petrosal_nerve
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53417 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: parasympathetic (GVE) fibers to the pterygopalatine ganglion
+- type: branch_of
+  from: ag:nerve_to_stapedius
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53275 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: motor (SVE) to stapedius
+- type: branch_of
+  from: ag:chorda_tympani
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53228 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: joins the lingual nerve
+- type: branch_of
+  from: ag:posterior_auricular_nerve
+  to: ag:facial_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:53278 branch_of FMA:50868 (Facial nerve)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  review_note: StatPearls does not name this branch; FMA only.
+- type: innervated_by
+  from: ag:frontalis
+  to: ag:temporal_branch_of_facial_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: 'temporal branch: frontalis, orbicularis oculi and other upper-face muscles'
+  review_note: FMA gives no nerve-supply path to this branch; StatPearls only.
+- type: innervated_by
+  from: ag:orbicularis_oculi
+  to: ag:temporal_branch_of_facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46779 nerve_supply: Branch of temporal branch of facial nerve to orbicularis oculi > branch_of
+      Temporal branch of facial nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: 'temporal branch: frontalis, orbicularis oculi'
+- type: innervated_by
+  from: ag:orbicularis_oculi
+  to: ag:zygomatic_branch_of_facial_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:46779 nerve_supply: Branch of zygomatic branch of facial nerve to orbicularis oculi > branch_of
+      Zygomatic branch of facial nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:buccinator
+  to: ag:buccal_branch_of_facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46834 nerve_supply: Nerve to buccinator > branch_of Buccal branch of facial nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: 'buccal branch: cheek muscles including buccinator'
+- type: innervated_by
+  from: ag:zygomaticus_major
+  to: ag:facial_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:46810 nerve_supply: Nerve to zygomaticus major > branch_of Buccal branch of facial nerve > branch_of
+      Facial nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:platysma
+  to: ag:cervical_branch_of_facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:45738 nerve_supply: Nerve to platysma > branch_of Cervical branch of facial nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: 'cervical branch: muscles below the chin including platysma'
+- type: innervated_by
+  from: ag:stapedius
+  to: ag:nerve_to_stapedius
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49027 nerve_supply: Stapedius nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: '''Motor axons innervate the muscles of facial expression and the stapedius muscle'''
+- type: innervated_by
+  from: ag:posterior_belly_of_digastric
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46291 nerve_supply: Branch of facial nerve to posterior belly of digastric > branch_of Facial
+      nerve (recorded on Digastric, FMA:46291)'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: SVE fibers to the posterior belly of the digastric as it exits the stylomastoid foramen
+- type: innervated_by
+  from: ag:stylohyoid
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9625 nerve_supply: Nerve to stylohyoid > branch_of Facial nerve'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: SVE fibers to the stylohyoid as it exits the stylomastoid foramen

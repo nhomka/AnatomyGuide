@@ -46,6 +46,114 @@ nodes:
     locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
   review_note: Pathology identity and its links need a second independent source (First Aid pointer awaiting a human
     check).
+- id: ag:oculomotor_nerve_palsy
+  kind: pathology
+  name: Oculomotor nerve palsy
+  synonyms:
+  - CN III palsy
+  - Third nerve palsy
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Oculomotor (CN III) palsy article, StatPearls article 32867
+    checked_on: '2026-12-17'
+    checked_by: claude
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses (section-level pointer; Nathan owns a copy)
+  review_note: Pathology has one checked source (StatPearls); First Aid pointer awaits Nathan's check.
+  attributes:
+  - key: classic_presentation
+    value: Eye 'down and out', ptosis (levator palpebrae paralysis), dilated pupil (loss of parasympathetic supply),
+      diplopia.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Oculomotor (CN III) palsy article, StatPearls article 32867
+      checked_on: '2026-12-17'
+      checked_by: claude
+  - key: clinical_pearl
+    value: If the pupil is involved, suspect external compression (e.g. aneurysm) and image urgently.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Oculomotor (CN III) palsy article, StatPearls article 32867
+      checked_on: '2026-12-17'
+      checked_by: claude
+- id: ag:trochlear_nerve_palsy
+  kind: pathology
+  name: Trochlear nerve palsy
+  synonyms:
+  - CN IV palsy
+  - Fourth nerve palsy
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Trochlear nerve palsy, StatPearls article 30629
+    checked_on: '2026-12-17'
+    checked_by: claude
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses (section-level pointer; Nathan owns a copy)
+  review_note: Pathology has one checked source (StatPearls); First Aid pointer awaits Nathan's check.
+  attributes:
+  - key: classic_presentation
+    value: Vertical diplopia with hypertropia of the affected eye, worst looking down and in; head tilt and face
+      turn to the opposite side.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Trochlear nerve palsy, StatPearls article 30629
+      checked_on: '2026-12-17'
+      checked_by: claude
+- id: ag:glossopharyngeal_neuralgia
+  kind: pathology
+  name: Glossopharyngeal neuralgia
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses (section-level pointer; Nathan owns a copy)
+  review_note: Pathology has one checked source (StatPearls); First Aid pointer awaits Nathan's check.
+  attributes:
+  - key: classic_presentation
+    value: Oropharyngeal pain triggered by mandibular actions (e.g. swallowing, chewing).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+      checked_on: '2026-12-17'
+      checked_by: claude
+- id: ag:recurrent_laryngeal_nerve_injury
+  kind: pathology
+  name: Recurrent laryngeal nerve injury
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+  - source: first-aid-step1-2026
+    locator: Neurology and Special Senses (section-level pointer; Nathan owns a copy)
+  review_note: Pathology has one checked source (StatPearls); First Aid pointer awaits Nathan's check.
+  attributes:
+  - key: classic_presentation
+    value: Bilateral injury can cause loss of airway protection and aspiration; unilateral injury often has subtle
+      voice change.
+    status: disputed
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+      checked_on: '2026-12-17'
+      checked_by: claude
+    confidence_note: 'Sources disagree on unilateral injury: StatPearls (Laryngeal Nerves) says it does not usually
+      cause hoarseness, while hoarseness is widely taught as the classic sign. Not yet checked against First Aid
+      or Gray''s.'
 edges:
 - type: affects
   from: ag:bell_palsy
@@ -80,3 +188,43 @@ edges:
     checked_by: claude
     note: '''Compression or injury at the jugular foramen can lead to jugular foramen syndrome'''
   review_note: Only one checked source.
+- type: affects
+  from: ag:oculomotor_nerve_palsy
+  to: ag:oculomotor_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Oculomotor (CN III) palsy article, StatPearls article 32867
+    checked_on: '2026-12-17'
+    checked_by: claude
+  review_note: Only one independent checked source so far.
+- type: affects
+  from: ag:trochlear_nerve_palsy
+  to: ag:trochlear_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Trochlear nerve palsy, StatPearls article 30629
+    checked_on: '2026-12-17'
+    checked_by: claude
+  review_note: Only one independent checked source so far.
+- type: affects
+  from: ag:glossopharyngeal_neuralgia
+  to: ag:glossopharyngeal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
+    checked_on: '2026-12-17'
+    checked_by: claude
+  review_note: Only one independent checked source so far.
+- type: affects
+  from: ag:recurrent_laryngeal_nerve_injury
+  to: ag:recurrent_laryngeal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+    checked_on: '2026-12-17'
+    checked_by: claude
+  review_note: Only one independent checked source so far.
