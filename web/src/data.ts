@@ -212,6 +212,7 @@ const PHRASES: Record<string, [string, string]> = {
   member_of_system: ['Systems', 'Members'],
   affects: ['Affects', 'Affected by'],
   supplied_by: ['Arterial supply', 'Supplies'],
+  arterial_supply: ['Arterial supply', 'Supplies'],
   drained_by: ['Drained by', 'Drains'],
   located_in: ['Located in', 'Contains'],
 };

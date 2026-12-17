@@ -104,6 +104,19 @@
    "kind": "open_textbook",
    "independence_group": "openstax",
    "access": "open"
+  },
+  {
+   "id": "openstax-ap1e",
+   "title": "Anatomy and Physiology (1st edition)",
+   "authors": "Betts JG, et al.",
+   "publisher": "OpenStax, Rice University",
+   "year": 2013,
+   "url": "https://openstax.org/details/books/anatomy-and-physiology",
+   "license": "CC BY 4.0",
+   "kind": "open_textbook",
+   "independence_group": "openstax",
+   "access": "open",
+   "notes": "Same independence group as the 2nd edition. Used where the 1st-edition page was the one read (Ch. 11.3 muscle tables)."
   }
  ],
  "nodes": [
@@ -350,6 +363,35 @@
    "attributes": []
   },
   {
+   "id": "ag:ascending_pharyngeal_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Ascending pharyngeal artery",
+   "xrefs": {
+    "fma": "FMA:49497",
+    "uberon": "UBERON:8600078",
+    "ta98": "A12.2.05.010"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49497 'Ascending pharyngeal artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:8600078 xref FMA:49497",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:back",
    "kind": "region",
    "name": "Back",
@@ -432,6 +474,67 @@
    "attributes": []
   },
   {
+   "id": "ag:buccal_branch_of_facial_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Buccal branch of facial nerve",
+   "xrefs": {
+    "fma": "FMA:53310"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53310 'Buccal branch of facial nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "names the buccal branch among the five terminal branches"
+    },
+    {
+     "source": "grays-42",
+     "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:buccinator",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Buccinator",
+   "xrefs": {
+    "fma": "FMA:46834",
+    "uberon": "UBERON:0001582",
+    "ta98": "A04.1.03.036"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46834 'Buccinator' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001582 xref FMA:46834",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:cardiovascular_system",
    "kind": "system",
    "name": "Cardiovascular system",
@@ -453,6 +556,95 @@
      "source": "uberon",
      "locator": "UBERON:0004535 xref FMA:7161",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:carotid_body",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Carotid body",
+   "xrefs": {
+    "fma": "FMA:50095",
+    "uberon": "UBERON:0001629",
+    "ta98": "A12.2.04.007"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50095 'Carotid body' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001629 xref FMA:50095",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:carotid_sinus",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Carotid sinus",
+   "xrefs": {
+    "fma": "FMA:50094",
+    "uberon": "UBERON:0003708"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50094 'Carotid sinus' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003708 xref FMA:50094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:carotid_sinus_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Carotid sinus nerve",
+   "synonyms": [
+    "Carotid branch of glossopharyngeal nerve"
+   ],
+   "xrefs": {
+    "fma": "FMA:53488",
+    "uberon": "UBERON:0009009",
+    "ta98": "A14.2.01.146"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53488 'Carotid sinus nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0009009 xref FMA:53488",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -491,6 +683,118 @@
    "attributes": []
   },
   {
+   "id": "ag:cervical_branch_of_facial_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Cervical branch of facial nerve",
+   "xrefs": {
+    "fma": "FMA:53396",
+    "ta98": "A14.2.01.114"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53396 'Cervical branch of facial nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "names the cervical branch among the five terminal branches"
+    },
+    {
+     "source": "grays-42",
+     "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:chorda_tympani",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Chorda tympani",
+   "xrefs": {
+    "fma": "FMA:53228",
+    "uberon": "UBERON:0009675"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53228 'Chorda tympani' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0009675 xref FMA:53228",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "joins the lingual nerve"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:common_carotid_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Common carotid artery",
+   "xrefs": {
+    "fma": "FMA:3939",
+    "uberon": "UBERON:0001530",
+    "ta98": "A12.2.04.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:3939 'Common carotid artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001530 xref FMA:3939",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "bifurcation_level",
+     "value": "Bifurcates into internal and external carotid arteries at about the level of C4.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "External carotid arteries article, StatPearls article 32266",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:cribriform_plate",
    "kind": "structure",
    "subtype": "bone_feature",
@@ -513,6 +817,38 @@
      "source": "uberon",
      "locator": "UBERON:0004546 xref FMA:52890",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:cricothyroid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Cricothyroid",
+   "synonyms": [
+    "Cricothyroid muscle"
+   ],
+   "xrefs": {
+    "fma": "FMA:46417",
+    "uberon": "UBERON:0001566",
+    "ta98": "A06.2.08.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46417 'Cricothyroid muscle' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001566 xref FMA:46417",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -600,6 +936,96 @@
      "source": "uberon",
      "locator": "UBERON:0001301 xref FMA:18255",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:external_carotid_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "External carotid artery",
+   "xrefs": {
+    "fma": "FMA:10635",
+    "uberon": "UBERON:0001070",
+    "ta98": "A12.2.05.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:10635 'External carotid artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001070 xref FMA:10635",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:external_laryngeal_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "External laryngeal nerve",
+   "synonyms": [
+    "External branch of superior laryngeal nerve"
+   ],
+   "xrefs": {
+    "fma": "FMA:6243",
+    "ta98": "A14.2.01.161"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6243 'External laryngeal nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "external branch of the superior laryngeal nerve"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:facial_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Facial artery",
+   "xrefs": {
+    "fma": "FMA:49549",
+    "uberon": "UBERON:0001612",
+    "ta98": "A12.2.05.020"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49549 'Facial artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001612 xref FMA:49549",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -795,6 +1221,54 @@
    "attributes": []
   },
   {
+   "id": "ag:frontalis",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Frontalis",
+   "synonyms": [
+    "Frontal belly of occipitofrontalis"
+   ],
+   "xrefs": {
+    "fma": "FMA:46757",
+    "uberon": "UBERON:0010952",
+    "ta98": "A04.1.03.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46757 'Frontalis' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010952 xref FMA:46757",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Raises the eyebrows.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Figure 11.8: frontal belly raises the eyebrows"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:gallbladder",
    "kind": "structure",
    "subtype": "organ",
@@ -849,8 +1323,24 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Protrudes the tongue and depresses it.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Figure 11.12: moves the tongue down and sticks it out"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:glossopharyngeal_nerve",
@@ -932,9 +1422,89 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Absent gag reflex.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "palsy sign: 'Absent gag reflex'"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:glossopharyngeal_neuralgia",
+   "kind": "pathology",
+   "name": "Glossopharyngeal neuralgia",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    },
+    {
+     "source": "first-aid-step1-2026",
+     "locator": "Neurology and Special Senses (section-level pointer; Nathan owns a copy)"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Oropharyngeal pain triggered by mandibular actions (e.g. swallowing, chewing).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "id": "ag:greater_petrosal_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Greater petrosal nerve",
+   "xrefs": {
+    "fma": "FMA:53417",
+    "ta98": "A14.2.01.117"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53417 'Greater petrosal nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "parasympathetic (GVE) fibers to the pterygopalatine ganglion"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:head",
@@ -1022,8 +1592,24 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Depresses and flattens the tongue.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Figure 11.12: flattens the tongue"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:hypoglossal_canal",
@@ -1206,6 +1792,51 @@
      "checked_by": "claude-machine"
     }
    ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates and abducts the eye.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:inferior_pharyngeal_constrictor",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Inferior pharyngeal constrictor",
+   "xrefs": {
+    "fma": "FMA:46623",
+    "uberon": "UBERON:0001570",
+    "ta98": "A05.3.01.111"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46623 'Inferior pharyngeal constrictor' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001570 xref FMA:46623",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
    "confidence": "high",
    "attributes": []
   },
@@ -1235,8 +1866,31 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Depresses the eye.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Extraocular muscle article, StatPearls article 29709",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'Depression of the eye is normally the function of the inferior rectus'"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:integumentary_system",
@@ -1296,6 +1950,89 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:internal_carotid_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Internal carotid artery",
+   "xrefs": {
+    "fma": "FMA:3947",
+    "uberon": "UBERON:0001532",
+    "ta98": "A12.2.06.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:3947 'Internal carotid artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001532 xref FMA:3947",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:internal_laryngeal_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Internal laryngeal nerve",
+   "synonyms": [
+    "Internal branch of superior laryngeal nerve"
+   ],
+   "xrefs": {
+    "fma": "FMA:6240",
+    "ta98": "A14.2.01.162"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6240 'Internal laryngeal nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "internal branch of the superior laryngeal nerve"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Sensation from the laryngeal mucosa above the vocal folds.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "Both StatPearls.",
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:jugular_foramen",
@@ -1378,6 +2115,35 @@
    "attributes": []
   },
   {
+   "id": "ag:lacrimal_gland",
+   "kind": "structure",
+   "subtype": "gland",
+   "name": "Lacrimal gland",
+   "xrefs": {
+    "fma": "FMA:59101",
+    "uberon": "UBERON:0001817",
+    "ta98": "A15.2.07.057"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:59101 'Lacrimal gland' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001817 xref FMA:59101",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:large_intestine",
    "kind": "structure",
    "subtype": "organ",
@@ -1400,6 +2166,38 @@
      "source": "uberon",
      "locator": "UBERON:0000059 xref FMA:7201",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:lateral_cricoarytenoid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Lateral cricoarytenoid",
+   "synonyms": [
+    "Lateral crico-arytenoid"
+   ],
+   "xrefs": {
+    "fma": "FMA:46579",
+    "uberon": "UBERON:0008573",
+    "ta98": "A06.2.08.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46579 'Lateral crico-arytenoid' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008573 xref FMA:46579",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -1432,8 +2230,31 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Depresses (opens) and protrudes the mandible; side-to-side movement.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.4: opens mouth, pushes jaw forward, side to side"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'sole muscle of mastication to cause depression of the mandible'"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:lateral_rectus",
@@ -1459,6 +2280,51 @@
      "locator": "UBERON:0001603 xref FMA:49038",
      "checked_on": "2026-12-15",
      "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Abducts the eye.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:lesser_petrosal_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Lesser petrosal nerve",
+   "xrefs": {
+    "fma": "FMA:53491",
+    "ta98": "A14.2.01.149"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53491 'Lesser petrosal nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "becomes the lesser petrosal nerve, exits via foramen ovale, synapses in the otic ganglion"
     }
    ],
    "confidence": "high",
@@ -1487,6 +2353,87 @@
      "source": "uberon",
      "locator": "UBERON:0001604 xref FMA:49041",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates the upper eyelid.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3: opens eyes"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "ptosis 'due to paralysis of levator palpebrae superioris'"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:levator_veli_palatini",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Levator veli palatini",
+   "xrefs": {
+    "fma": "FMA:46727",
+    "uberon": "UBERON:0008585",
+    "ta98": "A05.2.01.102"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46727 'Levator veli palatini' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008585 xref FMA:46727",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:lingual_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Lingual artery",
+   "xrefs": {
+    "fma": "FMA:49526",
+    "uberon": "UBERON:0001610",
+    "ta98": "A12.2.05.015"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49526 'Lingual artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001610 xref FMA:49526",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -1718,6 +2665,39 @@
    "confidence": "high"
   },
   {
+   "id": "ag:marginal_mandibular_branch_of_facial_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Marginal mandibular branch of facial nerve",
+   "xrefs": {
+    "fma": "FMA:53365",
+    "ta98": "A14.2.01.113"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53365 'Marginal mandibular branch of facial nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "names the mandibular branch among the five terminal branches"
+    },
+    {
+     "source": "grays-42",
+     "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:masseter",
    "kind": "structure",
    "subtype": "muscle",
@@ -1740,6 +2720,58 @@
      "source": "uberon",
      "locator": "UBERON:0001597 xref FMA:48996",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates the mandible (closes the jaw).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.4: closes mouth, elevates mandible"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'elevate the mandible and approximate the teeth'"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:maxillary_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Maxillary artery",
+   "xrefs": {
+    "fma": "FMA:49675",
+    "uberon": "UBERON:0001616",
+    "ta98": "A12.2.05.053"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49675 'Maxillary artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001616 xref FMA:49675",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -1810,8 +2842,30 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates and protrudes the mandible; assists side-to-side grinding.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.4"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:medial_rectus",
@@ -1836,6 +2890,58 @@
      "source": "uberon",
      "locator": "UBERON:0001602 xref FMA:49037",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Adducts the eye.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Extraocular muscle article, StatPearls article 29709",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'when the medial rectus has adducted the eye'"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:middle_pharyngeal_constrictor",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Middle pharyngeal constrictor",
+   "xrefs": {
+    "fma": "FMA:46622",
+    "uberon": "UBERON:0010749",
+    "ta98": "A05.3.01.108"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46622 'Middle pharyngeal constrictor' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010749 xref FMA:46622",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -1866,6 +2972,38 @@
      "source": "uberon",
      "locator": "UBERON:0000383 xref FMA:72954",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:musculus_uvulae",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Musculus uvulae",
+   "synonyms": [
+    "Uvular muscle"
+   ],
+   "xrefs": {
+    "fma": "FMA:46733",
+    "uberon": "UBERON:0010235",
+    "ta98": "A05.2.01.104"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46733 'Uvular muscle' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010235 xref FMA:46733",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -1904,6 +3042,38 @@
    "attributes": []
   },
   {
+   "id": "ag:nerve_to_stapedius",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Nerve to stapedius",
+   "synonyms": [
+    "Stapedius nerve"
+   ],
+   "xrefs": {
+    "fma": "FMA:53275",
+    "ta98": "A14.2.01.101"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53275 'Stapedius nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "motor (SVE) to stapedius"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:nervous_system",
    "kind": "system",
    "name": "Nervous system",
@@ -1925,6 +3095,35 @@
      "source": "uberon",
      "locator": "UBERON:0001016 xref FMA:7157",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:occipital_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Occipital artery",
+   "xrefs": {
+    "fma": "FMA:49586",
+    "uberon": "UBERON:0001613",
+    "ta98": "A12.2.05.030"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49586 'Occipital artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001613 xref FMA:49586",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -2014,6 +3213,60 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:oculomotor_nerve_palsy",
+   "kind": "pathology",
+   "name": "Oculomotor nerve palsy",
+   "synonyms": [
+    "CN III palsy",
+    "Third nerve palsy"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    },
+    {
+     "source": "first-aid-step1-2026",
+     "locator": "Neurology and Special Senses (section-level pointer; Nathan owns a copy)"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Eye 'down and out', ptosis (levator palpebrae paralysis), dilated pupil (loss of parasympathetic supply), diplopia.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "If the pupil is involved, suspect external compression (e.g. aneurysm) and image urgently.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:olfactory_nerve",
@@ -2252,6 +3505,130 @@
    "confidence": "high"
   },
   {
+   "id": "ag:oral_part_of_tongue",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Oral part of tongue",
+   "synonyms": [
+    "Anterior two-thirds of tongue",
+    "Anterior part of tongue",
+    "Body of tongue"
+   ],
+   "xrefs": {
+    "fma": "FMA:54644",
+    "ta98": "A05.1.04.002"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54644 'Oral part of tongue' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Tongue / lingual artery article, StatPearls article 36254, Structure and Function",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "anterior two-thirds of the tongue"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:orbicularis_oculi",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Orbicularis oculi",
+   "xrefs": {
+    "fma": "FMA:46779",
+    "uberon": "UBERON:0001578",
+    "ta98": "A04.1.03.013"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46779 'Orbicularis oculi' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001578 xref FMA:46779",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Closes the eyelids.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3: closes eyelids"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:orbicularis_oris",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Orbicularis oris",
+   "xrefs": {
+    "fma": "FMA:46841",
+    "uberon": "UBERON:0010933",
+    "ta98": "A04.1.03.023"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46841 'Orbicularis oris' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010933 xref FMA:46841",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Closes and shapes the lips.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Figure 11.8: shapes the lips"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:ovary",
    "kind": "structure",
    "subtype": "organ",
@@ -2306,6 +3683,51 @@
      "checked_by": "claude-machine"
     }
    ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates the posterior tongue.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'the palatoglossus, which elevates the posterior portion of the tongue'"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:palatopharyngeus",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Palatopharyngeus",
+   "xrefs": {
+    "fma": "FMA:46666",
+    "uberon": "UBERON:0010234",
+    "ta98": "A05.2.01.105"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46666 'Palatopharyngeus' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010234 xref FMA:46666",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
    "confidence": "high",
    "attributes": []
   },
@@ -2332,6 +3754,35 @@
      "source": "uberon",
      "locator": "UBERON:0001264 xref FMA:7198",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:parotid_gland",
+   "kind": "structure",
+   "subtype": "gland",
+   "name": "Parotid gland",
+   "xrefs": {
+    "fma": "FMA:59790",
+    "uberon": "UBERON:0001831",
+    "ta98": "A05.1.02.003"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:59790 'Parotid gland' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001831 xref FMA:59790",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -2423,6 +3874,76 @@
    "attributes": []
   },
   {
+   "id": "ag:pharyngeal_branch_of_vagus_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Pharyngeal branch of vagus nerve",
+   "xrefs": {
+    "fma": "FMA:6234",
+    "uberon": "UBERON:0000929",
+    "ta98": "A14.2.01.158"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6234 'Pharyngeal branch of vagus nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0000929 xref FMA:6234",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "pharyngeal branches of the vagus"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:pharyngeal_part_of_tongue",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Pharyngeal part of tongue",
+   "synonyms": [
+    "Posterior one-third of tongue",
+    "Base of tongue",
+    "Posterior part of tongue"
+   ],
+   "xrefs": {
+    "fma": "FMA:54645",
+    "uberon": "UBERON:0010033",
+    "ta98": "A05.1.04.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54645 'Posterior part of tongue' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010033 xref FMA:54645",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:pituitary_gland",
    "kind": "structure",
    "subtype": "gland",
@@ -2454,6 +3975,283 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:platysma",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Platysma",
+   "xrefs": {
+    "fma": "FMA:45738",
+    "uberon": "UBERON:0005467",
+    "ta98": "A04.2.01.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:45738 'Platysma' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005467 xref FMA:45738",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:posterior_auricular_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Posterior auricular artery",
+   "xrefs": {
+    "fma": "FMA:49624",
+    "uberon": "UBERON:0014694",
+    "ta98": "A12.2.05.037"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49624 'Posterior auricular artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0014694 xref FMA:49624",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:posterior_auricular_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Posterior auricular nerve",
+   "xrefs": {
+    "fma": "FMA:53278",
+    "uberon": "UBERON:0035647",
+    "ta98": "A14.2.01.102"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53278 'Posterior auricular nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0035647 xref FMA:53278",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:posterior_belly_of_digastric",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Posterior belly of digastric",
+   "xrefs": {
+    "fma": "FMA:46303",
+    "uberon": "UBERON:0010944",
+    "ta98": "A04.2.03.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46303 'Posterior belly of digastric' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010944 xref FMA:46303",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:posterior_cricoarytenoid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Posterior cricoarytenoid",
+   "synonyms": [
+    "Posterior crico-arytenoid"
+   ],
+   "xrefs": {
+    "fma": "FMA:46576",
+    "uberon": "UBERON:0008572",
+    "ta98": "A06.2.08.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46576 'Posterior crico-arytenoid' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008572 xref FMA:46576",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "The only abductor of the vocal folds.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'the sole vocal cord abductor, the posterior cricoarytenoid muscle'"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:recurrent_laryngeal_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Recurrent laryngeal nerve",
+   "abbreviation": "RLN",
+   "xrefs": {
+    "fma": "FMA:6246",
+    "uberon": "UBERON:0003716",
+    "ta98": "A14.2.01.166"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6246 'Recurrent laryngeal nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003716 xref FMA:6246",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'The recurrent laryngeal nerves innervate all intrinsic laryngeal muscles except the cricothyroid'"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "course",
+     "value": "Right: hooks around the right subclavian artery. Left: loops under the aortic arch distal to the ligamentum arteriosum.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "right near the subclavian; left under the aortic arch distal to the ligamentum arteriosum"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "Both citations are StatPearls (one independence group).",
+     "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Bilateral injury can cause complete loss of airway protection and aspiration risk; unilateral injury does not usually cause hoarseness (per StatPearls).",
+     "status": "disputed",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Injury section"
+      }
+     ],
+     "confidence_note": "Sources disagree on unilateral injury: StatPearls (Laryngeal Nerves) says it does not usually cause hoarseness, while hoarseness is widely taught as the classic sign. Not yet checked against First Aid or Gray's.",
+     "confidence": "contested"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:recurrent_laryngeal_nerve_injury",
+   "kind": "pathology",
+   "name": "Recurrent laryngeal nerve injury",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    },
+    {
+     "source": "first-aid-step1-2026",
+     "locator": "Neurology and Special Senses (section-level pointer; Nathan owns a copy)"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Bilateral injury can cause loss of airway protection and aspiration; unilateral injury often has subtle voice change.",
+     "status": "disputed",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence_note": "Sources disagree on unilateral injury: StatPearls (Laryngeal Nerves) says it does not usually cause hoarseness, while hoarseness is widely taught as the classic sign. Not yet checked against First Aid or Gray's.",
+     "confidence": "contested"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:reproductive_system",
@@ -2507,6 +4305,35 @@
      "source": "uberon",
      "locator": "UBERON:0001004 xref FMA:7158",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:salpingopharyngeus",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Salpingopharyngeus",
+   "xrefs": {
+    "fma": "FMA:46665",
+    "uberon": "UBERON:0010937",
+    "ta98": "A05.3.01.115"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46665 'Salpingopharyngeus' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0010937 xref FMA:46665",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -2657,6 +4484,35 @@
    "attributes": []
   },
   {
+   "id": "ag:stapedius",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Stapedius",
+   "xrefs": {
+    "fma": "FMA:49027",
+    "uberon": "UBERON:0001599",
+    "ta98": "A15.3.02.062"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49027 'Stapedius' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001599 xref FMA:49027",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:sternocleidomastoid",
    "kind": "structure",
    "subtype": "muscle",
@@ -2682,8 +4538,24 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Acting alone, rotates the head to the opposite side; both together flex the neck.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.5"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:stomach",
@@ -2737,6 +4609,50 @@
      "source": "uberon",
      "locator": "UBERON:0001573 xref FMA:46692",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Retracts and elevates the tongue.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Figure 11.12: moves the tongue up and retracts it"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:stylohyoid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Stylohyoid",
+   "xrefs": {
+    "fma": "FMA:9625",
+    "uberon": "UBERON:0008712"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9625 'Stylohyoid' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008712 xref FMA:9625",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -2802,6 +4718,130 @@
    "attributes": []
   },
   {
+   "id": "ag:sublingual_gland",
+   "kind": "structure",
+   "subtype": "gland",
+   "name": "Sublingual gland",
+   "xrefs": {
+    "fma": "FMA:59791",
+    "uberon": "UBERON:0001832",
+    "ta98": "A05.1.02.008"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:59791 'Sublingual gland' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001832 xref FMA:59791",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:submandibular_gland",
+   "kind": "structure",
+   "subtype": "gland",
+   "name": "Submandibular gland",
+   "xrefs": {
+    "fma": "FMA:55093",
+    "uberon": "UBERON:0001736",
+    "ta98": "A05.1.02.011"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55093 'Submandibular gland' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001736 xref FMA:55093",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:superficial_temporal_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Superficial temporal artery",
+   "xrefs": {
+    "fma": "FMA:49650",
+    "uberon": "UBERON:0001614",
+    "ta98": "A12.2.05.045"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49650 'Superficial temporal artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001614 xref FMA:49650",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:superior_laryngeal_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Superior laryngeal nerve",
+   "abbreviation": "SLN",
+   "xrefs": {
+    "fma": "FMA:6239",
+    "uberon": "UBERON:0011326",
+    "ta98": "A14.2.01.160"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6239 'Superior laryngeal nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0011326 xref FMA:6239",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "divides into internal and external branches near the hyoid"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:superior_oblique",
    "kind": "structure",
    "subtype": "muscle",
@@ -2827,8 +4867,46 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Depresses and abducts the eye (moves it down and out).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3: moves eyes down and away from the nose"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Extraocular muscle article, StatPearls article 29709",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'move the eye in the down-and-out position'"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "secondary_action",
+     "value": "Intorts the eye.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Extraocular muscle article, StatPearls article 29709",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "'intort the eye'"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:superior_orbital_fissure",
@@ -2853,6 +4931,35 @@
      "source": "uberon",
      "locator": "UBERON:0005480 xref FMA:54799",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:superior_pharyngeal_constrictor",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Superior pharyngeal constrictor",
+   "xrefs": {
+    "fma": "FMA:46621",
+    "uberon": "UBERON:0006329",
+    "ta98": "A05.3.01.103"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46621 'Superior pharyngeal constrictor' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0006329 xref FMA:46621",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -2885,6 +4992,83 @@
      "checked_by": "claude-machine"
     }
    ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates and adducts the eye.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.3"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:superior_thyroid_artery",
+   "kind": "structure",
+   "subtype": "artery",
+   "name": "Superior thyroid artery",
+   "xrefs": {
+    "fma": "FMA:49472",
+    "uberon": "UBERON:0007150",
+    "ta98": "A12.2.05.002"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49472 'Superior thyroid artery' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007150 xref FMA:49472",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:temporal_branch_of_facial_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Temporal branch of facial nerve",
+   "xrefs": {
+    "fma": "FMA:53291"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53291 'Temporal branch of facial nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "names the temporal branch among the five terminal branches"
+    },
+    {
+     "source": "grays-42",
+     "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
+    }
+   ],
    "confidence": "high",
    "attributes": []
   },
@@ -2914,8 +5098,82 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Elevates the mandible; posterior fibers retract it.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Table 11.4: elevates and retracts"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Mastication Muscles, StatPearls article 24766",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:tensor_veli_palatini",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Tensor veli palatini",
+   "xrefs": {
+    "fma": "FMA:46730",
+    "uberon": "UBERON:0008586",
+    "ta98": "A05.2.01.103"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46730 'Tensor veli palatini' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008586 xref FMA:46730",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "The one soft palate muscle not supplied by the vagus; supplied by the mandibular nerve (V3).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "vagus supplies pharynx and soft palate muscles except tensor veli palatini"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "Both StatPearls.",
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:testis",
@@ -3008,6 +5266,38 @@
    "attributes": []
   },
   {
+   "id": "ag:thyroarytenoid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Thyroarytenoid",
+   "synonyms": [
+    "Thyro-arytenoid"
+   ],
+   "xrefs": {
+    "fma": "FMA:46588",
+    "uberon": "UBERON:0008576",
+    "ta98": "A06.2.08.008"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46588 'Thyro-arytenoid' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008576 xref FMA:46588",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:thyroid_gland",
    "kind": "structure",
    "subtype": "gland",
@@ -3029,6 +5319,35 @@
      "source": "uberon",
      "locator": "UBERON:0002046 xref FMA:9603",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:tongue",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Tongue",
+   "xrefs": {
+    "fma": "FMA:54640",
+    "uberon": "UBERON:0001723",
+    "ta98": "A05.1.04.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54640 'Tongue' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001723 xref FMA:54640",
+     "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
     }
    ],
@@ -3285,6 +5604,46 @@
    "confidence": "high"
   },
   {
+   "id": "ag:trochlear_nerve_palsy",
+   "kind": "pathology",
+   "name": "Trochlear nerve palsy",
+   "synonyms": [
+    "CN IV palsy",
+    "Fourth nerve palsy"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Trochlear nerve palsy, StatPearls article 30629",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    },
+    {
+     "source": "first-aid-step1-2026",
+     "locator": "Neurology and Special Senses (section-level pointer; Nathan owns a copy)"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Vertical diplopia with hypertropia of the affected eye, worst looking down and in; head tilt and face turn to the opposite side.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Trochlear nerve palsy, StatPearls article 30629",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "id": "ag:trunk",
    "kind": "region",
    "name": "Trunk",
@@ -3509,6 +5868,20 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "With a unilateral lesion the uvula deviates away from the paralyzed side.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -3594,6 +5967,83 @@
       }
      ],
      "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:zygomatic_branch_of_facial_nerve",
+   "kind": "structure",
+   "subtype": "nerve_branch",
+   "name": "Zygomatic branch of facial nerve",
+   "xrefs": {
+    "fma": "FMA:53307"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53307 'Zygomatic branch of facial nerve' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "names the zygomatic branch among the five terminal branches"
+    },
+    {
+     "source": "grays-42",
+     "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:zygomaticus_major",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Zygomaticus major",
+   "xrefs": {
+    "fma": "FMA:46810",
+    "uberon": "UBERON:0008593",
+    "ta98": "A04.1.03.029"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46810 'Zygomaticus major' (name/synonym match)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008593 xref FMA:46810",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Draws the corner of the mouth up and out (smiling).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap1e",
+       "locator": "Ch. 11.3 Axial Muscles of the Head, Neck, and Back",
+       "checked_on": "2026-12-17",
+       "checked_by": "claude",
+       "note": "Figure 11.8: elevates and laterally moves the corners of the mouth"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -4393,6 +6843,287 @@
    "confidence": "high"
   },
   {
+   "type": "branch_of",
+   "from": "ag:external_carotid_artery",
+   "to": "ag:common_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:10635 branch_of FMA:3939 (Common carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "common carotid bifurcates into internal and external carotid at C4"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:internal_carotid_artery",
+   "to": "ag:common_carotid_artery",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "common carotid bifurcates into internal and external carotid at C4"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:superior_thyroid_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49472 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "named among the ECA branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:ascending_pharyngeal_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49497 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "named among the ECA branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:lingual_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49526 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "named among the ECA branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:facial_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49549 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "named among the ECA branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:occipital_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49586 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "named among the ECA branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:posterior_auricular_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49624 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "named among the ECA branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:maxillary_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49675 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "terminal branch"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:superficial_temporal_artery",
+   "to": "ag:external_carotid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49650 branch_of FMA:10635 (External carotid artery)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "terminal branch"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "arterial_supply",
+   "from": "ag:tongue",
+   "to": "ag:lingual_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54640 arterial_supply includes a lateralized Lingual artery",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Tongue / lingual artery article, StatPearls article 36254, Structure and Function",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "lingual artery supplies the tongue and floor of mouth"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "lingual artery 'supplies the floor of the mouth and tongue'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "arterial_supply",
+   "from": "ag:thyroid_gland",
+   "to": "ag:superior_thyroid_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9603 arterial_supply includes a lateralized Superior thyroid artery",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "superior thyroid artery supplies the thyroid gland"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "arterial_supply",
+   "from": "ag:submandibular_gland",
+   "to": "ag:facial_artery",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "External carotid arteries article, StatPearls article 32266",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "facial artery also supplies the submandibular glands"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "type": "innervated_by",
    "from": "ag:superior_rectus",
    "to": "ag:oculomotor_nerve",
@@ -4752,6 +7483,13 @@
      "checked_on": "2026-12-15",
      "checked_by": "claude",
      "note": "Muscular Branch section: palatoglossus is supplied by the vagus"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'The vagus nerve innervates 1 tongue muscle, the palatoglossus'"
     }
    ],
    "confidence": "moderate"
@@ -4905,6 +7643,66 @@
      "checked_on": "2026-12-15",
      "checked_by": "claude",
      "note": "'Compression or injury at the jugular foramen can lead to jugular foramen syndrome'"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:oculomotor_nerve_palsy",
+   "to": "ag:oculomotor_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:trochlear_nerve_palsy",
+   "to": "ag:trochlear_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Trochlear nerve palsy, StatPearls article 30629",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:glossopharyngeal_neuralgia",
+   "to": "ag:glossopharyngeal_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:recurrent_laryngeal_nerve_injury",
+   "to": "ag:recurrent_laryngeal_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
     }
    ],
    "confidence": "moderate"
@@ -5672,6 +8470,984 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:temporal_branch_of_facial_nerve",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53291 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'Usually, five branches can be identified'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:zygomatic_branch_of_facial_nerve",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53307 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'Usually, five branches can be identified'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:buccal_branch_of_facial_nerve",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53310 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'Usually, five branches can be identified'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:marginal_mandibular_branch_of_facial_nerve",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53365 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'Usually, five branches can be identified'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:cervical_branch_of_facial_nerve",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53396 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'Usually, five branches can be identified'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:greater_petrosal_nerve",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53417 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "parasympathetic (GVE) fibers to the pterygopalatine ganglion"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:nerve_to_stapedius",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53275 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "motor (SVE) to stapedius"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:chorda_tympani",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53228 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "joins the lingual nerve"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:posterior_auricular_nerve",
+   "to": "ag:facial_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53278 branch_of FMA:50868 (Facial nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:frontalis",
+   "to": "ag:temporal_branch_of_facial_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "temporal branch: frontalis, orbicularis oculi and other upper-face muscles"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:orbicularis_oculi",
+   "to": "ag:temporal_branch_of_facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46779 nerve_supply: Branch of temporal branch of facial nerve to orbicularis oculi > branch_of Temporal branch of facial nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "temporal branch: frontalis, orbicularis oculi"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:orbicularis_oculi",
+   "to": "ag:zygomatic_branch_of_facial_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46779 nerve_supply: Branch of zygomatic branch of facial nerve to orbicularis oculi > branch_of Zygomatic branch of facial nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:buccinator",
+   "to": "ag:buccal_branch_of_facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46834 nerve_supply: Nerve to buccinator > branch_of Buccal branch of facial nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "buccal branch: cheek muscles including buccinator"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:zygomaticus_major",
+   "to": "ag:facial_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46810 nerve_supply: Nerve to zygomaticus major > branch_of Buccal branch of facial nerve > branch_of Facial nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:platysma",
+   "to": "ag:cervical_branch_of_facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:45738 nerve_supply: Nerve to platysma > branch_of Cervical branch of facial nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "cervical branch: muscles below the chin including platysma"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:stapedius",
+   "to": "ag:nerve_to_stapedius",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:49027 nerve_supply: Stapedius nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'Motor axons innervate the muscles of facial expression and the stapedius muscle'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:posterior_belly_of_digastric",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46291 nerve_supply: Branch of facial nerve to posterior belly of digastric > branch_of Facial nerve (recorded on Digastric, FMA:46291)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "SVE fibers to the posterior belly of the digastric as it exits the stylomastoid foramen"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:stylohyoid",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9625 nerve_supply: Nerve to stylohyoid > branch_of Facial nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "SVE fibers to the stylohyoid as it exits the stylomastoid foramen"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:lesser_petrosal_nerve",
+   "to": "ag:glossopharyngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53491 branch_of FMA:50870 (Glossopharyngeal nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:lesser_petrosal_nerve",
+   "to": "ag:foramen_ovale",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'exiting the skull via the foramen ovale'"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:carotid_sinus_nerve",
+   "to": "ag:glossopharyngeal_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53488 branch_of FMA:50870 (Glossopharyngeal nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:carotid_sinus",
+   "to": "ag:glossopharyngeal_nerve",
+   "qualifiers": {
+    "component": "visceral sensory"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'carry sensory information from the carotid sinus and body'"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:carotid_body",
+   "to": "ag:glossopharyngeal_nerve",
+   "qualifiers": {
+    "component": "visceral sensory"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'carry sensory information from the carotid sinus and body'"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:parotid_gland",
+   "to": "ag:glossopharyngeal_nerve",
+   "qualifiers": {
+    "fiber": "parasympathetic",
+    "via": "otic ganglion"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'provide parasympathetic innervation to the parotid glands' via lesser petrosal nerve and otic ganglion"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:pharyngeal_part_of_tongue",
+   "to": "ag:glossopharyngeal_nerve",
+   "qualifiers": {
+    "component": "taste and general sensation"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54645 nerve_supply: Lingual branch of glossopharyngeal nerve to postsulcal part of tongue",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "taste afferents from the posterior third of the tongue"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:pharyngeal_branch_of_vagus_nerve",
+   "to": "ag:vagus_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6234 branch_of FMA:5731 (Vagus nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "pharyngeal branches of the vagus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:superior_laryngeal_nerve",
+   "to": "ag:vagus_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6239 branch_of FMA:5731 (Vagus nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "divides into internal and external branches near the hyoid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:internal_laryngeal_nerve",
+   "to": "ag:superior_laryngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6240 branch_of FMA:6239 (Superior laryngeal nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "internal branch of the superior laryngeal nerve"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:external_laryngeal_nerve",
+   "to": "ag:superior_laryngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6243 branch_of FMA:6239 (Superior laryngeal nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "external branch of the superior laryngeal nerve"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:recurrent_laryngeal_nerve",
+   "to": "ag:vagus_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6246 branch_of FMA:5731 (Vagus nerve)",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "'The recurrent laryngeal nerves innervate all intrinsic laryngeal muscles except the cricothyroid'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:levator_veli_palatini",
+   "to": "ag:pharyngeal_branch_of_vagus_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "pharyngeal branches supply levator veli palatini"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:palatopharyngeus",
+   "to": "ag:pharyngeal_branch_of_vagus_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "pharyngeal branches supply palatopharyngeus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:salpingopharyngeus",
+   "to": "ag:pharyngeal_branch_of_vagus_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "pharyngeal branches supply salpingopharyngeus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:musculus_uvulae",
+   "to": "ag:pharyngeal_branch_of_vagus_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "pharyngeal branches supply 'the uvula'"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:superior_pharyngeal_constrictor",
+   "to": "ag:vagus_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "vagus supplies the muscles of the pharynx and soft palate except tensor veli palatini (constrictors not named)"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:middle_pharyngeal_constrictor",
+   "to": "ag:vagus_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "vagus supplies the muscles of the pharynx (constrictors not named)"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:inferior_pharyngeal_constrictor",
+   "to": "ag:vagus_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46623 nerve_supply: Branch of external laryngeal nerve to inferior pharyngeal constrictor > branch_of External laryngeal nerve > branch_of Superior laryngeal nerve > branch_of Vagus nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "vagus supplies the muscles of the pharynx (constrictors not named)"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:cricothyroid",
+   "to": "ag:external_laryngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46417 nerve_supply: Branch of external laryngeal nerve to cricothyroid muscle > branch_of External laryngeal nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "external branch 'contains motor fibers supplying the cricothyroid muscle'"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:posterior_cricoarytenoid",
+   "to": "ag:recurrent_laryngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46576 nerve_supply: Nerve to posterior crico-arytenoid > branch_of Recurrent laryngeal nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "RLN supplies all intrinsic laryngeal muscles except cricothyroid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:lateral_cricoarytenoid",
+   "to": "ag:recurrent_laryngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46579 nerve_supply: Nerve to lateral crico-arytenoid > branch_of Recurrent laryngeal nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "RLN supplies all intrinsic laryngeal muscles except cricothyroid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:thyroarytenoid",
+   "to": "ag:recurrent_laryngeal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46588 nerve_supply: Nerve to thyroarytenoid > branch_of Recurrent laryngeal nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "RLN supplies all intrinsic laryngeal muscles except cricothyroid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:tensor_veli_palatini",
+   "to": "ag:mandibular_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46730 nerve_supply: Nerve to tensor veli palatini > branch_of Mandibular nerve",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "lists tensor veli palatini among V3 branches"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:oral_part_of_tongue",
+   "to": "ag:tongue",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54644 -> FMA:54640: regional_part_of Tongue",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Tongue / lingual artery article, StatPearls article 36254, Structure and Function",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "describes anterior two-thirds and posterior tongue"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:pharyngeal_part_of_tongue",
+   "to": "ag:tongue",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54645 -> FMA:54640: regional_part_of Tongue",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Tongue / lingual artery article, StatPearls article 36254, Structure and Function",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "describes anterior two-thirds and posterior tongue"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:oral_part_of_tongue",
+   "to": "ag:chorda_tympani",
+   "qualifiers": {
+    "component": "taste"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54644 nerve_supply: Chorda tympani",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "taste (SVA) from the anterior two-thirds of the tongue"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Tongue / lingual artery article, StatPearls article 36254, Structure and Function",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "chorda tympani provides taste to the anterior two-thirds"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:lacrimal_gland",
+   "to": "ag:greater_petrosal_nerve",
+   "qualifiers": {
+    "fiber": "parasympathetic",
+    "via": "pterygopalatine ganglion"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "greater petrosal -> pterygopalatine ganglion -> lacrimal gland via zygomatic branch of maxillary nerve"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:submandibular_gland",
+   "to": "ag:chorda_tympani",
+   "qualifiers": {
+    "fiber": "parasympathetic",
+    "via": "submandibular ganglion"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "chorda tympani -> submandibular ganglion -> submandibular and sublingual glands"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:sublingual_gland",
+   "to": "ag:chorda_tympani",
+   "qualifiers": {
+    "fiber": "parasympathetic",
+    "via": "submandibular ganglion"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Facial nerve article, StatPearls article 20094",
+     "checked_on": "2026-12-17",
+     "checked_by": "claude",
+     "note": "chorda tympani -> submandibular ganglion -> submandibular and sublingual glands"
+    }
+   ],
+   "confidence": "moderate"
   }
  ]
 }

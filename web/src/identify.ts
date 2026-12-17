@@ -10,7 +10,45 @@ export const ALLOWED: Record<ConfidenceFilter, Confidence[]> = {
   all: ['high', 'moderate', 'contested'],
 };
 
-export interface Fact { node: GraphNode; edge: GraphEdge }
+/** One answer: the node, the edge that states it, and for an inherited fact the branch it goes through. */
+export interface Fact { node: GraphNode; edge: GraphEdge; via?: GraphNode; confidence: Confidence; confidence_note?: string }
+
+const RANK: Record<Confidence, number> = { high: 2, moderate: 1, contested: 0 };
+const weakest = (a: Confidence, b: Confidence) => (RANK[a] <= RANK[b] ? a : b);
+
+/** The node's branches, at any depth, each with the weakest confidence along its branch_of chain. */
+export function branchesOf(ds: Dataset, id: string): { node: GraphNode; confidence: Confidence; edge: GraphEdge }[] {
+  const out: { node: GraphNode; confidence: Confidence; edge: GraphEdge }[] = [];
+  const seen = new Set([id]);
+  let frontier: { id: string; confidence: Confidence }[] = [{ id, confidence: 'high' }];
+  while (frontier.length) {
+    const next: typeof frontier = [];
+    for (const f of frontier) for (const e of ds.in.get(f.id) ?? []) {
+      if (e.type !== 'branch_of' || seen.has(e.from) || !ds.nodes.has(e.from)) continue;
+      seen.add(e.from);
+      const c = weakest(f.confidence, e.confidence);
+      out.push({ node: ds.nodes.get(e.from)!, confidence: c, edge: e });
+      next.push({ id: e.from, confidence: c });
+    }
+    frontier = next;
+  }
+  return out;
+}
+
+/** What a nerve innervates, directly or through its branches. One fact per target, the most confident route kept. */
+export function innervates(ds: Dataset, id: string): Fact[] {
+  const best = new Map<string, Fact>();
+  const routes = [{ node: ds.nodes.get(id)!, confidence: 'high' as Confidence, edge: null as GraphEdge | null }, ...branchesOf(ds, id)];
+  for (const r of routes) for (const e of ds.in.get(r.node.id) ?? []) {
+    if (e.type !== 'innervated_by' || !ds.nodes.has(e.from)) continue;
+    const confidence = weakest(r.confidence, e.confidence);
+    const note = [e.confidence_note, r.edge?.confidence_note].filter(Boolean).join(' ') || undefined;
+    const f: Fact = { node: ds.nodes.get(e.from)!, edge: e, confidence, confidence_note: note, ...(r.node.id !== id ? { via: r.node } : {}) };
+    const old = best.get(f.node.id);
+    if (!old || RANK[confidence] > RANK[old.confidence] || (RANK[confidence] === RANK[old.confidence] && !f.via && old.via)) best.set(f.node.id, f);
+  }
+  return [...best.values()];
+}
 
 export type Question =
   | { id: string; kind: 'list'; prompt: string; expected: Fact[]; extra: Fact[]; openEnded: boolean }
@@ -31,6 +69,7 @@ const EDGE_QUESTIONS: [string, boolean, string, string][] = [
   ['branch_of', false, 'Name its branch.', 'Name its branches.'],
   ['part_of', false, 'Name its part.', 'Name its parts.'],
   ['supplied_by', true, 'What is its arterial supply?', 'What is its arterial supply?'],
+  ['arterial_supply', true, 'What artery supplies it?', 'Which arteries supply it?'],
   ['drained_by', true, 'What drains it?', 'What drains it?'],
   ['affects', false, 'Name a condition that affects it.', 'Name the conditions that affect it.'],
 ];
@@ -39,6 +78,13 @@ const EDGE_QUESTIONS: [string, boolean, string, string][] = [
 const OPEN_ENDED = new Set(['innervated_by:in', 'affects:in', 'branch_of:in', 'part_of:in', 'passes_through:in']);
 
 const RECALL: Record<string, string> = {
+  action: 'What is its main action?',
+  secondary_action: 'What else does it do?',
+  function: 'What does it carry or do?',
+  course: 'Describe its course.',
+  classic_presentation: 'What is the classic presentation?',
+  bifurcation_level: 'Where does it divide?',
+  clinical_pearl: 'What is the key clinical point?',
   fiber_components: 'What fiber types does it carry?',
   clinical_test: 'How do you test it at the bedside?',
   lesion_sign: 'What does a lesion look like?',
@@ -53,13 +99,15 @@ export function buildQuestions(ds: Dataset, node: GraphNode, filter: ConfidenceF
   const qs: Question[] = [];
   for (const [type, outgoing, one, many] of EDGE_QUESTIONS) {
     const edges = (outgoing ? ds.out.get(node.id) : ds.in.get(node.id))?.filter((e) => e.type === type) ?? [];
-    const facts = edges.map((edge) => ({ edge, node: ds.nodes.get(outgoing ? edge.to : edge.from)! })).filter((f) => f.node);
-    const expected = facts.filter((f) => ok(f.edge.confidence));
+    const facts: Fact[] = type === 'innervated_by' && !outgoing ? innervates(ds, node.id)
+      : edges.filter((e) => ds.nodes.has(outgoing ? e.to : e.from))
+        .map((edge) => ({ edge, node: ds.nodes.get(outgoing ? edge.to : edge.from)!, confidence: edge.confidence, confidence_note: edge.confidence_note }));
+    const expected = facts.filter((f) => ok(f.confidence));
     if (!expected.length) continue;
     const id = `${type}:${outgoing ? 'out' : 'in'}`;
     let prompt = expected.length > 1 ? many : one;
     if (id === 'innervated_by:in' && expected.every((f) => f.node.subtype === 'muscle')) prompt = expected.length > 1 ? 'Which muscles does it innervate?' : 'Which muscle does it innervate?';
-    qs.push({ id, kind: 'list', prompt, expected, extra: facts.filter((f) => !ok(f.edge.confidence)), openEnded: OPEN_ENDED.has(id) });
+    qs.push({ id, kind: 'list', prompt, expected, extra: facts.filter((f) => !ok(f.confidence)), openEnded: OPEN_ENDED.has(id) });
   }
   for (const a of node.attributes ?? []) {
     if (!ok(a.confidence)) continue;

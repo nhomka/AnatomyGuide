@@ -140,8 +140,8 @@ function QuestionStep({ ds, q, onDone }: { ds: Dataset; q: Question; onDone: (po
 
 function FactRow({ f, mark }: { f: Fact; mark: string }) {
   return (
-    <li>{mark} {f.node.name} <Badge c={f.edge.confidence} />
-      {f.edge.confidence_note && <p className="note">{f.edge.confidence_note}</p>}</li>
+    <li>{mark} {f.node.name}{f.via && <span className="muted"> (via the {f.via.name})</span>} <Badge c={f.confidence} />
+      {f.confidence_note && <p className="note">{f.confidence_note}</p>}</li>
   );
 }
 
@@ -182,10 +182,12 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
   };
   const total = Object.values(credit).reduce((a, b) => a + b, 0);
   const many = q.expected.length > 1;
+  // Long lists the dataset doesn't hold in full: full credit for any three.
+  const goal = q.openEnded ? Math.min(3, q.expected.length) : q.expected.length;
   return (
     <>
       <p className="prompt">{q.prompt}</p>
-      {(many || q.openEnded) && <p className="muted">The dataset lists {q.expected.length}{q.openEnded ? ' so far' : ''}.{many ? ' Name as many as you can.' : ''}</p>}
+      {(many || q.openEnded) && <p className="muted">The dataset lists {q.expected.length}{q.openEnded ? ' so far' : ''}.{goal < q.expected.length ? ` Name at least ${goal} for full credit.` : many ? ' Name as many as you can.' : ''}</p>}
       {last.length > 0 && (
         <ul className="feedback">{last.map((f, i) => <FeedbackLine key={i} f={f} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
       )}
@@ -200,7 +202,7 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
             placeholder={many ? 'Separate answers with commas' : 'Type your answer'} aria-label="Answer" />
           <div className="actions">
             <button className="primary" disabled={!text.trim()} onClick={check}>Check</button>
-            <button onClick={() => setFinished(true)}>Show answer</button>
+            <button onClick={() => setFinished(true)}>{Object.keys(credit).length >= goal ? 'Done, show the rest' : 'Show answer'}</button>
           </div>
           {attempt > 0 && <p className="hint">Answers on a later try score half, except after a "yes, and" nudge.</p>}
         </>
@@ -215,9 +217,9 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
               <ul className="edges">{q.extra.map((f) => <FactRow key={f.node.id} f={f} mark="·" />)}</ul>
             </>
           )}
-          <p className={total === q.expected.length ? 'ok' : 'muted'}>{Object.keys(credit).length} of {q.expected.length} named{total < Object.keys(credit).length ? ` (${Math.round(total * 10) / 10} points)` : ''}.</p>
+          <p className={total >= goal ? 'ok' : 'muted'}>{Object.keys(credit).length} of {q.expected.length} named{total < Object.keys(credit).length ? ` (${Math.round(total * 10) / 10} points)` : ''}.</p>
           <div className="actions">
-            <button className="primary" autoFocus onClick={() => onDone(total / q.expected.length)}>Next question</button>
+            <button className="primary" autoFocus onClick={() => onDone(Math.min(1, total / goal))}>Next question</button>
           </div>
         </>
       )}

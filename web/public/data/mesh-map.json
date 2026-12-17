@@ -5,6 +5,70 @@
   "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749"
  },
  "meshes": {
+  "Lateral crico-arytenoid muscle.l": {
+   "node": "ag:lateral_cricoarytenoid",
+   "fma": "FMA:46579",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Lateral crico-arytenoid muscle.r": {
+   "node": "ag:lateral_cricoarytenoid",
+   "fma": "FMA:46579",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Posterior crico-arytenoid muscle.l": {
+   "node": "ag:posterior_cricoarytenoid",
+   "fma": "FMA:46576",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Posterior crico-arytenoid muscle.r": {
+   "node": "ag:posterior_cricoarytenoid",
+   "fma": "FMA:46576",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Inferior pharyngeal constrictor.l": {
+   "node": "ag:inferior_pharyngeal_constrictor",
+   "fma": "FMA:46623",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Inferior pharyngeal constrictor.r": {
+   "node": "ag:inferior_pharyngeal_constrictor",
+   "fma": "FMA:46623",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Middle pharyngeal constrictor.l": {
+   "node": "ag:middle_pharyngeal_constrictor",
+   "fma": "FMA:46622",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Middle pharyngeal constrictor.r": {
+   "node": "ag:middle_pharyngeal_constrictor",
+   "fma": "FMA:46622",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
   "Stylopharyngeus muscle.l": {
    "node": "ag:stylopharyngeus",
    "fma": "FMA:46664",
@@ -21,6 +85,38 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Superior pharyngeal constrictor.l": {
+   "node": "ag:superior_pharyngeal_constrictor",
+   "fma": "FMA:46621",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Superior pharyngeal constrictor.r": {
+   "node": "ag:superior_pharyngeal_constrictor",
+   "fma": "FMA:46621",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Platysma.l": {
+   "node": "ag:platysma",
+   "fma": "FMA:45738",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Platysma.r": {
+   "node": "ag:platysma",
+   "fma": "FMA:45738",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
   "Sternocleidomastoid muscle.l": {
    "node": "ag:sternocleidomastoid",
    "fma": "FMA:13407",
@@ -32,6 +128,38 @@
   "Sternocleidomastoid muscle.r": {
    "node": "ag:sternocleidomastoid",
    "fma": "FMA:13407",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Posterior belly of digastric muscle.l": {
+   "node": "ag:posterior_belly_of_digastric",
+   "fma": "FMA:46303",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Posterior belly of digastric muscle.r": {
+   "node": "ag:posterior_belly_of_digastric",
+   "fma": "FMA:46303",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Stylohyoid muscle.l": {
+   "node": "ag:stylohyoid",
+   "fma": "FMA:9625",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Stylohyoid muscle.r": {
+   "node": "ag:stylohyoid",
+   "fma": "FMA:9625",
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
@@ -245,6 +373,22 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Palatopharyngeus muscle.l": {
+   "node": "ag:palatopharyngeus",
+   "fma": "FMA:46666",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Palatopharyngeus muscle.r": {
+   "node": "ag:palatopharyngeus",
+   "fma": "FMA:46666",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
   "Genioglossus muscle.l": {
    "node": "ag:genioglossus",
    "fma": "FMA:46690",
@@ -272,6 +416,54 @@
   "Hyoglossus muscle.r": {
    "node": "ag:hyoglossus",
    "fma": "FMA:46691",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Frontalis muscle.l": {
+   "node": "ag:frontalis",
+   "fma": "FMA:46757",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Frontalis muscle.r": {
+   "node": "ag:frontalis",
+   "fma": "FMA:46757",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Orbicularis oris muscle.l": {
+   "node": "ag:orbicularis_oris",
+   "fma": "FMA:46841",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Orbicularis oris muscle.r": {
+   "node": "ag:orbicularis_oris",
+   "fma": "FMA:46841",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Zygomaticus major muscle.l": {
+   "node": "ag:zygomaticus_major",
+   "fma": "FMA:46810",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Zygomaticus major muscle.r": {
+   "node": "ag:zygomaticus_major",
+   "fma": "FMA:46810",
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
@@ -360,6 +552,14 @@
    "mapping_status": "candidate",
    "file": "nerves",
    "piece_of": "Abducens nerve (VI).r"
+  },
+  "Chorda tympani.l": {
+   "node": "ag:chorda_tympani",
+   "fma": "FMA:53228",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
   },
   "Facial nerve (VII).l#1": {
    "node": "ag:facial_nerve",
@@ -468,6 +668,14 @@
    "mapping_status": "candidate",
    "file": "nerves",
    "piece_of": "Facial nerve (VII).l"
+  },
+  "Chorda tympani.r": {
+   "node": "ag:chorda_tympani",
+   "fma": "FMA:53228",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
   },
   "Facial nerve (VII).r#1": {
    "node": "ag:facial_nerve",
@@ -2030,6 +2238,190 @@
    "mapping_status": "candidate",
    "file": "nerves",
    "piece_of": "Accessory nerve (XI).r"
+  },
+  "Lacrimal gland.l": {
+   "node": "ag:lacrimal_gland",
+   "fma": "FMA:59101",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Lacrimal gland.r": {
+   "node": "ag:lacrimal_gland",
+   "fma": "FMA:59101",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Ascending pharyngeal artery.l": {
+   "node": "ag:ascending_pharyngeal_artery",
+   "fma": "FMA:49497",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Facial artery.l": {
+   "node": "ag:facial_artery",
+   "fma": "FMA:49549",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Maxillary artery.l": {
+   "node": "ag:maxillary_artery",
+   "fma": "FMA:49675",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Occipital artery.l": {
+   "node": "ag:occipital_artery",
+   "fma": "FMA:49586",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superficial temporal artery.l": {
+   "node": "ag:superficial_temporal_artery",
+   "fma": "FMA:49650",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "External carotid artery.l": {
+   "node": "ag:external_carotid_artery",
+   "fma": "FMA:10635",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Internal carotid artery.l": {
+   "node": "ag:internal_carotid_artery",
+   "fma": "FMA:3947",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Ascending pharyngeal artery.r": {
+   "node": "ag:ascending_pharyngeal_artery",
+   "fma": "FMA:49497",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Facial artery.r": {
+   "node": "ag:facial_artery",
+   "fma": "FMA:49549",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Maxillary artery.r": {
+   "node": "ag:maxillary_artery",
+   "fma": "FMA:49675",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Occipital artery.r": {
+   "node": "ag:occipital_artery",
+   "fma": "FMA:49586",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superficial temporal artery.r": {
+   "node": "ag:superficial_temporal_artery",
+   "fma": "FMA:49650",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "External carotid artery.r": {
+   "node": "ag:external_carotid_artery",
+   "fma": "FMA:10635",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Internal carotid artery.r": {
+   "node": "ag:internal_carotid_artery",
+   "fma": "FMA:3947",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Parotid gland.l": {
+   "node": "ag:parotid_gland",
+   "fma": "FMA:59790",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Parotid gland.r": {
+   "node": "ag:parotid_gland",
+   "fma": "FMA:59790",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Sublingual gland.l": {
+   "node": "ag:sublingual_gland",
+   "fma": "FMA:59791",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Sublingual gland.r": {
+   "node": "ag:sublingual_gland",
+   "fma": "FMA:59791",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Submandibular gland.l": {
+   "node": "ag:submandibular_gland",
+   "fma": "FMA:55093",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Submandibular gland.r": {
+   "node": "ag:submandibular_gland",
+   "fma": "FMA:55093",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Tongue": {
+   "node": "ag:tongue",
+   "fma": "FMA:54640",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
   },
   "Adenohypophysis": {
    "node": "ag:pituitary_gland",

@@ -77,6 +77,15 @@ describe('identify questions', () => {
     expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'peripheral')).toMatchObject([{ kind: 'more', why: 'partial' }]);
     expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'PNS')[0].kind).toBe('hit');
   });
+  it('follows branches for what a nerve innervates', () => {
+    const q = buildQuestions(ds, N('ag:vagus_nerve'), 'high+moderate').find((x) => x.id === 'innervated_by:in');
+    if (q?.kind !== 'list') throw new Error('no innervates question');
+    const ct = q.expected.find((f) => f.node.id === 'ag:cricothyroid');
+    expect(ct?.via?.id).toBe('ag:external_laryngeal_nerve');
+    expect(q.openEnded).toBe(true);
+    // an inherited fact is never more confident than any link in its chain
+    for (const f of [...q.expected, ...q.extra]) if (f.edge.confidence === 'contested') expect(f.confidence).toBe('contested');
+  });
   it('parses cranial nerve numbers', () => {
     expect(parseCnNumber('12')).toBe(12);
     expect(parseCnNumber('XII')).toBe(12);
