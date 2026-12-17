@@ -1,0 +1,403 @@
+# Generated 2026-12-17 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Carotid arteries and external carotid branches, with key arterial supply.
+nodes:
+- id: ag:common_carotid_artery
+  kind: structure
+  subtype: artery
+  name: Common carotid artery
+  xrefs:
+    fma: FMA:3939
+    uberon: UBERON:0001530
+    ta98: A12.2.04.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3939 'Common carotid artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001530 xref FMA:3939
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  attributes:
+  - key: bifurcation_level
+    value: Bifurcates into internal and external carotid arteries at about the level of C4.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: External carotid arteries article, StatPearls article 32266
+      checked_on: '2026-12-17'
+      checked_by: claude
+- id: ag:external_carotid_artery
+  kind: structure
+  subtype: artery
+  name: External carotid artery
+  xrefs:
+    fma: FMA:10635
+    uberon: UBERON:0001070
+    ta98: A12.2.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10635 'External carotid artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001070 xref FMA:10635
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:internal_carotid_artery
+  kind: structure
+  subtype: artery
+  name: Internal carotid artery
+  xrefs:
+    fma: FMA:3947
+    uberon: UBERON:0001532
+    ta98: A12.2.06.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3947 'Internal carotid artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001532 xref FMA:3947
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:superior_thyroid_artery
+  kind: structure
+  subtype: artery
+  name: Superior thyroid artery
+  xrefs:
+    fma: FMA:49472
+    uberon: UBERON:0007150
+    ta98: A12.2.05.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49472 'Superior thyroid artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007150 xref FMA:49472
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:ascending_pharyngeal_artery
+  kind: structure
+  subtype: artery
+  name: Ascending pharyngeal artery
+  xrefs:
+    fma: FMA:49497
+    uberon: UBERON:8600078
+    ta98: A12.2.05.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49497 'Ascending pharyngeal artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8600078 xref FMA:49497
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:lingual_artery
+  kind: structure
+  subtype: artery
+  name: Lingual artery
+  xrefs:
+    fma: FMA:49526
+    uberon: UBERON:0001610
+    ta98: A12.2.05.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49526 'Lingual artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001610 xref FMA:49526
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:facial_artery
+  kind: structure
+  subtype: artery
+  name: Facial artery
+  xrefs:
+    fma: FMA:49549
+    uberon: UBERON:0001612
+    ta98: A12.2.05.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49549 'Facial artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001612 xref FMA:49549
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:occipital_artery
+  kind: structure
+  subtype: artery
+  name: Occipital artery
+  xrefs:
+    fma: FMA:49586
+    uberon: UBERON:0001613
+    ta98: A12.2.05.030
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49586 'Occipital artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001613 xref FMA:49586
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:posterior_auricular_artery
+  kind: structure
+  subtype: artery
+  name: Posterior auricular artery
+  xrefs:
+    fma: FMA:49624
+    uberon: UBERON:0014694
+    ta98: A12.2.05.037
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49624 'Posterior auricular artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0014694 xref FMA:49624
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:maxillary_artery
+  kind: structure
+  subtype: artery
+  name: Maxillary artery
+  xrefs:
+    fma: FMA:49675
+    uberon: UBERON:0001616
+    ta98: A12.2.05.053
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49675 'Maxillary artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001616 xref FMA:49675
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:superficial_temporal_artery
+  kind: structure
+  subtype: artery
+  name: Superficial temporal artery
+  xrefs:
+    fma: FMA:49650
+    uberon: UBERON:0001614
+    ta98: A12.2.05.045
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49650 'Superficial temporal artery' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001614 xref FMA:49650
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+edges:
+- type: branch_of
+  from: ag:external_carotid_artery
+  to: ag:common_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10635 branch_of FMA:3939 (Common carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: common carotid bifurcates into internal and external carotid at C4
+- type: branch_of
+  from: ag:internal_carotid_artery
+  to: ag:common_carotid_artery
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: common carotid bifurcates into internal and external carotid at C4
+  review_note: FMA does not list the internal carotid as a branch_of the common carotid; one text source.
+- type: branch_of
+  from: ag:superior_thyroid_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49472 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: named among the ECA branches
+- type: branch_of
+  from: ag:ascending_pharyngeal_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49497 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: named among the ECA branches
+- type: branch_of
+  from: ag:lingual_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49526 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: named among the ECA branches
+- type: branch_of
+  from: ag:facial_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49549 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: named among the ECA branches
+- type: branch_of
+  from: ag:occipital_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49586 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: named among the ECA branches
+- type: branch_of
+  from: ag:posterior_auricular_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49624 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: named among the ECA branches
+- type: branch_of
+  from: ag:maxillary_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49675 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: terminal branch
+- type: branch_of
+  from: ag:superficial_temporal_artery
+  to: ag:external_carotid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49650 branch_of FMA:10635 (External carotid artery)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: terminal branch
+- type: arterial_supply
+  from: ag:tongue
+  to: ag:lingual_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54640 arterial_supply includes a lateralized Lingual artery
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Tongue / lingual artery article, StatPearls article 36254, Structure and Function
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: lingual artery supplies the tongue and floor of mouth
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: lingual artery 'supplies the floor of the mouth and tongue'
+- type: arterial_supply
+  from: ag:thyroid_gland
+  to: ag:superior_thyroid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9603 arterial_supply includes a lateralized Superior thyroid artery
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: superior thyroid artery supplies the thyroid gland
+- type: arterial_supply
+  from: ag:submandibular_gland
+  to: ag:facial_artery
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: External carotid arteries article, StatPearls article 32266
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: facial artery also supplies the submandibular glands
+  review_note: Only one independent checked source so far.

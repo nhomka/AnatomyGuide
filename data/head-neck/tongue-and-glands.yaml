@@ -1,0 +1,236 @@
+# Generated 2026-12-17 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Tongue regions and salivary/lacrimal glands with their innervation.
+nodes:
+- id: ag:lacrimal_gland
+  kind: structure
+  subtype: gland
+  name: Lacrimal gland
+  xrefs:
+    fma: FMA:59101
+    uberon: UBERON:0001817
+    ta98: A15.2.07.057
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59101 'Lacrimal gland' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001817 xref FMA:59101
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:submandibular_gland
+  kind: structure
+  subtype: gland
+  name: Submandibular gland
+  xrefs:
+    fma: FMA:55093
+    uberon: UBERON:0001736
+    ta98: A05.1.02.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55093 'Submandibular gland' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001736 xref FMA:55093
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:sublingual_gland
+  kind: structure
+  subtype: gland
+  name: Sublingual gland
+  xrefs:
+    fma: FMA:59791
+    uberon: UBERON:0001832
+    ta98: A05.1.02.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59791 'Sublingual gland' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001832 xref FMA:59791
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:parotid_gland
+  kind: structure
+  subtype: gland
+  name: Parotid gland
+  xrefs:
+    fma: FMA:59790
+    uberon: UBERON:0001831
+    ta98: A05.1.02.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59790 'Parotid gland' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001831 xref FMA:59790
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:tongue
+  kind: structure
+  subtype: organ
+  name: Tongue
+  xrefs:
+    fma: FMA:54640
+    uberon: UBERON:0001723
+    ta98: A05.1.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54640 'Tongue' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001723 xref FMA:54640
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+- id: ag:oral_part_of_tongue
+  kind: structure
+  subtype: organ
+  name: Oral part of tongue
+  synonyms:
+  - Anterior two-thirds of tongue
+  - Anterior part of tongue
+  - Body of tongue
+  xrefs:
+    fma: FMA:54644
+    ta98: A05.1.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54644 'Oral part of tongue' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Tongue / lingual artery article, StatPearls article 36254, Structure and Function
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: anterior two-thirds of the tongue
+- id: ag:pharyngeal_part_of_tongue
+  kind: structure
+  subtype: organ
+  name: Pharyngeal part of tongue
+  synonyms:
+  - Posterior one-third of tongue
+  - Base of tongue
+  - Posterior part of tongue
+  xrefs:
+    fma: FMA:54645
+    uberon: UBERON:0010033
+    ta98: A05.1.04.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54645 'Posterior part of tongue' (name/synonym match)
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010033 xref FMA:54645
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:oral_part_of_tongue
+  to: ag:tongue
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:54644 -> FMA:54640: regional_part_of Tongue'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Tongue / lingual artery article, StatPearls article 36254, Structure and Function
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: describes anterior two-thirds and posterior tongue
+- type: part_of
+  from: ag:pharyngeal_part_of_tongue
+  to: ag:tongue
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:54645 -> FMA:54640: regional_part_of Tongue'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Tongue / lingual artery article, StatPearls article 36254, Structure and Function
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: describes anterior two-thirds and posterior tongue
+- type: innervated_by
+  from: ag:oral_part_of_tongue
+  to: ag:chorda_tympani
+  qualifiers:
+    component: taste
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:54644 nerve_supply: Chorda tympani'
+    checked_on: '2026-12-17'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: taste (SVA) from the anterior two-thirds of the tongue
+  - source: statpearls
+    locator: Tongue / lingual artery article, StatPearls article 36254, Structure and Function
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: chorda tympani provides taste to the anterior two-thirds
+- type: innervated_by
+  from: ag:lacrimal_gland
+  to: ag:greater_petrosal_nerve
+  qualifiers:
+    fiber: parasympathetic
+    via: pterygopalatine ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: greater petrosal -> pterygopalatine ganglion -> lacrimal gland via zygomatic branch of maxillary nerve
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:submandibular_gland
+  to: ag:chorda_tympani
+  qualifiers:
+    fiber: parasympathetic
+    via: submandibular ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: chorda tympani -> submandibular ganglion -> submandibular and sublingual glands
+  review_note: Only one independent checked source so far.
+- type: innervated_by
+  from: ag:sublingual_gland
+  to: ag:chorda_tympani
+  qualifiers:
+    fiber: parasympathetic
+    via: submandibular ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Facial nerve article, StatPearls article 20094
+    checked_on: '2026-12-17'
+    checked_by: claude
+    note: chorda tympani -> submandibular ganglion -> submandibular and sublingual glands
+  review_note: Only one independent checked source so far.

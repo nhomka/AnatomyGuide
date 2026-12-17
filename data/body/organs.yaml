@@ -1,0 +1,920 @@
+# Generated from ontology checks on 2026-12-15, then hand-reviewed. Edit by hand from now on.
+file_notes: Major organs and their organ systems (shallow, whole body).
+nodes:
+- id: ag:skin
+  kind: structure
+  subtype: organ
+  name: Skin
+  xrefs:
+    fma: FMA:7163
+    uberon: UBERON:0002097
+    ta98: A16.0.00.002
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7163 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002097 xref FMA:7163
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:brain
+  kind: structure
+  subtype: organ
+  name: Brain
+  xrefs:
+    fma: FMA:50801
+    uberon: UBERON:0000955
+    ta98: A14.1.03.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50801 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000955 xref FMA:50801
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:spinal_cord
+  kind: structure
+  subtype: organ
+  name: Spinal cord
+  xrefs:
+    fma: FMA:7647
+    uberon: UBERON:0002240
+    ta98: A14.1.02.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7647 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002240 xref FMA:7647
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:heart
+  kind: structure
+  subtype: organ
+  name: Heart
+  xrefs:
+    fma: FMA:7088
+    uberon: UBERON:0000948
+    ta98: A12.1.00.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7088 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000948 xref FMA:7088
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:lung
+  kind: structure
+  subtype: organ
+  name: Lung
+  xrefs:
+    fma: FMA:7195
+    uberon: UBERON:0002048
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7195 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002048 xref FMA:7195
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:trachea
+  kind: structure
+  subtype: organ
+  name: Trachea
+  synonyms:
+  - Windpipe
+  xrefs:
+    fma: FMA:7394
+    uberon: UBERON:0003126
+    ta98: A06.3.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7394 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003126 xref FMA:7394
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:stomach
+  kind: structure
+  subtype: organ
+  name: Stomach
+  xrefs:
+    fma: FMA:7148
+    uberon: UBERON:0000945
+    ta98: A05.5.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7148 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000945 xref FMA:7148
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:liver
+  kind: structure
+  subtype: organ
+  name: Liver
+  xrefs:
+    fma: FMA:7197
+    uberon: UBERON:0002107
+    ta98: A05.8.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7197 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002107 xref FMA:7197
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:gallbladder
+  kind: structure
+  subtype: organ
+  name: Gallbladder
+  xrefs:
+    fma: FMA:7202
+    uberon: UBERON:0002110
+    ta98: A05.8.02.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7202 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002110 xref FMA:7202
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:small_intestine
+  kind: structure
+  subtype: organ
+  name: Small intestine
+  xrefs:
+    fma: FMA:7200
+    uberon: UBERON:0002108
+    ta98: A05.6.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7200 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002108 xref FMA:7200
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:large_intestine
+  kind: structure
+  subtype: organ
+  name: Large intestine
+  xrefs:
+    fma: FMA:7201
+    uberon: UBERON:0000059
+    ta98: A05.7.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7201 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000059 xref FMA:7201
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:pancreas
+  kind: structure
+  subtype: gland
+  name: Pancreas
+  xrefs:
+    fma: FMA:7198
+    uberon: UBERON:0001264
+    ta98: A05.9.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7198 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001264 xref FMA:7198
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:kidney
+  kind: structure
+  subtype: organ
+  name: Kidney
+  xrefs:
+    fma: FMA:7203
+    uberon: UBERON:0000082
+    ta98: A08.1.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7203 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000082 xref FMA:7203
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:urinary_bladder
+  kind: structure
+  subtype: organ
+  name: Urinary bladder
+  synonyms:
+  - Bladder
+  xrefs:
+    fma: FMA:15900
+    uberon: UBERON:0001255
+    ta98: A08.3.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15900 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001255 xref FMA:15900
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:thymus
+  kind: structure
+  subtype: organ
+  name: Thymus
+  xrefs:
+    fma: FMA:9607
+    uberon: UBERON:0002370
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9607 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002370 xref FMA:9607
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:spleen
+  kind: structure
+  subtype: organ
+  name: Spleen
+  xrefs:
+    fma: FMA:7196
+    uberon: UBERON:0002106
+    ta98: A13.2.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7196 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002106 xref FMA:7196
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:lymph_node
+  kind: structure
+  subtype: organ
+  name: Lymph node
+  xrefs:
+    fma: FMA:5034
+    uberon: UBERON:0000029
+    ta98: A13.2.03.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5034 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000029 xref FMA:5034
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:thyroid_gland
+  kind: structure
+  subtype: gland
+  name: Thyroid gland
+  xrefs:
+    fma: FMA:9603
+    uberon: UBERON:0002046
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9603 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002046 xref FMA:9603
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:pituitary_gland
+  kind: structure
+  subtype: gland
+  name: Pituitary gland
+  synonyms:
+  - Hypophysis cerebri
+  - Pituitary
+  xrefs:
+    fma: FMA:13889
+    uberon: UBERON:0000007
+    ta98: A11.1.00.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13889 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000007 xref FMA:13889
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:adrenal_gland
+  kind: structure
+  subtype: gland
+  name: Adrenal gland
+  synonyms:
+  - Suprarenal gland
+  xrefs:
+    fma: FMA:9604
+    uberon: UBERON:0002369
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9604 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002369 xref FMA:9604
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:testis
+  kind: structure
+  subtype: organ
+  name: Testis
+  synonyms:
+  - Testicle
+  xrefs:
+    fma: FMA:7210
+    uberon: UBERON:0000473
+    ta98: A09.3.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7210 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000473 xref FMA:7210
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:ovary
+  kind: structure
+  subtype: organ
+  name: Ovary
+  xrefs:
+    fma: FMA:7209
+    uberon: UBERON:0000992
+    ta98: A09.1.01.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7209 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000992 xref FMA:7209
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:uterus
+  kind: structure
+  subtype: organ
+  name: Uterus
+  xrefs:
+    fma: FMA:17558
+    uberon: UBERON:0000995
+    ta98: A09.1.03.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17558 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000995 xref FMA:17558
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:epididymis
+  kind: structure
+  subtype: organ
+  name: Epididymis
+  xrefs:
+    fma: FMA:18255
+    uberon: UBERON:0001301
+    ta98: A09.3.02.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18255 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001301 xref FMA:18255
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:mammary_gland
+  kind: structure
+  subtype: gland
+  name: Mammary gland
+  xrefs:
+    fma: FMA:286452
+    uberon: UBERON:0001911
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:286452 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001911 xref FMA:286452
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+edges:
+- type: member_of_system
+  from: ag:skin
+  to: ag:integumentary_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002097 -> UBERON:0002416: part_of integument > part_of integumental system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists skin'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:brain
+  to: ag:nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50801 -> FMA:7157: regional_part_of Neuraxis > regional_part_of Nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000955 -> UBERON:0001016: part_of central nervous system > part_of nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists brain'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: part_of
+  from: ag:brain
+  to: ag:central_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50801 -> FMA:55675: regional_part_of Neuraxis'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000955 -> UBERON:0001017: part_of central nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:spinal_cord
+  to: ag:nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7647 -> FMA:7157: regional_part_of Neuraxis > regional_part_of Nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002240 -> UBERON:0001016: part_of central nervous system > part_of nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists spinal cord'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: part_of
+  from: ag:spinal_cord
+  to: ag:central_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7647 -> FMA:55675: regional_part_of Neuraxis'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002240 -> UBERON:0001017: part_of central nervous system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:heart
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7088 -> FMA:7161: regional_part_of Cardiovascular system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000948 -> UBERON:0004535: part_of heart plus pericardium > part_of cardiovascular system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists heart'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:lung
+  to: ag:respiratory_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002048 -> UBERON:0001004: is_a respiration organ > part_of respiratory system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists lung'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:trachea
+  to: ag:respiratory_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7394 -> FMA:7158: regional_part_of Tracheobronchial tree > regional_part_of Lower respiratory
+      tract > regional_part_of Respiratory tract > constitutional_part_of Respiratory system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003126 -> UBERON:0001004: is_a respiratory tube > part_of respiratory tract > is_a respiratory
+      airway > part_of respiratory system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists trachea'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:stomach
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7148 -> FMA:7152: regional_part_of Gastrointestinal tract > regional_part_of Alimentary tract
+      > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000945 -> UBERON:0001007: is_a subdivision of digestive tract > part_of digestive tract >
+      part_of digestive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists stomach'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:liver
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002107 -> UBERON:0001007: part_of hepatobiliary system > part_of digestive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists liver'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:gallbladder
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7202 -> FMA:7152: regional_part_of Biliary system > constitutional_part_of Pancreaticobiliary
+      system > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002110 -> UBERON:0001007: is_a digestive system element > part_of digestive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists gallbladder'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:small_intestine
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7200 -> FMA:7152: regional_part_of Gastrointestinal tract > regional_part_of Alimentary tract
+      > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002108 -> UBERON:0001007: is_a digestive system element > part_of digestive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists small
+      intestine'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:large_intestine
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7201 -> FMA:7152: regional_part_of Gastrointestinal tract > regional_part_of Alimentary tract
+      > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000059 -> UBERON:0001007: is_a digestive system element > part_of digestive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists large
+      intestine'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:pancreas
+  to: ag:endocrine_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists pancreas'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.
+- type: member_of_system
+  from: ag:pancreas
+  to: ag:digestive_system
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:7198 -> FMA:7152: constitutional_part_of Pancreaticobiliary system > constitutional_part_of Alimentary
+      system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  review_note: Only one checked source supports this (fma); needs a second independent source.
+- type: member_of_system
+  from: ag:kidney
+  to: ag:urinary_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7203 -> FMA:7159: regional_part_of Upper urinary tract > regional_part_of Urinary system of male
+      human body > is_a Urinary system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000082 -> UBERON:0001008: is_a kidney > part_of upper urinary tract > part_of renal system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists kidney'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:urinary_bladder
+  to: ag:urinary_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15900 -> FMA:7159: regional_part_of Lower urinary tract > regional_part_of Urinary system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001255 -> UBERON:0001008: part_of lower urinary tract > part_of renal system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists urinary
+      bladder'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:thymus
+  to: ag:lymphatic_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists thymus'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.
+- type: member_of_system
+  from: ag:spleen
+  to: ag:lymphatic_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists spleen'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.
+- type: member_of_system
+  from: ag:lymph_node
+  to: ag:lymphatic_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists lymph
+      node'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.
+- type: member_of_system
+  from: ag:thyroid_gland
+  to: ag:endocrine_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002046 -> UBERON:0000949: is_a endocrine gland > part_of endocrine system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists thyroid gland'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:pituitary_gland
+  to: ag:endocrine_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000007 -> UBERON:0000949: is_a endocrine gland > part_of endocrine system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists pituitary gland'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:adrenal_gland
+  to: ag:endocrine_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002369 -> UBERON:0000949: is_a adrenal/interrenal gland > is_a endocrine gland > part_of endocrine
+      system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists adrenal gland'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:testis
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7210 -> FMA:7160: regional_part_of Male internal genitalia > regional_part_of Genital system of
+      male human body > is_a Genital system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000473 -> UBERON:0000990: is_a male reproductive organ > part_of male reproductive system
+      > is_a reproductive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists testis'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:testis
+  to: ag:endocrine_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists testis'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.
+- type: member_of_system
+  from: ag:ovary
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000992 -> UBERON:0000990: is_a female reproductive organ > part_of female reproductive system
+      > is_a reproductive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists ovary'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:ovary
+  to: ag:endocrine_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.4 (organ systems): lists ovary'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.
+- type: member_of_system
+  from: ag:uterus
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000995 -> UBERON:0000990: is_a subdivision of oviduct > is_a reproductive structure > part_of
+      reproductive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists uterus'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:epididymis
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18255 -> FMA:7160: regional_part_of Male genital duct > regional_part_of Male internal genitalia
+      > regional_part_of Genital system of male human body > is_a Genital system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001301 -> UBERON:0000990: is_a duct of male reproductive system > is_a reproductive structure
+      > part_of reproductive system'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists epididymis'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: member_of_system
+  from: ag:mammary_gland
+  to: ag:reproductive_system
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 1.2 Structural Organization of the Human Body, Figure 1.5 (organ systems, continued): lists mammary
+      gland'
+    checked_on: '2026-12-15'
+    checked_by: claude
+  review_note: Only one checked source supports this (openstax-ap2e); needs a second independent source.

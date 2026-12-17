@@ -1,0 +1,252 @@
+# Generated from ontology checks on 2026-12-15, then hand-reviewed. Edit by hand from now on.
+file_notes: Body regions, whole-body shallow coverage.
+nodes:
+- id: ag:head
+  kind: region
+  name: Head
+  synonyms:
+  - Cephalic region
+  xrefs:
+    fma: FMA:7154
+    uberon: UBERON:0000033
+    ta98: A01.1.00.001
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7154 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000033 xref FMA:7154
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:neck
+  kind: region
+  name: Neck
+  synonyms:
+  - Cervical region
+  xrefs:
+    fma: FMA:7155
+    uberon: UBERON:0000974
+    ta98: A01.1.00.012
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7155 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000974 xref FMA:7155
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:trunk
+  kind: region
+  name: Trunk
+  xrefs:
+    fma: FMA:7181
+    uberon: UBERON:0002100
+    ta98: A01.1.00.013
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7181 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002100 xref FMA:7181
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:thorax
+  kind: region
+  name: Thorax
+  synonyms:
+  - Chest
+  xrefs:
+    fma: FMA:9576
+    uberon: UBERON:0001443
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9576 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001443 xref FMA:9576
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:abdomen
+  kind: region
+  name: Abdomen
+  xrefs:
+    fma: FMA:9577
+    uberon: UBERON:0000916
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9577 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000916 xref FMA:9577
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:pelvis
+  kind: region
+  name: Pelvis
+  xrefs:
+    fma: FMA:9578
+    uberon: UBERON:0002355
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9578 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002355 xref FMA:9578
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:perineum
+  kind: region
+  name: Perineum
+  xrefs:
+    fma: FMA:9579
+    uberon: UBERON:0002356
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9579 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002356 xref FMA:9579
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:back
+  kind: region
+  name: Back
+  synonyms:
+  - Dorsum
+  xrefs:
+    fma: FMA:14181
+    uberon: UBERON:0001137
+    ta98: A01.1.00.018
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14181 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001137 xref FMA:14181
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:upper_limb
+  kind: region
+  name: Upper limb
+  xrefs:
+    fma: FMA:7183
+    uberon: UBERON:0010708
+    ta98: A01.1.00.019
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7183 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010708 xref FMA:7183
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:lower_limb
+  kind: region
+  name: Lower limb
+  xrefs:
+    fma: FMA:7184
+    uberon: UBERON:0010709
+    ta98: A01.1.00.031
+  depth: foundation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7184 preferred name/synonym
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010709 xref FMA:7184
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:thorax
+  to: ag:trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9576 -> FMA:7181: regional_part_of Thoracic segment of trunk > regional_part_of Trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001443 -> UBERON:0002100: is_a subdivision of trunk > part_of trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.6 Anatomical Terminology, Figure 1.12 (regions of the human body): trunk combines the thoracic,
+      mammary, abdominal, navel and coxal regions'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: part_of
+  from: ag:abdomen
+  to: ag:trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9577 -> FMA:7181: regional_part_of Abdominal segment of trunk > regional_part_of Trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000916 -> UBERON:0002100: is_a subdivision of trunk > part_of trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 1.6 Anatomical Terminology, Figure 1.12 (regions of the human body): trunk combines the thoracic,
+      mammary, abdominal, navel and coxal regions'
+    checked_on: '2026-12-15'
+    checked_by: claude
+- type: part_of
+  from: ag:pelvis
+  to: ag:trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9578 -> FMA:7181: regional_part_of Abdomen > regional_part_of Abdominal segment of trunk > regional_part_of
+      Trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002355 -> UBERON:0002100: part_of abdominal segment of trunk > is_a subdivision of trunk >
+      part_of trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:perineum
+  to: ag:trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9579 -> FMA:7181: regional_part_of Trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002356 -> UBERON:0002100: is_a subdivision of trunk > part_of trunk'
+    checked_on: '2026-12-15'
+    checked_by: claude-machine

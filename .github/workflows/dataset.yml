@@ -1,0 +1,37 @@
+name: dataset
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Validate schema, references and citation rule
+        run: python tools/validate.py --warnings
+      - name: Validator tests
+        run: python -m pytest -q tests
+      - name: Build
+        run: python tools/build.py
+
+  xrefs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ontologies-fma-mirror-uberon-2026-11-05
+      - run: pip install -r requirements.txt
+      - name: Check FMA, TA98 and Uberon cross-references
+        run: python tools/verify_xrefs.py

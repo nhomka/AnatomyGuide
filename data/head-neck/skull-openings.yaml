@@ -1,0 +1,179 @@
+# Generated 2026-12-15 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: Skull foramina, canals and fissures transmitting cranial nerves.
+nodes:
+- id: ag:cribriform_plate
+  kind: structure
+  subtype: bone_feature
+  name: Cribriform plate
+  xrefs:
+    fma: FMA:52890
+    uberon: UBERON:0004546
+    ta98: A02.1.07.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52890 'Cribriform plate' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004546 xref FMA:52890
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:optic_canal
+  kind: structure
+  subtype: canal
+  name: Optic canal
+  xrefs:
+    fma: FMA:54774
+    uberon: UBERON:0005745
+    ta98: A02.1.05.021
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54774 'Optic canal' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005745 xref FMA:54774
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:superior_orbital_fissure
+  kind: structure
+  subtype: fissure
+  name: Superior orbital fissure
+  xrefs:
+    fma: FMA:54799
+    uberon: UBERON:0005480
+    ta98: A02.1.05.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54799 'Superior orbital fissure' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005480 xref FMA:54799
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:foramen_rotundum
+  kind: structure
+  subtype: foramen
+  name: Foramen rotundum
+  xrefs:
+    fma: FMA:53154
+    uberon: UBERON:0005446
+    ta98: A02.1.05.035
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53154 'Foramen rotundum' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005446 xref FMA:53154
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:foramen_ovale
+  kind: structure
+  subtype: foramen
+  name: Foramen ovale
+  synonyms:
+  - Foramen ovale of sphenoid
+  xrefs:
+    fma: FMA:53155
+    uberon: UBERON:0001698
+    ta98: A02.1.05.036
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53155 'Foramen ovale' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001698 xref FMA:53155
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:internal_acoustic_meatus
+  kind: structure
+  subtype: canal
+  name: Internal acoustic meatus
+  synonyms:
+  - Internal auditory meatus
+  xrefs:
+    fma: FMA:53163
+    uberon: UBERON:0011859
+    ta98: A02.1.06.033
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53163 'Internal acoustic meatus' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011859 xref FMA:53163
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:stylomastoid_foramen
+  kind: structure
+  subtype: foramen
+  name: Stylomastoid foramen
+  xrefs:
+    fma: FMA:55816
+    ta98: A02.1.06.048
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55816 'Stylomastoid foramen' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, sections on the cranial fossae, temporal and ethmoid bones
+    checked_on: '2026-12-15'
+    checked_by: claude
+    note: names this opening
+- id: ag:jugular_foramen
+  kind: structure
+  subtype: foramen
+  name: Jugular foramen
+  xrefs:
+    fma: FMA:56432
+    uberon: UBERON:0005456
+    ta98: A02.1.00.054
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:56432 'Jugular foramen' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005456 xref FMA:56432
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+- id: ag:hypoglossal_canal
+  kind: structure
+  subtype: canal
+  name: Hypoglossal canal
+  xrefs:
+    fma: FMA:75370
+    uberon: UBERON:0006682
+    ta98: A02.1.04.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:75370 'Hypoglossal canal' (name/synonym match)
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006682 xref FMA:75370
+    checked_on: '2026-12-15'
+    checked_by: claude-machine
+edges: []
