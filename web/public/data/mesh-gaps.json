@@ -1,0 +1,219 @@
+{
+ "unmapped": [
+  {
+   "node": "ag:buccal_branch_of_facial_nerve",
+   "name": "Buccal branch of facial nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:buccinator",
+   "name": "Buccinator",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:carotid_body",
+   "name": "Carotid body",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:carotid_sinus",
+   "name": "Carotid sinus",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:carotid_sinus_nerve",
+   "name": "Carotid sinus nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:cervical_branch_of_facial_nerve",
+   "name": "Cervical branch of facial nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:common_carotid_artery",
+   "name": "Common carotid artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:cribriform_plate",
+   "name": "Cribriform plate",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:cricothyroid",
+   "name": "Cricothyroid",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:external_laryngeal_nerve",
+   "name": "External laryngeal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:foramen_ovale",
+   "name": "Foramen ovale",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:foramen_rotundum",
+   "name": "Foramen rotundum",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:greater_petrosal_nerve",
+   "name": "Greater petrosal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:hypoglossal_canal",
+   "name": "Hypoglossal canal",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:internal_acoustic_meatus",
+   "name": "Internal acoustic meatus",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:internal_laryngeal_nerve",
+   "name": "Internal laryngeal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:jugular_foramen",
+   "name": "Jugular foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:lesser_petrosal_nerve",
+   "name": "Lesser petrosal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:levator_veli_palatini",
+   "name": "Levator veli palatini",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:lingual_artery",
+   "name": "Lingual artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:marginal_mandibular_branch_of_facial_nerve",
+   "name": "Marginal mandibular branch of facial nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:musculus_uvulae",
+   "name": "Musculus uvulae",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:nerve_to_stapedius",
+   "name": "Nerve to stapedius",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:optic_canal",
+   "name": "Optic canal",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:oral_part_of_tongue",
+   "name": "Oral part of tongue",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:orbicularis_oculi",
+   "name": "Orbicularis oculi",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:palatoglossus",
+   "name": "Palatoglossus",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:pharyngeal_branch_of_vagus_nerve",
+   "name": "Pharyngeal branch of vagus nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:pharyngeal_part_of_tongue",
+   "name": "Pharyngeal part of tongue",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:posterior_auricular_artery",
+   "name": "Posterior auricular artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:posterior_auricular_nerve",
+   "name": "Posterior auricular nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:recurrent_laryngeal_nerve",
+   "name": "Recurrent laryngeal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:salpingopharyngeus",
+   "name": "Salpingopharyngeus",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:stapedius",
+   "name": "Stapedius",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:styloglossus",
+   "name": "Styloglossus",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:stylomastoid_foramen",
+   "name": "Stylomastoid foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:superior_laryngeal_nerve",
+   "name": "Superior laryngeal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:superior_orbital_fissure",
+   "name": "Superior orbital fissure",
+   "subtype": "fissure"
+  },
+  {
+   "node": "ag:superior_thyroid_artery",
+   "name": "Superior thyroid artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:temporal_branch_of_facial_nerve",
+   "name": "Temporal branch of facial nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:tensor_veli_palatini",
+   "name": "Tensor veli palatini",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:thyroarytenoid",
+   "name": "Thyroarytenoid",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:zygomatic_branch_of_facial_nerve",
+   "name": "Zygomatic branch of facial nerve",
+   "subtype": "nerve_branch"
+  }
+ ]
+}

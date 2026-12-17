@@ -22,3 +22,12 @@ python tools/build.py                 # dist/graph.json + dist/review-queue.json
 python tools/verify_xrefs.py          # FMA / TA98 / Uberon id check (downloads ~110 MB once)
 python -m pytest -q tests
 ```
+
+## Prototype app
+
+`web/` holds a head and neck proof of concept: a clickable 3D model, an info panel built
+from the dataset, and a "find the structure" quiz. See [web/README.md](web/README.md):
+
+```sh
+cd web && npm install && npm run dev
+```

@@ -1,0 +1,93 @@
+import { create } from 'zustand';
+import { LAYERS, type Layer } from './data';
+import type { ConfidenceFilter, Verdict } from './quiz';
+
+export type LayerMode = 'solid' | 'ghost' | 'hidden';
+
+interface QuizState {
+  target: string | null;
+  verdict: Verdict | null;
+  revealed: boolean;
+  score: { right: number; tries: number };
+  recent: string[];
+}
+
+export interface IdentifyState {
+  target: string | null;
+  recent: string[];
+  score: { points: number; max: number };
+}
+
+export type Mode = 'explore' | 'quiz' | 'identify';
+
+interface State {
+  mode: Mode;
+  layers: Record<Layer, LayerMode>;
+  selectedNode: string | null;
+  selectedMesh: string | null;
+  hoverMesh: string | null;
+  focusToken: number; // bump to ask the viewer to frame the selection
+  hiddenGroups: string[]; // "layer/group"
+  hiddenMeshes: string[];
+  isolated: string[] | null; // when set, everything else is ghosted
+  clipY: number | null; // cut away everything above this height
+  preset: string | null;
+  myLabels: Record<string, string>; // piece labels typed in this browser, by pieceKey; not yet in the repo
+  filter: ConfidenceFilter;
+  quiz: QuizState;
+  identify: IdentifyState;
+  set: (p: Partial<State>) => void;
+  setLayer: (l: Layer, m: LayerMode) => void;
+  setQuiz: (p: Partial<QuizState>) => void;
+  setIdentify: (p: Partial<IdentifyState>) => void;
+  select: (node: string | null, mesh?: string | null, focus?: boolean) => void;
+  hideMeshes: (ids: string[]) => void;
+  showAll: () => void;
+  unhide: (id: string) => void;
+  setMyLabel: (key: string, label: string) => void;
+}
+
+const LABELS_KEY = 'ag-piece-labels-v1';
+function loadMyLabels(): Record<string, string> {
+  try { return JSON.parse(localStorage.getItem(LABELS_KEY) ?? '{}'); } catch { return {}; }
+}
+
+export const DEFAULT_LAYERS: Record<Layer, LayerMode> = {
+  bones: 'ghost', muscles: 'solid', nerves: 'solid', brain: 'ghost', senses: 'solid', vessels: 'hidden',
+  organs: 'solid', ligaments: 'hidden', lymphatics: 'hidden',
+};
+
+export const useStore = create<State>((set, get) => ({
+  mode: 'explore',
+  layers: { ...DEFAULT_LAYERS },
+  selectedNode: null,
+  selectedMesh: null,
+  hoverMesh: null,
+  focusToken: 0,
+  hiddenGroups: [],
+  hiddenMeshes: [],
+  isolated: null,
+  clipY: null,
+  preset: null,
+  myLabels: loadMyLabels(),
+  filter: 'high+moderate',
+  quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [] },
+  identify: { target: null, recent: [], score: { points: 0, max: 0 } },
+  set: (p) => set(p),
+  setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
+  setQuiz: (p) => set({ quiz: { ...get().quiz, ...p } }),
+  setIdentify: (p) => set({ identify: { ...get().identify, ...p } }),
+  select: (node, mesh = null, focus = false) =>
+    set({ selectedNode: node, selectedMesh: mesh, focusToken: focus ? get().focusToken + 1 : get().focusToken }),
+  hideMeshes: (ids) => set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null }),
+  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, clipY: null }),
+  unhide: (id) => set({ hiddenMeshes: get().hiddenMeshes.filter((m) => m !== id) }),
+  setMyLabel: (key, label) => {
+    const myLabels = { ...get().myLabels };
+    if (label.trim()) myLabels[key] = label.trim(); else delete myLabels[key];
+    try { localStorage.setItem(LABELS_KEY, JSON.stringify(myLabels)); } catch { /* storage may be unavailable */ }
+    set({ myLabels });
+  },
+}));
+
+export const layerList = LAYERS;

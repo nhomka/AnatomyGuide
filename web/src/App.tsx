@@ -1,0 +1,378 @@
+import { useEffect, useMemo, useState } from 'react';
+import { useProgress } from '@react-three/drei';
+import { LAYERS, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
+import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
+import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
+import { Viewer, resetCamera } from './Viewer';
+import { PRESETS, applyPreset } from './presets';
+import { CopyLabels, PieceInfo, meshName } from './Pieces';
+import { Identify } from './Identify';
+
+export function App({ ds }: { ds: Dataset }) {
+  const mode = useStore((s) => s.mode);
+  const onPick = (meshId: string, alt: boolean) => {
+    const st = useStore.getState();
+    if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
+    if (st.mode === 'explore') {
+      st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
+      return;
+    }
+    if (st.mode === 'identify') return; // nothing to click: the answer is typed
+    const { target, verdict, revealed, score } = st.quiz;
+    if (!target || revealed || (verdict && verdict.kind !== 'wrong')) return;
+    const v = grade(ds, target, meshId);
+    const first = !verdict; // only the first click of a question counts toward the score
+    st.setQuiz({ verdict: v, score: first ? { right: score.right + (v.kind === 'wrong' ? 0 : 1), tries: score.tries + 1 } : score });
+  };
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
+      const st = useStore.getState();
+      if (e.key === 'Escape') st.showAll();
+      if (st.mode !== 'explore') return;
+      const sel = selectionMeshes(ds);
+      if (!sel.length) return;
+      if (e.key === 'h' || e.key === 'H') st.hideMeshes(sel);
+      if (e.key === 'i' || e.key === 'I') st.set({ isolated: sel });
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [ds]);
+  return (
+    <div className="app">
+      <header>
+        <h1>AnatomyGuide <span>head and neck prototype</span></h1>
+        <nav>
+          <button className={mode === 'explore' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'explore' })}>Explore</button>
+          <button className={mode === 'quiz' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'quiz' })}>Find the structure</button>
+          <button className={mode === 'identify' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'identify' })}>Identify</button>
+        </nav>
+      </header>
+      <main>
+        <aside className="left"><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Gaps ds={ds} /></aside>
+        <section className="stage">
+          <Viewer ds={ds} onPick={onPick} />
+          <Loading />
+          <HoverName ds={ds} />
+          <button className="reset" onClick={resetCamera}>Reset view</button>
+        </section>
+        <aside className="right">{mode === 'explore' ? <Explore ds={ds} /> : mode === 'quiz' ? <Quiz ds={ds} /> : <Identify ds={ds} />}</aside>
+      </main>
+      <footer>
+        3D meshes: <a href="https://www.z-anatomy.com/" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from{' '}
+        <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noreferrer">BodyParts3D</a> (DBCLS, CC BY-SA 2.1 JP), cranial nerves from the
+        University of Dundee CAHID (CC BY 4.0); GLB export by{' '}
+        <a href={`https://github.com/${ds.meshSource.repo}`} target="_blank" rel="noreferrer">{ds.meshSource.repo}</a>. Head and neck subset, recompressed.
+        Study aid only, not for clinical use.
+      </footer>
+    </div>
+  );
+}
+
+function Loading() {
+  const { active, progress } = useProgress();
+  if (!active) return null;
+  return <div className="loading">Loading model… {Math.round(progress)}%</div>;
+}
+
+function HoverName({ ds }: { ds: Dataset }) {
+  const hover = useStore((s) => s.hoverMesh);
+  const mode = useStore((s) => s.mode);
+  if (!hover || mode !== 'explore') return null; // names would give the answer away
+  const link = ds.meshLinks.get(hover);
+  const piece = ds.meshes.get(hover)?.parent;
+  const mine = useStore.getState().myLabels;
+  return <div className="hovername">{link && !piece ? ds.nodes.get(link.node)!.name : meshName(ds, hover, mine)}{link ? '' : ' (not in dataset yet)'}</div>;
+}
+
+export const prettyMesh = (id: string) => id.replace(/\.l$/, ' (left)').replace(/\.r$/, ' (right)');
+
+const MODES: LayerMode[] = ['solid', 'ghost', 'hidden'];
+const LAYER_LABEL: Record<string, string> = { senses: 'Eye and ear', brain: 'Brain' };
+function LayerPanel({ ds }: { ds: Dataset }) {
+  const layers = useStore((s) => s.layers);
+  const setLayer = useStore((s) => s.setLayer);
+  const hiddenGroups = useStore((s) => s.hiddenGroups);
+  const hiddenMeshes = useStore((s) => s.hiddenMeshes);
+  const isolated = useStore((s) => s.isolated);
+  const [open, setOpen] = useState<string | null>(null);
+  const toggleGroup = (key: string) => {
+    const hg = useStore.getState().hiddenGroups;
+    useStore.getState().set({ hiddenGroups: hg.includes(key) ? hg.filter((g) => g !== key) : [...hg, key] });
+  };
+  const changed = hiddenGroups.length + hiddenMeshes.length + (isolated ? 1 : 0);
+  return (
+    <div className="panel">
+      <h2>Layers</h2>
+      <p className="hint">Ghost layers are see-through and can't be clicked, so you can reach what's underneath. Open a layer to hide groups within it.</p>
+      {LAYERS.map((l) => (
+        <div key={l}>
+          <div className="layer">
+            <button className="expander" aria-expanded={open === l} onClick={() => setOpen(open === l ? null : l)}>
+              {open === l ? '▾' : '▸'} {LAYER_LABEL[l] ?? l[0].toUpperCase() + l.slice(1)}
+            </button>
+            <div className="seg">
+              {MODES.map((m) => (
+                <button key={m} className={layers[l] === m ? 'on' : ''} onClick={() => setLayer(l, m)}>{m}</button>
+              ))}
+            </div>
+          </div>
+          {open === l && (
+            <div className="groups">
+              {(ds.groups.get(l) ?? []).map((g) => {
+                const key = `${l}/${g}`;
+                return (
+                  <label key={key}><input type="checkbox" checked={!hiddenGroups.includes(key)} onChange={() => toggleGroup(key)} /> {g}</label>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      ))}
+      <div className="actions">
+        <button onClick={() => useStore.getState().set({ layers: { ...DEFAULT_LAYERS } })}>Reset layers</button>
+        <button disabled={!changed} onClick={() => useStore.getState().showAll()}>
+          Show all{hiddenMeshes.length ? ` (${hiddenMeshes.length} hidden)` : ''}{isolated ? ' (isolated)' : ''}
+        </button>
+      </div>
+      {hiddenMeshes.length > 0 && (
+        <details className="hiddenlist" open={hiddenMeshes.length <= 6}>
+          <summary>Hidden structures ({hiddenMeshes.length})</summary>
+          <ul>
+            {hiddenMeshes.map((id) => (
+              <li key={id}><span>{meshName(ds, id, useStore.getState().myLabels)}</span>
+                <button className="link" onClick={() => useStore.getState().unhide(id)}>show</button></li>
+            ))}
+          </ul>
+        </details>
+      )}
+      <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it, <b>Esc</b> shows all again.</p>
+    </div>
+  );
+}
+
+function Presets({ ds }: { ds: Dataset }) {
+  const preset = useStore((s) => s.preset);
+  const clipY = useStore((s) => s.clipY);
+  const p = PRESETS.find((x) => x.id === preset);
+  return (
+    <div className="panel">
+      <h2>Study views</h2>
+      <select value={preset ?? ''} onChange={(e) => { const x = PRESETS.find((q) => q.id === e.target.value); if (x) applyPreset(ds, x); }}>
+        <option value="" disabled>Choose a view…</option>
+        {PRESETS.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
+      </select>
+      {p && <p className="hint">{p.note}</p>}
+      <label className="clip">
+        <input type="checkbox" checked={clipY != null} onChange={(e) => useStore.getState().set({ clipY: e.target.checked ? 1.625 : null })} /> Cut away above
+        <input type="range" min={1.5} max={1.72} step={0.002} value={clipY ?? 1.625} disabled={clipY == null}
+          onChange={(e) => useStore.getState().set({ clipY: Number(e.target.value) })} aria-label="Cut-away height" />
+      </label>
+    </div>
+  );
+}
+
+function Gaps({ ds }: { ds: Dataset }) {
+  return (
+    <details className="panel">
+      <summary>Not on the model yet ({ds.unmapped.length})</summary>
+      <p className="hint">Head and neck structures in the dataset with no matching mesh. Foramina and canals are features of bones, so the model has no separate mesh for them.</p>
+      <ul>{ds.unmapped.map((u) => <li key={u.node}>{u.name}</li>)}</ul>
+    </details>
+  );
+}
+
+export function Badge({ c }: { c: Confidence }) {
+  const label = { high: 'High confidence', moderate: 'Moderate: one source', contested: 'Contested' }[c];
+  return <span className={`badge ${c}`}>{label}</span>;
+}
+
+export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
+  const meshes = ds.meshesByNode.get(node) ?? [];
+  if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
+  const links = meshes.map((m) => ds.meshLinks.get(m)!);
+  const reviewed = links.every((l) => l.mapping_status === 'verified');
+  const method = links[0].mapping_method;
+  const how = method === 'name-parts' ? 'drawn from its named parts' : 'matched by name';
+  return (
+    <div className="mapping">
+      <span className={`badge ${reviewed ? 'high' : 'unreviewed'}`}>{reviewed ? 'Mesh label reviewed' : 'Mesh label not yet reviewed'}</span>
+      <span className="muted"> Model: {how} ({[...new Set(meshes.map((m) => ds.meshes.get(m)?.parent ?? m))].map(prettyMesh).join(', ')}).</span>
+      {links[0].note && <p className="note">{links[0].note}</p>}
+    </div>
+  );
+}
+
+function Explore({ ds }: { ds: Dataset }) {
+  const selectedNode = useStore((s) => s.selectedNode);
+  const selectedMesh = useStore((s) => s.selectedMesh);
+  const [q, setQ] = useState('');
+  const mapped = useMemo(() => [...ds.meshesByNode.keys()].map((id) => ds.nodes.get(id)!).sort((a, b) => a.name.localeCompare(b.name)), [ds]);
+  const results = q.trim()
+    ? mapped.filter((n) => [n.name, ...(n.synonyms ?? [])].some((s) => s.toLowerCase().includes(q.trim().toLowerCase())))
+    : [];
+  const node = selectedNode ? ds.nodes.get(selectedNode) : null;
+  return (
+    <div className="panel">
+      <h2>Explore</h2>
+      <input type="search" placeholder="Find a structure, e.g. hypoglossal or CN XII" value={q} onChange={(e) => setQ(e.target.value)} />
+      {results.length > 0 && (
+        <ul className="results">
+          {results.slice(0, 12).map((n) => (
+            <li key={n.id}><button onClick={() => { useStore.getState().select(n.id, null, true); setQ(''); }}>{n.name}</button></li>
+          ))}
+        </ul>
+      )}
+      {(node || selectedMesh) && <SelectionActions ds={ds} />}
+      {selectedMesh && ds.meshes.get(selectedMesh)?.parent && <PieceInfo key={selectedMesh} ds={ds} id={selectedMesh} />}
+      {node ? <NodeInfo ds={ds} node={node} /> : selectedMesh ? (
+        <div className="info">
+          <h3>{meshName(ds, selectedMesh, useStore.getState().myLabels)}</h3>
+          <p className="muted">This mesh isn't linked to anything in the dataset yet, so there's nothing verified to show about it.</p>
+        </div>
+      ) : (
+        <p className="hint">Click a structure on the model, or search. Drag to rotate, scroll to zoom, right-drag to pan. Alt- or Shift-click peels away whatever is in the way. {mapped.length} dataset structures are on the model so far.</p>
+      )}
+    </div>
+  );
+}
+
+/** Meshes of the current selection: the whole structure if it is in the dataset, else the clicked mesh. */
+export function selectionMeshes(ds: Dataset): string[] {
+  const { selectedNode, selectedMesh } = useStore.getState();
+  if (selectedMesh && ds.meshes.get(selectedMesh)?.parent) return [selectedMesh]; // a single nerve piece
+  if (selectedNode) return ds.meshesByNode.get(selectedNode) ?? [];
+  return selectedMesh ? [selectedMesh] : [];
+}
+
+function SelectionActions({ ds }: { ds: Dataset }) {
+  return (
+    <div className="actions">
+      <button onClick={() => useStore.getState().hideMeshes(selectionMeshes(ds))}>Hide (H)</button>
+      <button onClick={() => useStore.getState().set({ isolated: selectionMeshes(ds) })}>Isolate (I)</button>
+      <button onClick={() => useStore.setState((s) => ({ focusToken: s.focusToken + 1 }))}>Zoom to it</button>
+    </div>
+  );
+}
+
+function EdgeRow({ ds, e, outgoing, onGo }: { ds: Dataset; e: GraphEdge; outgoing: boolean; onGo: (id: string) => void }) {
+  const other = ds.nodes.get(outgoing ? e.to : e.from);
+  const q = e.qualifiers ? Object.entries(e.qualifiers).map(([k, v]) => `${k}: ${attrValue(v)}`).join(', ') : '';
+  return (
+    <li>
+      {other && ds.meshesByNode.has(other.id) ? <button className="link" onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
+      {q && <span className="muted"> ({q})</span>} <Badge c={e.confidence} />
+      {e.confidence_note && <p className="note">{e.confidence_note}</p>}
+    </li>
+  );
+}
+
+export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
+  const groups = new Map<string, { e: GraphEdge; outgoing: boolean }[]>();
+  for (const e of ds.out.get(node.id) ?? []) { const k = edgePhrase(e.type, true); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: true }]); }
+  for (const e of ds.in.get(node.id) ?? []) { const k = edgePhrase(e.type, false); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: false }]); }
+  const go = (id: string) => useStore.getState().select(id, null, true);
+  return (
+    <div className="info">
+      <h3>{node.name}</h3>
+      {node.synonyms?.length ? <p className="muted">Also: {node.synonyms.join(', ')}</p> : null}
+      <p><Badge c={node.confidence} /> <span className="muted">{node.subtype?.replace(/_/g, ' ')}</span></p>
+      {node.confidence_note && <p className="note">{node.confidence_note}</p>}
+      <MappingBadge ds={ds} node={node.id} />
+      {node.attributes?.length ? (
+        <dl>
+          {node.attributes.map((a, i) => (
+            <div key={i}>
+              <dt>{attrLabel(a.key)}</dt>
+              <dd>{attrValue(a.value)} <Badge c={a.confidence} />{a.confidence_note && <p className="note">{a.confidence_note}</p>}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : null}
+      {[...groups].map(([label, rows]) => (
+        <div key={label}>
+          <h4>{label}</h4>
+          <ul className="edges">{rows.map((r, i) => <EdgeRow key={i} ds={ds} e={r.e} outgoing={r.outgoing} onGo={go} />)}</ul>
+        </div>
+      ))}
+      <details>
+        <summary>Sources ({node.citations?.length ?? 0})</summary>
+        <ul className="cites">
+          {node.citations?.map((c, i) => {
+            const s = ds.sources.get(c.source);
+            return <li key={i}><b>{s?.title ?? c.source}</b>{s?.edition ? `, ${s.edition} ed.` : ''}{c.locator ? `: ${c.locator}` : ''}{c.checked_by ? <span className="muted"> (checked {c.checked_on} by {c.checked_by})</span> : <span className="muted"> (pointer, not yet checked)</span>}</li>;
+          })}
+        </ul>
+        {node.xrefs && <p className="muted">{Object.entries(node.xrefs).map(([k, v]) => `${k.toUpperCase()} ${v}`).join(' · ')}</p>}
+      </details>
+    </div>
+  );
+}
+
+function Quiz({ ds }: { ds: Dataset }) {
+  const quiz = useStore((s) => s.quiz);
+  const filter = useStore((s) => s.filter);
+  const pool = useMemo(() => quizPool(ds, filter), [ds, filter]);
+  const target = quiz.target ? ds.nodes.get(quiz.target)! : null;
+
+  const next = () => {
+    const st = useStore.getState();
+    const n = pickNext(pool, st.quiz.recent);
+    if (!n) return;
+    // Make the target clickable: its layer solid, its group shown, nothing of it hidden.
+    const ids = ds.meshesByNode.get(n.id)!;
+    const info = ds.meshes.get(ids[0])!;
+    if (st.layers[info.layer] !== 'solid') st.setLayer(info.layer, 'solid');
+    st.set({
+      hiddenGroups: st.hiddenGroups.filter((g) => g !== `${info.layer}/${info.group}`),
+      hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
+      isolated: null,
+    });
+    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-10) });
+  };
+  useEffect(() => { if (!useStore.getState().quiz.target) next(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const reveal = () => {
+    const st = useStore.getState();
+    const sc = st.quiz.score;
+    // Giving up without clicking counts as a miss.
+    st.setQuiz({ revealed: true, score: st.quiz.verdict ? sc : { right: sc.right, tries: sc.tries + 1 } });
+    useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+  };
+  const v = quiz.verdict;
+  const done = quiz.revealed || (v && v.kind !== 'wrong');
+  return (
+    <div className="panel">
+      <h2>Find the structure</h2>
+      <div className="score">Score: {quiz.score.right} / {quiz.score.tries}
+        <button className="link" onClick={() => useStore.getState().setQuiz({ score: { right: 0, tries: 0 } })}>reset</button>
+      </div>
+      {target ? (
+        <>
+          <p className="prompt">Click the <b>{target.name}</b>{target.synonyms?.find((s) => s.startsWith('CN ')) ? ` (${target.synonyms.find((s) => s.startsWith('CN '))})` : ''}.</p>
+          <p className="hint">Either side counts. If something is in the way, Alt- or Shift-click it to hide it, or ghost its layer.</p>
+          {v?.kind === 'correct' && <p className="ok">Correct: {target.name}.</p>}
+          {v?.kind === 'part' && <p className="ok">Correct: you clicked the {v.clicked.name}, which is part of the {target.name} in the dataset.</p>}
+          {v?.kind === 'wrong' && !quiz.revealed && (
+            <p className="bad">Not quite. That was {v.clicked ? <>the <b>{v.clicked.name}</b></> : <b>{prettyMesh(v.meshId)}</b>}. Try again, or show the answer.</p>
+          )}
+          {quiz.revealed && <p className="muted">The {target.name} is highlighted in green.</p>}
+          <div className="actions">
+            {!done && <button onClick={reveal}>Show me</button>}
+            {done && <button onClick={() => useStore.setState((s) => ({ focusToken: s.focusToken + 1 }))}>Zoom to it</button>}
+            <button className="primary" onClick={next}>{done ? 'Next' : 'Skip'}</button>
+          </div>
+          {done && <NodeInfo ds={ds} node={target} />}
+        </>
+      ) : <p>No structures match this filter.</p>}
+      <label className="filter">Ask about facts with
+        <select value={filter} onChange={(e) => useStore.getState().set({ filter: e.target.value as ConfidenceFilter })}>
+          <option value="high">High confidence only</option>
+          <option value="high+moderate">High and moderate</option>
+          <option value="all">All, including contested</option>
+        </select>
+      </label>
+      <p className="hint">{pool.length} structures in the pool. Every mesh label is a name match that hasn't been reviewed yet, so tell Claude if one is wrong.</p>
+    </div>
+  );
+}

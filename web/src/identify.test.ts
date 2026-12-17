@@ -1,0 +1,95 @@
+// Answer checking and Identify questions, run against the shipped dataset.
+import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import { buildDataset } from './data';
+import { editDistance, gradeItems, matchAnswer, normalize } from './answers';
+import { buildQuestions, checkName, gradeAttempt, parseCnNumber } from './identify';
+
+const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
+const ds = buildDataset(read('data/graph.json'), read('data/mesh-map.json'), read('models/head-neck/meshes.json'), read('data/mesh-gaps.json'));
+const N = (id: string) => ds.nodes.get(id)!;
+
+describe('normalize and matching', () => {
+  it('normalizes cranial nerve numbers, case and filler words', () => {
+    expect(normalize('CN 12')).toBe('cn xii');
+    expect(normalize('Cranial nerve VII')).toBe('cn vii');
+    expect(normalize('The Masseter Muscle')).toBe('masseter');
+    expect(editDistance('kitten', 'sitting')).toBe(3);
+  });
+  it('accepts synonyms, CN numbers and a bare name', () => {
+    const t = N('ag:hypoglossal_nerve');
+    for (const s of ['hypoglossal nerve', 'CN 12', 'cn xii', 'Hypoglossal', 'cranial nerve 12']) expect(checkName(ds, t, s).kind, s).toBe('exact');
+  });
+  it('offers "did you mean" for a small typo, not for a different word', () => {
+    expect(checkName(ds, N('ag:hypoglossal_nerve'), 'hypoglosal nerve').kind).toBe('close');
+    expect(checkName(ds, N('ag:hypoglossal_nerve'), 'tongue').kind).not.toBe('exact');
+  });
+  it('recognises the name of a different structure', () => {
+    const m = checkName(ds, N('ag:hypoglossal_nerve'), 'glossopharyngeal nerve');
+    expect(m.kind).toBe('other');
+    if (m.kind === 'other') expect(m.node.id).toBe('ag:glossopharyngeal_nerve');
+  });
+  it('short names need an exact match', () => {
+    expect(matchAnswer('CN XI', [N('ag:hypoglossal_nerve')], [...ds.nodes.values()]).kind).toBe('other');
+  });
+  it('grades list items: hit, typo, unknown', () => {
+    const r = gradeItems('vagus, glosopharyngeal; masseter & foo', [N('ag:vagus_nerve'), N('ag:glossopharyngeal_nerve'), N('ag:accessory_nerve')], ds);
+    expect(r.map((x) => x.kind)).toEqual(['hit', 'close', 'other', 'unknown']);
+  });
+  it('accepts a name without its generic last word', () => {
+    const all = [...ds.nodes.values()];
+    expect(matchAnswer('Endocrine', [N('ag:endocrine_system')], all).kind).toBe('exact');
+    expect(matchAnswer('endocrine', [N('ag:respiratory_system')], all)).toMatchObject({ kind: 'other', node: { id: 'ag:endocrine_system' } });
+    expect(matchAnswer("Bell's palsy", [N('ag:bell_palsy')], all).kind).toBe('exact');
+    expect(matchAnswer('SCM', [N('ag:sternocleidomastoid')], all).kind).toBe('exact');
+    expect(matchAnswer('facial n', [N('ag:facial_nerve')], all).kind).toBe('exact');
+  });
+  it('flags an incomplete name', () => {
+    expect(matchAnswer('rectus', [N('ag:superior_rectus')], [...ds.nodes.values()]).kind).toBe('partial');
+    expect(matchAnswer('nerve', [N('ag:facial_nerve')], [...ds.nodes.values()]).kind).toBe('none');
+  });
+});
+
+describe('identify questions', () => {
+  it('asks the jugular foramen for what passes through it', () => {
+    const qs = buildQuestions(ds, N('ag:jugular_foramen'), 'high+moderate');
+    const q = qs.find((x) => x.id === 'passes_through:in');
+    expect(q?.kind).toBe('list');
+    if (q?.kind !== 'list') return;
+    const fb = gradeAttempt(ds, q.expected.map((f) => f.node), 'CN IX, vagus and accessory');
+    expect(fb.map((f) => f.kind)).toEqual(['hit', 'hit', 'hit']);
+  });
+  it('builds modality and number questions for a cranial nerve', () => {
+    const ids = buildQuestions(ds, N('ag:hypoglossal_nerve'), 'high+moderate').map((q) => q.id);
+    expect(ids).toEqual(expect.arrayContaining(['modality', 'cn', 'innervated_by:in', 'passes_through:out', 'member_of_system:out']));
+  });
+  it('never asks a fact below the filter', () => {
+    for (const n of ds.nodes.values()) for (const q of buildQuestions(ds, n, 'high')) {
+      if (q.kind === 'list') expect(q.expected.every((f) => f.edge.confidence === 'high')).toBe(true);
+      else expect(q.confidence).toBe('high');
+    }
+  });
+  it('answers "nervous system" for a cranial nerve with "yes, and"', () => {
+    const q = buildQuestions(ds, N('ag:trochlear_nerve'), 'high+moderate').find((x) => x.id === 'member_of_system:out');
+    if (q?.kind !== 'list') throw new Error('no systems question');
+    expect(q.prompt).toBe('Which body system is it part of?');
+    expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'Nervous system')).toMatchObject([{ kind: 'more', why: 'broader', node: { id: 'ag:peripheral_nervous_system' } }]);
+    expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'peripheral')).toMatchObject([{ kind: 'more', why: 'partial' }]);
+    expect(gradeAttempt(ds, q.expected.map((f) => f.node), 'PNS')[0].kind).toBe('hit');
+  });
+  it('follows branches for what a nerve innervates', () => {
+    const q = buildQuestions(ds, N('ag:vagus_nerve'), 'high+moderate').find((x) => x.id === 'innervated_by:in');
+    if (q?.kind !== 'list') throw new Error('no innervates question');
+    const ct = q.expected.find((f) => f.node.id === 'ag:cricothyroid');
+    expect(ct?.via?.id).toBe('ag:external_laryngeal_nerve');
+    expect(q.openEnded).toBe(true);
+    // an inherited fact is never more confident than any link in its chain
+    for (const f of [...q.expected, ...q.extra]) if (f.edge.confidence === 'contested') expect(f.confidence).toBe('contested');
+  });
+  it('parses cranial nerve numbers', () => {
+    expect(parseCnNumber('12')).toBe(12);
+    expect(parseCnNumber('XII')).toBe(12);
+    expect(parseCnNumber('CN 7')).toBe(7);
+    expect(parseCnNumber('seven')).toBe(null);
+  });
+});
