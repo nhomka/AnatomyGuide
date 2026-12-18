@@ -55,7 +55,9 @@ interface State {
   related: string[]; // structures shown on the model in green (a linked answer or fact)
   relatedFocus: string[]; // what the camera frames on the next focus, when set
   relatedFrom: string | null; // the linked structure clicked, when what is shown is the bone it is on
-  history: string[]; // Explore: structures visited through links, for Back
+  history: string[];
+  quizDelta: import('./quizView').QuizDelta | null; // what the current quiz question added to the view
+ // Explore: structures visited through links, for Back
   modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
@@ -118,6 +120,7 @@ export const useStore = create<State>((set, get) => ({
   relatedFocus: [],
   relatedFrom: null,
   history: [],
+  quizDelta: null,
   modelsLoaded: 0,
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },

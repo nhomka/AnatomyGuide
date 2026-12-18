@@ -5,11 +5,12 @@ import type { Dataset, GraphNode } from './data';
 import { useStore } from './store';
 import { pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { buildQuestions, checkName, onModel, gradeAttempt, parseCnNumber, relation, type Fact, type Feedback, type Question } from './identify';
-import { Badge, NodeInfo, StudySetLine, layersOf } from './App';
+import { Badge, NodeInfo, StudySetLine } from './App';
 import { useStudy } from './study';
 import { studySetNodes } from './topics';
 import { clearShown, showOnModel } from './related';
-import { SliceQuizOptions, hasBody, showSolid } from './SlicePanel';
+import { applyQuizView } from './quizView';
+import { SliceQuizOptions, hasBody } from './SlicePanel';
 
 export function Identify({ ds }: { ds: Dataset }) {
   const identify = useStore((s) => s.identify);
@@ -25,10 +26,10 @@ export function Identify({ ds }: { ds: Dataset }) {
     const st = useStore.getState();
     const n = pickNext(pool, st.identify.recent);
     if (!n) return;
-    const ids = ds.meshesByNode.get(n.id)!;
-    st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
+    st.set({ selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
     // On a cut face the structure's layer must be solid to be capped; otherwise a ghost layer is enough to see it.
-    if (st.sliceQuiz.on) showSolid(ds, ids); else st.revealLayers(layersOf(ds, ids));
+    // What the last question added to the view is taken away first.
+    applyQuizView(ds, n.id, studySetNodes(ds, st.studySet), st.sliceQuiz.on);
     st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length), shownAt: Date.now() });
     if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
     else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));

@@ -12,6 +12,7 @@ import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
 import { clearShown, goBack, goTo } from './related';
+import { applyQuizView } from './quizView';
 import { onModel } from './identify';
 import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
 import { useStudy } from './study';
@@ -423,15 +424,8 @@ function Quiz({ ds }: { ds: Dataset }) {
     const st = useStore.getState();
     const n = pickNext(pool, st.quiz.recent);
     if (!n) return;
-    // Make the target clickable: its layer solid, its group shown, nothing of it hidden.
-    const ids = ds.meshesByNode.get(n.id)!;
-    const info = ds.meshes.get(ids[0])!;
-    if (st.layers[info.layer] !== 'solid') st.setLayer(info.layer, 'solid');
-    st.set({
-      hiddenGroups: st.hiddenGroups.filter((g) => g !== `${info.layer}/${info.group}`),
-      hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
-      isolated: null,
-    });
+    // Make the target clickable (its layer solid, its group shown), after taking away what the last question added.
+    applyQuizView(ds, n.id, studySetNodes(ds, st.studySet), true);
     st.set({ related: [], relatedFocus: [] });
     st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length), shownAt: Date.now() });
     // On a cut face: move the plane through the new structure.

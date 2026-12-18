@@ -136,7 +136,7 @@ export function applyPreset(ds: Dataset, p: Preset, frame: string[] = []) {
   }
   useStore.getState().set({
     layers, hiddenGroups, hiddenMeshes: [], slice: p.clipY != null ? { axis: 'axial', pos: p.clipY, remove: 1 } : null,
-    selectedNode: null, selectedMesh: null, preset: p.id,
+    selectedNode: null, selectedMesh: null, preset: p.id, quizDelta: null,
     isolated: p.isolate ? [...ds.meshes.keys()].filter((id) => p.isolate!.test(id)) : null,
   });
   const ids = p.focus ? [...ds.meshes.keys()].filter((id) => p.focus!.test(id)) : frame;
