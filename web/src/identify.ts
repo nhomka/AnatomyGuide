@@ -199,3 +199,20 @@ export function gradeAttempt(ds: Dataset, open: GraphNode[], text: string): Feed
     return { typed: r.typed, kind: 'unlisted' };
   });
 }
+
+/** Where an answer can be shown: the structure itself, or for a feature with no mesh (a foramen) the nearest structure it is part of. */
+export function onModel(ds: Dataset, id: string): { node: string; via?: GraphNode } | null {
+  if (ds.meshesByNode.has(id)) return { node: id };
+  const seen = new Set([id]);
+  let frontier = [id];
+  while (frontier.length) {
+    const next: string[] = [];
+    for (const n of frontier) for (const e of ds.out.get(n) ?? []) {
+      if ((e.type !== 'part_of' && e.type !== 'branch_of') || seen.has(e.to)) continue;
+      if (ds.meshesByNode.has(e.to)) return { node: e.to, via: ds.nodes.get(e.to) };
+      seen.add(e.to); next.push(e.to);
+    }
+    frontier = next;
+  }
+  return null;
+}

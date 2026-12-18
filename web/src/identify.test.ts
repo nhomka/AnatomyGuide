@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { buildDataset } from './data';
 import { editDistance, gradeItems, matchAnswer, normalize } from './answers';
 import { search } from './search';
-import { buildQuestions, checkName, gradeAttempt, parseCnNumber } from './identify';
+import { buildQuestions, checkName, gradeAttempt, onModel, parseCnNumber } from './identify';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
 const ds = buildDataset(read('data/graph.json'), read('data/mesh-map.json'), read('models/head-neck/meshes.json'), read('data/mesh-gaps.json'), undefined, read('data/mesh-names.json'));
@@ -42,6 +42,9 @@ describe('normalize and matching', () => {
     expect(matchAnswer('Endocrine', [N('ag:endocrine_system')], all).kind).toBe('exact');
     expect(matchAnswer('endocrine', [N('ag:respiratory_system')], all)).toMatchObject({ kind: 'other', node: { id: 'ag:endocrine_system' } });
     expect(matchAnswer("Bell's palsy", [N('ag:bell_palsy')], all).kind).toBe('exact');
+    // Generic words can be left out of the middle of a name too.
+    expect(matchAnswer('oculomotor palsy', [N('ag:oculomotor_nerve_palsy')], all).kind).toBe('exact');
+    expect(matchAnswer('oculomotor palsy', [N('ag:bell_palsy')], all)).toMatchObject({ kind: 'other', node: { id: 'ag:oculomotor_nerve_palsy' } });
     expect(matchAnswer('SCM', [N('ag:sternocleidomastoid')], all).kind).toBe('exact');
     expect(matchAnswer('facial n', [N('ag:facial_nerve')], all).kind).toBe('exact');
   });
@@ -148,5 +151,12 @@ describe('structures drawn from their parts', () => {
     const belly = ds.meshesByNode.get('ag:anterior_belly_of_digastric')![0];
     expect(ds.meshesByNode.get('ag:digastric')).toContain(belly);
     expect(grade(ds, 'ag:digastric', belly).kind).toBe('part');
+  });
+});
+
+describe('showing answers on the model', () => {
+  it('shows a structure itself, or for an opening with no mesh the bone it is in', () => {
+    expect(onModel(ds, 'ag:masseter')).toEqual({ node: 'ag:masseter' });
+    expect(onModel(ds, 'ag:superior_orbital_fissure')).toMatchObject({ node: 'ag:sphenoid_bone', via: { id: 'ag:sphenoid_bone' } });
   });
 });
