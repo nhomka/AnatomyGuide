@@ -1,0 +1,3579 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Whole-body pass, lower limb: bones and key landmarks, hip/knee/ankle joints and knee ligaments, lumbar
+  and sacral plexus nerves with their muscles, main hip, thigh and leg muscles with actions, arteries, veins, femoral
+  triangle and popliteal fossa.'
+nodes:
+- id: ag:femur
+  kind: structure
+  subtype: bone
+  name: Femur
+  xrefs:
+    fma: FMA:9611
+    uberon: UBERON:0000981
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9611 'Femur' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000981 xref FMA:9611
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:patella
+  kind: structure
+  subtype: bone
+  name: Patella
+  synonyms:
+  - Kneecap
+  xrefs:
+    fma: FMA:24485
+    uberon: UBERON:0002446
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24485 'Patella' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002446 xref FMA:24485
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Largest sesamoid bone, in the quadriceps tendon; articulates only with the femur.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.4 Bones of the Lower Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tibia
+  kind: structure
+  subtype: bone
+  name: Tibia
+  xrefs:
+    fma: FMA:24476
+    uberon: UBERON:0000979
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24476 'Tibia' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000979 xref FMA:24476
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:fibula
+  kind: structure
+  subtype: bone
+  name: Fibula
+  xrefs:
+    fma: FMA:24479
+    uberon: UBERON:0001446
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24479 'Fibula' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001446 xref FMA:24479
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:tarsal_bones
+  kind: structure
+  subtype: bone
+  name: Tarsal bones
+  synonyms:
+  - Tarsal bone
+  - Tarsals
+  xrefs:
+    fma: FMA:24491
+    uberon: UBERON:0001447
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24491 'Tarsal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001447 xref FMA:24491
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Seven: talus, calcaneus, navicular, cuboid and three cuneiforms. The talus forms the ankle joint with
+      the tibia and fibula.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.4 Bones of the Lower Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:talus
+  kind: structure
+  subtype: bone
+  name: Talus
+  xrefs:
+    fma: FMA:9708
+    uberon: UBERON:0002395
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9708 'Talus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002395 xref FMA:9708
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:calcaneus
+  kind: structure
+  subtype: bone
+  name: Calcaneus
+  synonyms:
+  - Heel bone
+  xrefs:
+    fma: FMA:24496
+    uberon: UBERON:0001450
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24496 'Calcaneus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001450 xref FMA:24496
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:navicular_bone_of_foot
+  kind: structure
+  subtype: bone
+  name: Navicular bone of foot
+  synonyms:
+  - Navicular
+  xrefs:
+    fma: FMA:24499
+    uberon: UBERON:0001451
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24499 'Navicular bone of foot' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001451 xref FMA:24499
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cuboid
+  kind: structure
+  subtype: bone
+  name: Cuboid
+  synonyms:
+  - Cuboid bone
+  xrefs:
+    fma: FMA:24527
+    uberon: UBERON:0001455
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24527 'Cuboid bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001455 xref FMA:24527
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:medial_cuneiform
+  kind: structure
+  subtype: bone
+  name: Medial cuneiform
+  synonyms:
+  - Medial cuneiform bone
+  xrefs:
+    fma: FMA:24518
+    uberon: UBERON:0001452
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24518 'Medial cuneiform bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001452 xref FMA:24518
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:intermediate_cuneiform
+  kind: structure
+  subtype: bone
+  name: Intermediate cuneiform
+  synonyms:
+  - Intermediate cuneiform bone
+  xrefs:
+    fma: FMA:24519
+    uberon: UBERON:0001453
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24519 'Intermediate cuneiform bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001453 xref FMA:24519
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lateral_cuneiform
+  kind: structure
+  subtype: bone
+  name: Lateral cuneiform
+  synonyms:
+  - Lateral cuneiform bone
+  xrefs:
+    fma: FMA:24520
+    uberon: UBERON:0001454
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24520 'Lateral cuneiform bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001454 xref FMA:24520
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:metatarsal_bones
+  kind: structure
+  subtype: bone
+  name: Metatarsal bones
+  synonyms:
+  - Metatarsal bone
+  - Metatarsals
+  xrefs:
+    fma: FMA:24492
+    uberon: UBERON:0001448
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24492 'Metatarsal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001448 xref FMA:24492
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:phalanges_of_foot
+  kind: structure
+  subtype: bone
+  name: Phalanges of foot
+  synonyms:
+  - Phalanx of toe
+  xrefs:
+    fma: FMA:24493
+    uberon: UBERON:0001449
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24493 'Phalanx of toe' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001449 xref FMA:24493
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: '14: two in the great toe, three in each other toe'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.4 Bones of the Lower Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:head_of_femur
+  kind: structure
+  subtype: bone_feature
+  name: Head of femur
+  xrefs:
+    fma: FMA:32851
+    uberon: UBERON:0006767
+    ta98: A02.5.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32851 'Head of femur' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006767 xref FMA:32851
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:neck_of_femur
+  kind: structure
+  subtype: bone_feature
+  name: Neck of femur
+  synonyms:
+  - Femoral neck
+  xrefs:
+    fma: FMA:42385
+    uberon: UBERON:0007119
+    ta98: A02.5.04.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:42385 'Neck of femur' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007119 xref FMA:42385
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: Common fracture site; a femoral neck fracture can cut off blood to the femoral head and cause necrosis
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.4 Bones of the Lower Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: common fracture site
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Both citations are OpenStax (one source group).
+- id: ag:greater_trochanter
+  kind: structure
+  subtype: bone_feature
+  name: Greater trochanter
+  xrefs:
+    fma: FMA:32852
+    uberon: UBERON:0002503
+    ta98: A02.5.04.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32852 'Greater trochanter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002503 xref FMA:32852
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lesser_trochanter
+  kind: structure
+  subtype: bone_feature
+  name: Lesser trochanter
+  xrefs:
+    fma: FMA:32853
+    uberon: UBERON:0002504
+    ta98: A02.5.04.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32853 'Lesser trochanter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002504 xref FMA:32853
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:linea_aspera
+  kind: structure
+  subtype: bone_feature
+  name: Linea aspera
+  xrefs:
+    fma: FMA:75101
+    ta98: A02.5.04.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:75101 'Linea aspera' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:medial_condyle_of_femur
+  kind: structure
+  subtype: bone_feature
+  name: Medial condyle of femur
+  xrefs:
+    fma: FMA:32858
+    uberon: UBERON:0009984
+    ta98: A02.5.04.021
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32858 'Medial condyle of femur' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009984 xref FMA:32858
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lateral_condyle_of_femur
+  kind: structure
+  subtype: bone_feature
+  name: Lateral condyle of femur
+  xrefs:
+    fma: FMA:32859
+    uberon: UBERON:0009985
+    ta98: A02.5.04.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32859 'Lateral condyle of femur' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009985 xref FMA:32859
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:adductor_tubercle
+  kind: structure
+  subtype: bone_feature
+  name: Adductor tubercle
+  synonyms:
+  - Adductor tubercle of femur
+  xrefs:
+    fma: FMA:32870
+    ta98: A02.5.04.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32870 'Adductor tubercle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:tibial_tuberosity
+  kind: structure
+  subtype: bone_feature
+  name: Tibial tuberosity
+  xrefs:
+    fma: FMA:35463
+    ta98: A02.5.06.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35463 'Tibial tuberosity' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:medial_malleolus
+  kind: structure
+  subtype: bone_feature
+  name: Medial malleolus
+  xrefs:
+    fma: FMA:35451
+    ta98: A02.5.06.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35451 'Medial malleolus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:lateral_malleolus
+  kind: structure
+  subtype: bone_feature
+  name: Lateral malleolus
+  xrefs:
+    fma: FMA:35502
+    uberon: UBERON:0012291
+    ta98: A02.5.07.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35502 'Lateral malleolus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012291 xref FMA:35502
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:head_of_fibula
+  kind: structure
+  subtype: bone_feature
+  name: Head of fibula
+  xrefs:
+    fma: FMA:321498
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:321498 'Head of fibula' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:hip_joint
+  kind: structure
+  subtype: joint
+  name: Hip joint
+  xrefs:
+    fma: FMA:35178
+    uberon: UBERON:0001486
+    ta98: A03.6.07.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35178 'Hip joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001486 xref FMA:35178
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Ball-and-socket joint; the ligament of the head of the femur carries an artery to the femoral head.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 8.4 Bones of the Lower Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Both citations are OpenStax (one source group).
+- id: ag:knee_joint
+  kind: structure
+  subtype: joint
+  name: Knee joint
+  xrefs:
+    fma: FMA:35175
+    uberon: UBERON:0001485
+    ta98: A03.6.08.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35175 'Knee joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001485 xref FMA:35175
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: A blow to the lateral side of the extended knee can tear the tibial collateral ligament, medial meniscus
+      and ACL ('terrible/unhappy triad')
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ankle_joint
+  kind: structure
+  subtype: joint
+  name: Ankle joint
+  synonyms:
+  - Talocrural joint
+  xrefs:
+    fma: FMA:35195
+    uberon: UBERON:0001488
+    ta98: A03.6.10.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35195 'Ankle joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001488 xref FMA:35195
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: Inversion sprains are most common; the anterior talofibular ligament is injured most often
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:medial_meniscus
+  kind: structure
+  subtype: cartilage
+  name: Medial meniscus
+  xrefs:
+    fma: FMA:44620
+    ta98: A03.6.08.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44620 'Medial meniscus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: Attached to the tibial collateral ligament, so it moves less and is injured far more often than the lateral
+      meniscus
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lateral_meniscus
+  kind: structure
+  subtype: cartilage
+  name: Lateral meniscus
+  xrefs:
+    fma: FMA:44631
+    ta98: A03.6.08.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44631 'Lateral meniscus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:anterior_cruciate_ligament
+  kind: structure
+  subtype: ligament
+  name: Anterior cruciate ligament
+  synonyms:
+  - ACL
+  xrefs:
+    fma: FMA:44614
+    uberon: UBERON:0003671
+    ta98: A03.6.08.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44614 'Anterior cruciate ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003671 xref FMA:44614
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Resists hyperextension of the knee
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:posterior_cruciate_ligament
+  kind: structure
+  subtype: ligament
+  name: Posterior cruciate ligament
+  synonyms:
+  - PCL
+  xrefs:
+    fma: FMA:44617
+    uberon: UBERON:0003680
+    ta98: A03.6.08.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44617 'Posterior cruciate ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003680 xref FMA:44617
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Stops the femur sliding forward off the tibia when the knee is flexed and loaded
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tibial_collateral_ligament
+  kind: structure
+  subtype: ligament
+  name: Tibial collateral ligament
+  synonyms:
+  - Medial collateral ligament
+  - MCL
+  xrefs:
+    fma: FMA:44600
+    ta98: A03.6.08.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44600 'Tibial collateral ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:fibular_collateral_ligament
+  kind: structure
+  subtype: ligament
+  name: Fibular collateral ligament
+  synonyms:
+  - Lateral collateral ligament
+  - LCL
+  xrefs:
+    fma: FMA:9660
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9660 'Fibular collateral ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:patellar_ligament
+  kind: structure
+  subtype: ligament
+  name: Patellar ligament
+  synonyms:
+  - Patellar tendon
+  xrefs:
+    fma: FMA:44581
+    uberon: UBERON:0003676
+    ta98: A03.6.08.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44581 'Patellar ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003676 xref FMA:44581
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lumbar_plexus
+  kind: structure
+  subtype: plexus
+  name: Lumbar plexus
+  synonyms:
+  - Lumbar nerve plexus
+  xrefs:
+    fma: FMA:5908
+    uberon: UBERON:0034987
+    ta98: A14.2.07.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5908 'Lumbar nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0034987 xref FMA:5908
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sacral_plexus
+  kind: structure
+  subtype: plexus
+  name: Sacral plexus
+  synonyms:
+  - Sacral nerve plexus
+  xrefs:
+    fma: FMA:5909
+    uberon: UBERON:0034986
+    ta98: A14.2.07.027
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5909 'Sacral nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0034986 xref FMA:5909
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: L4-S4
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:femoral_nerve
+  kind: structure
+  subtype: nerve
+  name: Femoral nerve
+  xrefs:
+    fma: FMA:16486
+    uberon: UBERON:0001267
+    ta98: A14.2.07.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16486 'Femoral nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001267 xref FMA:16486
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:obturator_nerve
+  kind: structure
+  subtype: nerve
+  name: Obturator nerve
+  xrefs:
+    fma: FMA:16487
+    uberon: UBERON:0005465
+    ta98: A14.2.07.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16487 'Obturator nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005465 xref FMA:16487
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sciatic_nerve
+  kind: structure
+  subtype: nerve
+  name: Sciatic nerve
+  xrefs:
+    fma: FMA:19034
+    uberon: UBERON:0001322
+    ta98: A14.2.07.046
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19034 'Sciatic nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001322 xref FMA:19034
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: L4-S3
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Largest nerve in the body; divides into the tibial and common fibular nerves, the common fibular branching
+      near the top of the popliteal fossa.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: 'Piriformis syndrome: entrapment beneath piriformis with pain, numbness and weakness'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tibial_nerve
+  kind: structure
+  subtype: nerve
+  name: Tibial nerve
+  xrefs:
+    fma: FMA:19035
+    uberon: UBERON:0001323
+    ta98: A14.2.07.058
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19035 'Tibial nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001323 xref FMA:19035
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:common_fibular_nerve
+  kind: structure
+  subtype: nerve
+  name: Common fibular nerve
+  synonyms:
+  - Common peroneal nerve
+  xrefs:
+    fma: FMA:19039
+    uberon: UBERON:0001324
+    ta98: A14.2.07.047
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19039 'Common fibular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001324 xref FMA:19039
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: lesion_sign
+    value: Foot drop; vulnerable at the fibular head, e.g. from a tight cast
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:deep_fibular_nerve
+  kind: structure
+  subtype: nerve
+  name: Deep fibular nerve
+  synonyms:
+  - Deep peroneal nerve
+  xrefs:
+    fma: FMA:44771
+    uberon: UBERON:0035207
+    ta98: A14.2.07.055
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44771 'Deep fibular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035207 xref FMA:44771
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Motor to the anterior leg compartment; sensation between the first and second toes
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:superficial_fibular_nerve
+  kind: structure
+  subtype: nerve
+  name: Superficial fibular nerve
+  synonyms:
+  - Superficial peroneal nerve
+  xrefs:
+    fma: FMA:44699
+    uberon: UBERON:0035526
+    ta98: A14.2.07.050
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44699 'Superficial fibular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035526 xref FMA:44699
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Motor to the lateral leg compartment; sensation over most of the dorsum of the foot
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:superior_gluteal_nerve
+  kind: structure
+  subtype: nerve
+  name: Superior gluteal nerve
+  xrefs:
+    fma: FMA:16510
+    ta98: A14.2.07.031
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16510 'Superior gluteal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: lesion_sign
+    value: 'Gluteus medius and minimus weakness: the hip drops on the side opposite the lesion when standing (Trendelenburg
+      sign)'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:inferior_gluteal_nerve
+  kind: structure
+  subtype: nerve
+  name: Inferior gluteal nerve
+  xrefs:
+    fma: FMA:16511
+    ta98: A14.2.07.032
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16511 'Inferior gluteal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:saphenous_nerve
+  kind: structure
+  subtype: nerve
+  name: Saphenous nerve
+  xrefs:
+    fma: FMA:45262
+    uberon: UBERON:0002475
+    ta98: A14.2.07.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45262 'Saphenous nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002475 xref FMA:45262
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Cutaneous sensation of the medial leg; the continuation of the femoral nerve
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lateral_femoral_cutaneous_nerve
+  kind: structure
+  subtype: nerve
+  name: Lateral femoral cutaneous nerve
+  synonyms:
+  - Lateral cutaneous nerve of thigh
+  xrefs:
+    fma: FMA:16485
+    ta98: A14.2.07.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16485 'Lateral femoral cutaneous nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: lesion_sign
+    value: Numb anterolateral thigh; often injured in anterior-approach hip replacement
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:sural_nerve
+  kind: structure
+  subtype: nerve
+  name: Sural nerve
+  xrefs:
+    fma: FMA:44688
+    uberon: UBERON:0015488
+    ta98: A14.2.07.062
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44688 'Sural nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015488 xref FMA:44688
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Sensation of the posterolateral leg
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:psoas_major
+  kind: structure
+  subtype: muscle
+  name: Psoas major
+  xrefs:
+    fma: FMA:18060
+    uberon: UBERON:0001298
+    ta98: A04.7.02.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18060 'Psoas major' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001298 xref FMA:18060
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the thigh at the hip (raises the knee)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:iliacus
+  kind: structure
+  subtype: muscle
+  name: Iliacus
+  xrefs:
+    fma: FMA:22310
+    uberon: UBERON:0001369
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22310 'Iliacus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001369 xref FMA:22310
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the thigh at the hip (raises the knee)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:gluteus_maximus
+  kind: structure
+  subtype: muscle
+  name: Gluteus maximus
+  xrefs:
+    fma: FMA:22314
+    uberon: UBERON:0001370
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22314 'Gluteus maximus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001370 xref FMA:22314
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Extends the thigh at the hip
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:gluteus_medius
+  kind: structure
+  subtype: muscle
+  name: Gluteus medius
+  xrefs:
+    fma: FMA:22315
+    uberon: UBERON:0001371
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22315 'Gluteus medius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001371 xref FMA:22315
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Abducts the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:gluteus_minimus
+  kind: structure
+  subtype: muscle
+  name: Gluteus minimus
+  xrefs:
+    fma: FMA:22317
+    uberon: UBERON:0008521
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22317 'Gluteus minimus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008521 xref FMA:22317
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:tensor_fasciae_latae
+  kind: structure
+  subtype: muscle
+  name: Tensor fasciae latae
+  xrefs:
+    fma: FMA:22423
+    uberon: UBERON:0001376
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22423 'Tensor fasciae latae' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001376 xref FMA:22423
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:piriformis
+  kind: structure
+  subtype: muscle
+  name: Piriformis
+  xrefs:
+    fma: FMA:19082
+    uberon: UBERON:0008529
+    ta98: A04.7.02.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19082 'Piriformis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008529 xref FMA:19082
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Laterally rotates the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adductor_longus
+  kind: structure
+  subtype: muscle
+  name: Adductor longus
+  xrefs:
+    fma: FMA:22441
+    uberon: UBERON:0000303
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22441 'Adductor longus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000303 xref FMA:22441
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Adducts the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adductor_brevis
+  kind: structure
+  subtype: muscle
+  name: Adductor brevis
+  xrefs:
+    fma: FMA:22442
+    uberon: UBERON:0000368
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22442 'Adductor brevis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000368 xref FMA:22442
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Adducts the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adductor_magnus
+  kind: structure
+  subtype: muscle
+  name: Adductor magnus
+  xrefs:
+    fma: FMA:22443
+    uberon: UBERON:0000370
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22443 'Adductor magnus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000370 xref FMA:22443
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Adducts the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:gracilis
+  kind: structure
+  subtype: muscle
+  name: Gracilis
+  xrefs:
+    fma: FMA:43882
+    uberon: UBERON:0000950
+    ta98: A04.7.02.030
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:43882 'Gracilis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000950 xref FMA:43882
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sartorius
+  kind: structure
+  subtype: muscle
+  name: Sartorius
+  xrefs:
+    fma: FMA:22353
+    uberon: UBERON:0001373
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22353 'Sartorius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001373 xref FMA:22353
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes, abducts and laterally rotates the thigh; flexes the knee
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:quadriceps_femoris
+  kind: structure
+  subtype: muscle
+  name: Quadriceps femoris
+  synonyms:
+  - Quadriceps
+  xrefs:
+    fma: FMA:22428
+    uberon: UBERON:0001377
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22428 'Quadriceps femoris' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001377 xref FMA:22428
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Extends the knee; rectus femoris also flexes the hip
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: All four heads insert through the quadriceps tendon onto the patella, then via the patellar ligament
+      onto the tibial tuberosity.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rectus_femoris
+  kind: structure
+  subtype: muscle
+  name: Rectus femoris
+  xrefs:
+    fma: FMA:22430
+    uberon: UBERON:0001378
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22430 'Rectus femoris' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001378 xref FMA:22430
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:vastus_lateralis
+  kind: structure
+  subtype: muscle
+  name: Vastus lateralis
+  xrefs:
+    fma: FMA:22431
+    uberon: UBERON:0001379
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22431 'Vastus lateralis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001379 xref FMA:22431
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:vastus_medialis
+  kind: structure
+  subtype: muscle
+  name: Vastus medialis
+  xrefs:
+    fma: FMA:22432
+    uberon: UBERON:0001380
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22432 'Vastus medialis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001380 xref FMA:22432
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:vastus_intermedius
+  kind: structure
+  subtype: muscle
+  name: Vastus intermedius
+  xrefs:
+    fma: FMA:22433
+    uberon: UBERON:0014847
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22433 'Vastus intermedius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0014847 xref FMA:22433
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:biceps_femoris
+  kind: structure
+  subtype: muscle
+  name: Biceps femoris
+  xrefs:
+    fma: FMA:22356
+    uberon: UBERON:0001374
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22356 'Biceps femoris' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001374 xref FMA:22356
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the knee and extends the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:semitendinosus
+  kind: structure
+  subtype: muscle
+  name: Semitendinosus
+  xrefs:
+    fma: FMA:22357
+    uberon: UBERON:0001375
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22357 'Semitendinosus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001375 xref FMA:22357
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the knee and extends the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:semimembranosus
+  kind: structure
+  subtype: muscle
+  name: Semimembranosus
+  xrefs:
+    fma: FMA:22438
+    uberon: UBERON:0001381
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22438 'Semimembranosus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001381 xref FMA:22438
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the knee and extends the thigh
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tibialis_anterior
+  kind: structure
+  subtype: muscle
+  name: Tibialis anterior
+  xrefs:
+    fma: FMA:22532
+    uberon: UBERON:0001385
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22532 'Tibialis anterior' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001385 xref FMA:22532
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Dorsiflexes and inverts the foot
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:extensor_digitorum_longus
+  kind: structure
+  subtype: muscle
+  name: Extensor digitorum longus
+  xrefs:
+    fma: FMA:22534
+    uberon: UBERON:0001386
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22534 'Extensor digitorum longus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001386 xref FMA:22534
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Dorsiflexes the foot and extends the toes
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:extensor_hallucis_longus
+  kind: structure
+  subtype: muscle
+  name: Extensor hallucis longus
+  xrefs:
+    fma: FMA:22533
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22533 'Extensor hallucis longus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:fibularis_longus
+  kind: structure
+  subtype: muscle
+  name: Fibularis longus
+  synonyms:
+  - Peroneus longus
+  xrefs:
+    fma: FMA:22539
+    uberon: UBERON:0001387
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22539 'Fibularis longus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001387 xref FMA:22539
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Everts and plantarflexes the foot
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:fibularis_brevis
+  kind: structure
+  subtype: muscle
+  name: Fibularis brevis
+  synonyms:
+  - Peroneus brevis
+  xrefs:
+    fma: FMA:22540
+    uberon: UBERON:0010526
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22540 'Fibularis brevis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010526 xref FMA:22540
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Everts and plantarflexes the foot
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:gastrocnemius
+  kind: structure
+  subtype: muscle
+  name: Gastrocnemius
+  xrefs:
+    fma: FMA:22541
+    uberon: UBERON:0001388
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22541 'Gastrocnemius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001388 xref FMA:22541
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Plantarflexes the foot; assists knee flexion
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:soleus
+  kind: structure
+  subtype: muscle
+  name: Soleus
+  xrefs:
+    fma: FMA:22542
+    uberon: UBERON:0001389
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22542 'Soleus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001389 xref FMA:22542
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Plantarflexes the foot
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tibialis_posterior
+  kind: structure
+  subtype: muscle
+  name: Tibialis posterior
+  xrefs:
+    fma: FMA:51099
+    uberon: UBERON:0001667
+    ta98: A04.7.02.051
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:51099 'Tibialis posterior' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001667 xref FMA:51099
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Plantarflexes the foot
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:popliteus
+  kind: structure
+  subtype: muscle
+  name: Popliteus
+  xrefs:
+    fma: FMA:22590
+    uberon: UBERON:0001391
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22590 'Popliteus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001391 xref FMA:22590
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:calcaneal_tendon
+  kind: structure
+  subtype: tendon
+  name: Calcaneal tendon
+  synonyms:
+  - Achilles tendon
+  xrefs:
+    fma: FMA:51061
+    uberon: UBERON:0003701
+    ta98: A04.7.02.048
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:51061 'Calcaneal tendon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003701 xref FMA:51061
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:deep_femoral_artery
+  kind: structure
+  subtype: artery
+  name: Deep femoral artery
+  synonyms:
+  - Profunda femoris artery
+  - Deep artery of thigh
+  xrefs:
+    fma: FMA:20741
+    uberon: UBERON:0001355
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:20741 'Deep femoral artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001355 xref FMA:20741
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Main supply of the thigh; usually gives the medial circumflex femoral artery.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:popliteal_artery
+  kind: structure
+  subtype: artery
+  name: Popliteal artery
+  xrefs:
+    fma: FMA:77155
+    uberon: UBERON:0002250
+    ta98: A12.2.16.033
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:77155 'Popliteal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002250 xref FMA:77155
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anterior_tibial_artery
+  kind: structure
+  subtype: artery
+  name: Anterior tibial artery
+  xrefs:
+    fma: FMA:43894
+    uberon: UBERON:0001537
+    ta98: A12.2.16.042
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:43894 'Anterior tibial artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001537 xref FMA:43894
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:posterior_tibial_artery
+  kind: structure
+  subtype: artery
+  name: Posterior tibial artery
+  xrefs:
+    fma: FMA:43895
+    uberon: UBERON:0001538
+    ta98: A12.2.16.055
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:43895 'Posterior tibial artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001538 xref FMA:43895
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:fibular_artery
+  kind: structure
+  subtype: artery
+  name: Fibular artery
+  synonyms:
+  - Peroneal artery
+  xrefs:
+    fma: FMA:43921
+    uberon: UBERON:0001540
+    ta98: A12.2.16.071
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:43921 'Peroneal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001540 xref FMA:43921
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:dorsalis_pedis_artery
+  kind: structure
+  subtype: artery
+  name: Dorsalis pedis artery
+  synonyms:
+  - Dorsal artery of foot
+  xrefs:
+    fma: FMA:43915
+    uberon: UBERON:0001539
+    ta98: A12.2.16.048
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:43915 'Dorsalis pedis artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001539 xref FMA:43915
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:femoral_vein
+  kind: structure
+  subtype: vein
+  name: Femoral vein
+  xrefs:
+    fma: FMA:21185
+    uberon: UBERON:0001361
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21185 'Femoral vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001361 xref FMA:21185
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:popliteal_vein
+  kind: structure
+  subtype: vein
+  name: Popliteal vein
+  xrefs:
+    fma: FMA:44327
+    uberon: UBERON:0001544
+    ta98: A12.3.11.028
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44327 'Popliteal vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001544 xref FMA:44327
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:great_saphenous_vein
+  kind: structure
+  subtype: vein
+  name: Great saphenous vein
+  xrefs:
+    fma: FMA:21376
+    uberon: UBERON:0001363
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21376 'Great saphenous vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001363 xref FMA:21376
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: course
+    value: Up the medial leg and thigh, superficial to the fascia lata, through the saphenous opening into the femoral
+      vein
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:small_saphenous_vein
+  kind: structure
+  subtype: vein
+  name: Small saphenous vein
+  xrefs:
+    fma: FMA:44333
+    uberon: UBERON:0001547
+    ta98: A12.3.11.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44333 'Small saphenous vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001547 xref FMA:44333
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:femoral_triangle
+  kind: structure
+  subtype: space
+  name: Femoral triangle
+  xrefs:
+    fma: FMA:58780
+    ta98: A01.2.08.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58780 'Femoral triangle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: 'Bounded by the inguinal ligament, sartorius and adductor longus. Contents lateral to medial: femoral
+      nerve, artery, vein, lymphatics (NAVeL); the nerve lies outside the femoral sheath.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:inguinal_ligament
+  kind: structure
+  subtype: ligament
+  name: Inguinal ligament
+  xrefs:
+    fma: FMA:19855
+    uberon: UBERON:0006204
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19855 'Inguinal ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006204 xref FMA:19855
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:popliteal_fossa
+  kind: structure
+  subtype: space
+  name: Popliteal fossa
+  xrefs:
+    fma: FMA:22525
+    uberon: UBERON:0013069
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22525 'Popliteal fossa' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0013069 xref FMA:22525
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Contents from superficial to deep: tibial nerve, popliteal vein, popliteal artery; the common fibular
+      nerve runs along biceps femoris; the small saphenous vein ends here.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adductor_hiatus
+  kind: structure
+  subtype: space
+  name: Adductor hiatus
+  xrefs:
+    fma: FMA:58784
+    ta98: A04.7.03.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58784 'Adductor hiatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:iliotibial_tract
+  kind: structure
+  subtype: fascia
+  name: Iliotibial tract
+  synonyms:
+  - IT band
+  xrefs:
+    fma: FMA:51048
+    ta98: A04.7.03.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:51048 'Iliotibial tract' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+edges:
+- type: part_of
+  from: ag:talus
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:calcaneus
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:navicular_bone_of_foot
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:cuboid
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:medial_cuneiform
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:intermediate_cuneiform
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:lateral_cuneiform
+  to: ag:tarsal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:head_of_femur
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:32851 -> FMA:9611: regional_part_of Proximal epiphysis of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006767 -> UBERON:0000981: part_of proximal epiphysis of femur > is_a epiphysis of femur >
+      part_of femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:neck_of_femur
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:42385 -> FMA:9611: regional_part_of Proximal metaphysis of femur > regional_part_of Diaphysis
+      of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0007119 -> UBERON:0000981: part_of proximal metaphysis of femur > is_a metaphysis of femur
+      > part_of diaphysis of femur > part_of femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:greater_trochanter
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:32852 -> FMA:9611: regional_part_of Proximal epiphysis of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002503 -> UBERON:0000981: is_a trochanter > part_of femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lesser_trochanter
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:32853 -> FMA:9611: regional_part_of Proximal epiphysis of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002504 -> UBERON:0000981: is_a trochanter > part_of femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:linea_aspera
+  to: ag:femur
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:medial_condyle_of_femur
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:32858 -> FMA:9611: regional_part_of Distal epiphysis of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0009984 -> UBERON:0000981: is_a condyle of femur > part_of distal epiphysis of femur > is_a
+      epiphysis of femur > part_of femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lateral_condyle_of_femur
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:32859 -> FMA:9611: regional_part_of Distal epiphysis of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0009985 -> UBERON:0000981: is_a condyle of femur > part_of distal epiphysis of femur > is_a
+      epiphysis of femur > part_of femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:adductor_tubercle
+  to: ag:femur
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:32870 -> FMA:9611: regional_part_of Medial condyle proper of femur > regional_part_of Medial condyle
+      of femur > regional_part_of Distal epiphysis of femur > regional_part_of Femur'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:tibial_tuberosity
+  to: ag:tibia
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:35463 -> FMA:24476: regional_part_of Proximal epiphysis of tibia > regional_part_of Tibia'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:medial_malleolus
+  to: ag:tibia
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:lateral_malleolus
+  to: ag:fibula
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0012291 -> UBERON:0001446: part_of distal epiphysis of fibula > is_a epiphysis of fibula >
+      part_of fibula'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:head_of_fibula
+  to: ag:fibula
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:medial_meniscus
+  to: ag:knee_joint
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:44620 -> FMA:35175: constitutional_part_of Knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lateral_meniscus
+  to: ag:knee_joint
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:44631 -> FMA:35175: constitutional_part_of Knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:anterior_cruciate_ligament
+  to: ag:knee_joint
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:44614 -> FMA:35175: constitutional_part_of Knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003671 -> UBERON:0001485: is_a cruciate ligament of knee > is_a ligament of knee joint > part_of
+      knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:posterior_cruciate_ligament
+  to: ag:knee_joint
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:44617 -> FMA:35175: constitutional_part_of Knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003680 -> UBERON:0001485: is_a cruciate ligament of knee > is_a ligament of knee joint > part_of
+      knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:tibial_collateral_ligament
+  to: ag:knee_joint
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:44600 -> FMA:35175: constitutional_part_of Medial collateral ligament > constitutional_part_of
+      Knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:fibular_collateral_ligament
+  to: ag:knee_joint
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9660 -> FMA:35175: constitutional_part_of Lateral collateral ligament > constitutional_part_of
+      Knee joint'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:rectus_femoris
+  to: ag:quadriceps_femoris
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:22430 -> FMA:22428: regional_part_of Quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001378 -> UBERON:0001377: part_of quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:vastus_lateralis
+  to: ag:quadriceps_femoris
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:22431 -> FMA:22428: regional_part_of Quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001379 -> UBERON:0001377: part_of quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:vastus_medialis
+  to: ag:quadriceps_femoris
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:22432 -> FMA:22428: regional_part_of Quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001380 -> UBERON:0001377: part_of quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:vastus_intermedius
+  to: ag:quadriceps_femoris
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:22433 -> FMA:22428: regional_part_of Quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0014847 -> UBERON:0001377: part_of quadriceps femoris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: articulates_with
+  from: ag:femur
+  to: ag:hip_bone
+  qualifiers:
+    via: hip joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Both citations are OpenStax (one source group).
+- type: articulates_with
+  from: ag:femur
+  to: ag:tibia
+  qualifiers:
+    via: knee joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Both citations are OpenStax (one source group).
+- type: articulates_with
+  from: ag:femur
+  to: ag:patella
+  qualifiers:
+    via: patellofemoral joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Both citations are OpenStax (one source group).
+- type: articulates_with
+  from: ag:tibia
+  to: ag:fibula
+  qualifiers:
+    via: tibiofibular joints
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Both citations are OpenStax (one source group).
+- type: articulates_with
+  from: ag:tibia
+  to: ag:talus
+  qualifiers:
+    via: ankle joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Both citations are OpenStax (one source group).
+- type: articulates_with
+  from: ag:fibula
+  to: ag:talus
+  qualifiers:
+    via: ankle joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.4 Bones of the Lower Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 9.6 Anatomy of Selected Synovial Joints
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Both citations are OpenStax (one source group).
+- type: branch_of
+  from: ag:sciatic_nerve
+  to: ag:sacral_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19034 branch_of FMA:5909
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:tibial_nerve
+  to: ag:sciatic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19035 branch_of FMA:19034
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:common_fibular_nerve
+  to: ag:sciatic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19039 branch_of FMA:19034
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:deep_fibular_nerve
+  to: ag:common_fibular_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:superficial_fibular_nerve
+  to: ag:common_fibular_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:superior_gluteal_nerve
+  to: ag:sacral_plexus
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:16510 branch_of FMA:5909
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:femoral_nerve
+  to: ag:lumbar_plexus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:saphenous_nerve
+  to: ag:femoral_nerve
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:sural_nerve
+  to: ag:tibial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44688 branch_of FMA:19035
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:rectus_femoris
+  to: ag:femoral_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22430 nerve_supply FMA:52193 'Rectus femoris branch of femoral nerve' (a branch of FMA:16486 Femoral
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior thigh compartment
+- type: innervated_by
+  from: ag:vastus_lateralis
+  to: ag:femoral_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22431 nerve_supply FMA:52196 'Vastus lateralis branch of femoral nerve' (a branch of FMA:16486
+      Femoral nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior thigh compartment
+- type: innervated_by
+  from: ag:vastus_medialis
+  to: ag:femoral_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22432 nerve_supply FMA:52202 'Vastus medialis branch of femoral nerve' (a branch of FMA:16486 Femoral
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior thigh compartment
+- type: innervated_by
+  from: ag:vastus_intermedius
+  to: ag:femoral_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22433 nerve_supply FMA:52199 'Vastus intermedius branch of femoral nerve' (a branch of FMA:16486
+      Femoral nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior thigh compartment
+- type: innervated_by
+  from: ag:sartorius
+  to: ag:femoral_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22353 nerve_supply FMA:45260 'Nerve to sartorius (1)' (a branch of FMA:16486 Femoral nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior thigh compartment
+- type: innervated_by
+  from: ag:adductor_longus
+  to: ag:obturator_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial thigh compartment
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:adductor_brevis
+  to: ag:obturator_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial thigh compartment
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:adductor_magnus
+  to: ag:obturator_nerve
+  qualifiers:
+    part: adductor (obturator) part
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial thigh compartment
+  confidence_note: The hamstring part of adductor magnus is supplied by the tibial division of the sciatic nerve
+    (FMA lists a tibial nerve branch).
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:gracilis
+  to: ag:obturator_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial thigh compartment
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:biceps_femoris
+  to: ag:sciatic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22356 nerve_supply FMA:45403 'Biceps femoris branch of tibial nerve' (a branch of FMA:19034 Sciatic
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: all posterior thigh muscles
+- type: innervated_by
+  from: ag:semitendinosus
+  to: ag:sciatic_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: all posterior thigh muscles
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:semimembranosus
+  to: ag:sciatic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22438 nerve_supply FMA:81033 'Nerve to semimembranosus (n)' (a branch of FMA:19034 Sciatic nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: all posterior thigh muscles
+- type: innervated_by
+  from: ag:gastrocnemius
+  to: ag:tibial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22541 nerve_supply FMA:44691 'Nerve to gastrocnemius' (a branch of FMA:19035 Tibial nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior leg compartment
+- type: innervated_by
+  from: ag:soleus
+  to: ag:tibial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22542 nerve_supply FMA:80461 'Superficial nerve to soleus' (a branch of FMA:19035 Tibial nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior leg compartment
+- type: innervated_by
+  from: ag:tibialis_posterior
+  to: ag:tibial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:51099 nerve_supply FMA:80104 'Nerve to tibialis posterior' (a branch of FMA:19035 Tibial nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior leg compartment
+- type: innervated_by
+  from: ag:popliteus
+  to: ag:tibial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22590 nerve_supply FMA:44700 'Nerve to popliteus' (a branch of FMA:19035 Tibial nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior leg compartment
+- type: innervated_by
+  from: ag:tibialis_anterior
+  to: ag:deep_fibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22532 nerve_supply FMA:80062 'Nerve to tibialis anterior' (a branch of FMA:44771 Deep fibular nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior leg compartment
+- type: innervated_by
+  from: ag:extensor_digitorum_longus
+  to: ag:deep_fibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22534 nerve_supply FMA:80068 'Nerve to extensor digitorum longus' (a branch of FMA:44771 Deep fibular
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior leg compartment
+- type: innervated_by
+  from: ag:extensor_hallucis_longus
+  to: ag:deep_fibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22533 nerve_supply FMA:80065 'Nerve to extensor hallucis longus' (a branch of FMA:44771 Deep fibular
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior leg compartment
+- type: innervated_by
+  from: ag:fibularis_longus
+  to: ag:superficial_fibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22539 nerve_supply FMA:80079 'Nerve to fibularis longus' (a branch of FMA:44699 Superficial fibular
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: lateral leg compartment
+- type: innervated_by
+  from: ag:fibularis_brevis
+  to: ag:superficial_fibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22540 nerve_supply FMA:80082 'Nerve to fibularis brevis' (a branch of FMA:44699 Superficial fibular
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: lateral leg compartment
+- type: innervated_by
+  from: ag:gluteus_medius
+  to: ag:superior_gluteal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22315 nerve_supply FMA:80195 'Nerve to gluteus medius' (a branch of FMA:16510 Superior gluteal
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gluteus medius, minimus and tensor fasciae latae
+- type: innervated_by
+  from: ag:gluteus_minimus
+  to: ag:superior_gluteal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22317 nerve_supply FMA:80192 'Nerve to gluteus minimus' (a branch of FMA:16510 Superior gluteal
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gluteus medius, minimus and tensor fasciae latae
+- type: innervated_by
+  from: ag:tensor_fasciae_latae
+  to: ag:superior_gluteal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22423 nerve_supply FMA:80189 'Nerve to tensor fasciae latae' (a branch of FMA:16510 Superior gluteal
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gluteus medius, minimus and tensor fasciae latae
+- type: innervated_by
+  from: ag:gluteus_maximus
+  to: ag:inferior_gluteal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22314 nerve_supply FMA:80207 'Nerve to gluteus maximus (2)' (a branch of FMA:16511 Inferior gluteal
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gluteal muscles
+  confidence_note: StatPearls says the inferior gluteal nerve supplies 'the gluteal muscles' without naming gluteus
+    maximus.
+- type: continuous_with
+  from: ag:gastrocnemius
+  to: ag:calcaneal_tendon
+  qualifiers:
+    relation: inserts via
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source.
+- type: continuous_with
+  from: ag:soleus
+  to: ag:calcaneal_tendon
+  qualifiers:
+    relation: inserts via
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source.
+- type: continuous_with
+  from: ag:femoral_artery
+  to: ag:popliteal_artery
+  qualifiers:
+    relation: continues as
+    site: adductor hiatus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:femoral_artery
+  to: ag:adductor_hiatus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:deep_femoral_artery
+  to: ag:femoral_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:20741 branch_of FMA:70248
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:anterior_tibial_artery
+  to: ag:popliteal_artery
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:posterior_tibial_artery
+  to: ag:popliteal_artery
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: via a common tibiofibular trunk
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:fibular_artery
+  to: ag:posterior_tibial_artery
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: from the common trunk with the posterior tibial
+  confidence_note: StatPearls describes the fibular artery arising from a tibiofibular trunk shared with the posterior
+    tibial artery.
+- type: continuous_with
+  from: ag:anterior_tibial_artery
+  to: ag:dorsalis_pedis_artery
+  qualifiers:
+    relation: continues as
+    site: ankle
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: tributary_of
+  from: ag:great_saphenous_vein
+  to: ag:femoral_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21376 tributary_of FMA:21185
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: via the saphenous opening
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:small_saphenous_vein
+  to: ag:popliteal_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44333 tributary_of FMA:44327
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:femoral_vein
+  to: ag:external_iliac_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21185 tributary_of FMA:18883
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: becomes the external iliac vein
+- type: tributary_of
+  from: ag:popliteal_vein
+  to: ag:femoral_vein
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: becomes the femoral vein
+  confidence_note: FMA files the popliteal vein as a tributary of the deep femoral vein.
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:femoral_nerve
+  to: ag:femoral_triangle
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:femoral_artery
+  to: ag:femoral_triangle
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:femoral_vein
+  to: ag:femoral_triangle
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Abdomen and Pelvis: Femoral Region, StatPearls article 35962'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:popliteal_artery
+  to: ag:popliteal_fossa
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:popliteal_vein
+  to: ag:popliteal_fossa
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:tibial_nerve
+  to: ag:popliteal_fossa
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls article 32247'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: member_of_system
+  from: ag:femoral_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001267 -> UBERON:0000010: is_a leg nerve > is_a hindlimb nerve > is_a limb nerve > is_a nerve
+      > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:obturator_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005465 -> UBERON:0000010: is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:sciatic_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001322 -> UBERON:0000010: is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:tibial_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001323 -> UBERON:0000010: is_a leg nerve > is_a hindlimb nerve > is_a limb nerve > is_a nerve
+      > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:common_fibular_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001324 -> UBERON:0000010: is_a fibular nerve > is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:popliteal_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002250 -> UBERON:0004535: is_a artery > is_a arterial blood vessel > part_of arterial system
+      > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:anterior_tibial_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:43894 -> FMA:7161: regional_part_of External iliac artery > regional_part_of Common iliac artery
+      > regional_part_of Systemic arterial tree > regional_part_of Systemic arterial system > regional_part_of Cardiovascular
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001537 -> UBERON:0004535: is_a tibial artery > is_a artery > is_a arterial blood vessel >
+      part_of arterial system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:posterior_tibial_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:43895 -> FMA:7161: regional_part_of External iliac artery > regional_part_of Common iliac artery
+      > regional_part_of Systemic arterial tree > regional_part_of Systemic arterial system > regional_part_of Cardiovascular
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001538 -> UBERON:0004535: is_a tibial artery > is_a artery > is_a arterial blood vessel >
+      part_of arterial system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:femoral_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001361 -> UBERON:0004535: is_a vein > is_a venous blood vessel > part_of venous system > is_a
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:great_saphenous_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001363 -> UBERON:0004535: is_a saphenous vein > is_a superficial vein > part_of vasculature
+      of integument > is_a vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
