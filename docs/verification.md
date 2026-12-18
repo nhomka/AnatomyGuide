@@ -96,6 +96,16 @@ These are the reason a single source is never shown as high confidence:
   angle) and record the difference as a confidence note.
 - OpenStax Table 11.4 lists the temporomandibular joint as an insertion of the
   medial pterygoid. Not encoded.
+- OpenStax 13.4 says the axillary nerve branches from the radial nerve. Both
+  are terminal branches of the posterior cord (Radiopaedia, StatPearls). Not
+  encoded.
+- StatPearls upper limb nerves (22525) says the lower subscapular nerve
+  supplies teres minor. FMA gives teres major; teres minor is supplied by the
+  axillary nerve in the same article. The teres major edge ships provisional
+  on FMA with a confidence note.
+- OpenStax 25.3 gives the renal hilum order, anterior to posterior, as artery,
+  vein, pelvis; the usual teaching is vein, artery, pelvis. Neither is encoded
+  until Nathan checks.
 
 ## Attachment rule
 
