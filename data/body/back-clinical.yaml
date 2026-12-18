@@ -1,0 +1,170 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: Back and trunk wall clinical batch.
+nodes:
+- id: ag:lumbar_disc_herniation
+  kind: pathology
+  name: Lumbar disc herniation
+  synonyms:
+  - Herniated lumbar disc
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Lumbar Disc Herniation, StatPearls article 24453
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: clinical_pearl
+    value: About 95% occur at L4-L5 or L5-S1.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Lumbar Disc Herniation, StatPearls article 24453
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Herniation is usually posterolateral, where the anulus fibrosus is thinner and the posterior longitudinal
+      ligament gives no support. A posterolateral L4-L5 herniation compresses the traversing L5 root; a far lateral
+      one compresses the exiting L4 root.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Lumbar Disc Herniation, StatPearls article 24453
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: classic_presentation
+    value: Low back pain with radicular pain, numbness or weakness in the affected root's distribution, worse with
+      coughing, straining or sitting.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Lumbar Disc Herniation, StatPearls article 24453
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cauda_equina_syndrome
+  kind: pathology
+  name: Cauda equina syndrome
+  depth: boards
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cauda equina syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Saddle (perianal) numbness with bladder, bowel or sexual dysfunction, often with back pain, sciatica
+      and leg weakness.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: cauda equina syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: A surgical emergency; decompression within 24 hours gives the best outcomes.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: cauda equina syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:hiatal_hernia
+  kind: pathology
+  name: Hiatal hernia
+  synonyms:
+  - Hiatus hernia
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hiatal Hernia, StatPearls article 22859
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: hiatus hernia'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: Sliding hernias (over 90%) carry the gastroesophageal junction up through the hiatus; in a paraesophageal
+      hernia the junction stays in place and part of the stomach rolls up beside it.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Hiatal Hernia, StatPearls article 22859
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: hiatus hernia'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: classic_presentation
+    value: Heartburn and regurgitation from reflux; large hernias can cause dysphagia and chest pain.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Hiatal Hernia, StatPearls article 22859
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: affects
+  from: ag:lumbar_disc_herniation
+  to: ag:intervertebral_disc
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Lumbar Disc Herniation, StatPearls article 24453
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:lumbar_disc_herniation
+  to: ag:nucleus_pulposus
+  qualifiers:
+    relation: herniates through the anulus fibrosus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Lumbar Disc Herniation, StatPearls article 24453
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:cauda_equina_syndrome
+  to: ag:cauda_equina
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cauda equina syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:hiatal_hernia
+  to: ag:esophageal_hiatus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hiatal Hernia, StatPearls article 22859
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: hiatus hernia'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:hiatal_hernia
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hiatal Hernia, StatPearls article 22859
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: hiatus hernia'
+    checked_on: '2026-12-18'
+    checked_by: claude

@@ -524,6 +524,16 @@ nodes:
     locator: UBERON:0003673 xref FMA:13423
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: In lumbar puncture the needle passes skin, supraspinous and interspinous ligaments, then the ligamentum
+      flavum (a felt "pop"), the epidural space, dura and arachnoid into the subarachnoid space.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Lumbar Puncture, StatPearls article 24460
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:ligamentum_nuchae
   kind: structure
   subtype: ligament
@@ -653,6 +663,15 @@ nodes:
     citations:
     - source: radiopaedia
       locator: 'Radiopaedia: Conus medullaris'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Lumbar puncture is done at L3-L4 or L4-L5, below the end of the conus (about L1), to avoid injuring the
+      cord.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Lumbar Puncture, StatPearls article 24460
       checked_on: '2026-12-18'
       checked_by: claude
 - id: ag:cauda_equina
