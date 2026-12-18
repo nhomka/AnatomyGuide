@@ -400,12 +400,17 @@ nodes:
   attributes:
   - key: action
     value: Lengthens and tenses the vocal folds, raising pitch
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
       checked_on: '2026-12-18'
       checked_by: claude
+    - source: radiopaedia
+      locator: Radiopaedia article 44432 (intrinsic muscles of the larynx)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: tenses the vocal ligaments, raising pitch
 - id: ag:posterior_cricoarytenoid
   kind: structure
   subtype: muscle
@@ -430,7 +435,7 @@ nodes:
   attributes:
   - key: action
     value: The only abductor of the vocal folds.
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
@@ -442,6 +447,11 @@ nodes:
       checked_on: '2026-12-18'
       checked_by: claude
       note: abduct and open the vocal folds
+    - source: radiopaedia
+      locator: Radiopaedia article 44432 (intrinsic muscles of the larynx)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: the only abductor
 - id: ag:lateral_cricoarytenoid
   kind: structure
   subtype: muscle
@@ -466,12 +476,17 @@ nodes:
   attributes:
   - key: action
     value: Adducts the vocal folds
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
       checked_on: '2026-12-18'
       checked_by: claude
+    - source: radiopaedia
+      locator: Radiopaedia article 44432 (intrinsic muscles of the larynx)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: the principal adductor
 - id: ag:thyroarytenoid
   kind: structure
   subtype: muscle
@@ -496,12 +511,17 @@ nodes:
   attributes:
   - key: action
     value: Relaxes and approximates the vocal folds
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
       checked_on: '2026-12-18'
       checked_by: claude
+    - source: radiopaedia
+      locator: Radiopaedia article 44432 (intrinsic muscles of the larynx)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: slackens the vocal ligaments, lowering pitch
 - id: ag:tensor_veli_palatini
   kind: structure
   subtype: muscle

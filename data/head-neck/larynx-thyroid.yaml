@@ -412,12 +412,17 @@ nodes:
   attributes:
   - key: action
     value: Adducts the vocal folds
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
       checked_on: '2026-12-18'
       checked_by: claude
+    - source: radiopaedia
+      locator: Radiopaedia article 44432 (intrinsic muscles of the larynx)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: draws the arytenoid cartilages together
   - key: note_for_learners
     value: The only unpaired intrinsic muscle of the larynx.
     status: provisional
@@ -450,12 +455,17 @@ nodes:
   attributes:
   - key: action
     value: Adducts the vocal folds
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
       checked_on: '2026-12-18'
       checked_by: claude
+    - source: radiopaedia
+      locator: Radiopaedia article 44432 (intrinsic muscles of the larynx)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: draws the arytenoid cartilages together
 - id: ag:superior_laryngeal_artery
   kind: structure
   subtype: artery

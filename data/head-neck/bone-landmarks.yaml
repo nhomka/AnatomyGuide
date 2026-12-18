@@ -1,0 +1,1242 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Bone landmarks (mandible, temporal, sphenoid, maxilla, hyoid, thyroid cartilage, sternum, clavicle,
+  scapula) and the origins and insertions of head and neck muscles. Where OpenStax names only the bone, it is mentioned
+  in the review_note, not cited.
+nodes:
+- id: ag:sternum
+  kind: structure
+  subtype: bone
+  name: Sternum
+  xrefs:
+    fma: FMA:7485
+    uberon: UBERON:0000975
+    ta98: A02.3.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7485 'Sternum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000975 xref FMA:7485
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:manubrium
+  kind: structure
+  subtype: bone_feature
+  name: Manubrium
+  synonyms:
+  - Manubrium of sternum
+  xrefs:
+    fma: FMA:7486
+    uberon: UBERON:0002205
+    ta98: A02.3.03.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7486 'Manubrium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002205 xref FMA:7486
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:clavicle
+  kind: structure
+  subtype: bone
+  name: Clavicle
+  xrefs:
+    fma: FMA:13321
+    uberon: UBERON:0001105
+    ta98: A02.4.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13321 'Clavicle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001105 xref FMA:13321
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:scapula
+  kind: structure
+  subtype: bone
+  name: Scapula
+  xrefs:
+    fma: FMA:13394
+    uberon: UBERON:0006849
+    ta98: A02.4.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13394 'Scapula' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006849 xref FMA:13394
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:temporomandibular_joint
+  kind: structure
+  subtype: joint
+  name: Temporomandibular joint
+  synonyms:
+  - TMJ
+  xrefs:
+    fma: FMA:54832
+    uberon: UBERON:0003700
+    ta98: A03.1.07.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54832 'Temporomandibular joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003700 xref FMA:54832
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:zygomatic_arch
+  kind: structure
+  subtype: bone_feature
+  name: Zygomatic arch
+  xrefs:
+    fma: FMA:53120
+    uberon: UBERON:0002500
+    ta98: A02.1.00.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53120 'Zygomatic arch' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002500 xref FMA:53120
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:temporal_fossa
+  kind: structure
+  subtype: bone_feature
+  name: Temporal fossa
+  xrefs:
+    fma: FMA:314557
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:314557 'Temporal fossa' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:coronoid_process_of_mandible
+  kind: structure
+  subtype: bone_feature
+  name: Coronoid process of mandible
+  synonyms:
+  - Coronoid process
+  xrefs:
+    fma: FMA:52833
+    uberon: UBERON:0004660
+    ta98: A02.1.15.032
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52833 'Coronoid process of mandible' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004660 xref FMA:52833
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:ramus_of_mandible
+  kind: structure
+  subtype: bone_feature
+  name: Ramus of mandible
+  synonyms:
+  - Mandibular ramus
+  xrefs:
+    fma: FMA:52828
+    uberon: UBERON:0000401
+    ta98: A02.1.15.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52828 'Ramus of mandible' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000401 xref FMA:52828
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:angle_of_mandible
+  kind: structure
+  subtype: bone_feature
+  name: Angle of mandible
+  synonyms:
+  - Gonial angle
+  xrefs:
+    fma: FMA:294636
+    uberon: UBERON:0006959
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:294636 'Angle of mandible' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006959 xref FMA:294636
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:condylar_process_of_mandible
+  kind: structure
+  subtype: bone_feature
+  name: Condylar process of mandible
+  synonyms:
+  - Mandibular condyle
+  xrefs:
+    fma: FMA:52836
+    uberon: UBERON:0004657
+    ta98: A02.1.15.035
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52836 'Condylar process of mandible' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004657 xref FMA:52836
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:pterygoid_fovea
+  kind: structure
+  subtype: bone_feature
+  name: Pterygoid fovea
+  synonyms:
+  - Pterygoid fossa of mandible
+  xrefs:
+    fma: FMA:59478
+    ta98: A02.1.15.038
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59478 'Pterygoid fovea' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Lateral Pterygoid Muscle, StatPearls article 24106
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:mylohyoid_line
+  kind: structure
+  subtype: bone_feature
+  name: Mylohyoid line
+  xrefs:
+    fma: FMA:53119
+    ta98: A02.1.15.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53119 'Mylohyoid line' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:digastric_fossa
+  kind: structure
+  subtype: bone_feature
+  name: Digastric fossa
+  xrefs:
+    fma: FMA:320582
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:320582 'Digastric fossa' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:inferior_mental_spine
+  kind: structure
+  subtype: bone_feature
+  name: Inferior mental spine
+  synonyms:
+  - Inferior genial spine
+  - Inferior genial tubercle
+  xrefs:
+    fma: FMA:59433
+    ta98: A02.1.15.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59433 'Inferior mental spine' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:lateral_pterygoid_plate
+  kind: structure
+  subtype: bone_feature
+  name: Lateral plate of pterygoid process
+  synonyms:
+  - Lateral pterygoid plate
+  xrefs:
+    fma: FMA:54687
+    uberon: UBERON:0010389
+    ta98: A02.1.05.043
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54687 'Lateral plate of pterygoid process' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010389 xref FMA:54687
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_wing_of_sphenoid
+  kind: structure
+  subtype: bone_feature
+  name: Greater wing of sphenoid
+  synonyms:
+  - Greater wing of sphenoid bone
+  xrefs:
+    fma: FMA:52868
+    uberon: UBERON:0006721
+    ta98: A02.1.05.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52868 'Greater wing of sphenoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006721 xref FMA:52868
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:maxillary_tuberosity
+  kind: structure
+  subtype: bone_feature
+  name: Maxillary tuberosity
+  synonyms:
+  - Tuberosity of maxilla
+  xrefs:
+    fma: FMA:57731
+    ta98: A02.1.12.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57731 'Maxillary tuberosity' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:mastoid_process
+  kind: structure
+  subtype: bone_feature
+  name: Mastoid process
+  xrefs:
+    fma: FMA:52872
+    uberon: UBERON:0011220
+    ta98: A02.1.06.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52872 'Mastoid process' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011220 xref FMA:52872
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Sternocleidomastoid Muscle, StatPearls article 32320'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Table 11.5 (muscles that move the head)
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:mastoid_notch
+  kind: structure
+  subtype: bone_feature
+  name: Mastoid notch
+  synonyms:
+  - Digastric notch
+  xrefs:
+    fma: FMA:55493
+    ta98: A02.1.06.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55493 'Mastoid notch' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:styloid_process
+  kind: structure
+  subtype: bone_feature
+  name: Styloid process of temporal bone
+  synonyms:
+  - Styloid process
+  xrefs:
+    fma: FMA:52877
+    uberon: UBERON:0003960
+    ta98: A02.1.06.047
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52877 'Styloid process of temporal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003960 xref FMA:52877
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_nuchal_line
+  kind: structure
+  subtype: bone_feature
+  name: Superior nuchal line
+  xrefs:
+    fma: FMA:53108
+    uberon: UBERON:0014803
+    ta98: A02.1.04.025
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53108 'Superior nuchal line' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0014803 xref FMA:53108
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:body_of_hyoid
+  kind: structure
+  subtype: bone_feature
+  name: Body of hyoid bone
+  xrefs:
+    fma: FMA:59495
+    uberon: UBERON:0003999
+    ta98: A02.1.16.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59495 'Body of hyoid bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003999 xref FMA:59495
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_horn_of_hyoid
+  kind: structure
+  subtype: bone_feature
+  name: Greater horn of hyoid bone
+  synonyms:
+  - Greater cornu
+  xrefs:
+    fma: FMA:59496
+    uberon: UBERON:0003997
+    ta98: A02.1.16.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59496 'Greater horn of hyoid bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003997 xref FMA:59496
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:oblique_line_of_thyroid_cartilage
+  kind: structure
+  subtype: bone_feature
+  name: Oblique line of thyroid cartilage
+  xrefs:
+    fma: FMA:55289
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55289 'Oblique line of thyroid cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+edges:
+- type: part_of
+  from: ag:manubrium
+  to: ag:sternum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7486 -> FMA:7485: regional_part_of Sternum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002205 -> UBERON:0000975: part_of sternum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:zygomatic_arch
+  to: ag:skull
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002500 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:coronoid_process_of_mandible
+  to: ag:mandible
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0004660 -> UBERON:0001684: part_of mandibular ramus > part_of mandible'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+- type: part_of
+  from: ag:ramus_of_mandible
+  to: ag:mandible
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000401 -> UBERON:0001684: part_of mandible'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+- type: part_of
+  from: ag:angle_of_mandible
+  to: ag:mandible
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0006959 -> UBERON:0001684: part_of mandible'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+- type: part_of
+  from: ag:condylar_process_of_mandible
+  to: ag:mandible
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0004657 -> UBERON:0001684: part_of mandibular ramus > part_of mandible'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+- type: part_of
+  from: ag:pterygoid_fovea
+  to: ag:mandible
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:mylohyoid_line
+  to: ag:mandible
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:digastric_fossa
+  to: ag:mandible
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:inferior_mental_spine
+  to: ag:mandible
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:59433 -> FMA:52748: regional_part_of Base of mandible > regional_part_of Body of mandible > regional_part_of
+      Mandible'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: landmark of the mandible
+- type: part_of
+  from: ag:lateral_pterygoid_plate
+  to: ag:sphenoid_bone
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0010389 -> UBERON:0001677: part_of sphenoid bone pterygoid process > part_of sphenoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:greater_wing_of_sphenoid
+  to: ag:sphenoid_bone
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0006721 -> UBERON:0001677: part_of sphenoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:mastoid_process
+  to: ag:temporal_bone
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0011220 -> UBERON:0001678: part_of temporal bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:styloid_process
+  to: ag:temporal_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52877 -> FMA:52737: regional_part_of Temporal bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003960 -> UBERON:0001678: part_of temporal bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:superior_nuchal_line
+  to: ag:occipital_bone
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0014803 -> UBERON:0001676: is_a nuchal line attachment site > part_of occipital bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:body_of_hyoid
+  to: ag:hyoid_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:59495 -> FMA:52749: regional_part_of Hyoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003999 -> UBERON:0001685: is_a zone of hyoid bone > part_of hyoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:greater_horn_of_hyoid
+  to: ag:hyoid_bone
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003997 -> UBERON:0001685: is_a zone of hyoid bone > part_of hyoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only.
+- type: origin
+  from: ag:masseter
+  to: ag:zygomatic_arch
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: deep part from the zygomatic arch; superficial part from the temporal process of the zygomatic bone
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: zygomatic arch
+- type: insertion
+  from: ag:masseter
+  to: ag:angle_of_mandible
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: superficial part
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: mandible.'
+- type: insertion
+  from: ag:masseter
+  to: ag:ramus_of_mandible
+  qualifiers:
+    site: lateral surface
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: lateral surface of the ramus
+  confidence_note: The StatPearls mandible article calls the lateral ramus the masseter's 'origin' and also places
+    it on the coronoid process; we follow the StatPearls masseter article (origin zygomatic arch, insertion ramus
+    and angle).
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: mandible.'
+- type: origin
+  from: ag:temporalis
+  to: ag:temporal_fossa
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49006 muscle_origin FMA:75307 Wall of temporal fossa
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: floor of the temporal fossa
+- type: insertion
+  from: ag:temporalis
+  to: ag:coronoid_process_of_mandible
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: mandible.'
+- type: origin
+  from: ag:medial_pterygoid
+  to: ag:lateral_pterygoid_plate
+  qualifiers:
+    site: medial surface
+    head: deep
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial surface of the lateral pterygoid plate
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: sphenoid bone.'
+- type: origin
+  from: ag:medial_pterygoid
+  to: ag:maxillary_tuberosity
+  qualifiers:
+    head: superficial
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: maxilla.'
+- type: insertion
+  from: ag:medial_pterygoid
+  to: ag:ramus_of_mandible
+  qualifiers:
+    site: medial surface
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Masseter Muscle, StatPearls article 36340
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial surface of the ramus
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: mandible.'
+- type: origin
+  from: ag:lateral_pterygoid
+  to: ag:greater_wing_of_sphenoid
+  qualifiers:
+    head: superior
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Lateral Pterygoid Muscle, StatPearls article 24106
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: infratemporal surface of the greater wing
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: pterygoid process of
+    sphenoid bone.'
+- type: origin
+  from: ag:lateral_pterygoid
+  to: ag:lateral_pterygoid_plate
+  qualifiers:
+    head: inferior
+    site: lateral surface
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Lateral Pterygoid Muscle, StatPearls article 24106
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: lateral surface of the lateral plate
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: pterygoid process of
+    sphenoid bone.'
+- type: insertion
+  from: ag:lateral_pterygoid
+  to: ag:pterygoid_fovea
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Lateral Pterygoid Muscle, StatPearls article 24106
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.4 (muscles that move the lower jaw)) names only the bone: mandible.'
+- type: insertion
+  from: ag:lateral_pterygoid
+  to: ag:temporomandibular_joint
+  qualifiers:
+    site: articular disc and capsule
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Lateral Pterygoid Muscle, StatPearls article 24106
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: articular disc and joint capsule
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Infratemporal Fossa, StatPearls article 32175'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: joint capsule
+  confidence_note: StatPearls notes that the exact posterior attachment of the superior head is debated; all agree
+    some fibers reach the articular disc.
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:anterior_belly_of_digastric
+  to: ag:digastric_fossa
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:posterior_belly_of_digastric
+  to: ag:mastoid_notch
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: insertion
+  from: ag:digastric
+  to: ag:hyoid_bone
+  qualifiers:
+    via: intermediate tendon
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: both bellies insert into an intermediate tendon attached to the hyoid
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:stylohyoid
+  to: ag:styloid_process
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: insertion
+  from: ag:stylohyoid
+  to: ag:body_of_hyoid
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:mylohyoid
+  to: ag:mylohyoid_line
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: insertion
+  from: ag:mylohyoid
+  to: ag:body_of_hyoid
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:geniohyoid
+  to: ag:inferior_mental_spine
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: insertion
+  from: ag:geniohyoid
+  to: ag:body_of_hyoid
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:sternohyoid
+  to: ag:manubrium
+  qualifiers:
+    site: posterior surface
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior surface of the manubrium
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Muscles of the Anterior Neck) names only the bone: figure description names the clavicle.'
+- type: insertion
+  from: ag:sternohyoid
+  to: ag:body_of_hyoid
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:sternothyroid
+  to: ag:manubrium
+  qualifiers:
+    site: posterior surface
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Muscles of the Anterior Neck) names only the bone: figure description: sternum.'
+- type: insertion
+  from: ag:sternothyroid
+  to: ag:oblique_line_of_thyroid_cartilage
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:thyrohyoid
+  to: ag:oblique_line_of_thyroid_cartilage
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: insertion
+  from: ag:thyrohyoid
+  to: ag:body_of_hyoid
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: insertion
+  from: ag:thyrohyoid
+  to: ag:greater_horn_of_hyoid
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:omohyoid
+  to: ag:scapula
+  qualifiers:
+    belly: inferior
+    site: superior border
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: 'figure description: scapula'
+- type: insertion
+  from: ag:omohyoid
+  to: ag:hyoid_bone
+  qualifiers:
+    belly: superior
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far.
+- type: origin
+  from: ag:sternocleidomastoid
+  to: ag:manubrium
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Sternocleidomastoid Muscle, StatPearls article 32320'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: upper edge of the manubrium
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.5 (muscles that move the head)) names only the bone: sternum.'
+- type: origin
+  from: ag:sternocleidomastoid
+  to: ag:clavicle
+  qualifiers:
+    site: medial part
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Sternocleidomastoid Muscle, StatPearls article 32320'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: medial quarter of the clavicle
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Table 11.5 (muscles that move the head)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: clavicle
+- type: insertion
+  from: ag:sternocleidomastoid
+  to: ag:mastoid_process
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Sternocleidomastoid Muscle, StatPearls article 32320'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Table 11.5 (muscles that move the head)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: temporal bone (mastoid process)
+- type: insertion
+  from: ag:sternocleidomastoid
+  to: ag:superior_nuchal_line
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Sternocleidomastoid Muscle, StatPearls article 32320'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior portion of the superior nuchal line
+  review_note: 'Landmark-level detail has one source group (StatPearls). OpenStax (Ch. 11.3 Axial Muscles of the
+    Head, Neck, and Back, Table 11.5 (muscles that move the head)) names only the bone: occipital bone.'
+- type: origin
+  from: ag:genioglossus
+  to: ag:mandible
+  qualifiers:
+    site: superior mental spines
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandible, StatPearls article 24714
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: superior portion of the mental spines
+  review_note: One checked source group so far.

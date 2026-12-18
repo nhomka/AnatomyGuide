@@ -27,8 +27,8 @@ nodes:
     checked_by: claude
   attributes:
   - key: spinal_roots
-    value: C1-C4 anterior rami
-    status: disputed
+    value: C1-C5 anterior rami (C5 contributes to the phrenic nerve)
+    status: verified
     citations:
     - source: statpearls
       locator: StatPearls article 32313 (cervical plexus)
@@ -40,7 +40,13 @@ nodes:
       checked_on: '2026-12-18'
       checked_by: claude
       note: C1 to C5
-    confidence_note: StatPearls gives the roots as C1-C4; OpenStax says the cervical plexus comes from C1-C5.
+    - source: expert-nathan
+      locator: Project thread review, 2026-12-18
+      checked_on: '2026-12-18'
+      checked_by: human:nathan
+      note: C5 (phrenic contribution) counts as a cervical plexus root; sources vary, include it
+    confidence_note: 'Sources differ: StatPearls gives C1-C4 and OpenStax C1-C5. C5 is included because it contributes
+      to the phrenic nerve (expert review).'
 - id: ag:phrenic_nerve
   kind: structure
   subtype: nerve

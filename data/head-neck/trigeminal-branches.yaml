@@ -437,15 +437,18 @@ edges:
 - type: branch_of
   from: ag:nasociliary_nerve
   to: ag:ophthalmic_nerve
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
     checked_on: '2026-12-18'
     checked_by: claude
     note: V1 divides in the orbital apex into the lacrimal, frontal and nasociliary nerves
-  review_note: One checked text source. FMA lists the nasociliary nerve as a branch of the frontal nerve (FMA:52668),
-    which conflicts with StatPearls; we treat the FMA relation as an error.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: nasociliary comes off V1
 - type: branch_of
   from: ag:infraorbital_nerve
   to: ag:maxillary_nerve
@@ -586,15 +589,18 @@ edges:
   to: ag:mandibular_nerve
   qualifiers:
     via: posterior trunk
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
     checked_on: '2026-12-18'
     checked_by: claude
     note: posterior trunk divides into the lingual and inferior alveolar nerves
-  review_note: One checked text source. FMA lists the inferior alveolar nerve as a branch of the lingual nerve (FMA:53243),
-    which conflicts with StatPearls; we treat the FMA relation as an error.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: inferior alveolar comes off V3
 - type: branch_of
   from: ag:mental_nerve
   to: ag:inferior_alveolar_nerve

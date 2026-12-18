@@ -515,73 +515,97 @@ edges:
   to: ag:cavernous_sinus
   qualifiers:
     position: lateral wall
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: StatPearls article 20768 (dural venous sinuses)
     checked_on: '2026-12-18'
     checked_by: claude
-  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: cavernous sinus contains the internal carotid, CN III, IV, VI, V1 and V2
 - type: passes_through
   from: ag:trochlear_nerve
   to: ag:cavernous_sinus
   qualifiers:
     position: lateral wall
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: StatPearls article 20768 (dural venous sinuses)
     checked_on: '2026-12-18'
     checked_by: claude
-  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: cavernous sinus contains the internal carotid, CN III, IV, VI, V1 and V2
 - type: passes_through
   from: ag:ophthalmic_nerve
   to: ag:cavernous_sinus
   qualifiers:
     position: lateral wall
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: StatPearls article 20768 (dural venous sinuses)
     checked_on: '2026-12-18'
     checked_by: claude
-  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: cavernous sinus contains the internal carotid, CN III, IV, VI, V1 and V2
 - type: passes_through
   from: ag:maxillary_nerve
   to: ag:cavernous_sinus
   qualifiers:
     position: lateral wall
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: StatPearls article 20768 (dural venous sinuses)
     checked_on: '2026-12-18'
     checked_by: claude
-  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: cavernous sinus contains the internal carotid, CN III, IV, VI, V1 and V2
 - type: passes_through
   from: ag:abducens_nerve
   to: ag:cavernous_sinus
   qualifiers:
     position: within the sinus, below the internal carotid artery
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: StatPearls article 20768 (dural venous sinuses)
     checked_on: '2026-12-18'
     checked_by: claude
-  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: cavernous sinus contains the internal carotid, CN III, IV, VI, V1 and V2
 - type: passes_through
   from: ag:internal_carotid_artery
   to: ag:cavernous_sinus
   qualifiers:
     position: within the sinus
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: StatPearls article 20768 (dural venous sinuses)
     checked_on: '2026-12-18'
     checked_by: claude
-  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+  - source: expert-nathan
+    locator: Project thread review, 2026-12-18
+    checked_on: '2026-12-18'
+    checked_by: human:nathan
+    note: cavernous sinus contains the internal carotid, CN III, IV, VI, V1 and V2
 - type: member_of_system
   from: ag:superior_sagittal_sinus
   to: ag:cardiovascular_system
