@@ -42,7 +42,7 @@ EDGE_RULES: dict[str, tuple[set[str] | None, set[str] | None]] = {
 # Edge types whose endpoints must be different subtypes are not enforced here;
 # subtype vocab lives in docs/schema.md and is checked as a warning only.
 SUBTYPES = {
-    "bone", "bone_feature", "foramen", "canal", "fissure", "joint", "ligament", "cartilage",
+    "bone", "bone_feature", "foramen", "canal", "fissure", "joint", "ligament", "cartilage", "duct", "region",
     "muscle", "tendon", "fascia",
     "nerve", "cranial_nerve", "nerve_branch", "ganglion", "plexus", "nucleus", "tract", "brain_region",
     "artery", "vein", "venous_sinus", "lymph_node_group", "lymphatic_vessel",

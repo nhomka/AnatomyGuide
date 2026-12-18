@@ -1,0 +1,3726 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Whole-body pass, abdomen: small and large intestine segments, stomach regions, liver lobes, biliary
+  and pancreatic ducts, peritoneum and its folds, celiac/SMA/IMA branches and supply, and the hepatic portal system.'
+nodes:
+- id: ag:duodenum
+  kind: structure
+  subtype: organ
+  name: Duodenum
+  xrefs:
+    fma: FMA:7206
+    uberon: UBERON:0002114
+    ta98: A05.6.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7206 'Duodenum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002114 xref FMA:7206
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: 'Four parts: superior, descending, horizontal and ascending'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: C-shaped around the head of the pancreas. The bile and main pancreatic ducts open into its second (descending)
+      part at the major duodenal papilla.
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Common bile duct'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: peritoneal_relation
+    value: Retroperitoneal (most of it)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:jejunum
+  kind: structure
+  subtype: organ
+  name: Jejunum
+  xrefs:
+    fma: FMA:7207
+    uberon: UBERON:0002115
+    ta98: A05.6.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7207 'Jejunum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002115 xref FMA:7207
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ileum
+  kind: structure
+  subtype: organ
+  name: Ileum
+  xrefs:
+    fma: FMA:7208
+    uberon: UBERON:0002116
+    ta98: A05.6.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7208 'Ileum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002116 xref FMA:7208
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cecum
+  kind: structure
+  subtype: organ
+  name: Cecum
+  synonyms:
+  - Caecum
+  xrefs:
+    fma: FMA:14541
+    uberon: UBERON:0001153
+    ta98: A05.7.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14541 'Cecum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001153 xref FMA:14541
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:appendix
+  kind: structure
+  subtype: organ
+  name: Appendix
+  synonyms:
+  - Vermiform appendix
+  xrefs:
+    fma: FMA:14542
+    uberon: UBERON:0001154
+    ta98: A05.7.02.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14542 'Appendix' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001154 xref FMA:14542
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:colon
+  kind: structure
+  subtype: organ
+  name: Colon
+  xrefs:
+    fma: FMA:14543
+    uberon: UBERON:0001155
+    ta98: A05.7.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14543 'Colon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001155 xref FMA:14543
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ascending_colon
+  kind: structure
+  subtype: organ
+  name: Ascending colon
+  xrefs:
+    fma: FMA:14545
+    uberon: UBERON:0001156
+    ta98: A05.7.03.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14545 'Ascending colon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001156 xref FMA:14545
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: peritoneal_relation
+    value: Retroperitoneal
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:transverse_colon
+  kind: structure
+  subtype: organ
+  name: Transverse colon
+  xrefs:
+    fma: FMA:14546
+    uberon: UBERON:0001157
+    ta98: A05.7.03.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14546 'Transverse colon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001157 xref FMA:14546
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:descending_colon
+  kind: structure
+  subtype: organ
+  name: Descending colon
+  xrefs:
+    fma: FMA:14547
+    uberon: UBERON:0001158
+    ta98: A05.7.03.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14547 'Descending colon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001158 xref FMA:14547
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: peritoneal_relation
+    value: Retroperitoneal
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:sigmoid_colon
+  kind: structure
+  subtype: organ
+  name: Sigmoid colon
+  xrefs:
+    fma: FMA:14548
+    uberon: UBERON:0001159
+    ta98: A05.7.03.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14548 'Sigmoid colon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001159 xref FMA:14548
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:rectum
+  kind: structure
+  subtype: organ
+  name: Rectum
+  xrefs:
+    fma: FMA:14544
+    uberon: UBERON:0001052
+    ta98: A05.7.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14544 'Rectum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001052 xref FMA:14544
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: peritoneal_relation
+    value: Retroperitoneal
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:anal_canal
+  kind: structure
+  subtype: organ
+  name: Anal canal
+  xrefs:
+    fma: FMA:15703
+    uberon: UBERON:0000159
+    ta98: A05.7.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15703 'Anal canal' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000159 xref FMA:15703
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_colic_flexure
+  kind: structure
+  subtype: region
+  name: Right colic flexure
+  synonyms:
+  - Hepatic flexure
+  xrefs:
+    fma: FMA:14550
+    uberon: UBERON:0022277
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14550 'Right colic flexure' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0022277 xref FMA:14550
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_colic_flexure
+  kind: structure
+  subtype: region
+  name: Left colic flexure
+  synonyms:
+  - Splenic flexure
+  xrefs:
+    fma: FMA:14551
+    uberon: UBERON:0022276
+    ta98: A05.7.03.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14551 'Left colic flexure' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0022276 xref FMA:14551
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ileocecal_valve
+  kind: structure
+  subtype: organ
+  name: Ileocecal valve
+  synonyms:
+  - Ileocecal sphincter
+  xrefs:
+    fma: FMA:15973
+    uberon: UBERON:0000569
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15973 'Ileocecal valve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000569 xref FMA:15973
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:internal_anal_sphincter
+  kind: structure
+  subtype: muscle
+  name: Internal anal sphincter
+  xrefs:
+    fma: FMA:15710
+    uberon: UBERON:0001244
+    ta98: A05.7.05.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15710 'Internal anal sphincter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001244 xref FMA:15710
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Smooth muscle, involuntary.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:external_anal_sphincter
+  kind: structure
+  subtype: muscle
+  name: External anal sphincter
+  xrefs:
+    fma: FMA:21930
+    uberon: UBERON:0001367
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21930 'External anal sphincter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001367 xref FMA:21930
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Skeletal muscle, voluntary.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cardia_of_stomach
+  kind: structure
+  subtype: region
+  name: Cardia of stomach
+  synonyms:
+  - Cardia
+  xrefs:
+    fma: FMA:14561
+    uberon: UBERON:0001162
+    ta98: A05.5.01.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14561 'Cardia of stomach' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001162 xref FMA:14561
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:fundus_of_stomach
+  kind: structure
+  subtype: region
+  name: Fundus of stomach
+  synonyms:
+  - Gastric fundus
+  xrefs:
+    fma: FMA:14559
+    uberon: UBERON:0001160
+    ta98: A05.5.01.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14559 'Fundus of stomach' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001160 xref FMA:14559
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:body_of_stomach
+  kind: structure
+  subtype: region
+  name: Body of stomach
+  synonyms:
+  - Gastric body
+  xrefs:
+    fma: FMA:14560
+    uberon: UBERON:0001161
+    ta98: A05.5.01.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14560 'Body of stomach' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001161 xref FMA:14560
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pylorus
+  kind: structure
+  subtype: region
+  name: Pylorus
+  synonyms:
+  - Pyloric part of stomach
+  xrefs:
+    fma: FMA:14581
+    uberon: UBERON:0001166
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14581 'Pylorus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001166 xref FMA:14581
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pyloric_antrum
+  kind: structure
+  subtype: region
+  name: Pyloric antrum
+  synonyms:
+  - Gastric antrum
+  xrefs:
+    fma: FMA:14579
+    uberon: UBERON:0001165
+    ta98: A05.5.01.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14579 'Pyloric antrum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001165 xref FMA:14579
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pyloric_canal
+  kind: structure
+  subtype: region
+  name: Pyloric canal
+  xrefs:
+    fma: FMA:14580
+    uberon: UBERON:0008858
+    ta98: A05.5.01.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14580 'Pyloric canal' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008858 xref FMA:14580
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pyloric_sphincter
+  kind: structure
+  subtype: muscle
+  name: Pyloric sphincter
+  xrefs:
+    fma: FMA:14916
+    uberon: UBERON:0001202
+    ta98: A05.5.01.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14916 'Pyloric sphincter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001202 xref FMA:14916
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_curvature_of_stomach
+  kind: structure
+  subtype: region
+  name: Greater curvature of stomach
+  xrefs:
+    fma: FMA:14574
+    uberon: UBERON:0001164
+    ta98: A05.5.01.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14574 'Greater curvature of stomach' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001164 xref FMA:14574
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lesser_curvature_of_stomach
+  kind: structure
+  subtype: region
+  name: Lesser curvature of stomach
+  xrefs:
+    fma: FMA:14572
+    uberon: UBERON:0001163
+    ta98: A05.5.01.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14572 'Lesser curvature of stomach' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001163 xref FMA:14572
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_lobe_of_liver
+  kind: structure
+  subtype: region
+  name: Right lobe of liver
+  xrefs:
+    fma: FMA:15809
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15809 'Right lobe of liver' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: FMA files this under 'hemiliver' (the surgical division along the gallbladder-IVC line), while
+    OpenStax describes the anatomical lobes divided by the falciform ligament. The two divisions differ.
+- id: ag:left_lobe_of_liver
+  kind: structure
+  subtype: region
+  name: Left lobe of liver
+  xrefs:
+    fma: FMA:15810
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15810 'Left lobe of liver' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: FMA files this under 'hemiliver' (the surgical division along the gallbladder-IVC line), while
+    OpenStax describes the anatomical lobes divided by the falciform ligament. The two divisions differ.
+- id: ag:caudate_lobe_of_liver
+  kind: structure
+  subtype: region
+  name: Caudate lobe of liver
+  xrefs:
+    fma: FMA:13365
+    uberon: UBERON:0001117
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13365 'Caudate lobe of liver' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001117 xref FMA:13365
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:quadrate_lobe_of_liver
+  kind: structure
+  subtype: region
+  name: Quadrate lobe of liver
+  xrefs:
+    fma: FMA:13364
+    uberon: UBERON:0001116
+    ta98: A05.8.01.029
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13364 'Quadrate lobe of liver' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001116 xref FMA:13364
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:falciform_ligament
+  kind: structure
+  subtype: ligament
+  name: Falciform ligament
+  xrefs:
+    fma: FMA:15823
+    uberon: UBERON:0001247
+    ta98: A10.1.02.303
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15823 'Falciform ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001247 xref FMA:15823
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Separates the right and left lobes of the liver anteriorly
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:porta_hepatis
+  kind: structure
+  subtype: region
+  name: Porta hepatis
+  xrefs:
+    fma: FMA:15758
+    ta98: A05.8.01.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15758 'Porta hepatis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: Where the hepatic artery and hepatic portal vein enter the liver and the common hepatic duct leaves.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:right_hepatic_duct
+  kind: structure
+  subtype: duct
+  name: Right hepatic duct
+  xrefs:
+    fma: FMA:14669
+    uberon: UBERON:0001176
+    ta98: A05.8.01.062
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14669 'Right hepatic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001176 xref FMA:14669
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_hepatic_duct
+  kind: structure
+  subtype: duct
+  name: Left hepatic duct
+  xrefs:
+    fma: FMA:14670
+    uberon: UBERON:0001177
+    ta98: A05.8.01.065
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14670 'Left hepatic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001177 xref FMA:14670
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:common_hepatic_duct
+  kind: structure
+  subtype: duct
+  name: Common hepatic duct
+  xrefs:
+    fma: FMA:14668
+    uberon: UBERON:0001175
+    ta98: A05.8.01.061
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14668 'Common hepatic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001175 xref FMA:14668
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cystic_duct
+  kind: structure
+  subtype: duct
+  name: Cystic duct
+  xrefs:
+    fma: FMA:14539
+    uberon: UBERON:0001152
+    ta98: A05.8.02.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14539 'Cystic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001152 xref FMA:14539
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:common_bile_duct
+  kind: structure
+  subtype: duct
+  name: Common bile duct
+  synonyms:
+  - Bile duct
+  - CBD
+  xrefs:
+    fma: FMA:14667
+    uberon: UBERON:0001174
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14667 'Common bile duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001174 xref FMA:14667
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hepatopancreatic_ampulla
+  kind: structure
+  subtype: duct
+  name: Hepatopancreatic ampulla
+  synonyms:
+  - Ampulla of Vater
+  xrefs:
+    fma: FMA:15076
+    uberon: UBERON:0004913
+    ta98: A05.8.02.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15076 'Hepatopancreatic ampulla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004913 xref FMA:15076
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The hepatopancreatic sphincter (sphincter of Oddi) controls the release of bile and pancreatic juice
+      into the duodenum.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Both citations are OpenStax (one source group).
+- id: ag:major_duodenal_papilla
+  kind: structure
+  subtype: region
+  name: Major duodenal papilla
+  xrefs:
+    fma: FMA:15074
+    uberon: UBERON:0012271
+    ta98: A05.6.02.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15074 'Major duodenal papilla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012271 xref FMA:15074
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:head_of_pancreas
+  kind: structure
+  subtype: region
+  name: Head of pancreas
+  xrefs:
+    fma: FMA:10468
+    uberon: UBERON:0001069
+    ta98: A05.9.01.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10468 'Head of pancreas' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001069 xref FMA:10468
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:body_of_pancreas
+  kind: structure
+  subtype: region
+  name: Body of pancreas
+  xrefs:
+    fma: FMA:14518
+    uberon: UBERON:0001150
+    ta98: A05.9.01.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14518 'Body of pancreas' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001150 xref FMA:14518
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:tail_of_pancreas
+  kind: structure
+  subtype: region
+  name: Tail of pancreas
+  xrefs:
+    fma: FMA:14519
+    uberon: UBERON:0001151
+    ta98: A05.9.01.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14519 'Tail of pancreas' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001151 xref FMA:14519
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:main_pancreatic_duct
+  kind: structure
+  subtype: duct
+  name: Main pancreatic duct
+  synonyms:
+  - Pancreatic duct
+  - Duct of Wirsung
+  xrefs:
+    fma: FMA:16003
+    uberon: UBERON:0001064
+    ta98: A05.9.01.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16003 'Main pancreatic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001064 xref FMA:16003
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:accessory_pancreatic_duct
+  kind: structure
+  subtype: duct
+  name: Accessory pancreatic duct
+  synonyms:
+  - Duct of Santorini
+  xrefs:
+    fma: FMA:14534
+    uberon: UBERON:0005429
+    ta98: A05.9.01.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14534 'Accessory pancreatic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005429 xref FMA:14534
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pancreatic_islet
+  kind: structure
+  subtype: tissue
+  name: Pancreatic islet
+  synonyms:
+  - Islet of Langerhans
+  - Islets of Langerhans
+  xrefs:
+    fma: FMA:16016
+    uberon: UBERON:0000006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16016 'Pancreatic islet' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000006 xref FMA:16016
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: 'Endocrine: insulin, glucagon, somatostatin and pancreatic polypeptide'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:peritoneum
+  kind: structure
+  subtype: membrane
+  name: Peritoneum
+  xrefs:
+    fma: FMA:9584
+    uberon: UBERON:0002358
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9584 'Peritoneum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002358 xref FMA:9584
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:parietal_peritoneum
+  kind: structure
+  subtype: membrane
+  name: Parietal peritoneum
+  xrefs:
+    fma: FMA:21451
+    uberon: UBERON:0001366
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21451 'Parietal peritoneum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001366 xref FMA:21451
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: innervation_note
+    value: Somatic nerves of the overlying wall (intercostal and lumbar); the diaphragmatic part by the phrenic
+      nerve, so irritation there can refer pain to the shoulder tip
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Peritoneum'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:visceral_peritoneum
+  kind: structure
+  subtype: membrane
+  name: Visceral peritoneum
+  xrefs:
+    fma: FMA:14703
+    uberon: UBERON:0001178
+    ta98: A10.1.02.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14703 'Visceral peritoneum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001178 xref FMA:14703
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: innervation_note
+    value: Pain from diseased viscera arises from spasm, stretch of mesenteric folds, or spread to the parietal
+      peritoneum
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Peritoneum'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:peritoneal_cavity
+  kind: structure
+  subtype: cavity
+  name: Peritoneal cavity
+  xrefs:
+    fma: FMA:14704
+    uberon: UBERON:0001179
+    ta98: A10.1.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14704 'Peritoneal cavity' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001179 xref FMA:14704
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_sac
+  kind: structure
+  subtype: cavity
+  name: Greater sac
+  xrefs:
+    fma: FMA:19799
+    uberon: UBERON:0005449
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19799 'Greater sac' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005449 xref FMA:19799
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lesser_sac
+  kind: structure
+  subtype: cavity
+  name: Lesser sac
+  synonyms:
+  - Omental bursa
+  xrefs:
+    fma: FMA:19800
+    uberon: UBERON:0001341
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19800 'Lesser sac' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001341 xref FMA:19800
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Behind the stomach
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Peritoneum'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:epiploic_foramen
+  kind: structure
+  subtype: space
+  name: Epiploic foramen
+  synonyms:
+  - Omental foramen
+  - Foramen of Winslow
+  xrefs:
+    fma: FMA:14711
+    uberon: UBERON:0012442
+    ta98: A10.1.02.403
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14711 'Epiploic foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012442 xref FMA:14711
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_omentum
+  kind: structure
+  subtype: membrane
+  name: Greater omentum
+  xrefs:
+    fma: FMA:9580
+    uberon: UBERON:0005448
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9580 'Greater omentum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005448 xref FMA:9580
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Hangs from the greater curvature of the stomach
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.4 The Stomach
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lesser_omentum
+  kind: structure
+  subtype: membrane
+  name: Lesser omentum
+  xrefs:
+    fma: FMA:9715
+    uberon: UBERON:0002399
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9715 'Lesser omentum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002399 xref FMA:9715
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: From the liver to the lesser curvature of the stomach
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.4 The Stomach
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:hepatoduodenal_ligament
+  kind: structure
+  subtype: ligament
+  name: Hepatoduodenal ligament
+  xrefs:
+    fma: FMA:16521
+    uberon: UBERON:0012472
+    ta98: A10.1.02.105
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16521 'Hepatoduodenal ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012472 xref FMA:16521
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hepatogastric_ligament
+  kind: structure
+  subtype: ligament
+  name: Hepatogastric ligament
+  synonyms:
+  - Gastrohepatic ligament
+  xrefs:
+    fma: FMA:16520
+    uberon: UBERON:0012471
+    ta98: A10.1.02.104
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16520 'Hepatogastric ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012471 xref FMA:16520
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:mesentery_of_small_intestine
+  kind: structure
+  subtype: membrane
+  name: Mesentery of small intestine
+  synonyms:
+  - Mesentery proper
+  - The mesentery
+  xrefs:
+    fma: FMA:14643
+    uberon: UBERON:0001170
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14643 'Mesentery of small intestine' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001170 xref FMA:14643
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:transverse_mesocolon
+  kind: structure
+  subtype: membrane
+  name: Transverse mesocolon
+  xrefs:
+    fma: FMA:14647
+    ta98: A10.1.02.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14647 'Transverse mesocolon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:sigmoid_mesocolon
+  kind: structure
+  subtype: membrane
+  name: Sigmoid mesocolon
+  xrefs:
+    fma: FMA:14649
+    ta98: A10.1.02.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14649 'Sigmoid mesocolon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:mesoappendix
+  kind: structure
+  subtype: membrane
+  name: Mesoappendix
+  xrefs:
+    fma: FMA:16549
+    ta98: A10.1.02.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16549 'Mesoappendix' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:celiac_trunk
+  kind: structure
+  subtype: artery
+  name: Celiac trunk
+  synonyms:
+  - Coeliac trunk
+  xrefs:
+    fma: FMA:14812
+    uberon: UBERON:0006637
+    ta98: A12.2.12.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14812 'Celiac trunk' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006637 xref FMA:14812
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: supply_territory
+    value: Stomach and esophagus, spleen, liver, gallbladder, and parts of the duodenum and pancreas
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:left_gastric_artery
+  kind: structure
+  subtype: artery
+  name: Left gastric artery
+  xrefs:
+    fma: FMA:14768
+    uberon: UBERON:0001192
+    ta98: A12.2.12.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14768 'Left gastric artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001192 xref FMA:14768
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:splenic_artery
+  kind: structure
+  subtype: artery
+  name: Splenic artery
+  xrefs:
+    fma: FMA:14773
+    uberon: UBERON:0001194
+    ta98: A12.2.12.040
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14773 'Splenic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001194 xref FMA:14773
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:common_hepatic_artery
+  kind: structure
+  subtype: artery
+  name: Common hepatic artery
+  xrefs:
+    fma: FMA:14771
+    uberon: UBERON:0005436
+    ta98: A12.2.12.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14771 'Common hepatic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005436 xref FMA:14771
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hepatic_artery_proper
+  kind: structure
+  subtype: artery
+  name: Hepatic artery proper
+  xrefs:
+    fma: FMA:14772
+    uberon: UBERON:0015480
+    ta98: A12.2.12.029
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14772 'Hepatic artery proper' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015480 xref FMA:14772
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:gastroduodenal_artery
+  kind: structure
+  subtype: artery
+  name: Gastroduodenal artery
+  xrefs:
+    fma: FMA:14775
+    uberon: UBERON:0010132
+    ta98: A12.2.12.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14775 'Gastroduodenal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010132 xref FMA:14775
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_gastric_artery
+  kind: structure
+  subtype: artery
+  name: Right gastric artery
+  xrefs:
+    fma: FMA:14776
+    uberon: UBERON:8920045
+    ta98: A12.2.12.028
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14776 'Right gastric artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8920045 xref FMA:14776
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_hepatic_artery
+  kind: structure
+  subtype: artery
+  name: Right hepatic artery
+  xrefs:
+    fma: FMA:14778
+    uberon: UBERON:0015482
+    ta98: A12.2.12.030
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14778 'Right hepatic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015482 xref FMA:14778
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_hepatic_artery
+  kind: structure
+  subtype: artery
+  name: Left hepatic artery
+  xrefs:
+    fma: FMA:14779
+    uberon: UBERON:0015481
+    ta98: A12.2.12.035
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14779 'Left hepatic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015481 xref FMA:14779
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cystic_artery
+  kind: structure
+  subtype: artery
+  name: Cystic artery
+  xrefs:
+    fma: FMA:14835
+    uberon: UBERON:0039222
+    ta98: A12.2.12.031
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14835 'Cystic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0039222 xref FMA:14835
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:short_gastric_artery
+  kind: structure
+  subtype: artery
+  name: Short gastric artery
+  synonyms:
+  - Short gastric arteries
+  xrefs:
+    fma: FMA:14794
+    uberon: UBERON:8920046
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14794 'Short gastric artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8920046 xref FMA:14794
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_mesenteric_artery
+  kind: structure
+  subtype: artery
+  name: Superior mesenteric artery
+  synonyms:
+  - SMA
+  xrefs:
+    fma: FMA:14749
+    uberon: UBERON:0001182
+    ta98: A12.2.12.053
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14749 'Superior mesenteric artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001182 xref FMA:14749
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: vertebral_level
+    value: About L1, just below the celiac trunk
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Superior mesenteric artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: course
+    value: Passes behind the neck of the pancreas, then in front of the left renal vein, the uncinate process and
+      the third part of the duodenum, into the root of the mesentery
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Superior mesenteric artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: supply_territory
+    value: 'Midgut: from the second part of the duodenum to the splenic flexure'
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Superior mesenteric artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ileocolic_artery
+  kind: structure
+  subtype: artery
+  name: Ileocolic artery
+  xrefs:
+    fma: FMA:14815
+    uberon: UBERON:0001197
+    ta98: A12.2.12.059
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14815 'Ileocolic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001197 xref FMA:14815
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_colic_artery
+  kind: structure
+  subtype: artery
+  name: Right colic artery
+  xrefs:
+    fma: FMA:14811
+    uberon: UBERON:8410023
+    ta98: A12.2.12.065
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14811 'Right colic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8410023 xref FMA:14811
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:middle_colic_artery
+  kind: structure
+  subtype: artery
+  name: Middle colic artery
+  xrefs:
+    fma: FMA:14810
+    uberon: UBERON:0001196
+    ta98: A12.2.12.067
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14810 'Middle colic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001196 xref FMA:14810
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:appendicular_artery
+  kind: structure
+  subtype: artery
+  name: Appendicular artery
+  xrefs:
+    fma: FMA:14818
+    uberon: UBERON:0039215
+    ta98: A12.2.12.062
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14818 'Appendicular artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0039215 xref FMA:14818
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_mesenteric_artery
+  kind: structure
+  subtype: artery
+  name: Inferior mesenteric artery
+  synonyms:
+  - IMA
+  xrefs:
+    fma: FMA:14750
+    uberon: UBERON:0001183
+    ta98: A12.2.12.069
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14750 'Inferior mesenteric artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001183 xref FMA:14750
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: vertebral_level
+    value: L3
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Inferior mesenteric artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: supply_territory
+    value: 'Hindgut: from the splenic flexure to the upper two-thirds of the rectum'
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Inferior mesenteric artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:left_colic_artery
+  kind: structure
+  subtype: artery
+  name: Left colic artery
+  xrefs:
+    fma: FMA:14826
+    uberon: UBERON:8410022
+    ta98: A12.2.12.071
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14826 'Left colic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8410022 xref FMA:14826
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_rectal_artery
+  kind: structure
+  subtype: artery
+  name: Superior rectal artery
+  xrefs:
+    fma: FMA:14832
+    uberon: UBERON:0035040
+    ta98: A12.2.12.073
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14832 'Superior rectal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035040 xref FMA:14832
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:common_iliac_artery
+  kind: structure
+  subtype: artery
+  name: Common iliac artery
+  xrefs:
+    fma: FMA:14764
+    uberon: UBERON:0001191
+    ta98: A12.2.14.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14764 'Common iliac artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001191 xref FMA:14764
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hepatic_portal_vein
+  kind: structure
+  subtype: vein
+  name: Hepatic portal vein
+  synonyms:
+  - Portal vein
+  xrefs:
+    fma: FMA:50735
+    uberon: UBERON:0001639
+    ta98: A12.3.12.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50735 'Hepatic portal vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001639 xref FMA:50735
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Formed behind the neck of the pancreas by the union of the superior mesenteric and splenic veins
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Portal vein'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: vertebral_level
+    value: Begins near L2
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: course
+    value: Runs in the free edge of the lesser omentum (hepatoduodenal ligament) to the porta hepatis, where it
+      divides into right and left portal veins
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Portal vein'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: function
+    value: Carries nutrient-rich blood from the stomach, intestines and spleen to the liver
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Both citations are OpenStax (one source group).
+- id: ag:splenic_vein
+  kind: structure
+  subtype: vein
+  name: Splenic vein
+  xrefs:
+    fma: FMA:14331
+    uberon: UBERON:0003713
+    ta98: A12.3.12.028
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14331 'Splenic vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003713 xref FMA:14331
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_mesenteric_vein
+  kind: structure
+  subtype: vein
+  name: Superior mesenteric vein
+  synonyms:
+  - SMV
+  xrefs:
+    fma: FMA:14332
+    uberon: UBERON:0001138
+    ta98: A12.3.12.018
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14332 'Superior mesenteric vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001138 xref FMA:14332
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_mesenteric_vein
+  kind: structure
+  subtype: vein
+  name: Inferior mesenteric vein
+  synonyms:
+  - IMV
+  xrefs:
+    fma: FMA:15391
+    uberon: UBERON:0001215
+    ta98: A12.3.12.032
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15391 'Inferior mesenteric vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001215 xref FMA:15391
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_gastric_vein
+  kind: structure
+  subtype: vein
+  name: Left gastric vein
+  xrefs:
+    fma: FMA:15399
+    uberon: UBERON:0014690
+    ta98: A12.3.12.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15399 'Left gastric vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0014690 xref FMA:15399
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hepatic_vein
+  kind: structure
+  subtype: vein
+  name: Hepatic vein
+  synonyms:
+  - Hepatic veins
+  xrefs:
+    fma: FMA:14337
+    uberon: UBERON:0001143
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14337 'Hepatic vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001143 xref FMA:14337
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:duodenum
+  to: ag:small_intestine
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7206 -> FMA:7200: regional_part_of Small intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002114 -> UBERON:0002108: part_of small intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:jejunum
+  to: ag:small_intestine
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7207 -> FMA:7200: regional_part_of Small intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002115 -> UBERON:0002108: part_of small intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ileum
+  to: ag:small_intestine
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7208 -> FMA:7200: regional_part_of Small intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002116 -> UBERON:0002108: part_of small intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cecum
+  to: ag:large_intestine
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14541 -> FMA:7201: regional_part_of Large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001153 -> UBERON:0000059: part_of colon > part_of large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:colon
+  to: ag:large_intestine
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001155 -> UBERON:0000059: part_of large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:rectum
+  to: ag:large_intestine
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14544 -> FMA:7201: regional_part_of Large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001052 -> UBERON:0000059: part_of large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:anal_canal
+  to: ag:large_intestine
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000159 -> UBERON:0000059: part_of large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ascending_colon
+  to: ag:colon
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001156 -> UBERON:0001155: is_a proximal-distal subdivision of colon > part_of colon'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:transverse_colon
+  to: ag:colon
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001157 -> UBERON:0001155: is_a proximal-distal subdivision of colon > part_of colon'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:descending_colon
+  to: ag:colon
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001158 -> UBERON:0001155: is_a proximal-distal subdivision of colon > part_of colon'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:sigmoid_colon
+  to: ag:colon
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001159 -> UBERON:0001155: is_a proximal-distal subdivision of colon > part_of colon'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:right_colic_flexure
+  to: ag:colon
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0022277 -> UBERON:0001155: is_a colic flexure > part_of colon'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:left_colic_flexure
+  to: ag:colon
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0022276 -> UBERON:0001155: is_a colic flexure > part_of colon'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:appendix
+  to: ag:large_intestine
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001154 -> UBERON:0000059: part_of large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the appendix is described with the cecum as part of the large intestine
+- type: part_of
+  from: ag:ileocecal_valve
+  to: ag:large_intestine
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:15973 -> FMA:7201: regional_part_of Ileocecal junction > regional_part_of Cecum > regional_part_of
+      Large intestine'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:internal_anal_sphincter
+  to: ag:anal_canal
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15710 -> FMA:15703: regional_part_of Muscle layer of anal canal viewed anatomically > constitutional_part_of
+      Wall of anal canal > constitutional_part_of Anal canal'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:external_anal_sphincter
+  to: ag:anal_canal
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:cardia_of_stomach
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14561 -> FMA:7148: regional_part_of Stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001162 -> UBERON:0000945: is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:fundus_of_stomach
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14559 -> FMA:7148: regional_part_of Stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001160 -> UBERON:0000945: is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:body_of_stomach
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14560 -> FMA:7148: regional_part_of Stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001161 -> UBERON:0000945: is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pylorus
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14581 -> FMA:7148: regional_part_of Stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001166 -> UBERON:0000945: is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:greater_curvature_of_stomach
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001164 -> UBERON:0000945: is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lesser_curvature_of_stomach
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001163 -> UBERON:0000945: is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pyloric_antrum
+  to: ag:pylorus
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001165 -> UBERON:0001166: part_of pylorus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pyloric_canal
+  to: ag:pylorus
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0008858 -> UBERON:0001166: part_of pylorus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pyloric_sphincter
+  to: ag:stomach
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001202 -> UBERON:0000945: part_of pylorus > is_a zone of stomach > part_of stomach'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:right_lobe_of_liver
+  to: ag:liver
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15809 -> FMA:7197: regional_part_of Liver'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:left_lobe_of_liver
+  to: ag:liver
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15810 -> FMA:7197: regional_part_of Liver'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:porta_hepatis
+  to: ag:liver
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:caudate_lobe_of_liver
+  to: ag:liver
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13365 -> FMA:7197: regional_part_of Liver'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001117 -> UBERON:0002107: is_a right lobe of liver > is_a lobe of liver > part_of liver'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: some anatomists describe caudate and quadrate lobes as parts of the right lobe
+- type: part_of
+  from: ag:quadrate_lobe_of_liver
+  to: ag:liver
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001116 -> UBERON:0002107: is_a right lobe of liver > is_a lobe of liver > part_of liver'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: some anatomists describe caudate and quadrate lobes as parts of the right lobe
+- type: part_of
+  from: ag:hepatopancreatic_ampulla
+  to: ag:common_bile_duct
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15076 -> FMA:14667: regional_part_of Common bile duct'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0004913 -> UBERON:0001174: part_of common bile duct'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:major_duodenal_papilla
+  to: ag:duodenum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15074 -> FMA:7206: regional_part_of Wall of descending part of duodenum > constitutional_part_of
+      Descending part of duodenum > regional_part_of Duodenum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0012271 -> UBERON:0002114: is_a duodenal papilla > part_of duodenal mucosa > part_of duodenum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:head_of_pancreas
+  to: ag:pancreas
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:10468 -> FMA:7198: regional_part_of Pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001069 -> UBERON:0001264: part_of pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:body_of_pancreas
+  to: ag:pancreas
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14518 -> FMA:7198: regional_part_of Pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001150 -> UBERON:0001264: part_of pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:tail_of_pancreas
+  to: ag:pancreas
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14519 -> FMA:7198: regional_part_of Pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001151 -> UBERON:0001264: part_of pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:main_pancreatic_duct
+  to: ag:pancreas
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16003 -> FMA:7198: regional_part_of Pancreatic duct tree > constitutional_part_of Pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001064 -> UBERON:0001264: is_a pancreatic duct > part_of exocrine pancreas > part_of pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:accessory_pancreatic_duct
+  to: ag:pancreas
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14534 -> FMA:7198: regional_part_of Pancreatic duct tree > constitutional_part_of Pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0005429 -> UBERON:0001264: is_a pancreatic duct > part_of exocrine pancreas > part_of pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pancreatic_islet
+  to: ag:pancreas
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000006 -> UBERON:0001264: part_of endocrine pancreas > part_of pancreas'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:parietal_peritoneum
+  to: ag:peritoneum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:21451 -> FMA:9584: regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001366 -> UBERON:0002358: part_of peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:visceral_peritoneum
+  to: ag:peritoneum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14703 -> FMA:9584: regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001178 -> UBERON:0002358: part_of peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:greater_sac
+  to: ag:peritoneal_cavity
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:lesser_sac
+  to: ag:peritoneal_cavity
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:hepatoduodenal_ligament
+  to: ag:lesser_omentum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16521 -> FMA:9715: regional_part_of Lesser omentum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0012472 -> UBERON:0002399: part_of lesser omentum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:hepatogastric_ligament
+  to: ag:lesser_omentum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16520 -> FMA:9715: regional_part_of Lesser omentum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0012471 -> UBERON:0002399: part_of lesser omentum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:greater_omentum
+  to: ag:peritoneum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9580 -> FMA:9584: regional_part_of Visceral peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0005448 -> UBERON:0002358: is_a omentum > part_of visceral peritoneum > part_of peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:lesser_omentum
+  to: ag:peritoneum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9715 -> FMA:9584: regional_part_of Visceral peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002399 -> UBERON:0002358: is_a omentum > part_of visceral peritoneum > part_of peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:mesentery_of_small_intestine
+  to: ag:peritoneum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14643 -> FMA:9584: regional_part_of Visceral peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001170 -> UBERON:0002358: is_a peritoneal mesentery > part_of visceral peritoneum > part_of
+      peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:transverse_mesocolon
+  to: ag:peritoneum
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:14647 -> FMA:9584: regional_part_of Visceral peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:sigmoid_mesocolon
+  to: ag:peritoneum
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:14649 -> FMA:9584: regional_part_of Visceral peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:mesoappendix
+  to: ag:peritoneum
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:16549 -> FMA:9584: regional_part_of Visceral peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:falciform_ligament
+  to: ag:peritoneum
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:15823 -> FMA:9584: regional_part_of Anterior part of abdominal peritoneum > regional_part_of Abdominal
+      parietal peritoneum > regional_part_of Parietal peritoneum > regional_part_of Peritoneum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: continuous_with
+  from: ag:esophagus
+  to: ag:stomach
+  qualifiers:
+    via: cardia
+    relation: contents pass into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7131 continuous_with FMA:7148
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the cardia is where the esophagus connects to the stomach
+- type: continuous_with
+  from: ag:stomach
+  to: ag:duodenum
+  qualifiers:
+    via: pyloric sphincter
+    relation: contents pass into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7148 continuous_distally_with FMA:7200 Small intestine
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the duodenum begins at the pyloric sphincter
+- type: continuous_with
+  from: ag:duodenum
+  to: ag:jejunum
+  qualifiers:
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:jejunum
+  to: ag:ileum
+  qualifiers:
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:ileum
+  to: ag:cecum
+  qualifiers:
+    via: ileocecal valve
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:cecum
+  to: ag:ascending_colon
+  qualifiers:
+    relation: contents pass into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14541 continuous_with Wall of ascending colon
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:ascending_colon
+  to: ag:transverse_colon
+  qualifiers:
+    via: right colic (hepatic) flexure
+    relation: contents pass into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14546 continuous_with Wall of ascending colon
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:transverse_colon
+  to: ag:descending_colon
+  qualifiers:
+    via: left colic (splenic) flexure
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:descending_colon
+  to: ag:sigmoid_colon
+  qualifiers:
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:sigmoid_colon
+  to: ag:rectum
+  qualifiers:
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:rectum
+  to: ag:anal_canal
+  qualifiers:
+    relation: contents pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for this step.
+- type: continuous_with
+  from: ag:right_hepatic_duct
+  to: ag:common_hepatic_duct
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:left_hepatic_duct
+  to: ag:common_hepatic_duct
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:common_hepatic_duct
+  to: ag:common_bile_duct
+  qualifiers:
+    note: joins the cystic duct
+    relation: drains into
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Common bile duct'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:cystic_duct
+  to: ag:common_bile_duct
+  qualifiers:
+    note: joins the common hepatic duct
+    relation: drains into
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Common bile duct'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:main_pancreatic_duct
+  to: ag:hepatopancreatic_ampulla
+  qualifiers:
+    relation: drains into
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Common bile duct'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: 'Radiopaedia: the two ducts open separately into the duodenum in roughly 20-37% of people.'
+- type: continuous_with
+  from: ag:hepatopancreatic_ampulla
+  to: ag:duodenum
+  qualifiers:
+    via: major duodenal papilla
+    part: second (descending) part
+    relation: drains into
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Common bile duct'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: drains into the second part of the duodenum
+- type: continuous_with
+  from: ag:accessory_pancreatic_duct
+  to: ag:duodenum
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: about 1 inch above the ampulla; not always present
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:gallbladder
+  to: ag:cystic_duct
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:celiac_trunk
+  to: ag:abdominal_aorta
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:superior_mesenteric_artery
+  to: ag:abdominal_aorta
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Superior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:inferior_mesenteric_artery
+  to: ag:abdominal_aorta
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Inferior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:common_iliac_artery
+  to: ag:abdominal_aorta
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the aorta bifurcates into the two common iliac arteries
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:left_gastric_artery
+  to: ag:celiac_trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14768 branch_of FMA:50737 (Celiac artery, of which the celiac trunk is the stem)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:splenic_artery
+  to: ag:celiac_trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14773 branch_of FMA:50737 (Celiac artery, of which the celiac trunk is the stem)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:common_hepatic_artery
+  to: ag:celiac_trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14771 branch_of FMA:50737 (Celiac artery, of which the celiac trunk is the stem)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:hepatic_artery_proper
+  to: ag:common_hepatic_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14772 branch_of FMA:14771
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:gastroduodenal_artery
+  to: ag:common_hepatic_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14775 branch_of FMA:14771
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:right_gastric_artery
+  to: ag:common_hepatic_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14776 branch_of FMA:14771
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: The origin varies. FMA records it as a branch of the common hepatic artery but also classes it
+    as a branch of the hepatic artery proper, which is a common origin.
+- type: branch_of
+  from: ag:right_hepatic_artery
+  to: ag:hepatic_artery_proper
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14778 branch_of FMA:14772
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:left_hepatic_artery
+  to: ag:hepatic_artery_proper
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14779 branch_of FMA:14772
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:cystic_artery
+  to: ag:right_hepatic_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14835 branch_of FMA:14778
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  confidence_note: OpenStax lists the cystic artery among the branches of the common hepatic artery without naming
+    the right hepatic artery; FMA gives the right hepatic artery.
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:short_gastric_artery
+  to: ag:splenic_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14794 branch_of FMA:14773
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:ileocolic_artery
+  to: ag:superior_mesenteric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14815 branch_of FMA:14749
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Superior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:right_colic_artery
+  to: ag:superior_mesenteric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14811 branch_of FMA:14749
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Superior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:middle_colic_artery
+  to: ag:superior_mesenteric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14810 branch_of FMA:14749
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Superior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:appendicular_artery
+  to: ag:ileocolic_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14818 branch_of FMA:14823 Inferior branch of ileocolic artery
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:left_colic_artery
+  to: ag:inferior_mesenteric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14826 branch_of FMA:14750
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Inferior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:superior_rectal_artery
+  to: ag:inferior_mesenteric_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14832 branch_of FMA:14750
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: tributary_of
+  from: ag:superior_mesenteric_vein
+  to: ag:hepatic_portal_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14332 tributary_of Pre-hepatic portal vein
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Portal vein'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:splenic_vein
+  to: ag:hepatic_portal_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14331 tributary_of Pre-hepatic portal vein
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Portal vein'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:inferior_mesenteric_vein
+  to: ag:splenic_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15391 tributary_of FMA:14331
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: 'Radiopaedia: the IMV joins the splenic vein in about 40% of people, the superior mesenteric
+    vein in 40%, and the splenic-mesenteric confluence in 20%.'
+- type: tributary_of
+  from: ag:left_gastric_vein
+  to: ag:hepatic_portal_vein
+  status: disputed
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gastric veins drain into the hepatic portal vein
+  - source: radiopaedia
+    locator: 'Radiopaedia: Portal vein'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gastric veins
+  confidence_note: OpenStax and Radiopaedia say 'gastric veins' without naming the left gastric vein; FMA classes
+    the left gastric vein as a tributary of the superior mesenteric vein.
+  review_note: Sources disagree on where the left gastric vein ends; see the confidence note.
+- type: tributary_of
+  from: ag:hepatic_vein
+  to: ag:inferior_vena_cava
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14337 tributary_of FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:stomach
+  to: ag:left_gastric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7148 arterial_supply FMA:14768
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:stomach
+  to: ag:right_gastric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7148 arterial_supply FMA:14776
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:stomach
+  to: ag:short_gastric_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:7148 arterial_supply FMA:14794
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:spleen
+  to: ag:splenic_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:liver
+  to: ag:hepatic_artery_proper
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7197 arterial_supply FMA:14772
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:gallbladder
+  to: ag:cystic_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:appendix
+  to: ag:appendicular_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:14542 arterial_supply FMA:14818
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:jejunum
+  to: ag:superior_mesenteric_artery
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Superior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: jejunal branches
+- type: arterial_supply
+  from: ag:ileum
+  to: ag:superior_mesenteric_artery
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Superior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ileal branches
+- type: arterial_supply
+  from: ag:pancreas
+  to: ag:superior_mesenteric_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:large_intestine
+  to: ag:inferior_mesenteric_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7201 arterial_supply FMA:14750
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:rectum
+  to: ag:inferior_mesenteric_artery
+  qualifiers:
+    part: upper rectum
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the IMA supplies the distal large intestine including the rectum
+  - source: radiopaedia
+    locator: 'Radiopaedia: Inferior mesenteric artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: upper two-thirds of the rectum
+- type: venous_drainage
+  from: ag:small_intestine
+  to: ag:superior_mesenteric_vein
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: venous_drainage
+  from: ag:spleen
+  to: ag:splenic_vein
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: venous_drainage
+  from: ag:liver
+  to: ag:hepatic_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7197 venous_drainage Right hepatic vein, Left hepatic vein (members of FMA:14337 Hepatic vein)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:small_intestine
+  to: ag:vagus_nerve
+  qualifiers:
+    fiber: parasympathetic
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.5 The Small and Large Intestines
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: member_of_system
+  from: ag:duodenum
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7206 -> FMA:7152: regional_part_of Small intestine > regional_part_of Gastrointestinal tract >
+      regional_part_of Alimentary tract > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002114 -> UBERON:0001007: is_a subdivision of digestive tract > part_of digestive tract >
+      part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:jejunum
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7207 -> FMA:7152: regional_part_of Small intestine > regional_part_of Gastrointestinal tract >
+      regional_part_of Alimentary tract > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002115 -> UBERON:0001007: is_a subdivision of digestive tract > part_of digestive tract >
+      part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:ileum
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7208 -> FMA:7152: regional_part_of Small intestine > regional_part_of Gastrointestinal tract >
+      regional_part_of Alimentary tract > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002116 -> UBERON:0001007: is_a subdivision of digestive tract > part_of digestive tract >
+      part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:cecum
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14541 -> FMA:7152: regional_part_of Large intestine > regional_part_of Gastrointestinal tract
+      > regional_part_of Alimentary tract > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001153 -> UBERON:0001007: is_a digestive tract diverticulum > is_a subdivision of digestive
+      tract > part_of digestive tract > part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:appendix
+  to: ag:digestive_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001154 -> UBERON:0001007: is_a digestive system element > part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:colon
+  to: ag:digestive_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001155 -> UBERON:0001007: is_a subdivision of digestive tract > part_of digestive tract >
+      part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:rectum
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14544 -> FMA:7152: regional_part_of Large intestine > regional_part_of Gastrointestinal tract
+      > regional_part_of Alimentary tract > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001052 -> UBERON:0001007: is_a subdivision of digestive tract > part_of digestive tract >
+      part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:anal_canal
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15703 -> FMA:7152: regional_part_of Gastrointestinal tract > regional_part_of Alimentary tract
+      > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000159 -> UBERON:0001007: part_of large intestine > is_a digestive system element > part_of
+      digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:common_bile_duct
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14667 -> FMA:7152: regional_part_of Biliary tree > regional_part_of Biliary system > constitutional_part_of
+      Pancreaticobiliary system > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001174 -> UBERON:0001007: is_a extrahepatic bile duct > is_a bile duct > is_a digestive system
+      duct > part_of digestive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:main_pancreatic_duct
+  to: ag:digestive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16003 -> FMA:7152: regional_part_of Pancreatic duct tree > constitutional_part_of Pancreas > constitutional_part_of
+      Pancreaticobiliary system > constitutional_part_of Alimentary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001064 -> UBERON:0001007: is_a pancreatic duct > is_a digestive system duct > part_of digestive
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:celiac_trunk
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14812 -> FMA:7161: regional_part_of Celiac artery > regional_part_of Systemic arterial tree >
+      regional_part_of Systemic arterial system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006637 -> UBERON:0004535: part_of celiac artery > is_a abdominal aorta artery > is_a systemic
+      artery > part_of systemic arterial system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:superior_mesenteric_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14749 -> FMA:7161: regional_part_of Systemic arterial tree > regional_part_of Systemic arterial
+      system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001182 -> UBERON:0004535: is_a mesenteric artery > is_a abdominal aorta artery > is_a systemic
+      artery > part_of systemic arterial system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:inferior_mesenteric_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14750 -> FMA:7161: regional_part_of Systemic arterial tree > regional_part_of Systemic arterial
+      system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001183 -> UBERON:0004535: is_a mesenteric artery > is_a abdominal aorta artery > is_a systemic
+      artery > part_of systemic arterial system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:hepatic_portal_vein
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50735 -> FMA:7161: regional_part_of Portal venous tree > regional_part_of Vasculature of body
+      > constitutional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001639 -> UBERON:0004535: is_a portal vein > part_of portal system > is_a vasculature > part_of
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:splenic_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003713 -> UBERON:0004535: is_a vein > is_a venous blood vessel > part_of venous system > is_a
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:superior_mesenteric_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001138 -> UBERON:0004535: part_of portal system > is_a vasculature > part_of vascular system
+      > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:inferior_mesenteric_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001215 -> UBERON:0004535: is_a mesenteric vein > is_a vein > is_a venous blood vessel > part_of
+      venous system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:hepatic_vein
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14337 -> FMA:7161: regional_part_of Inferior systemic venous tree > regional_part_of Vasculature
+      of body > constitutional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001143 -> UBERON:0004535: part_of vasculature of liver > is_a vasculature of trunk > is_a
+      vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:common_iliac_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14764 -> FMA:7161: regional_part_of Systemic arterial tree > regional_part_of Systemic arterial
+      system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001191 -> UBERON:0004535: is_a iliac artery > is_a systemic artery > part_of systemic arterial
+      system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine

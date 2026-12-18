@@ -529,6 +529,15 @@ nodes:
     locator: UBERON:0001516 xref FMA:3789
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: bifurcation_level
+    value: About L4, into the two common iliac arteries
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:brachiocephalic_trunk
   kind: structure
   subtype: artery
