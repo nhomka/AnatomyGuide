@@ -1,0 +1,2066 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Whole-body pass, back and trunk wall: vertebral column (regions, typical vertebra, atlas and axis,
+  discs, ligaments, craniovertebral joints), end of the spinal cord, spinal nerve parts, ribs, back muscles, abdominal
+  wall and intercostal muscles, and the diaphragm openings.'
+nodes:
+- id: ag:vertebral_column
+  kind: structure
+  subtype: bone
+  name: Vertebral column
+  synonyms:
+  - Spine
+  - Spinal column
+  xrefs:
+    fma: FMA:13478
+    uberon: UBERON:0001130
+    ta98: A02.2.00.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13478 'Vertebral column' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001130 xref FMA:13478
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cervical_vertebrae
+  kind: structure
+  subtype: bone
+  name: Cervical vertebrae
+  synonyms:
+  - Cervical vertebra
+  xrefs:
+    fma: FMA:9915
+    uberon: UBERON:0002413
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9915 'Cervical vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002413 xref FMA:9915
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: '7'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:thoracic_vertebrae
+  kind: structure
+  subtype: bone
+  name: Thoracic vertebrae
+  synonyms:
+  - Thoracic vertebra
+  xrefs:
+    fma: FMA:9139
+    uberon: UBERON:0002347
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9139 'Thoracic vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002347 xref FMA:9139
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: '12'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Thoracic Vertebrae, StatPearls article 32138
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Costal facets on the bodies (for rib heads) and on the transverse processes (for rib tubercles); T11
+      and T12 lack transverse facets.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Thoracic Vertebrae, StatPearls article 32138
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lumbar_vertebrae
+  kind: structure
+  subtype: bone
+  name: Lumbar vertebrae
+  synonyms:
+  - Lumbar vertebra
+  xrefs:
+    fma: FMA:9921
+    uberon: UBERON:0002414
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9921 'Lumbar vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002414 xref FMA:9921
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:atlas
+  kind: structure
+  subtype: bone
+  name: Atlas
+  synonyms:
+  - C1
+  xrefs:
+    fma: FMA:12519
+    uberon: UBERON:0001092
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:12519 'Atlas' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001092 xref FMA:12519
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: No body and no spinous process; lateral masses articulate with the occipital condyles above and the axis
+      below.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:axis
+  kind: structure
+  subtype: bone
+  name: Axis
+  synonyms:
+  - C2
+  xrefs:
+    fma: FMA:12520
+    uberon: UBERON:0001093
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:12520 'Axis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001093 xref FMA:12520
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:dens
+  kind: structure
+  subtype: bone_feature
+  name: Dens of axis
+  synonyms:
+  - Dens
+  - Odontoid process
+  xrefs:
+    fma: FMA:24043
+    uberon: UBERON:0004096
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24043 'Dens of axis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004096 xref FMA:24043
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Pivot around which the atlas rotates
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:vertebra_prominens
+  kind: structure
+  subtype: bone
+  name: Vertebra prominens
+  synonyms:
+  - Seventh cervical vertebra
+  - C7
+  xrefs:
+    fma: FMA:12525
+    uberon: UBERON:0004616
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:12525 'Seventh cervical vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004616 xref FMA:12525
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Long, palpable spinous process; the vertebral artery usually does not pass through its transverse foramen.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:body_of_vertebra
+  kind: structure
+  subtype: bone_feature
+  name: Body of vertebra
+  synonyms:
+  - Vertebral body
+  xrefs:
+    fma: FMA:11945
+    uberon: UBERON:0001075
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11945 'Body of vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001075 xref FMA:11945
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:vertebral_arch
+  kind: structure
+  subtype: bone_feature
+  name: Vertebral arch
+  xrefs:
+    fma: FMA:11946
+    uberon: UBERON:0003861
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11946 'Vertebral arch' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003861 xref FMA:11946
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pedicle_of_vertebra
+  kind: structure
+  subtype: bone_feature
+  name: Pedicle of vertebra
+  synonyms:
+  - Pedicle
+  xrefs:
+    fma: FMA:11950
+    uberon: UBERON:0001078
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11950 'Pedicle of vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001078 xref FMA:11950
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lamina_of_vertebra
+  kind: structure
+  subtype: bone_feature
+  name: Lamina of vertebra
+  synonyms:
+  - Lamina
+  xrefs:
+    fma: FMA:11951
+    uberon: UBERON:0004662
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11951 'Lamina of vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004662 xref FMA:11951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:spinous_process
+  kind: structure
+  subtype: bone_feature
+  name: Spinous process of vertebra
+  synonyms:
+  - Spinous process
+  xrefs:
+    fma: FMA:11948
+    uberon: UBERON:0001076
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11948 'Spinous process of vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001076 xref FMA:11948
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:transverse_process
+  kind: structure
+  subtype: bone_feature
+  name: Transverse process of vertebra
+  synonyms:
+  - Transverse process
+  xrefs:
+    fma: FMA:11949
+    uberon: UBERON:0001077
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11949 'Transverse process of vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001077 xref FMA:11949
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:vertebral_foramen
+  kind: structure
+  subtype: foramen
+  name: Vertebral foramen
+  xrefs:
+    fma: FMA:13479
+    uberon: UBERON:0001131
+    ta98: A02.2.01.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13479 'Vertebral foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001131 xref FMA:13479
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:transverse_foramen
+  kind: structure
+  subtype: foramen
+  name: Transverse foramen
+  synonyms:
+  - Foramen transversarium
+  - Transverse foramen of cervical vertebra
+  xrefs:
+    fma: FMA:23997
+    uberon: UBERON:0000130
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23997 'Transverse foramen of cervical vertebra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000130 xref FMA:23997
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The vertebral artery usually enters at C6 and ascends through C1.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:intervertebral_disc
+  kind: structure
+  subtype: cartilage
+  name: Intervertebral disc
+  synonyms:
+  - Intervertebral disk
+  xrefs:
+    fma: FMA:10446
+    uberon: UBERON:0001066
+    ta98: A03.2.02.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10446 'Intervertebral disk' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001066 xref FMA:10446
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: 23, from C2-C3 to L5-S1 (none between C1 and C2)
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Intervertebral disc'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: The nucleus pulposus is avascular and fed by diffusion through the endplates; only the outer anulus is
+      innervated (sinuvertebral nerves).
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Intervertebral disc'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:anulus_fibrosus
+  kind: structure
+  subtype: cartilage
+  name: Anulus fibrosus
+  synonyms:
+  - Annulus fibrosus
+  - Anulus fibrosus of intervertebral disk
+  xrefs:
+    fma: FMA:13551
+    uberon: UBERON:0004715
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13551 'Anulus fibrosus of intervertebral disk' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004715 xref FMA:13551
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:nucleus_pulposus
+  kind: structure
+  subtype: tissue
+  name: Nucleus pulposus
+  xrefs:
+    fma: FMA:76703
+    uberon: UBERON:0002242
+    ta98: A03.2.02.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:76703 'Nucleus pulposus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002242 xref FMA:76703
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anterior_longitudinal_ligament
+  kind: structure
+  subtype: ligament
+  name: Anterior longitudinal ligament
+  xrefs:
+    fma: FMA:31893
+    uberon: UBERON:0035419
+    ta98: A03.2.01.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:31893 'Anterior longitudinal ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035419 xref FMA:31893
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:posterior_longitudinal_ligament
+  kind: structure
+  subtype: ligament
+  name: Posterior longitudinal ligament
+  xrefs:
+    fma: FMA:31894
+    uberon: UBERON:0035246
+    ta98: A03.2.01.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:31894 'Posterior longitudinal ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035246 xref FMA:31894
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ligamentum_flavum
+  kind: structure
+  subtype: ligament
+  name: Ligamentum flavum
+  xrefs:
+    fma: FMA:13423
+    uberon: UBERON:0003673
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13423 'Ligamentum flavum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003673 xref FMA:13423
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ligamentum_nuchae
+  kind: structure
+  subtype: ligament
+  name: Ligamentum nuchae
+  synonyms:
+  - Nuchal ligament
+  xrefs:
+    fma: FMA:13427
+    uberon: UBERON:0000351
+    ta98: A03.2.01.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13427 'Ligamentum nuchae' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000351 xref FMA:13427
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:transverse_ligament_of_atlas
+  kind: structure
+  subtype: ligament
+  name: Transverse ligament of atlas
+  xrefs:
+    fma: FMA:24961
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24961 'Transverse ligament of atlas' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: function
+    value: Holds the dens against the anterior arch of the atlas; key to craniovertebral stability
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:atlanto_occipital_joint
+  kind: structure
+  subtype: joint
+  name: Atlanto-occipital joint
+  xrefs:
+    fma: FMA:24939
+    uberon: UBERON:0000220
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24939 'Atlanto-occipital joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000220 xref FMA:24939
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Mainly flexion and extension (nodding) and lateral flexion
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:atlanto_axial_joint
+  kind: structure
+  subtype: joint
+  name: Atlanto-axial joint
+  synonyms:
+  - Atlantoaxial joint
+  xrefs:
+    fma: FMA:25524
+    uberon: UBERON:0003694
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:25524 'Atlanto-axial joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003694 xref FMA:25524
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Most of the axial rotation of the neck, pivoting on the dens
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:conus_medullaris
+  kind: structure
+  subtype: brain_region
+  name: Conus medullaris
+  xrefs:
+    fma: FMA:74897
+    uberon: UBERON:0005437
+    ta98: A14.1.02.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:74897 'Conus medullaris' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005437 xref FMA:74897
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: vertebral_level
+    value: Usually the L1-L2 disc in adults (normal range mid-T11 to mid-L3)
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Conus medullaris'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cauda_equina
+  kind: structure
+  subtype: nerve
+  name: Cauda equina
+  xrefs:
+    fma: FMA:52590
+    uberon: UBERON:0012337
+    ta98: A14.2.00.036
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52590 'Cauda equina' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012337 xref FMA:52590
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Lumbar and sacral nerve roots continuing down the canal below the end of the cord.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Conus medullaris'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:filum_terminale
+  kind: structure
+  subtype: tissue
+  name: Filum terminale
+  xrefs:
+    fma: FMA:83977
+    uberon: UBERON:0005443
+    ta98: A14.1.01.401
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:83977 'Filum terminale' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005443 xref FMA:83977
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Fibrous strand from the tip of the conus to the sacrum.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Conus medullaris'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rib
+  kind: structure
+  subtype: bone
+  name: Rib
+  synonyms:
+  - Ribs
+  xrefs:
+    fma: FMA:7574
+    uberon: UBERON:0002228
+    ta98: A02.3.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7574 'Rib' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002228 xref FMA:7574
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:true_rib
+  kind: structure
+  subtype: bone
+  name: True rib
+  synonyms:
+  - True ribs
+  xrefs:
+    fma: FMA:7592
+    uberon: UBERON:0002237
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7592 'True rib' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002237 xref FMA:7592
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:false_rib
+  kind: structure
+  subtype: bone
+  name: False rib
+  synonyms:
+  - False ribs
+  xrefs:
+    fma: FMA:7594
+    uberon: UBERON:0002238
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7594 'False rib' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002238 xref FMA:7594
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:floating_rib
+  kind: structure
+  subtype: bone
+  name: Floating rib
+  synonyms:
+  - Floating ribs
+  xrefs:
+    fma: FMA:7595
+    uberon: UBERON:0002239
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7595 'Floating rib' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002239 xref FMA:7595
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:costal_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Costal cartilage
+  xrefs:
+    fma: FMA:7591
+    uberon: UBERON:0002236
+    ta98: A02.3.01.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7591 'Costal cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002236 xref FMA:7591
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:spinal_nerve
+  kind: structure
+  subtype: nerve
+  name: Spinal nerve
+  synonyms:
+  - Spinal nerves
+  xrefs:
+    fma: FMA:5858
+    uberon: UBERON:0001780
+    ta98: A14.2.00.027
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5858 'Spinal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001780 xref FMA:5858
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:posterior_root_of_spinal_nerve
+  kind: structure
+  subtype: nerve
+  name: Posterior root of spinal nerve
+  synonyms:
+  - Dorsal root
+  xrefs:
+    fma: FMA:5980
+    uberon: UBERON:0002261
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5980 'Posterior root of spinal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002261 xref FMA:5980
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anterior_root_of_spinal_nerve
+  kind: structure
+  subtype: nerve
+  name: Anterior root of spinal nerve
+  synonyms:
+  - Ventral root
+  xrefs:
+    fma: FMA:5979
+    uberon: UBERON:0002260
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5979 'Anterior root of spinal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002260 xref FMA:5979
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:dorsal_root_ganglion
+  kind: structure
+  subtype: ganglion
+  name: Dorsal root ganglion
+  synonyms:
+  - Spinal ganglion
+  xrefs:
+    fma: FMA:5888
+    uberon: UBERON:0000044
+    ta98: A14.2.00.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5888 'Spinal ganglion' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000044 xref FMA:5888
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:posterior_ramus_of_spinal_nerve
+  kind: structure
+  subtype: nerve
+  name: Posterior ramus of spinal nerve
+  synonyms:
+  - Dorsal ramus
+  - Dorsal primary ramus
+  xrefs:
+    fma: FMA:5983
+    uberon: UBERON:0006839
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5983 'Posterior ramus of spinal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006839 xref FMA:5983
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anterior_ramus_of_spinal_nerve
+  kind: structure
+  subtype: nerve
+  name: Anterior ramus of spinal nerve
+  synonyms:
+  - Ventral ramus
+  - Ventral primary ramus
+  xrefs:
+    fma: FMA:5982
+    uberon: UBERON:0006838
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5982 'Anterior ramus of spinal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006838 xref FMA:5982
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:intercostal_nerve
+  kind: structure
+  subtype: nerve
+  name: Intercostal nerve
+  synonyms:
+  - Intercostal nerves
+  xrefs:
+    fma: FMA:6028
+    uberon: UBERON:0003727
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6028 'Intercostal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003727 xref FMA:6028
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:erector_spinae
+  kind: structure
+  subtype: muscle
+  name: Erector spinae
+  synonyms:
+  - Erector spinae muscle group
+  xrefs:
+    fma: FMA:71302
+    uberon: UBERON:0002462
+    ta98: A04.3.02.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:71302 'Erector spinae muscle group' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002462 xref FMA:71302
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Main extensor of the vertebral column; maintains the lumbar curve
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:iliocostalis
+  kind: structure
+  subtype: muscle
+  name: Iliocostalis
+  xrefs:
+    fma: FMA:77177
+    uberon: UBERON:0002251
+    ta98: A04.3.02.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:77177 'Iliocostalis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002251 xref FMA:77177
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:longissimus
+  kind: structure
+  subtype: muscle
+  name: Longissimus
+  xrefs:
+    fma: FMA:77178
+    uberon: UBERON:0000392
+    ta98: A04.3.02.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:77178 'Longissimus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000392 xref FMA:77178
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:spinalis
+  kind: structure
+  subtype: muscle
+  name: Spinalis
+  xrefs:
+    fma: FMA:77179
+    uberon: UBERON:0011013
+    ta98: A04.3.02.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:77179 'Spinalis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011013 xref FMA:77179
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:semispinalis
+  kind: structure
+  subtype: muscle
+  name: Semispinalis
+  xrefs:
+    fma: FMA:22823
+    uberon: UBERON:0011017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22823 'Semispinalis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011017 xref FMA:22823
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Extends the head and vertebral column (semispinalis capitis rotates and tilts the head back)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:multifidus
+  kind: structure
+  subtype: muscle
+  name: Multifidus
+  xrefs:
+    fma: FMA:22827
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22827 'Multifidus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: action
+    value: Extends and laterally flexes the vertebral column
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rotatores
+  kind: structure
+  subtype: muscle
+  name: Rotatores
+  synonyms:
+  - Rotatores muscle group
+  xrefs:
+    fma: FMA:71305
+    ta98: A04.3.02.210
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:71305 'Rotatores muscle group' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: 'With semispinalis and multifidus, the deep transversospinalis group: stabilizes the spine and aids proprioception.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Muscles, StatPearls article 34466
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:splenius_capitis
+  kind: structure
+  subtype: muscle
+  name: Splenius capitis
+  xrefs:
+    fma: FMA:22653
+    uberon: UBERON:0000711
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22653 'Splenius capitis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000711 xref FMA:22653
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Extends the head (both sides); rotates it to the same side (one side)
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Anatomy, Back, Muscles, StatPearls article 34466
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:splenius_cervicis
+  kind: structure
+  subtype: muscle
+  name: Splenius cervicis
+  xrefs:
+    fma: FMA:22681
+    uberon: UBERON:0008544
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22681 'Splenius cervicis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008544 xref FMA:22681
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:external_oblique
+  kind: structure
+  subtype: muscle
+  name: External oblique
+  xrefs:
+    fma: FMA:13335
+    uberon: UBERON:0005442
+    ta98: A04.5.01.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13335 'External oblique' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005442 xref FMA:13335
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Rotates and laterally flexes the trunk
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:internal_oblique
+  kind: structure
+  subtype: muscle
+  name: Internal oblique
+  xrefs:
+    fma: FMA:13891
+    uberon: UBERON:0005454
+    ta98: A04.5.01.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13891 'Internal oblique' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005454 xref FMA:13891
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Rotates and laterally flexes the trunk
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:transversus_abdominis
+  kind: structure
+  subtype: muscle
+  name: Transversus abdominis
+  xrefs:
+    fma: FMA:15570
+    uberon: UBERON:0001221
+    ta98: A04.5.01.019
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15570 'Transversus abdominis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001221 xref FMA:15570
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Compresses the abdomen
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rectus_abdominis
+  kind: structure
+  subtype: muscle
+  name: Rectus abdominis
+  xrefs:
+    fma: FMA:9628
+    uberon: UBERON:0002382
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9628 'Rectus abdominis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002382 xref FMA:9628
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the vertebral column
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Enclosed in the rectus sheath; three tendinous intersections. The sheaths meet in the midline as the
+      linea alba.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:quadratus_lumborum
+  kind: structure
+  subtype: muscle
+  name: Quadratus lumborum
+  xrefs:
+    fma: FMA:15569
+    uberon: UBERON:0001220
+    ta98: A04.5.01.027
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15569 'Quadratus lumborum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001220 xref FMA:15569
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Laterally flexes the trunk
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:linea_alba
+  kind: structure
+  subtype: fascia
+  name: Linea alba
+  xrefs:
+    fma: FMA:11336
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:11336 'Linea alba' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:rectus_sheath
+  kind: structure
+  subtype: fascia
+  name: Rectus sheath
+  xrefs:
+    fma: FMA:9587
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9587 'Rectus sheath' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:external_intercostal
+  kind: structure
+  subtype: muscle
+  name: External intercostal muscle
+  synonyms:
+  - External intercostals
+  xrefs:
+    fma: FMA:9756
+    uberon: UBERON:0005441
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9756 'External intercostal muscle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005441 xref FMA:9756
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the ribs in inspiration
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:internal_intercostal
+  kind: structure
+  subtype: muscle
+  name: Internal intercostal muscle
+  synonyms:
+  - Internal intercostals
+  xrefs:
+    fma: FMA:9757
+    uberon: UBERON:0002403
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9757 'Internal intercostal muscle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002403 xref FMA:9757
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the ribs in forced expiration
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:innermost_intercostal
+  kind: structure
+  subtype: muscle
+  name: Innermost intercostal muscle
+  synonyms:
+  - Innermost intercostals
+  xrefs:
+    fma: FMA:9758
+    uberon: UBERON:0008617
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9758 'Innermost intercostal muscle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008617 xref FMA:9758
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:caval_opening
+  kind: structure
+  subtype: foramen
+  name: Caval opening
+  synonyms:
+  - Caval foramen
+  - Vena caval foramen
+  xrefs:
+    fma: FMA:58290
+    ta98: A04.4.02.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58290 'Caval opening' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:esophageal_hiatus
+  kind: structure
+  subtype: foramen
+  name: Esophageal hiatus
+  xrefs:
+    fma: FMA:58289
+    uberon: UBERON:0016458
+    ta98: A04.4.02.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58289 'Esophageal hiatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0016458 xref FMA:58289
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Transmits the esophagus and the nerves attached to it.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:aortic_hiatus
+  kind: structure
+  subtype: foramen
+  name: Aortic hiatus
+  xrefs:
+    fma: FMA:58288
+    ta98: A04.4.02.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58288 'Aortic hiatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: Transmits the aorta, thoracic duct and azygos vein.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: part_of
+  from: ag:cervical_vertebrae
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002413 -> UBERON:0001130: is_a trunk or cervical vertebra > is_a vertebra > part_of vertebral
+      column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:thoracic_vertebrae
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002347 -> UBERON:0001130: is_a vertebra > part_of vertebral column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:lumbar_vertebrae
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002414 -> UBERON:0001130: is_a vertebra > part_of vertebral column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:intervertebral_disc
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001066 -> UBERON:0001130: is_a intervertebral cartilage > part_of intervertebral joint > part_of
+      vertebral column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:atlas
+  to: ag:cervical_vertebrae
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:axis
+  to: ag:cervical_vertebrae
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:vertebra_prominens
+  to: ag:cervical_vertebrae
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:dens
+  to: ag:axis
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:24043 -> FMA:12520: regional_part_of Axis'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0004096 -> UBERON:0001093: part_of vertebral bone 2'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:body_of_vertebra
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001075 -> UBERON:0001130: part_of vertebra > part_of vertebral column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:vertebral_arch
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003861 -> UBERON:0001130: is_a arch of centrum of vertebra > part_of vertebra > part_of vertebral
+      column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:spinous_process
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001076 -> UBERON:0001130: is_a process of vertebra > part_of vertebra > part_of vertebral
+      column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:transverse_process
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001077 -> UBERON:0001130: is_a process of vertebra > part_of vertebra > part_of vertebral
+      column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:vertebral_foramen
+  to: ag:vertebral_column
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001131 -> UBERON:0001130: part_of vertebral canal > part_of vertebral column'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:pedicle_of_vertebra
+  to: ag:vertebral_arch
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001078 -> UBERON:0003861: part_of neural arch'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:lamina_of_vertebra
+  to: ag:vertebral_arch
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0004662 -> UBERON:0003861: part_of neural arch'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:transverse_foramen
+  to: ag:cervical_vertebrae
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000130 -> UBERON:0002413: part_of cervical vertebra'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:anulus_fibrosus
+  to: ag:intervertebral_disc
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13551 -> FMA:10446: regional_part_of Intervertebral disk'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0004715 -> UBERON:0001066: part_of intervertebral disk'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Intervertebral disc'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:nucleus_pulposus
+  to: ag:intervertebral_disc
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002242 -> UBERON:0001066: part_of intervertebral disk'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Intervertebral disc'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:conus_medullaris
+  to: ag:spinal_cord
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005437 -> UBERON:0002240: is_a spinal cord segment > is_a regional part of spinal cord > part_of
+      spinal cord'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Conus medullaris'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:filum_terminale
+  to: ag:spinal_cord
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005443 -> UBERON:0002240: part_of spinal cord'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Conus medullaris'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:iliocostalis
+  to: ag:erector_spinae
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002251 -> UBERON:0002462: part_of erector spinae muscle group'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:longissimus
+  to: ag:erector_spinae
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000392 -> UBERON:0002462: part_of erector spinae muscle group'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:spinalis
+  to: ag:erector_spinae
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0011013 -> UBERON:0002462: part_of erector spinae muscle group'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:caval_opening
+  to: ag:diaphragm
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:esophageal_hiatus
+  to: ag:diaphragm
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0016458 -> UBERON:0001103: part_of diaphragm'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:aortic_hiatus
+  to: ag:diaphragm
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:posterior_root_of_spinal_nerve
+  to: ag:spinal_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:5980 -> FMA:5858: regional_part_of Peripheral segment of spinal nerve > regional_part_of Spinal
+      nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:anterior_root_of_spinal_nerve
+  to: ag:spinal_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:5979 -> FMA:5858: regional_part_of Peripheral segment of spinal nerve > regional_part_of Spinal
+      nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:posterior_ramus_of_spinal_nerve
+  to: ag:spinal_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:5983 -> FMA:5858: regional_part_of Peripheral segment of spinal nerve > regional_part_of Spinal
+      nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:anterior_ramus_of_spinal_nerve
+  to: ag:spinal_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:5982 -> FMA:5858: regional_part_of Peripheral segment of spinal nerve > regional_part_of Spinal
+      nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:dorsal_root_ganglion
+  to: ag:posterior_root_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:5888 -> FMA:5980: regional_part_of Posterior root of spinal nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: passes_through
+  from: ag:inferior_vena_cava
+  to: ag:caval_opening
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:esophagus
+  to: ag:esophageal_hiatus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:azygos_vein
+  to: ag:aortic_hiatus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.4 Axial Muscles of the Abdominal Wall and Thorax
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:vertebral_artery
+  to: ag:transverse_foramen
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:atlas
+  to: ag:occipital_bone
+  qualifiers:
+    via: atlanto-occipital joint
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:atlas
+  to: ag:axis
+  qualifiers:
+    via: atlanto-axial joint
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Cervical Vertebrae, StatPearls article 32137
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:rib
+  to: ag:thoracic_vertebrae
+  qualifiers:
+    via: costal facets (head and tubercle of rib)
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Thoracic Vertebrae, StatPearls article 32138
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:erector_spinae
+  to: ag:posterior_ramus_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:semispinalis
+  to: ag:posterior_ramus_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:multifidus
+  to: ag:posterior_ramus_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:rotatores
+  to: ag:posterior_ramus_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:splenius_capitis
+  to: ag:posterior_ramus_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:splenius_cervicis
+  to: ag:posterior_ramus_of_spinal_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Back, Muscles, StatPearls article 34466
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: member_of_system
+  from: ag:vertebral_column
+  to: ag:skeletal_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13478 -> FMA:23881: regional_part_of Postcranial axial skeletal system > regional_part_of Axial
+      skeletal system > regional_part_of Skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001130 -> UBERON:0001434: is_a subdivision of skeletal system > part_of skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:rib
+  to: ag:skeletal_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002228 -> UBERON:0001434: is_a endochondral bone > is_a bone element > is_a skeletal element
+      > part_of skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:spinal_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001780 -> UBERON:0000010: is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:intercostal_nerve
+  to: ag:peripheral_nervous_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:6028 -> FMA:9903: regional_part_of Thoracic nerve > regional_part_of Peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003727 -> UBERON:0000010: is_a spinal nerve > is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
