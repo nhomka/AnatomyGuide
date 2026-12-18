@@ -57,6 +57,8 @@ Structure subtypes: `bone`, `bone_feature`, `foramen`, `canal`, `fissure`,
 | `function` | free text (nerves) | sensation from the larynx above the vocal folds |
 | `course` | free text | right RLN hooks under the subclavian artery |
 | `bifurcation_level` | free text (arteries) | about C4 |
+| `spinal_roots` | free text (plexuses, spinal nerves) | C2-C3 |
+| `drainage_territory` | free text (lymph node groups) | posterior scalp |
 | `note_for_learners` | free text: a high-yield contrast or exception | tensor veli palatini is the one palate muscle not supplied by the vagus |
 
 ## Edges

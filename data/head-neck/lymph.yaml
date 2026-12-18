@@ -1,0 +1,331 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Head and neck lymph node groups, what each drains, and a few organ-level lymphatic drainage links.
+nodes:
+- id: ag:submental_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Submental lymph nodes
+  xrefs:
+    fma: FMA:61229
+    uberon: UBERON:0016397
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61229 'Submental lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0016397 xref FMA:61229
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: drainage_territory
+    value: chin, middle of the lower lip, anterior oral tongue and floor of the mouth
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Submental lymph node
+- id: ag:submandibular_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Submandibular lymph nodes
+  xrefs:
+    fma: FMA:61224
+    uberon: UBERON:0002520
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61224 'Submandibular lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002520 xref FMA:61224
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: drainage_territory
+    value: lower nasal cavity and the palate (level Ia/Ib per the StatPearls level scheme)
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Submandibular lymph node
+- id: ag:parotid_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Parotid lymph nodes
+  xrefs:
+    fma: FMA:61216
+    uberon: UBERON:0015857
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61216 'Parotid lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015857 xref FMA:61216
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: drainage_territory
+    value: skin of the frontal and temporal scalp, eyelids, conjunctivae and auricle
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Parotid lymph node
+- id: ag:occipital_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Occipital lymph nodes
+  xrefs:
+    fma: FMA:61214
+    uberon: UBERON:0035204
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61214 'Occipital lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035204 xref FMA:61214
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: drainage_territory
+    value: posterior scalp
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Occipital lymph node
+- id: ag:mastoid_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Mastoid lymph nodes
+  xrefs:
+    fma: FMA:61215
+    uberon: UBERON:0016392
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61215 'Mastoid lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0016392 xref FMA:61215
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: drainage_territory
+    value: back of the auricle and the external auditory canal
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Mastoid lymph node
+- id: ag:retropharyngeal_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Retropharyngeal lymph nodes
+  xrefs:
+    fma: FMA:61237
+    uberon: UBERON:0015869
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61237 'Retropharyngeal lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015869 xref FMA:61237
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: drainage_territory
+    value: nasopharynx, auditory (eustachian) tube and soft palate
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Retropharyngeal lymph node
+- id: ag:jugulodigastric_lymph_node
+  kind: structure
+  subtype: lymph_node_group
+  name: Jugulodigastric lymph node
+  xrefs:
+    fma: FMA:61240
+    uberon: UBERON:0038936
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61240 'Jugulodigastric lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0038936 xref FMA:61240
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:deep_cervical_lymph_nodes
+  kind: structure
+  subtype: lymph_node_group
+  name: Deep cervical lymph nodes
+  synonyms:
+  - Deep lateral cervical lymph nodes
+  - Deep lateral cervical lymph node
+  xrefs:
+    fma: FMA:12770
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:12770 'Deep lateral cervical lymph node' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 25607 (head and neck lymph nodes)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: 'Final common path for head and neck lymph: on the left it reaches the thoracic duct or the jugulo-subclavian
+      junction, on the right the right lymphatic duct.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 25607 (head and neck lymph nodes)
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:palatine_tonsil
+  kind: structure
+  subtype: organ
+  name: Palatine tonsil
+  synonyms:
+  - Tonsil
+  xrefs:
+    fma: FMA:9610
+    uberon: UBERON:0002373
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9610 'Palatine tonsil' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002373 xref FMA:9610
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lower_lip
+  kind: structure
+  subtype: organ
+  name: Lower lip
+  xrefs:
+    fma: FMA:59818
+    uberon: UBERON:0001835
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59818 'Lower lip' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001835 xref FMA:59818
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: lymphatic_drainage
+  from: ag:lower_lip
+  to: ag:submental_lymph_nodes
+  qualifiers:
+    part: middle of the lip
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 25607 (head and neck lymph nodes)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: mid-lower lip
+  review_note: One independent checked source so far.
+- type: lymphatic_drainage
+  from: ag:oral_part_of_tongue
+  to: ag:submental_lymph_nodes
+  qualifiers:
+    part: anterior (tip)
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 25607 (head and neck lymph nodes)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior oral tongue
+  review_note: One independent checked source so far.
+- type: lymphatic_drainage
+  from: ag:palatine_tonsil
+  to: ag:deep_cervical_lymph_nodes
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9610 lymphatic_drainage FMA:223860 Superior lateral deep cervical lymphatic chain
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 25607 (head and neck lymph nodes)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: level III (deep cervical) drains the tonsils
+- type: lymphatic_drainage
+  from: ag:tongue
+  to: ag:deep_cervical_lymph_nodes
+  qualifiers:
+    part: base (posterior tongue)
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54640 lymphatic_drainage to the jugulodigastric lymphatic chain (a deep cervical chain)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 25607 (head and neck lymph nodes)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: level III (deep cervical) drains the base of the tongue
+- type: lymphatic_drainage
+  from: ag:thyroid_gland
+  to: ag:deep_cervical_lymph_nodes
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 25607 (head and neck lymph nodes)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: level III drains the thyroid
+  review_note: One independent checked source so far.

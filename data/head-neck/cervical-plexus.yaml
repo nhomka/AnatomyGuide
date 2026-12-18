@@ -1,0 +1,456 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Cervical plexus, its cutaneous branches, phrenic nerve and ansa cervicalis, and C1 fibers carried by
+  the hypoglossal nerve.
+nodes:
+- id: ag:cervical_plexus
+  kind: structure
+  subtype: plexus
+  name: Cervical plexus
+  synonyms:
+  - Cervical nerve plexus
+  xrefs:
+    fma: FMA:5904
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5904 'Cervical nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C1-C4 anterior rami
+    status: disputed
+    citations:
+    - source: statpearls
+      locator: StatPearls article 32313 (cervical plexus)
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: C1 to C4
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: C1 to C5
+    confidence_note: StatPearls gives the roots as C1-C4; OpenStax says the cervical plexus comes from C1-C5.
+- id: ag:phrenic_nerve
+  kind: structure
+  subtype: nerve
+  name: Phrenic nerve
+  xrefs:
+    fma: FMA:6191
+    uberon: UBERON:0001884
+    ta98: A14.2.02.028
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6191 'Phrenic nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001884 xref FMA:6191
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ansa_cervicalis
+  kind: structure
+  subtype: nerve
+  name: Ansa cervicalis
+  xrefs:
+    fma: FMA:55142
+    uberon: UBERON:0005430
+    ta98: A14.2.02.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55142 'Ansa cervicalis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005430 xref FMA:55142
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lesser_occipital_nerve
+  kind: structure
+  subtype: nerve
+  name: Lesser occipital nerve
+  xrefs:
+    fma: FMA:6871
+    ta98: A14.2.02.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6871 'Lesser occipital nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C2
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 32313 (cervical plexus)
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:great_auricular_nerve
+  kind: structure
+  subtype: nerve
+  name: Great auricular nerve
+  xrefs:
+    fma: FMA:6872
+    uberon: UBERON:0008833
+    ta98: A14.2.02.018
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6872 'Great auricular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008833 xref FMA:6872
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C2-C3
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 32313 (cervical plexus)
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:transverse_cervical_nerve
+  kind: structure
+  subtype: nerve
+  name: Transverse cervical nerve
+  xrefs:
+    fma: FMA:6873
+    ta98: A14.2.02.021
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6873 'Transverse cervical nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C2-C3
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 32313 (cervical plexus)
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:supraclavicular_nerves
+  kind: structure
+  subtype: nerve
+  name: Supraclavicular nerves
+  xrefs:
+    fma: FMA:65414
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65414 'Supraclavicular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C3-C4
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 32313 (cervical plexus)
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Supraclavicular nerve
+- id: ag:diaphragm
+  kind: structure
+  subtype: muscle
+  name: Diaphragm
+  xrefs:
+    fma: FMA:13295
+    uberon: UBERON:0001103
+    ta98: A04.4.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13295 'Diaphragm' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001103 xref FMA:13295
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:geniohyoid
+  kind: structure
+  subtype: muscle
+  name: Geniohyoid
+  synonyms:
+  - Geniohyoid muscle
+  xrefs:
+    fma: FMA:46325
+    uberon: UBERON:0001565
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46325 'Geniohyoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001565 xref FMA:46325
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Supplied by C1 fibers that travel with the hypoglossal nerve, not by hypoglossal fibers proper.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 32313 (cervical plexus)
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:thyrohyoid
+  kind: structure
+  subtype: muscle
+  name: Thyrohyoid
+  synonyms:
+  - Thyrohyoid muscle
+  xrefs:
+    fma: FMA:13344
+    uberon: UBERON:0001110
+    ta98: A04.2.04.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13344 'Thyrohyoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001110 xref FMA:13344
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: branch_of
+  from: ag:phrenic_nerve
+  to: ag:cervical_plexus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: phrenic nerve described as a branch of the plexus
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: phrenic nerve arises from the cervical plexus
+- type: branch_of
+  from: ag:ansa_cervicalis
+  to: ag:cervical_plexus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa cervicalis named as a motor component
+  review_note: One checked source; Gray's/Moore would confirm the motor loop.
+- type: branch_of
+  from: ag:lesser_occipital_nerve
+  to: ag:cervical_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6871 branch_of FMA:5904
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branch
+- type: branch_of
+  from: ag:great_auricular_nerve
+  to: ag:cervical_plexus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branch
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:transverse_cervical_nerve
+  to: ag:cervical_plexus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branch
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:supraclavicular_nerves
+  to: ag:cervical_plexus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branch
+  review_note: One independent checked source so far.
+- type: member_of_system
+  from: ag:phrenic_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001884 -> UBERON:0000010: is_a thoracic cavity nerve > is_a nerve > part_of peripheral nervous
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:ansa_cervicalis
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005430 -> UBERON:0000010: is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:great_auricular_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0008833 -> UBERON:0000010: is_a nerve innervating pinna > is_a nerve of head region > is_a
+      nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: innervated_by
+  from: ag:diaphragm
+  to: ag:phrenic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13295 nerve_supply FMA:6192 Right / FMA:6193 Left phrenic nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: motor, sensory and sympathetic supply to the diaphragm
+  - source: openstax-ap2e
+    locator: Ch. 13.4 The Peripheral Nervous System
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: phrenic nerve supplies the diaphragm
+- type: innervated_by
+  from: ag:geniohyoid
+  to: ag:hypoglossal_nerve
+  qualifiers:
+    fiber: C1 (carried by the hypoglossal nerve)
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46325 nerve_supply FMA:54404 Nerve to geniohyoid, which is branch_of FMA:50871 Hypoglossal nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: C1 fibers travel with the hypoglossal nerve to geniohyoid
+- type: innervated_by
+  from: ag:thyrohyoid
+  to: ag:hypoglossal_nerve
+  qualifiers:
+    fiber: C1 (carried by the hypoglossal nerve)
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 32313 (cervical plexus)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: C1 fibers travel with the hypoglossal nerve to thyrohyoid
+  review_note: One checked text source. FMA files the nerve to thyrohyoid (FMA:55152) under branches of the ansa
+    cervicalis rather than the hypoglossal nerve; Gray's or Moore should settle how to present it.
+- type: member_of_system
+  from: ag:diaphragm
+  to: ag:muscular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13295 -> FMA:72954: member_of Musculature of thorax > member_of Musculature of trunk proper >
+      member_of Musculature of trunk > member_of Musculature of body proper > member_of Entire musculature'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001103 -> UBERON:0000383: is_a respiratory system muscle > is_a muscle organ > part_of musculature
+      > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:geniohyoid
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001565 -> UBERON:0000383: is_a suprahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal
+      muscle > is_a muscle organ > part_of musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:thyrohyoid
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001110 -> UBERON:0000383: is_a infrahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal
+      muscle > is_a muscle organ > part_of musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.

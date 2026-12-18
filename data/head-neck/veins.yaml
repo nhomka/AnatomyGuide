@@ -1,0 +1,742 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Dural venous sinuses and the main veins of the head and neck, with drainage order (tributary_of) and
+  the contents of the cavernous sinus.
+nodes:
+- id: ag:superior_sagittal_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Superior sagittal sinus
+  xrefs:
+    fma: FMA:50767
+    uberon: UBERON:0001642
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50767 'Superior sagittal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001642 xref FMA:50767
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_sagittal_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Inferior sagittal sinus
+  xrefs:
+    fma: FMA:50768
+    uberon: UBERON:0007152
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50768 'Inferior sagittal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007152 xref FMA:50768
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:straight_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Straight sinus
+  xrefs:
+    fma: FMA:50769
+    uberon: UBERON:0005481
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50769 'Straight sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005481 xref FMA:50769
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:transverse_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Transverse sinus
+  xrefs:
+    fma: FMA:50763
+    uberon: UBERON:0001641
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50763 'Transverse sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001641 xref FMA:50763
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sigmoid_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Sigmoid sinus
+  xrefs:
+    fma: FMA:50782
+    uberon: UBERON:0005475
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50782 'Sigmoid sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005475 xref FMA:50782
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cavernous_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Cavernous sinus
+  xrefs:
+    fma: FMA:50772
+    uberon: UBERON:0003712
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50772 'Cavernous sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003712 xref FMA:50772
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: CN VI runs inside the sinus next to the internal carotid artery, while III, IV, V1 and V2 sit in its
+      lateral wall.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: StatPearls article 20768 (dural venous sinuses)
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:inferior_petrosal_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Inferior petrosal sinus
+  xrefs:
+    fma: FMA:50770
+    uberon: UBERON:0007160
+    ta98: A12.3.05.113
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50770 'Inferior petrosal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007160 xref FMA:50770
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_petrosal_sinus
+  kind: structure
+  subtype: venous_sinus
+  name: Superior petrosal sinus
+  xrefs:
+    fma: FMA:50771
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50771 'Superior petrosal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:superior_ophthalmic_vein
+  kind: structure
+  subtype: vein
+  name: Superior ophthalmic vein
+  xrefs:
+    fma: FMA:51246
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:51246 'Superior ophthalmic vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ophthalmic veins drain to the cavernous sinus
+- id: ag:pterygoid_plexus
+  kind: structure
+  subtype: vein
+  name: Pterygoid venous plexus
+  synonyms:
+  - Pterygoid plexus
+  xrefs:
+    fma: FMA:50944
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50944 'Pterygoid plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:facial_vein
+  kind: structure
+  subtype: vein
+  name: Facial vein
+  xrefs:
+    fma: FMA:50874
+    uberon: UBERON:0001653
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50874 'Facial vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001653 xref FMA:50874
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:retromandibular_vein
+  kind: structure
+  subtype: vein
+  name: Retromandibular vein
+  xrefs:
+    fma: FMA:50928
+  depth: boards
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:50928 'Retromandibular vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Identity has one checked source.
+- id: ag:external_jugular_vein
+  kind: structure
+  subtype: vein
+  name: External jugular vein
+  xrefs:
+    fma: FMA:13110
+    uberon: UBERON:0001101
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13110 'External jugular vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001101 xref FMA:13110
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:subclavian_vein
+  kind: structure
+  subtype: vein
+  name: Subclavian vein
+  xrefs:
+    fma: FMA:4725
+    uberon: UBERON:0001587
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4725 'Subclavian vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001587 xref FMA:4725
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:brachiocephalic_vein
+  kind: structure
+  subtype: vein
+  name: Brachiocephalic vein
+  xrefs:
+    fma: FMA:4723
+    uberon: UBERON:0003711
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4723 'Brachiocephalic vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003711 xref FMA:4723
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: tributary_of
+  from: ag:superior_sagittal_sinus
+  to: ag:transverse_sinus
+  qualifiers:
+    via: confluence of sinuses
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50767 tributary_of FMA:50764 Right transverse sinus
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: drains to the confluence of sinuses, then the transverse sinuses
+- type: tributary_of
+  from: ag:inferior_sagittal_sinus
+  to: ag:straight_sinus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50768 tributary_of FMA:50769
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: joins the great cerebral vein to form the straight sinus
+- type: tributary_of
+  from: ag:straight_sinus
+  to: ag:transverse_sinus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50769 tributary_of FMA:50765 Left transverse sinus
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: straight sinus drains into the transverse sinus
+- type: tributary_of
+  from: ag:transverse_sinus
+  to: ag:sigmoid_sinus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50763 tributary_of FMA:50782
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:sigmoid_sinus
+  to: ag:internal_jugular_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50782 tributary_of FMA:4724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sigmoid sinus flows into the internal jugular vein at the jugular foramen
+- type: tributary_of
+  from: ag:cavernous_sinus
+  to: ag:inferior_petrosal_sinus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50772 tributary_of FMA:50770
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: drains to the superior and inferior petrosal sinuses
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cavernous sinus drains to the petrosal sinus (side not named)
+- type: tributary_of
+  from: ag:cavernous_sinus
+  to: ag:superior_petrosal_sinus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: drains to the superior and inferior petrosal sinuses
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cavernous sinus drains to the petrosal sinus (side not named)
+- type: tributary_of
+  from: ag:superior_petrosal_sinus
+  to: ag:transverse_sinus
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:50771 tributary_of FMA:50763
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: FMA only; needs a text source.
+- type: tributary_of
+  from: ag:inferior_petrosal_sinus
+  to: ag:internal_jugular_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50770 tributary_of FMA:4724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: petrosal sinus flows into the internal jugular vein
+- type: tributary_of
+  from: ag:superior_ophthalmic_vein
+  to: ag:cavernous_sinus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:51246 tributary_of FMA:50772
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: receives the ophthalmic veins
+- type: tributary_of
+  from: ag:pterygoid_plexus
+  to: ag:cavernous_sinus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: receives the pterygoid plexus
+  review_note: One checked text source. FMA instead files the pterygoid plexus as a tributary of the internal jugular
+    vein; the connection to the cavernous sinus may be described as a communication rather than drainage.
+- type: tributary_of
+  from: ag:facial_vein
+  to: ag:internal_jugular_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50874 tributary_of FMA:4724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: internal jugular receives the facial vein
+- type: tributary_of
+  from: ag:retromandibular_vein
+  to: ag:external_jugular_vein
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:50928 tributary_of FMA:13110
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: FMA only; needs a text source.
+- type: tributary_of
+  from: ag:external_jugular_vein
+  to: ag:subclavian_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13110 tributary_of FMA:4725
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: external jugular flows into the subclavian vein
+- type: tributary_of
+  from: ag:internal_jugular_vein
+  to: ag:brachiocephalic_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4724 tributary_of FMA:4723
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: text says it joins the brachiocephalic vein; the venous table in the same section says subclavian, which
+      we read as an inconsistency in the source
+- type: tributary_of
+  from: ag:subclavian_vein
+  to: ag:brachiocephalic_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4725 tributary_of FMA:4723
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways, veins of the head and neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: subclavian joins the internal jugular to form the brachiocephalic vein
+- type: passes_through
+  from: ag:oculomotor_nerve
+  to: ag:cavernous_sinus
+  qualifiers:
+    position: lateral wall
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+- type: passes_through
+  from: ag:trochlear_nerve
+  to: ag:cavernous_sinus
+  qualifiers:
+    position: lateral wall
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+- type: passes_through
+  from: ag:ophthalmic_nerve
+  to: ag:cavernous_sinus
+  qualifiers:
+    position: lateral wall
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+- type: passes_through
+  from: ag:maxillary_nerve
+  to: ag:cavernous_sinus
+  qualifiers:
+    position: lateral wall
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+- type: passes_through
+  from: ag:abducens_nerve
+  to: ag:cavernous_sinus
+  qualifiers:
+    position: within the sinus, below the internal carotid artery
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+- type: passes_through
+  from: ag:internal_carotid_artery
+  to: ag:cavernous_sinus
+  qualifiers:
+    position: within the sinus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: StatPearls article 20768 (dural venous sinuses)
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked text source (StatPearls); Gray's or Moore would confirm.
+- type: member_of_system
+  from: ag:superior_sagittal_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001642 -> UBERON:0004535: is_a sagittal sinus > is_a unpaired venous dural sinus > is_a venous
+      dural sinus > is_a venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system
+      > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:inferior_sagittal_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0007152 -> UBERON:0004535: is_a sagittal sinus > is_a unpaired venous dural sinus > is_a venous
+      dural sinus > is_a venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system
+      > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:straight_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005481 -> UBERON:0004535: is_a unpaired venous dural sinus > is_a venous dural sinus > is_a
+      venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:transverse_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001641 -> UBERON:0004535: is_a paired venous dural sinus > is_a head blood vessel > is_a blood
+      vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:sigmoid_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005475 -> UBERON:0004535: is_a paired venous dural sinus > is_a head blood vessel > is_a blood
+      vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:cavernous_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003712 -> UBERON:0004535: is_a venous dural sinus > is_a venous sinus > is_a venous blood
+      vessel > part_of venous system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:inferior_petrosal_sinus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0007160 -> UBERON:0004535: is_a paired venous dural sinus > is_a head blood vessel > is_a blood
+      vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:superior_ophthalmic_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0011192 -> UBERON:0004535: is_a ophthalmic vein > is_a craniocervical region vein > is_a systemic
+      vein > part_of systemic venous system > is_a vasculature > part_of vascular system > part_of cardiovascular
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:pterygoid_plexus
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0014685 -> UBERON:0004535: is_a venous plexus > is_a blood vasculature > is_a vasculature >
+      part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:facial_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001653 -> UBERON:0004535: is_a head blood vessel > is_a blood vessel > part_of blood vasculature
+      > is_a vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:retromandibular_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001656 -> UBERON:0004535: is_a facial vein > is_a head blood vessel > is_a blood vessel >
+      part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:external_jugular_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001101 -> UBERON:0004535: is_a jugular vein > is_a vein > is_a venous blood vessel > part_of
+      venous system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:subclavian_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001587 -> UBERON:0004535: is_a vein > is_a venous blood vessel > part_of venous system > is_a
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:brachiocephalic_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003711 -> UBERON:0004535: part_of brachiocephalic vasculature > is_a vasculature > part_of
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.

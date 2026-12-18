@@ -75,6 +75,14 @@ These are the reason a single source is never shown as high confidence:
   pharynx, and puts the geniculate ganglion on CN IX.
 - The StatPearls cranial nerve overview credits CN IX with the pharyngeal
   constrictors. Only the stylopharyngeus is encoded.
+- OpenStax 20.5 says in its text that the internal jugular vein joins the
+  brachiocephalic vein, but its venous table says subclavian. We follow the text
+  (FMA agrees).
+- OpenStax 13.4 gives the cervical plexus roots as C1-C5; StatPearls gives
+  C1-C4. Shipped as disputed.
+- The FMA files the nerve to thyrohyoid under the ansa cervicalis, and the
+  pterygoid plexus as draining to the internal jugular vein. StatPearls differs
+  on both, so each edge is provisional with the difference noted.
 
 ## Decisions log
 
