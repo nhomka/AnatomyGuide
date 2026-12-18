@@ -87,6 +87,20 @@ describe('identify questions', () => {
     // an inherited fact is never more confident than any link in its chain
     for (const f of [...q.expected, ...q.extra]) if (f.edge.confidence === 'contested') expect(f.confidence).toBe('contested');
   });
+  it('asks origins and insertions, and gathers muscles attached to a bone\'s parts', () => {
+    const qs = buildQuestions(ds, N('ag:masseter'), 'high+moderate');
+    expect(qs.find((x) => x.id === 'origin:out')?.kind).toBe('list');
+    const ins = qs.find((x) => x.id === 'insertion:out');
+    if (ins?.kind !== 'list') throw new Error('no insertion question');
+    expect(ins.expected.map((f) => f.node.id).sort()).toEqual(['ag:angle_of_mandible', 'ag:ramus_of_mandible']);
+    // "mandible" is a broader answer for the ramus: "yes, and"
+    expect(gradeAttempt(ds, ins.expected.map((f) => f.node), 'mandible')[0].kind).toBe('more');
+    const hy = buildQuestions(ds, N('ag:hyoid_bone'), 'high+moderate').find((x) => x.id === 'insertion:in');
+    if (hy?.kind !== 'list') throw new Error('no hyoid insertions');
+    expect(hy.expected.find((f) => f.node.id === 'ag:stylohyoid')?.via?.id).toBe('ag:body_of_hyoid');
+    expect(hy.expected.find((f) => f.node.id === 'ag:digastric')?.via).toBeUndefined();
+    expect(hy.openEnded).toBe(true);
+  });
   it('parses cranial nerve numbers', () => {
     expect(parseCnNumber('12')).toBe(12);
     expect(parseCnNumber('XII')).toBe(12);

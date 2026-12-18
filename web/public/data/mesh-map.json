@@ -5,6 +5,38 @@
   "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749"
  },
  "meshes": {
+  "Clavicle.l": {
+   "node": "ag:clavicle",
+   "fma": "FMA:13321",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Clavicle.r": {
+   "node": "ag:clavicle",
+   "fma": "FMA:13321",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Scapula.l": {
+   "node": "ag:scapula",
+   "fma": "FMA:13394",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Scapula.r": {
+   "node": "ag:scapula",
+   "fma": "FMA:13394",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
   "Ethmoid bone": {
    "node": "ag:ethmoid_bone",
    "fma": "FMA:52740",
@@ -234,6 +266,14 @@
   "Thyroid cartilage": {
    "node": "ag:thyroid_cartilage",
    "fma": "FMA:55099",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Manubrium of sternum": {
+   "node": "ag:manubrium",
+   "fma": "FMA:7486",
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3674,6 +3714,42 @@
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "organs"
+  },
+  "Articular capsule of temporomandibular joint.l": {
+   "node": "ag:temporomandibular_joint",
+   "fma": "FMA:54832",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included.",
+   "file": "ligaments"
+  },
+  "Articular capsule of temporomandibular joint.r": {
+   "node": "ag:temporomandibular_joint",
+   "fma": "FMA:54832",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included.",
+   "file": "ligaments"
+  },
+  "Articular disc of temporomandibular joint.l": {
+   "node": "ag:temporomandibular_joint",
+   "fma": "FMA:54832",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included.",
+   "file": "ligaments"
+  },
+  "Articular disc of temporomandibular joint.r": {
+   "node": "ag:temporomandibular_joint",
+   "fma": "FMA:54832",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included.",
+   "file": "ligaments"
   },
   "Median cricothyroid ligament": {
    "node": "ag:cricothyroid_ligament",

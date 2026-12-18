@@ -20,7 +20,7 @@ export function Identify({ ds }: { ds: Dataset }) {
     const ids = ds.meshesByNode.get(n.id)!;
     st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null });
     st.revealLayers(layersOf(ds, ids));
-    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-10) });
+    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length) });
     useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   };
   useEffect(() => {
@@ -141,7 +141,7 @@ function QuestionStep({ ds, q, onDone }: { ds: Dataset; q: Question; onDone: (po
 
 function FactRow({ f, mark }: { f: Fact; mark: string }) {
   return (
-    <li>{mark} {f.node.name}{f.via && <span className="muted"> (via the {f.via.name})</span>}{f.edge.qualifiers && !f.via && <span className="muted"> ({Object.values(f.edge.qualifiers).map(String).join(', ')})</span>} <Badge c={f.confidence} />
+    <li>{mark} {f.node.name}{f.via && <span className="muted"> ({f.edge.type === 'origin' || f.edge.type === 'insertion' ? 'on the' : 'via the'} {f.via.name})</span>}{f.edge.qualifiers && !f.via && <span className="muted"> ({Object.values(f.edge.qualifiers).map(String).join(', ')})</span>} <Badge c={f.confidence} />
       {f.confidence_note && <p className="note">{f.confidence_note}</p>}</li>
   );
 }

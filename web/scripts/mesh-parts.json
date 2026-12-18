@@ -127,5 +127,12 @@
       "Thyro-epiglottic part of thyro-arytenoid muscle"
     ],
     "note": "Z-Anatomy models the external and thyro-epiglottic parts; the internal part (vocalis) has no mesh."
+  },
+  "ag:temporomandibular_joint": {
+    "parts": [
+      "Articular capsule of temporomandibular joint",
+      "Articular disc of temporomandibular joint"
+    ],
+    "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included."
   }
 }

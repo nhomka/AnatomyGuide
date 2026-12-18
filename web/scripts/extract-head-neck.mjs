@@ -33,6 +33,8 @@ const outData = path.join(web, 'public', 'data');
 
 // Head and neck box (metres, Y up, model faces +Z, its left is +X).
 const MIN_Y = 1.40, MAX_ABS_X = 0.11;
+// A mapped mesh that reaches into the box is kept even if centred a little wider (the scapula, for omohyoid).
+const MAPPED_MAX_ABS_X = 0.13;
 // Excluded on licence grounds (see public/models/head-neck/LICENSE-ASSETS.md).
 const EXCLUDE = [
   /^Cochlea(\.[lr])?$/, /^Vestibule(\.[lr])?$/,                // inner ear, Univ. of Dundee, CC BY-NC-SA 4.0
@@ -177,7 +179,7 @@ for (const [sys, layer] of Object.entries(LAYERS)) {
     if (keep) {
       b = getBounds(n);
       const cy = (b.min[1] + b.max[1]) / 2, cx = (b.min[0] + b.max[0]) / 2;
-      keep = Math.abs(cx) < MAX_ABS_X && (cy >= MIN_Y || (fullMap[name] && b.max[1] >= MIN_Y));
+      keep = (Math.abs(cx) < MAX_ABS_X && cy >= MIN_Y) || (!!fullMap[name] && Math.abs(cx) < MAPPED_MAX_ABS_X && b.max[1] >= MIN_Y);
     }
     if (!keep) { n.dispose(); continue; }
     n.setName(name); // the exact Z-Anatomy object name is the mesh id

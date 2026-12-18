@@ -1405,6 +1405,14 @@
     "Nodus lymphoideus mandibularis"
    ]
   },
+  "Manubrium of sternum": {
+   "fma": "FMA:7486",
+   "name": "Manubrium",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Manubrium sterni",
+   "ta98": "A02.3.03.002"
+  },
   "Masseteric fascia": {
    "fma": "FMA:76861",
    "name": "Masseteric fascia",
@@ -2330,6 +2338,12 @@
    "status": "candidate",
    "latin": "Musculus scalenus posterior",
    "ta98": "A04.2.01.006"
+  },
+  "Scapula": {
+   "fma": "FMA:13394",
+   "name": "Scapula",
+   "method": "name-exact",
+   "status": "candidate"
   },
   "Sclera": {
    "fma": "FMA:58269",

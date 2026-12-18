@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useProgress } from '@react-three/drei';
 import { search } from './search';
-import { LAYERS, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
+import { LAYERS, isWithin, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera } from './Viewer';
@@ -28,7 +28,8 @@ export function App({ ds: base }: { ds: Dataset }) {
     const clicked = ds.meshLinks.get(meshId)?.node;
     const sideName = side === 'l' ? 'left' : side === 'r' ? 'right' : 'midline';
     const where = clicked ? ds.nodes.get(clicked)!.name : meshId.replace(/\.(l|r)$/, '');
-    const notice = bones.length && clicked && !bones.includes(clicked)
+    // Any part of that bone counts too (the zygomatic arch is part of the skull, and is clicked on the zygomatic or temporal bone).
+    const notice = bones.length && clicked && !bones.some((b) => isWithin(ds, clicked, b))
       ? `Placed on the ${where} (${sideName}), but the dataset says the ${ds.nodes.get(node)!.name} is part of the ${bones.map((b) => ds.nodes.get(b)?.name).join(' or ')}. Check it, or place it again.`
       : `Placed on the ${where} (${sideName}).`;
     st.set({ placing: null, pinNotice: notice });
@@ -390,7 +391,7 @@ function Quiz({ ds }: { ds: Dataset }) {
       hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
       isolated: null,
     });
-    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-10) });
+    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length) });
   };
   useEffect(() => { if (!useStore.getState().quiz.target) next(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 

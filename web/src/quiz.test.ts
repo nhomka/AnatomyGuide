@@ -58,6 +58,13 @@ describe('quiz', () => {
     const pool = quizPool(ds, 'all');
     for (let i = 0; i < 20; i++) expect(pickNext(pool, ['ag:hypoglossal_nerve', 'ag:trigeminal_nerve'])!.id).toBe('ag:mandibular_nerve');
   });
+  it('deals every structure once before repeating, in a different order each time', () => {
+    const big = Array.from({ length: 30 }, (_, i) => node(`ag:s${i}`));
+    const deal = () => { const seen: string[] = []; for (let i = 0; i < big.length; i++) seen.push(pickNext(big, seen.slice(-big.length))!.id); return seen; };
+    const a = deal(), b = deal();
+    expect(new Set(a).size).toBe(big.length);
+    expect(a).not.toEqual(b);
+  });
 });
 
 describe('piece ids', () => {
