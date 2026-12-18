@@ -3,19 +3,19 @@
  "includes_unverified": false,
  "sources": [
   {
-   "id": "grays-42",
-   "title": "Gray's Anatomy: The Anatomical Basis of Clinical Practice",
-   "authors": "Standring S (ed.)",
-   "edition": "42nd",
+   "id": "grays-students-5",
+   "title": "Gray's Anatomy for Students",
+   "authors": "Drake RL, Vogl AW, Mitchell AWM",
+   "edition": "5th",
    "publisher": "Elsevier",
-   "year": 2020,
+   "year": 2024,
    "kind": "primary_text",
    "independence_group": "grays",
    "access": "paywalled",
    "owned_by": [
     "nathan"
    ],
-   "notes": "Nathan owns a copy (edition to confirm; a 43rd edition is listed by Elsevier). Locators are by chapter/section title so they carry across editions."
+   "notes": "The edition Nathan owns (confirmed 2026-12-18). Locators are by chapter/section title. Was registered as grays-42 (the reference work) until the edition was confirmed."
   },
   {
    "id": "moore-coa-9",
@@ -505,6 +505,51 @@
    "attributes": []
   },
   {
+   "id": "ag:anterior_triangle_of_neck",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Anterior triangle of neck",
+   "synonyms": [
+    "Anterior cervical triangle"
+   ],
+   "xrefs": {
+    "fma": "FMA:57777"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57777 'Anterior triangle of neck' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "boundaries",
+     "value": "Anterior border of SCM, inferior border of the mandible, and the midline",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:arytenoid_cartilage",
    "kind": "structure",
    "subtype": "cartilage",
@@ -792,7 +837,7 @@
      "note": "names the buccal branch among the five terminal branches"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
     }
    ],
@@ -1002,6 +1047,55 @@
    "attributes": []
   },
   {
+   "id": "ag:carotid_sheath",
+   "kind": "structure",
+   "subtype": "fascia",
+   "name": "Carotid sheath",
+   "xrefs": {
+    "fma": "FMA:46561",
+    "ta98": "A04.2.05.007"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46561 'Carotid sheath' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Carotid sheath",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "formed_by",
+     "value": "Contributions from all three layers of the deep cervical fascia",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Carotid sheath",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:carotid_sinus",
    "kind": "structure",
    "subtype": "artery",
@@ -1060,6 +1154,49 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:carotid_triangle",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Carotid triangle",
+   "xrefs": {
+    "fma": "FMA:61598",
+    "ta98": "A01.2.02.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61598 'Carotid triangle' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "boundaries",
+     "value": "Anterior border of SCM, superior belly of omohyoid, posterior belly of digastric",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:cavernous_sinus",
@@ -1205,7 +1342,7 @@
      "note": "names the cervical branch among the five terminal branches"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
     }
    ],
@@ -1532,6 +1669,50 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:cochlea",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Cochlea",
+   "xrefs": {
+    "fma": "FMA:60201",
+    "uberon": "UBERON:0001844",
+    "ta98": "A15.3.03.025"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:60201 'Cochlea' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001844 xref FMA:60201",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Hearing",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 14.1 Sensory Perception, Hearing",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:common_carotid_artery",
@@ -2327,6 +2508,38 @@
    "confidence": "high"
   },
   {
+   "id": "ag:esophagus",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Esophagus",
+   "synonyms": [
+    "Oesophagus"
+   ],
+   "xrefs": {
+    "fma": "FMA:7131",
+    "uberon": "UBERON:0001043",
+    "ta98": "A05.4.01.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:7131 'Esophagus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001043 xref FMA:7131",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:ethmoid_bone",
    "kind": "structure",
    "subtype": "bone",
@@ -2375,6 +2588,92 @@
    "confidence": "high"
   },
   {
+   "id": "ag:ethmoidal_bulla",
+   "kind": "structure",
+   "subtype": "bone_feature",
+   "name": "Ethmoidal bulla",
+   "xrefs": {
+    "fma": "FMA:57487"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57487 'Ethmoidal bulla' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Ethmoidal air cells",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:ethmoidal_sinus",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Ethmoidal sinus",
+   "synonyms": [
+    "Ethmoidal air cells",
+    "Ethmoid sinus"
+   ],
+   "xrefs": {
+    "fma": "FMA:84115",
+    "uberon": "UBERON:0002453"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:84115 'Ethmoidal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002453 xref FMA:84115",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "development",
+     "value": "Present at birth (3-4 air cells)",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Ethmoidal air cells",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:external_carotid_artery",
    "kind": "structure",
    "subtype": "artery",
@@ -2397,6 +2696,38 @@
      "source": "uberon",
      "locator": "UBERON:0001070 xref FMA:10635",
      "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:external_ear",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "External ear",
+   "synonyms": [
+    "Outer ear"
+   ],
+   "xrefs": {
+    "fma": "FMA:52781",
+    "uberon": "UBERON:0001691",
+    "ta98": "A15.3.01.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52781 'External ear' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001691 xref FMA:52781",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -2917,6 +3248,58 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:frontal_sinus",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Frontal sinus",
+   "xrefs": {
+    "fma": "FMA:57417",
+    "uberon": "UBERON:0001760"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57417 'Frontal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001760 xref FMA:57417",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "development",
+     "value": "Not present at birth; pneumatizes in early childhood",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "does not appear until age 5-6"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Frontal sinus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "pneumatization from 1-2 years"
+      }
+     ],
+     "confidence_note": "StatPearls says the frontal sinus appears at 5-6 years; Radiopaedia says pneumatization starts at 1-2 years.",
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:frontalis",
@@ -3444,6 +3827,57 @@
    "attributes": []
   },
   {
+   "id": "ag:hard_palate",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Hard palate",
+   "xrefs": {
+    "fma": "FMA:55023",
+    "uberon": "UBERON:0003216",
+    "ta98": "A05.1.01.103"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55023 'Hard palate' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003216 xref FMA:55023",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "formed_by",
+     "value": "Palatine processes of the maxillae and horizontal plates of the palatine bones",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "maxillary and palatine bones"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Hard palate",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:head",
    "kind": "region",
    "name": "Head",
@@ -3502,6 +3936,78 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:horner_syndrome",
+   "kind": "pathology",
+   "name": "Horner syndrome",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Horner syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Ipsilateral partial ptosis, miosis and facial anhidrosis",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Horner syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Ptosis comes from loss of sympathetic supply to the superior tarsal muscle; lesions beyond the superior cervical ganglion usually spare facial sweating.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Horner syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "course",
+     "value": "Three-neuron pathway: hypothalamus to the ciliospinal center (C8-T1); preganglionic fibers over the lung apex to the superior cervical ganglion; postganglionic fibers along the internal carotid artery.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Horner syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:hyoglossus",
@@ -3733,6 +4239,35 @@
    "confidence": "high"
   },
   {
+   "id": "ag:incus",
+   "kind": "structure",
+   "subtype": "bone",
+   "name": "Incus",
+   "xrefs": {
+    "fma": "FMA:52752",
+    "uberon": "UBERON:0001688",
+    "ta98": "A15.3.02.038"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52752 'Incus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001688 xref FMA:52752",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:inferior_alveolar_nerve",
    "kind": "structure",
    "subtype": "nerve_branch",
@@ -3806,6 +4341,49 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:inferior_longitudinal_muscle_of_tongue",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Inferior longitudinal muscle of tongue",
+   "xrefs": {
+    "fma": "FMA:46694",
+    "ta98": "A05.1.04.107"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46694 'Inferior longitudinal muscle of tongue' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Changes the shape of the tongue (intrinsic muscle)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:inferior_mental_spine",
@@ -3883,6 +4461,34 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:inferior_nasal_meatus",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Inferior nasal meatus",
+   "xrefs": {
+    "fma": "FMA:53140",
+    "uberon": "UBERON:0015220"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53140 'Inferior nasal meatus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0015220 xref FMA:53140",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:inferior_oblique",
@@ -4293,6 +4899,38 @@
    "attributes": []
   },
   {
+   "id": "ag:internal_ear",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Internal ear",
+   "synonyms": [
+    "Inner ear"
+   ],
+   "xrefs": {
+    "fma": "FMA:60909",
+    "uberon": "UBERON:0001846",
+    "ta98": "A15.3.03.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:60909 'Internal ear' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001846 xref FMA:60909",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:internal_jugular_vein",
    "kind": "structure",
    "subtype": "vein",
@@ -4370,6 +5008,51 @@
       }
      ],
      "note": "Both StatPearls.",
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:investing_layer_of_cervical_fascia",
+   "kind": "structure",
+   "subtype": "fascia",
+   "name": "Superficial layer of cervical fascia",
+   "synonyms": [
+    "Investing layer of deep cervical fascia"
+   ],
+   "xrefs": {
+    "fma": "FMA:57805"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57805 'Superficial layer of cervical fascia' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "encloses",
+     "value": "Sternocleidomastoid and trapezius, the submandibular gland, digastric and stylohyoid; extends around the parotid",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
      "confidence": "moderate"
     }
    ],
@@ -4710,6 +5393,54 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:laryngopharynx",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Laryngopharynx",
+   "synonyms": [
+    "Hypopharynx",
+    "Laryngeal part of pharynx"
+   ],
+   "xrefs": {
+    "fma": "FMA:54880",
+    "uberon": "UBERON:0001051",
+    "ta98": "A05.3.01.023"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54880 'Laryngopharynx' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001051 xref FMA:54880",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Shared air and food passage, leading to the larynx and esophagus",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:larynx",
@@ -5280,6 +6011,35 @@
    "confidence": "high"
   },
   {
+   "id": "ag:lingual_tonsil",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Lingual tonsil",
+   "xrefs": {
+    "fma": "FMA:54836",
+    "uberon": "UBERON:0007250",
+    "ta98": "A05.1.04.022"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54836 'Lingual tonsil' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007250 xref FMA:54836",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:liver",
    "kind": "structure",
    "subtype": "organ",
@@ -5481,6 +6241,64 @@
    "attributes": []
   },
   {
+   "id": "ag:malleus",
+   "kind": "structure",
+   "subtype": "bone",
+   "name": "Malleus",
+   "xrefs": {
+    "fma": "FMA:52753",
+    "uberon": "UBERON:0001689",
+    "ta98": "A15.3.02.043"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52753 'Malleus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001689 xref FMA:52753",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "Attached to the tympanic membrane.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 14.1 Sensory Perception, Hearing",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The chorda tympani runs across the neck of the malleus.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Middle ear",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:mammary_gland",
    "kind": "structure",
    "subtype": "gland",
@@ -5666,7 +6484,7 @@
      "note": "names the mandibular branch among the five terminal branches"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
     }
    ],
@@ -5724,6 +6542,34 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:mastoid_antrum",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Mastoid antrum",
+   "xrefs": {
+    "fma": "FMA:55711",
+    "ta98": "A15.3.02.028"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55711 'Mastoid antrum' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:mastoid_lymph_nodes",
@@ -5955,6 +6801,72 @@
    "attributes": []
   },
   {
+   "id": "ag:maxillary_sinus",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Maxillary sinus",
+   "synonyms": [
+    "Antrum of Highmore"
+   ],
+   "xrefs": {
+    "fma": "FMA:57715",
+    "uberon": "UBERON:0001764"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57715 'Maxillary sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001764 xref FMA:57715",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "The largest paranasal sinus.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Maxillary sinus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "ostium",
+     "value": "High on the medial wall, at the superior end of the sinus",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Maxillary sinus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:maxillary_tuberosity",
    "kind": "structure",
    "subtype": "bone_feature",
@@ -6168,6 +7080,50 @@
    "confidence": "high"
   },
   {
+   "id": "ag:middle_ear",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Middle ear",
+   "xrefs": {
+    "fma": "FMA:56513",
+    "uberon": "UBERON:0001756",
+    "ta98": "A15.3.02.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:56513 'Middle ear' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001756 xref FMA:56513",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "walls",
+     "value": "Roof: tegmen tympani. Floor: thin bone over the jugular bulb. Anterior: carotid canal and auditory tube opening. Medial: promontory, oval and round windows. Posterior: aditus to the mastoid antrum.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Middle ear",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:middle_meningeal_artery",
    "kind": "structure",
    "subtype": "artery",
@@ -6189,6 +7145,65 @@
     {
      "source": "uberon",
      "locator": "UBERON:0010250 xref FMA:49711",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:middle_nasal_concha",
+   "kind": "structure",
+   "subtype": "bone_feature",
+   "name": "Middle nasal concha",
+   "synonyms": [
+    "Middle turbinate"
+   ],
+   "xrefs": {
+    "fma": "FMA:57459",
+    "uberon": "UBERON:0005921"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57459 'Middle nasal concha' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005921 xref FMA:57459",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:middle_nasal_meatus",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Middle nasal meatus",
+   "xrefs": {
+    "fma": "FMA:53139",
+    "uberon": "UBERON:0015219"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53139 'Middle nasal meatus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0015219 xref FMA:53139",
      "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
@@ -6282,6 +7297,52 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:muscular_triangle",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Muscular triangle",
+   "synonyms": [
+    "Omotracheal triangle"
+   ],
+   "xrefs": {
+    "fma": "FMA:61601",
+    "ta98": "A01.2.02.005"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61601 'Muscular triangle' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "boundaries",
+     "value": "Anterior border of SCM, superior belly of omohyoid, the hyoid and the midline",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:musculus_uvulae",
@@ -6474,6 +7535,64 @@
    "confidence": "high"
   },
   {
+   "id": "ag:nasal_cavity",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Nasal cavity",
+   "xrefs": {
+    "fma": "FMA:54378",
+    "uberon": "UBERON:0001707",
+    "ta98": "A06.1.02.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54378 'Nasal cavity' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001707 xref FMA:54378",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:nasal_septum",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Nasal septum",
+   "xrefs": {
+    "fma": "FMA:54375",
+    "uberon": "UBERON:0001706",
+    "ta98": "A06.1.02.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54375 'Nasal septum' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001706 xref FMA:54375",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:nasociliary_nerve",
    "kind": "structure",
    "subtype": "nerve_branch",
@@ -6495,6 +7614,34 @@
     {
      "source": "uberon",
      "locator": "UBERON:0022300 xref FMA:52668",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:nasolacrimal_duct",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Nasolacrimal duct",
+   "xrefs": {
+    "fma": "FMA:9703",
+    "uberon": "UBERON:0002392"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9703 'Nasolacrimal duct' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002392 xref FMA:9703",
      "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
@@ -6530,6 +7677,53 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:nasopharynx",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Nasopharynx",
+   "synonyms": [
+    "Nasal part of pharynx"
+   ],
+   "xrefs": {
+    "fma": "FMA:54878",
+    "uberon": "UBERON:0001728",
+    "ta98": "A05.3.01.003"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54878 'Nasopharynx' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001728 xref FMA:54878",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Air passage only (breathing and speech)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:neck",
@@ -7301,6 +8495,37 @@
    "confidence": "high"
   },
   {
+   "id": "ag:oral_cavity",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Oral cavity",
+   "synonyms": [
+    "Cavity of mouth"
+   ],
+   "xrefs": {
+    "fma": "FMA:20292",
+    "uberon": "UBERON:0000167"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:20292 'Cavity of mouth' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0000167 xref FMA:20292",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:oral_part_of_tongue",
    "kind": "structure",
    "subtype": "organ",
@@ -7579,6 +8804,169 @@
    "confidence": "moderate"
   },
   {
+   "id": "ag:oropharynx",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Oropharynx",
+   "synonyms": [
+    "Oral part of pharynx"
+   ],
+   "xrefs": {
+    "fma": "FMA:54879",
+    "uberon": "UBERON:0001729",
+    "ta98": "A05.3.01.019"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54879 'Oropharynx' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001729 xref FMA:54879",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Shared air and food passage",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:otic_ganglion",
+   "kind": "structure",
+   "subtype": "ganglion",
+   "name": "Otic ganglion",
+   "xrefs": {
+    "fma": "FMA:6967",
+    "uberon": "UBERON:0003963",
+    "ta98": "A14.3.02.014"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6967 'Otic ganglion' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003963 xref FMA:6967",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "location",
+     "value": "Infratemporal fossa, just below the foramen ovale, medial to the mandibular nerve",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Otic Ganglion, StatPearls article 36267",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Otic ganglion",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "parasympathetic_root",
+     "value": "Lesser petrosal nerve (CN IX via the tympanic plexus)",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Otic Ganglion, StatPearls article 36267",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Otic ganglion",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "note_for_learners",
+     "value": "Motor fibers from V3 to tensor tympani and tensor veli palatini pass through without synapsing.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Otic Ganglion, StatPearls article 36267",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:oval_window",
+   "kind": "structure",
+   "subtype": "foramen",
+   "name": "Oval window",
+   "synonyms": [
+    "Vestibular window"
+   ],
+   "xrefs": {
+    "fma": "FMA:56913",
+    "uberon": "UBERON:0002501",
+    "ta98": "A15.3.02.009"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:56913 'Oval window' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002501 xref FMA:56913",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:ovary",
    "kind": "structure",
    "subtype": "organ",
@@ -7601,6 +8989,38 @@
      "source": "uberon",
      "locator": "UBERON:0000992 xref FMA:7209",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:palate",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Palate",
+   "synonyms": [
+    "Roof of mouth"
+   ],
+   "xrefs": {
+    "fma": "FMA:54549",
+    "uberon": "UBERON:0001716",
+    "ta98": "A05.1.01.102"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54549 'Palate' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001716 xref FMA:54549",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -7680,8 +9100,23 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "location",
+     "value": "Between the palatoglossal and palatopharyngeal arches",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:palatoglossus",
@@ -7958,6 +9393,53 @@
    "confidence": "high"
   },
   {
+   "id": "ag:parotid_duct",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Parotid duct",
+   "synonyms": [
+    "Stensen duct"
+   ],
+   "xrefs": {
+    "fma": "FMA:10420",
+    "uberon": "UBERON:0001065",
+    "ta98": "A05.1.02.007"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:10420 'Parotid duct' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001065 xref FMA:10420",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "opening",
+     "value": "Opens into the mouth opposite the upper second molar",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:parotid_gland",
    "kind": "structure",
    "subtype": "gland",
@@ -7983,8 +9465,23 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "secretion",
+     "value": "Serous (watery, amylase-rich)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:parotid_lymph_nodes",
@@ -8117,6 +9614,35 @@
    "attributes": []
   },
   {
+   "id": "ag:perpendicular_plate_of_ethmoid",
+   "kind": "structure",
+   "subtype": "bone_feature",
+   "name": "Perpendicular plate of ethmoid",
+   "xrefs": {
+    "fma": "FMA:52891",
+    "uberon": "UBERON:0011244",
+    "ta98": "A02.1.07.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52891 'Perpendicular plate of ethmoid' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0011244 xref FMA:52891",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:pharyngeal_branch_of_vagus_nerve",
    "kind": "structure",
    "subtype": "nerve_branch",
@@ -8185,6 +9711,188 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:pharyngeal_plexus",
+   "kind": "structure",
+   "subtype": "plexus",
+   "name": "Pharyngeal nerve plexus",
+   "synonyms": [
+    "Pharyngeal plexus"
+   ],
+   "xrefs": {
+    "fma": "FMA:82453",
+    "uberon": "UBERON:0011325"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:82453 'Pharyngeal nerve plexus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0011325 xref FMA:82453",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:pharyngeal_tonsil",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Pharyngeal tonsil",
+   "synonyms": [
+    "Adenoid"
+   ],
+   "xrefs": {
+    "fma": "FMA:54970",
+    "uberon": "UBERON:0001732",
+    "ta98": "A05.3.01.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54970 'Pharyngeal tonsil' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001732 xref FMA:54970",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:pharyngotympanic_tube",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Pharyngotympanic tube",
+   "synonyms": [
+    "Auditory tube",
+    "Eustachian tube"
+   ],
+   "xrefs": {
+    "fma": "FMA:9705",
+    "uberon": "UBERON:0002393"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9705 'Pharyngotympanic tube' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002393 xref FMA:9705",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Equalizes pressure across the tympanic membrane; opens during swallowing or yawning",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 14.1 Sensory Perception, Hearing",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:pharynx",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Pharynx",
+   "xrefs": {
+    "fma": "FMA:46688",
+    "uberon": "UBERON:0001042",
+    "ta98": "A05.3.01.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46688 'Pharynx' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001042 xref FMA:46688",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "vertebral_level",
+     "value": "From the skull base down to C6, where it becomes the esophagus",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Pharynx",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "laryngopharynx ends above the cricoid cartilage"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "note_for_learners",
+     "value": "Muscles in two layers: outer circular constrictors and inner longitudinal muscles (stylopharyngeus, palatopharyngeus, salpingopharyngeus). Every pharyngeal muscle except stylopharyngeus (CN IX) is supplied by the vagus.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia: Pharynx",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence_note": "StatPearls counts four constrictors (adding cricopharyngeus); Radiopaedia counts three.",
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:phrenic_nerve",
@@ -8453,6 +10161,144 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:posterior_triangle_of_neck",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Posterior triangle of neck",
+   "synonyms": [
+    "Posterior cervical triangle"
+   ],
+   "xrefs": {
+    "fma": "FMA:57778"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57778 'Posterior triangle of neck' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "boundaries",
+     "value": "Posterior border of SCM, anterior border of trapezius, and the middle third of the clavicle",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:pretracheal_fascia",
+   "kind": "structure",
+   "subtype": "fascia",
+   "name": "Pretracheal layer of cervical fascia",
+   "synonyms": [
+    "Pretracheal fascia"
+   ],
+   "xrefs": {
+    "fma": "FMA:46559",
+    "ta98": "A04.2.05.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46559 'Pretracheal layer of cervical fascia' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "encloses",
+     "value": "Muscular part: the strap muscles. Visceral part: thyroid, parathyroids, trachea and esophagus",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:prevertebral_fascia",
+   "kind": "structure",
+   "subtype": "fascia",
+   "name": "Prevertebral layer of cervical fascia",
+   "synonyms": [
+    "Prevertebral fascia"
+   ],
+   "xrefs": {
+    "fma": "FMA:46560",
+    "uberon": "UBERON:0013492",
+    "ta98": "A04.2.05.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46560 'Prevertebral layer of cervical fascia' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0013492 xref FMA:46560",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "encloses",
+     "value": "The vertebrae and the muscles of the vertebral column",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:pterygoid_fovea",
@@ -8910,6 +10756,94 @@
    "confidence": "high"
   },
   {
+   "id": "ag:retropharyngeal_space",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Retropharyngeal space",
+   "xrefs": {
+    "fma": "FMA:286702"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:286702 'Retropharyngeal space' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "location",
+     "value": "Between the buccopharyngeal and alar fasciae; holds loose areolar tissue and lymph nodes",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Behind it lies the danger space (between the alar and prevertebral fasciae), which opens freely into the posterior mediastinum.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:round_window",
+   "kind": "structure",
+   "subtype": "foramen",
+   "name": "Round window",
+   "synonyms": [
+    "Cochlear window"
+   ],
+   "xrefs": {
+    "fma": "FMA:56932",
+    "uberon": "UBERON:0002502",
+    "ta98": "A15.3.02.015"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:56932 'Round window' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002502 xref FMA:56932",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:salpingopharyngeus",
    "kind": "structure",
    "subtype": "muscle",
@@ -9016,6 +10950,115 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:semicircular_canal",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Semicircular canal",
+   "synonyms": [
+    "Semicircular canals"
+   ],
+   "xrefs": {
+    "fma": "FMA:60186",
+    "uberon": "UBERON:0001840"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:60186 'Semicircular canal' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001840 xref FMA:60186",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Sense rotational head movement",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 14.1 Sensory Perception, Hearing",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:semilunar_hiatus",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Semilunar hiatus",
+   "synonyms": [
+    "Hiatus semilunaris"
+   ],
+   "xrefs": {
+    "fma": "FMA:77281",
+    "ta98": "A06.1.02.028"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:77281 'Semilunar hiatus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Maxillary sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:septal_nasal_cartilage",
+   "kind": "structure",
+   "subtype": "cartilage",
+   "name": "Septal nasal cartilage",
+   "synonyms": [
+    "Septal cartilage"
+   ],
+   "xrefs": {
+    "fma": "FMA:59503",
+    "uberon": "UBERON:0003407",
+    "ta98": "A06.1.01.013"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:59503 'Septal nasal cartilage' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003407 xref FMA:59503",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:short_ciliary_nerves",
@@ -9191,6 +11234,59 @@
    "attributes": []
   },
   {
+   "id": "ag:soft_palate",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Soft palate",
+   "synonyms": [
+    "Muscular palate"
+   ],
+   "xrefs": {
+    "fma": "FMA:55021",
+    "uberon": "UBERON:0001733"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55021 'Soft palate' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001733 xref FMA:55021",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Rises with the uvula during swallowing to seal off the nasopharynx",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "soft palate muscles close the choanae so food does not enter the nasal cavity"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:sphenoid_bone",
    "kind": "structure",
    "subtype": "bone",
@@ -9237,6 +11333,37 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:sphenoidal_sinus",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Sphenoidal sinus",
+   "synonyms": [
+    "Sphenoid sinus"
+   ],
+   "xrefs": {
+    "fma": "FMA:54683",
+    "uberon": "UBERON:0001724"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54683 'Sphenoidal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001724 xref FMA:54683",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:sphincter_pupillae",
@@ -9356,6 +11483,50 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:stapes",
+   "kind": "structure",
+   "subtype": "bone",
+   "name": "Stapes",
+   "xrefs": {
+    "fma": "FMA:52751",
+    "uberon": "UBERON:0001687",
+    "ta98": "A15.3.02.033"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52751 'Stapes' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001687 xref FMA:52751",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "Its footplate sits in the oval window and passes vibration to the inner ear.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 14.1 Sensory Perception, Hearing",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:sternocleidomastoid",
@@ -9828,8 +11999,134 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "secretion",
+     "value": "Mostly mucous (thickest saliva)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:submandibular_duct",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Submandibular duct",
+   "synonyms": [
+    "Wharton duct"
+   ],
+   "xrefs": {
+    "fma": "FMA:86266",
+    "uberon": "UBERON:0002334"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:86266 'Submandibular duct' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002334 xref FMA:86266",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "opening",
+     "value": "Opens at the sublingual caruncle in the floor of the mouth",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Submandibular Gland, StatPearls article 29633",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "ducts open in the floor of the mouth"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "course",
+     "value": "Runs around the posterior edge of mylohyoid and crosses the lingual nerve",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Submandibular Gland, StatPearls article 29633",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:submandibular_ganglion",
+   "kind": "structure",
+   "subtype": "ganglion",
+   "name": "Submandibular ganglion",
+   "xrefs": {
+    "fma": "FMA:6966",
+    "uberon": "UBERON:0002059",
+    "ta98": "A14.3.02.009"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6966 'Submandibular ganglion' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002059 xref FMA:6966",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "parasympathetic_root",
+     "value": "Chorda tympani fibers carried by the lingual nerve",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Submandibular Gland, StatPearls article 29633",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:submandibular_gland",
@@ -9857,8 +12154,29 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "secretion",
+     "value": "Mixed serous and mucous, mostly serous",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Submandibular Gland, StatPearls article 29633",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:submandibular_lymph_nodes",
@@ -9903,6 +12221,53 @@
    ],
    "synonyms": [
     "Submandibular lymph node"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:submandibular_triangle",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Submandibular triangle",
+   "synonyms": [
+    "Digastric triangle"
+   ],
+   "xrefs": {
+    "fma": "FMA:57779",
+    "uberon": "UBERON:0035775",
+    "ta98": "A01.2.02.003"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57779 'Submandibular triangle' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0035775 xref FMA:57779",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "boundaries",
+     "value": "Inferior border of the mandible and the two bellies of the digastric",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
    ],
    "confidence": "high"
   },
@@ -9953,6 +12318,49 @@
    "confidence": "high"
   },
   {
+   "id": "ag:submental_triangle",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Submental triangle",
+   "xrefs": {
+    "fma": "FMA:61604",
+    "ta98": "A01.2.02.006"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61604 'Submental triangle' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "boundaries",
+     "value": "Hyoid, anterior belly of digastric, and the midline",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:superficial_temporal_artery",
    "kind": "structure",
    "subtype": "artery",
@@ -9980,6 +12388,64 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:superior_cervical_ganglion",
+   "kind": "structure",
+   "subtype": "ganglion",
+   "name": "Superior cervical ganglion",
+   "xrefs": {
+    "fma": "FMA:6467",
+    "uberon": "UBERON:0001989",
+    "ta98": "A14.3.01.009"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6467 'Superior cervical ganglion' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001989 xref FMA:6467",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "vertebral_level",
+     "value": "About C2-C3 (range C1-C5)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "function",
+     "value": "Main sympathetic supply to the head and face",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:superior_laryngeal_artery",
@@ -10041,6 +12507,109 @@
      "checked_on": "2026-12-17",
      "checked_by": "claude",
      "note": "divides into internal and external branches near the hyoid"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:superior_longitudinal_muscle_of_tongue",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Superior longitudinal muscle of tongue",
+   "xrefs": {
+    "fma": "FMA:46693",
+    "uberon": "UBERON:0008582",
+    "ta98": "A05.1.04.106"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46693 'Superior longitudinal muscle of tongue' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008582 xref FMA:46693",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Changes the shape of the tongue (intrinsic muscle)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:superior_nasal_concha",
+   "kind": "structure",
+   "subtype": "bone_feature",
+   "name": "Superior nasal concha",
+   "synonyms": [
+    "Superior turbinate"
+   ],
+   "xrefs": {
+    "fma": "FMA:57458",
+    "uberon": "UBERON:0005920"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57458 'Superior nasal concha' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005920 xref FMA:57458",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:superior_nasal_meatus",
+   "kind": "structure",
+   "subtype": "space",
+   "name": "Superior nasal meatus",
+   "xrefs": {
+    "fma": "FMA:53138",
+    "uberon": "UBERON:0007163"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:53138 'Superior nasal meatus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007163 xref FMA:53138",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
     }
    ],
    "confidence": "high",
@@ -10461,6 +13030,66 @@
    "attributes": []
   },
   {
+   "id": "ag:sympathetic_trunk",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Sympathetic trunk",
+   "synonyms": [
+    "Sympathetic chain"
+   ],
+   "xrefs": {
+    "fma": "FMA:6258",
+    "uberon": "UBERON:0000407",
+    "ta98": "A14.3.01.002"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6258 'Sympathetic trunk' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0000407 xref FMA:6258",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:tegmen_tympani",
+   "kind": "structure",
+   "subtype": "bone_feature",
+   "name": "Tegmen tympani",
+   "xrefs": {
+    "fma": "FMA:56002",
+    "uberon": "UBERON:0006837"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:56002 'Tegmen tympani' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0006837 xref FMA:56002",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:temporal_bone",
    "kind": "structure",
    "subtype": "bone",
@@ -10530,7 +13159,7 @@
      "note": "names the temporal branch among the five terminal branches"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
     }
    ],
@@ -11251,6 +13880,50 @@
    "confidence": "high"
   },
   {
+   "id": "ag:transverse_muscle_of_tongue",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Transverse muscle of tongue",
+   "xrefs": {
+    "fma": "FMA:46695",
+    "uberon": "UBERON:0008583",
+    "ta98": "A05.1.04.108"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46695 'Transverse muscle of tongue' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008583 xref FMA:46695",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Changes the shape of the tongue (intrinsic muscle)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:transverse_sinus",
    "kind": "structure",
    "subtype": "venous_sinus",
@@ -11612,6 +14285,80 @@
    "attributes": []
   },
   {
+   "id": "ag:tympanic_cavity",
+   "kind": "structure",
+   "subtype": "cavity",
+   "name": "Tympanic cavity",
+   "xrefs": {
+    "fma": "FMA:56461",
+    "uberon": "UBERON:0004114"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:56461 'Tympanic cavity' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0004114 xref FMA:56461",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:tympanic_membrane",
+   "kind": "structure",
+   "subtype": "membrane",
+   "name": "Tympanic membrane",
+   "synonyms": [
+    "Ear drum"
+   ],
+   "xrefs": {
+    "fma": "FMA:9595",
+    "uberon": "UBERON:0002364"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9595 'Tympanic membrane' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002364 xref FMA:9595",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "function",
+     "value": "Vibrates with incoming sound and passes it to the ossicles",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 14.1 Sensory Perception, Hearing",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:upper_limb",
    "kind": "region",
    "name": "Upper limb",
@@ -11722,6 +14469,38 @@
      "source": "uberon",
      "locator": "UBERON:0000995 xref FMA:17558",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:uvula",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Uvula",
+   "synonyms": [
+    "Palatine uvula"
+   ],
+   "xrefs": {
+    "fma": "FMA:55022",
+    "uberon": "UBERON:0001734",
+    "ta98": "A05.2.01.004"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55022 'Uvula' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001734 xref FMA:55022",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -11854,6 +14633,50 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:vertical_muscle_of_tongue",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Vertical muscle of tongue",
+   "xrefs": {
+    "fma": "FMA:46696",
+    "uberon": "UBERON:0008584",
+    "ta98": "A05.1.04.109"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46696 'Vertical muscle of tongue' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008584 xref FMA:46696",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "action",
+     "value": "Changes the shape of the tongue (intrinsic muscle)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:vestibular_fold",
@@ -12176,7 +14999,7 @@
      "note": "names the zygomatic branch among the five terminal branches"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Face: facial nerve branches (pointer; Nathan owns a copy)"
     }
    ],
@@ -15914,7 +18737,7 @@
      "note": "IX, X and XI all pass through the jugular foramen"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Cranial base / jugular foramen (pointer; Nathan owns a copy)"
     }
    ],
@@ -15950,7 +18773,7 @@
      "note": "IX, X and XI all pass through the jugular foramen"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Cranial base / jugular foramen (pointer; Nathan owns a copy)"
     }
    ],
@@ -15986,7 +18809,7 @@
      "note": "IX, X and XI all pass through the jugular foramen"
     },
     {
-     "source": "grays-42",
+     "source": "grays-students-5",
      "locator": "Cranial base / jugular foramen (pointer; Nathan owns a copy)"
     }
    ],
@@ -16696,7 +19519,7 @@
    "type": "innervated_by",
    "from": "ag:superior_pharyngeal_constrictor",
    "to": "ag:vagus_nerve",
-   "status": "provisional",
+   "status": "verified",
    "citations": [
     {
      "source": "statpearls",
@@ -16704,15 +19527,32 @@
      "checked_on": "2026-12-17",
      "checked_by": "claude",
      "note": "vagus supplies the muscles of the pharynx and soft palate except tensor veli palatini (constrictors not named)"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "CN X supplies all pharyngeal muscles except stylopharyngeus"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "pharyngeal plexus (vagus and glossopharyngeal branches)"
     }
    ],
-   "confidence": "moderate"
+   "qualifiers": {
+    "via": "pharyngeal plexus"
+   },
+   "confidence": "high"
   },
   {
    "type": "innervated_by",
    "from": "ag:middle_pharyngeal_constrictor",
    "to": "ag:vagus_nerve",
-   "status": "provisional",
+   "status": "verified",
    "citations": [
     {
      "source": "statpearls",
@@ -16720,9 +19560,26 @@
      "checked_on": "2026-12-17",
      "checked_by": "claude",
      "note": "vagus supplies the muscles of the pharynx (constrictors not named)"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "CN X supplies all pharyngeal muscles except stylopharyngeus"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "pharyngeal plexus (vagus and glossopharyngeal branches)"
     }
    ],
-   "confidence": "moderate"
+   "qualifiers": {
+    "via": "pharyngeal plexus"
+   },
+   "confidence": "high"
   },
   {
    "type": "innervated_by",
@@ -16742,8 +19599,25 @@
      "checked_on": "2026-12-17",
      "checked_by": "claude",
      "note": "vagus supplies the muscles of the pharynx (constrictors not named)"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "CN X supplies all pharyngeal muscles except stylopharyngeus"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "pharyngeal plexus (vagus and glossopharyngeal branches)"
     }
    ],
+   "qualifiers": {
+    "via": "pharyngeal plexus"
+   },
    "confidence": "high"
   },
   {
@@ -18036,6 +20910,1126 @@
   },
   {
    "type": "part_of",
+   "from": "ag:nasal_septum",
+   "to": "ag:nasal_cavity",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:septal_nasal_cartilage",
+   "to": "ag:nasal_septum",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:59503 -> FMA:54375: regional_part_of Cartilaginous skeleton of nasal septum > member_of Skeleton of nasal septum > constitutional_part_of Nasal septum",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003407 -> UBERON:0001706: part_of nasal septum",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "septum formed anteriorly by septal cartilage"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:perpendicular_plate_of_ethmoid",
+   "to": "ag:nasal_septum",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52891 -> FMA:54375: member_of Osseous skeleton of nasal septum > member_of Skeleton of nasal septum > constitutional_part_of Nasal septum",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "posteriorly by the perpendicular plate of the ethmoid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:vomer",
+   "to": "ag:nasal_septum",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9710 -> FMA:54375: member_of Osseous skeleton of nasal septum > member_of Skeleton of nasal septum > constitutional_part_of Nasal septum",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "thin vomer in the posterior septum"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:perpendicular_plate_of_ethmoid",
+   "to": "ag:ethmoid_bone",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52891 -> FMA:52740: regional_part_of Ethmoid",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0011244 -> UBERON:0001679: part_of ethmoid bone",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:superior_nasal_concha",
+   "to": "ag:ethmoid_bone",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005920 -> UBERON:0001679: is_a nasal concha of ethmoid bone > part_of ethmoid bone",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "superior and middle conchae are parts of the ethmoid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:middle_nasal_concha",
+   "to": "ag:ethmoid_bone",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005921 -> UBERON:0001679: is_a nasal concha of ethmoid bone > part_of ethmoid bone",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "superior and middle conchae are parts of the ethmoid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:frontal_sinus",
+   "to": "ag:frontal_bone",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "named for the bone it is in"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:maxillary_sinus",
+   "to": "ag:maxilla",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001764 -> UBERON:0002397: part_of maxilla",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:ethmoidal_sinus",
+   "to": "ag:ethmoid_bone",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:sphenoidal_sinus",
+   "to": "ag:sphenoid_bone",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001724 -> UBERON:0001677: part_of body of sphenoid > part_of sphenoid bone",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Sphenoid sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "central body of the sphenoid"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:frontal_sinus",
+   "to": "ag:middle_nasal_meatus",
+   "qualifiers": {
+    "via": "frontal recess",
+    "relation": "drains into"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "via the frontal recess, into the middle meatus or the ethmoid infundibulum"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Frontal sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "via the frontal recess into the infundibulum and semilunar hiatus, or directly into the middle meatus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:maxillary_sinus",
+   "to": "ag:semilunar_hiatus",
+   "qualifiers": {
+    "via": "maxillary ostium and ethmoid infundibulum",
+    "relation": "drains into"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Maxillary sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "ostium -> infundibulum -> semilunar hiatus -> middle meatus"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "ostium into the middle meatus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:semilunar_hiatus",
+   "to": "ag:middle_nasal_meatus",
+   "qualifiers": {
+    "relation": "drains into"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Maxillary sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:maxillary_sinus",
+   "to": "ag:middle_nasal_meatus",
+   "qualifiers": {
+    "via": "semilunar hiatus",
+    "relation": "drains into"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Maxillary sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:ethmoidal_sinus",
+   "to": "ag:middle_nasal_meatus",
+   "qualifiers": {
+    "part": "anterior ethmoidal cells",
+    "relation": "drains into"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "anterior cells drain to the ethmoid infundibulum in the middle meatus"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Ethmoidal air cells",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "anterior cells drain to the hiatus semilunaris and middle meatus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:ethmoidal_sinus",
+   "to": "ag:superior_nasal_meatus",
+   "qualifiers": {
+    "part": "posterior ethmoidal cells",
+    "relation": "drains into"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "posterior cells drain to the sphenoethmoidal recess in the superior meatus"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Ethmoidal air cells",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "posterior cells drain to the superior meatus and sphenoethmoidal recess"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:sphenoidal_sinus",
+   "to": "ag:superior_nasal_meatus",
+   "qualifiers": {
+    "via": "sphenoethmoidal recess",
+    "relation": "drains into"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "sphenoethmoidal recess located within the superior meatus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:nasolacrimal_duct",
+   "to": "ag:inferior_nasal_meatus",
+   "qualifiers": {
+    "relation": "drains into"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "inferior meatus contains the nasolacrimal duct orifice"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:maxillary_sinus",
+   "to": "ag:maxillary_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "superior alveolar and infraorbital branches"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Maxillary sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "superior alveolar, greater palatine and infraorbital nerves"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:maxillary_sinus",
+   "to": "ag:infraorbital_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Maxillary sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:nasal_cavity",
+   "to": "ag:respiratory_system",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54378 -> FMA:7158: constitutional_part_of Nasal conduit > regional_part_of Upper respiratory tract > regional_part_of Respiratory tract > constitutional_part_of Respiratory system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001707 -> UBERON:0001004: part_of olfactory apparatus chamber > is_a upper respiratory conduit > part_of upper respiratory tract > is_a proximo-distal subdivision of respiratory tract > part_of respiratory tract > is_a respiratory airway > part_of respiratory system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:tympanic_cavity",
+   "to": "ag:middle_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:56461 -> FMA:56513: constitutional_part_of Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0004114 -> UBERON:0001756: part_of middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "middle ear a.k.a. tympanic cavity"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:malleus",
+   "to": "ag:middle_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52753 -> FMA:56513: constitutional_part_of Skeletal system of middle ear > constitutional_part_of Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001689 -> UBERON:0001756: is_a auditory ossicle bone > is_a auditory ossicle endochondral element > part_of middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:incus",
+   "to": "ag:middle_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52752 -> FMA:56513: constitutional_part_of Skeletal system of middle ear > constitutional_part_of Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001688 -> UBERON:0001756: is_a auditory ossicle bone > is_a auditory ossicle endochondral element > part_of middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:stapes",
+   "to": "ag:middle_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:52751 -> FMA:56513: constitutional_part_of Skeletal system of middle ear > constitutional_part_of Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001687 -> UBERON:0001756: is_a auditory ossicle bone > is_a auditory ossicle endochondral element > part_of middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:cochlea",
+   "to": "ag:internal_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:60201 -> FMA:60909: regional_part_of Bony labyrinth > regional_part_of Internal ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001844 -> UBERON:0001846: part_of bony labyrinth > part_of internal ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:semicircular_canal",
+   "to": "ag:internal_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001840 -> UBERON:0001846: part_of membranous labyrinth > part_of internal ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:tegmen_tympani",
+   "to": "ag:temporal_bone",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "thin plate of petrous bone"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:mastoid_antrum",
+   "to": "ag:temporal_bone",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55711 -> FMA:52737: regional_part_of Petromastoid part of temporal bone > regional_part_of Temporal bone",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "articulates_with",
+   "from": "ag:malleus",
+   "to": "ag:incus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "malleus articulates with the incus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "articulates_with",
+   "from": "ag:incus",
+   "to": "ag:stapes",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "incus articulates with the stapes"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:pharyngotympanic_tube",
+   "to": "ag:tympanic_cavity",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "opens in the anterior wall"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 14.1 Sensory Perception, Hearing",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "connects the middle ear to the pharynx"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:mastoid_antrum",
+   "to": "ag:tympanic_cavity",
+   "qualifiers": {
+    "via": "aditus"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "via the aditus in the posterior wall"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:chorda_tympani",
+   "to": "ag:tympanic_cavity",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Middle ear",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "enters through the posterior wall, crosses the tympanic membrane and malleus neck"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:carotid_triangle",
+   "to": "ag:anterior_triangle_of_neck",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61598 -> FMA:57777: regional_part_of Anterior triangle of neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:submandibular_triangle",
+   "to": "ag:anterior_triangle_of_neck",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:57779 -> FMA:57777: regional_part_of Anterior triangle of neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:submental_triangle",
+   "to": "ag:anterior_triangle_of_neck",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61604 -> FMA:57777: regional_part_of Anterior triangle of neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:muscular_triangle",
+   "to": "ag:anterior_triangle_of_neck",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61601 -> FMA:57777: regional_part_of Anterior triangle of neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:accessory_nerve",
+   "to": "ag:posterior_triangle_of_neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "traverses the posterior triangle before passing deep to trapezius"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:great_auricular_nerve",
+   "to": "ag:posterior_triangle_of_neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branches of the cervical plexus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:lesser_occipital_nerve",
+   "to": "ag:posterior_triangle_of_neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branches of the cervical plexus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:transverse_cervical_nerve",
+   "to": "ag:posterior_triangle_of_neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branches of the cervical plexus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:supraclavicular_nerves",
+   "to": "ag:posterior_triangle_of_neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branches of the cervical plexus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:hypoglossal_nerve",
+   "to": "ag:carotid_triangle",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "crosses the internal and external carotid arteries in the triangle"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:common_carotid_artery",
+   "to": "ag:carotid_sheath",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Carotid sheath",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:internal_carotid_artery",
+   "to": "ag:carotid_sheath",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Carotid sheath",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:internal_jugular_vein",
+   "to": "ag:carotid_sheath",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Carotid sheath",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:vagus_nerve",
+   "to": "ag:carotid_sheath",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Carotid sheath",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:ansa_cervicalis",
+   "to": "ag:carotid_sheath",
+   "qualifiers": {
+    "site": "embedded in the anterior wall"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Carotid sheath",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "embedded in the anterior wall"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "located_in",
+   "from": "ag:anterior_triangle_of_neck",
+   "to": "ag:neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "located_in",
+   "from": "ag:posterior_triangle_of_neck",
+   "to": "ag:neck",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
    "from": "ag:sclera",
    "to": "ag:eyeball",
    "status": "verified",
@@ -18500,6 +22494,875 @@
      "locator": "Neuroanatomy, Ciliary Ganglion, StatPearls article 32953",
      "checked_on": "2026-12-18",
      "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:nasopharynx",
+   "to": "ag:pharynx",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54878 -> FMA:46688: regional_part_of Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001728 -> UBERON:0001042: part_of chordate pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:oropharynx",
+   "to": "ag:pharynx",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54879 -> FMA:46688: regional_part_of Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001729 -> UBERON:0001042: part_of chordate pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:laryngopharynx",
+   "to": "ag:pharynx",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54880 -> FMA:46688: regional_part_of Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001051 -> UBERON:0001042: part_of chordate pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:pharyngeal_tonsil",
+   "to": "ag:nasopharynx",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54970 -> FMA:54878: regional_part_of Nasopharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001732 -> UBERON:0001728: is_a nasal-associated lymphoid tissue > part_of nasopharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "adenoids in the roof of the nasal pharynx"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:pharyngotympanic_tube",
+   "to": "ag:nasopharynx",
+   "qualifiers": {
+    "site": "opens on the lateral wall"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "auditory tube openings on the lateral wall of the nasopharynx"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:laryngopharynx",
+   "to": "ag:esophagus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "esophagus begins at C6"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "inferior border of the laryngopharynx connects to the esophagus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "continuous_with",
+   "from": "ag:laryngopharynx",
+   "to": "ag:larynx",
+   "qualifiers": {
+    "site": "laryngeal inlet"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "located behind the laryngeal inlet"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "connects to the larynx anteriorly"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "opens anteriorly into the larynx"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:nasopharynx",
+   "to": "ag:maxillary_nerve",
+   "qualifiers": {
+    "component": "general sensation"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "nasal pharynx sensation from CN V2"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "superior nasopharynx from V2 (pharyngeal nerve)"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:oropharynx",
+   "to": "ag:glossopharyngeal_nerve",
+   "qualifiers": {
+    "component": "general sensation"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "sensation mainly from CN IX"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:laryngopharynx",
+   "to": "ag:internal_laryngeal_nerve",
+   "qualifiers": {
+    "component": "general sensation"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "laryngeal pharynx via the internal laryngeal nerve"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "arterial_supply",
+   "from": "ag:pharynx",
+   "to": "ag:ascending_pharyngeal_artery",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Pharynx, StatPearls article 36358",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "ascending pharyngeal, tonsillar, maxillary and lingual branches of the ECA"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:pharyngeal_plexus",
+   "to": "ag:vagus_nerve",
+   "qualifiers": {
+    "role": "motor contribution"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "pharyngeal plexus receives branches from the vagus and glossopharyngeal nerves"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:pharyngeal_plexus",
+   "to": "ag:glossopharyngeal_nerve",
+   "qualifiers": {
+    "role": "sensory contribution"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Pharynx",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "pharyngeal plexus receives branches from the vagus and glossopharyngeal nerves"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:pharynx",
+   "to": "ag:digestive_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001042 -> UBERON:0001007: is_a pharynx > is_a subdivision of digestive tract > part_of digestive tract > part_of digestive system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:esophagus",
+   "to": "ag:digestive_system",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:7131 -> FMA:7152: regional_part_of Gastrointestinal tract > regional_part_of Alimentary tract > constitutional_part_of Alimentary system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001043 -> UBERON:0001007: is_a digestive system element > part_of digestive system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:hard_palate",
+   "to": "ag:palate",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55023 -> FMA:54549: regional_part_of Palate",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003216 -> UBERON:0001716: part_of secondary palate",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:soft_palate",
+   "to": "ag:palate",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55021 -> FMA:54549: regional_part_of Palate",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001733 -> UBERON:0001716: part_of secondary palate",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:uvula",
+   "to": "ag:soft_palate",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55022 -> FMA:55021: regional_part_of Posterior part of soft palate > regional_part_of Soft palate",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001734 -> UBERON:0001733: part_of soft palate",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "hangs from the posterior edge of the soft palate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:lingual_tonsil",
+   "to": "ag:tongue",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007250 -> UBERON:0001723: part_of tongue",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "at the base of the tongue"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:superior_longitudinal_muscle_of_tongue",
+   "to": "ag:tongue",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008582 -> UBERON:0001723: is_a intrinsic muscle of tongue > part_of tongue",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "intrinsic tongue muscles"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:superior_longitudinal_muscle_of_tongue",
+   "to": "ag:muscular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008582 -> UBERON:0000383: is_a intrinsic muscle of tongue > is_a tongue muscle > is_a skeletal muscle organ, vertebrate > part_of skeletal musculature > part_of musculature of body",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:inferior_longitudinal_muscle_of_tongue",
+   "to": "ag:tongue",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "intrinsic tongue muscles"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:transverse_muscle_of_tongue",
+   "to": "ag:tongue",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008583 -> UBERON:0001723: is_a intrinsic muscle of tongue > part_of tongue",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "intrinsic tongue muscles"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:transverse_muscle_of_tongue",
+   "to": "ag:muscular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008583 -> UBERON:0000383: is_a intrinsic muscle of tongue > is_a tongue muscle > is_a skeletal muscle organ, vertebrate > part_of skeletal musculature > part_of musculature of body",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:vertical_muscle_of_tongue",
+   "to": "ag:tongue",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008584 -> UBERON:0001723: is_a intrinsic muscle of tongue > part_of tongue",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.3 The Mouth, Pharynx, and Esophagus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "intrinsic tongue muscles"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:vertical_muscle_of_tongue",
+   "to": "ag:muscular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008584 -> UBERON:0000383: is_a intrinsic muscle of tongue > is_a tongue muscle > is_a skeletal muscle organ, vertebrate > part_of skeletal musculature > part_of musculature of body",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:parotid_duct",
+   "to": "ag:parotid_gland",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001065 -> UBERON:0001831: is_a parotid gland excretory duct > part_of parotid gland",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Parotid gland (rID 10448)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:submandibular_duct",
+   "to": "ag:submandibular_gland",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002334 -> UBERON:0001736: part_of submandibular gland",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Anatomy, Head and Neck, Submandibular Gland, StatPearls article 29633",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:facial_nerve",
+   "to": "ag:parotid_gland",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Parotid gland (rID 10448)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "the facial nerve and its branches pass through the parotid gland"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:retromandibular_vein",
+   "to": "ag:parotid_gland",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Parotid gland (rID 10448)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:external_carotid_artery",
+   "to": "ag:parotid_gland",
+   "qualifiers": {
+    "site": "ends here as maxillary and superficial temporal arteries"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Parotid gland (rID 10448)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "ECA divides into maxillary and superficial temporal arteries within the gland"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:parotid_gland",
+   "to": "ag:auriculotemporal_nerve",
+   "qualifiers": {
+    "fiber": "parasympathetic (postganglionic)",
+    "via": "otic ganglion"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Otic Ganglion, StatPearls article 36267",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "secretomotor fibers to the parotid via the auriculotemporal nerve"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Otic ganglion",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "part_of",
+   "from": "ag:superior_cervical_ganglion",
+   "to": "ag:sympathetic_trunk",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6467 -> FMA:6258: is_a Cervical ganglion > regional_part_of Sympathetic trunk",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001989 -> UBERON:0000407: is_a cervical ganglion > is_a paravertebral ganglion > part_of sympathetic trunk",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "the most superior ganglion of the sympathetic chain"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:otic_ganglion",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003963 -> UBERON:0000010: is_a parasympathetic ganglion > is_a autonomic ganglion > is_a ganglion of peripheral nervous system > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:submandibular_ganglion",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002059 -> UBERON:0000010: is_a parasympathetic ganglion > is_a autonomic ganglion > is_a ganglion of peripheral nervous system > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:superior_cervical_ganglion",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001989 -> UBERON:0000010: is_a cervical ganglion > is_a paravertebral ganglion > is_a sympathetic ganglion > is_a autonomic ganglion > is_a ganglion of peripheral nervous system > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:sympathetic_trunk",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0000407 -> UBERON:0000010: part_of sympathetic nervous system > part_of autonomic nervous system > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:pharyngeal_plexus",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0011325 -> UBERON:0000010: is_a autonomic nerve plexus > part_of autonomic nervous system > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:horner_syndrome",
+   "to": "ag:superior_cervical_ganglion",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia: Horner syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:horner_syndrome",
+   "to": "ag:sympathetic_trunk",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Superior Cervical Ganglion, StatPearls article 29699",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "compression of the sympathetic trunk in anterior neck surgery"
     }
    ],
    "confidence": "moderate"

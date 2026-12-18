@@ -2859,6 +2859,14 @@
    "latin": "Arteria intercostalis suprema",
    "ta98": "A12.2.08.061"
   },
+  "Sympathetic trunk": {
+   "fma": "FMA:6258",
+   "name": "Sympathetic trunk",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Truncus sympathicus",
+   "ta98": "A14.3.01.002"
+  },
   "Temporal bone": {
    "fma": "FMA:52737",
    "name": "Temporal bone",
@@ -3255,6 +3263,7 @@
   "Nucleus pulposus T2-T3": "no FMA name match",
   "Obliquus inferior capitis muscle": "no FMA name match",
   "Obliquus superior capitis muscle": "no FMA name match",
+  "Oesophagus": "no FMA name match",
   "Olive": "no FMA name match",
   "Orbitofrontal branches of anterior cerebral artery": "no FMA name match",
   "Paratracheal cervical nodes": "no FMA name match",

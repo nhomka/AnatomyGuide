@@ -11,6 +11,11 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:anterior_triangle_of_neck",
+   "name": "Anterior triangle of neck",
+   "subtype": "space"
+  },
+  {
    "node": "ag:auriculotemporal_nerve",
    "name": "Auriculotemporal nerve",
    "subtype": "nerve_branch"
@@ -41,6 +46,11 @@
    "subtype": "canal"
   },
   {
+   "node": "ag:carotid_sheath",
+   "name": "Carotid sheath",
+   "subtype": "fascia"
+  },
+  {
    "node": "ag:carotid_sinus",
    "name": "Carotid sinus",
    "subtype": "artery"
@@ -49,6 +59,11 @@
    "node": "ag:carotid_sinus_nerve",
    "name": "Carotid sinus nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:carotid_triangle",
+   "name": "Carotid triangle",
+   "subtype": "space"
   },
   {
    "node": "ag:cervical_branch_of_facial_nerve",
@@ -79,6 +94,11 @@
    "node": "ag:ciliary_muscle",
    "name": "Ciliary muscle",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:cochlea",
+   "name": "Cochlea",
+   "subtype": "organ"
   },
   {
    "node": "ag:common_carotid_artery",
@@ -126,6 +146,16 @@
    "subtype": "bone_feature"
   },
   {
+   "node": "ag:ethmoidal_bulla",
+   "name": "Ethmoidal bulla",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:external_ear",
+   "name": "External ear",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:external_laryngeal_nerve",
    "name": "External laryngeal nerve",
    "subtype": "nerve_branch"
@@ -166,6 +196,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:frontal_sinus",
+   "name": "Frontal sinus",
+   "subtype": "cavity"
+  },
+  {
    "node": "ag:glottis",
    "name": "Glottis",
    "subtype": "space"
@@ -196,6 +231,11 @@
    "subtype": "bone_feature"
   },
   {
+   "node": "ag:hard_palate",
+   "name": "Hard palate",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:hypoglossal_canal",
    "name": "Hypoglossal canal",
    "subtype": "canal"
@@ -206,9 +246,19 @@
    "subtype": "artery"
   },
   {
+   "node": "ag:inferior_longitudinal_muscle_of_tongue",
+   "name": "Inferior longitudinal muscle of tongue",
+   "subtype": "muscle"
+  },
+  {
    "node": "ag:inferior_mental_spine",
    "name": "Inferior mental spine",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:inferior_nasal_meatus",
+   "name": "Inferior nasal meatus",
+   "subtype": "space"
   },
   {
    "node": "ag:inferior_thyroid_vein",
@@ -229,6 +279,11 @@
    "node": "ag:internal_acoustic_meatus",
    "name": "Internal acoustic meatus",
    "subtype": "canal"
+  },
+  {
+   "node": "ag:internal_ear",
+   "name": "Internal ear",
+   "subtype": "organ"
   },
   {
    "node": "ag:internal_laryngeal_nerve",
@@ -286,6 +341,11 @@
    "subtype": "artery"
   },
   {
+   "node": "ag:lingual_tonsil",
+   "name": "Lingual tonsil",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:lobe_of_thyroid_gland",
    "name": "Lobe of thyroid gland",
    "subtype": "organ"
@@ -301,6 +361,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:mastoid_antrum",
+   "name": "Mastoid antrum",
+   "subtype": "cavity"
+  },
+  {
    "node": "ag:mastoid_notch",
    "name": "Mastoid notch",
    "subtype": "bone_feature"
@@ -309,6 +374,11 @@
    "node": "ag:mastoid_process",
    "name": "Mastoid process",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:maxillary_sinus",
+   "name": "Maxillary sinus",
+   "subtype": "cavity"
   },
   {
    "node": "ag:maxillary_tuberosity",
@@ -321,9 +391,29 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:middle_ear",
+   "name": "Middle ear",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:middle_nasal_concha",
+   "name": "Middle nasal concha",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:middle_nasal_meatus",
+   "name": "Middle nasal meatus",
+   "subtype": "space"
+  },
+  {
    "node": "ag:middle_thyroid_vein",
    "name": "Middle thyroid vein",
    "subtype": "vein"
+  },
+  {
+   "node": "ag:muscular_triangle",
+   "name": "Muscular triangle",
+   "subtype": "space"
   },
   {
    "node": "ag:musculus_uvulae",
@@ -334,6 +424,11 @@
    "node": "ag:mylohyoid_line",
    "name": "Mylohyoid line",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:nasal_septum",
+   "name": "Nasal septum",
+   "subtype": "organ"
   },
   {
    "node": "ag:nasociliary_nerve",
@@ -361,6 +456,11 @@
    "subtype": "canal"
   },
   {
+   "node": "ag:oral_cavity",
+   "name": "Oral cavity",
+   "subtype": "cavity"
+  },
+  {
    "node": "ag:oral_part_of_tongue",
    "name": "Oral part of tongue",
    "subtype": "organ"
@@ -376,9 +476,29 @@
    "subtype": "cavity"
   },
   {
+   "node": "ag:otic_ganglion",
+   "name": "Otic ganglion",
+   "subtype": "ganglion"
+  },
+  {
+   "node": "ag:oval_window",
+   "name": "Oval window",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:palate",
+   "name": "Palate",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:palatoglossus",
    "name": "Palatoglossus",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:perpendicular_plate_of_ethmoid",
+   "name": "Perpendicular plate of ethmoid",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:pharyngeal_branch_of_vagus_nerve",
@@ -388,6 +508,21 @@
   {
    "node": "ag:pharyngeal_part_of_tongue",
    "name": "Pharyngeal part of tongue",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:pharyngeal_plexus",
+   "name": "Pharyngeal nerve plexus",
+   "subtype": "plexus"
+  },
+  {
+   "node": "ag:pharyngeal_tonsil",
+   "name": "Pharyngeal tonsil",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:pharynx",
+   "name": "Pharynx",
    "subtype": "organ"
   },
   {
@@ -409,6 +544,21 @@
    "node": "ag:posterior_superior_alveolar_nerve",
    "name": "Posterior superior alveolar nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:posterior_triangle_of_neck",
+   "name": "Posterior triangle of neck",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:pretracheal_fascia",
+   "name": "Pretracheal layer of cervical fascia",
+   "subtype": "fascia"
+  },
+  {
+   "node": "ag:prevertebral_fascia",
+   "name": "Prevertebral layer of cervical fascia",
+   "subtype": "fascia"
   },
   {
    "node": "ag:pterygoid_fovea",
@@ -436,9 +586,29 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:retropharyngeal_space",
+   "name": "Retropharyngeal space",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:round_window",
+   "name": "Round window",
+   "subtype": "foramen"
+  },
+  {
    "node": "ag:salpingopharyngeus",
    "name": "Salpingopharyngeus",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:semicircular_canal",
+   "name": "Semicircular canal",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:semilunar_hiatus",
+   "name": "Semilunar hiatus",
+   "subtype": "space"
   },
   {
    "node": "ag:short_ciliary_nerves",
@@ -449,6 +619,11 @@
    "node": "ag:skull",
    "name": "Skull",
    "subtype": "bone"
+  },
+  {
+   "node": "ag:sphenoidal_sinus",
+   "name": "Sphenoidal sinus",
+   "subtype": "cavity"
   },
   {
    "node": "ag:sphincter_pupillae",
@@ -481,6 +656,26 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:submandibular_ganglion",
+   "name": "Submandibular ganglion",
+   "subtype": "ganglion"
+  },
+  {
+   "node": "ag:submandibular_triangle",
+   "name": "Submandibular triangle",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:submental_triangle",
+   "name": "Submental triangle",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:superior_cervical_ganglion",
+   "name": "Superior cervical ganglion",
+   "subtype": "ganglion"
+  },
+  {
    "node": "ag:superior_laryngeal_artery",
    "name": "Superior laryngeal artery",
    "subtype": "artery"
@@ -489,6 +684,21 @@
    "node": "ag:superior_laryngeal_nerve",
    "name": "Superior laryngeal nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:superior_longitudinal_muscle_of_tongue",
+   "name": "Superior longitudinal muscle of tongue",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:superior_nasal_concha",
+   "name": "Superior nasal concha",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:superior_nasal_meatus",
+   "name": "Superior nasal meatus",
+   "subtype": "space"
   },
   {
    "node": "ag:superior_nuchal_line",
@@ -516,6 +726,11 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:tegmen_tympani",
+   "name": "Tegmen tympani",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:temporal_branch_of_facial_nerve",
    "name": "Temporal branch of facial nerve",
    "subtype": "nerve_branch"
@@ -541,9 +756,24 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:transverse_muscle_of_tongue",
+   "name": "Transverse muscle of tongue",
+   "subtype": "muscle"
+  },
+  {
    "node": "ag:trigeminal_ganglion",
    "name": "Trigeminal ganglion",
    "subtype": "ganglion"
+  },
+  {
+   "node": "ag:tympanic_cavity",
+   "name": "Tympanic cavity",
+   "subtype": "cavity"
+  },
+  {
+   "node": "ag:vertical_muscle_of_tongue",
+   "name": "Vertical muscle of tongue",
+   "subtype": "muscle"
   },
   {
    "node": "ag:vestibular_fold",

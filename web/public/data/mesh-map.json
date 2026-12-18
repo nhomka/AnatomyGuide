@@ -5,6 +5,54 @@
   "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749"
  },
  "meshes": {
+  "Incus.l": {
+   "node": "ag:incus",
+   "fma": "FMA:52752",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Incus.r": {
+   "node": "ag:incus",
+   "fma": "FMA:52752",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Malleus.l": {
+   "node": "ag:malleus",
+   "fma": "FMA:52753",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Malleus.r": {
+   "node": "ag:malleus",
+   "fma": "FMA:52753",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Stapes.l": {
+   "node": "ag:stapes",
+   "fma": "FMA:52751",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Stapes.r": {
+   "node": "ag:stapes",
+   "fma": "FMA:52751",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
   "Clavicle.l": {
    "node": "ag:clavicle",
    "fma": "FMA:13321",
@@ -35,6 +83,60 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Anterior cells of ethmoid bone.l": {
+   "node": "ag:ethmoidal_sinus",
+   "fma": "FMA:84115",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454).",
+   "file": "bones"
+  },
+  "Anterior cells of ethmoid bone.r": {
+   "node": "ag:ethmoidal_sinus",
+   "fma": "FMA:84115",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454).",
+   "file": "bones"
+  },
+  "Middle cells of ethmoid bone.l": {
+   "node": "ag:ethmoidal_sinus",
+   "fma": "FMA:84115",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454).",
+   "file": "bones"
+  },
+  "Middle cells of ethmoid bone.r": {
+   "node": "ag:ethmoidal_sinus",
+   "fma": "FMA:84115",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454).",
+   "file": "bones"
+  },
+  "Posterior cells of ethmoid bone.l": {
+   "node": "ag:ethmoidal_sinus",
+   "fma": "FMA:84115",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454).",
+   "file": "bones"
+  },
+  "Posterior cells of ethmoid bone.r": {
+   "node": "ag:ethmoidal_sinus",
+   "fma": "FMA:84115",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454).",
    "file": "bones"
   },
   "Ethmoid bone": {
@@ -271,6 +373,15 @@
    "mapping_status": "candidate",
    "file": "bones"
   },
+  "Nasal septal cartilage": {
+   "node": "ag:septal_nasal_cartilage",
+   "fma": "FMA:59503",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Main septal cartilage mesh only. Z-Anatomy also has 'Lateral process of nasal septal cartilage' meshes (the upper lateral cartilages), which the FMA does not class as parts of the septal cartilage, so they are left out.",
+   "file": "bones"
+  },
   "Manubrium of sternum": {
    "node": "ag:manubrium",
    "fma": "FMA:7486",
@@ -278,6 +389,24 @@
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "bones"
+  },
+  "Superficial investing cervical fascia.l": {
+   "node": "ag:investing_layer_of_cervical_fascia",
+   "fma": "FMA:57805",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's 'Superficial investing cervical fascia'. The FMA has two overlapping classes for this layer (FMA:57805 Superficial layer of cervical fascia, used by the dataset, and FMA:21791 Investing cervical fascia).",
+   "file": "muscles"
+  },
+  "Superficial investing cervical fascia.r": {
+   "node": "ag:investing_layer_of_cervical_fascia",
+   "fma": "FMA:57805",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's 'Superficial investing cervical fascia'. The FMA has two overlapping classes for this layer (FMA:57805 Superficial layer of cervical fascia, used by the dataset, and FMA:21791 Investing cervical fascia).",
+   "file": "muscles"
   },
   "Omohyoid muscle.l": {
    "node": "ag:omohyoid",
@@ -1000,6 +1129,22 @@
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "file": "muscles"
+  },
+  "Sympathetic trunk.l": {
+   "node": "ag:sympathetic_trunk",
+   "fma": "FMA:6258",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Sympathetic trunk.r": {
+   "node": "ag:sympathetic_trunk",
+   "fma": "FMA:6258",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
   },
   "Abducens nerve (VI).l#1": {
    "node": "ag:abducens_nerve",
@@ -3043,6 +3188,38 @@
    "file": "nerves",
    "piece_of": "Accessory nerve (XI).r"
   },
+  "Tympanic membrane.l": {
+   "node": "ag:tympanic_membrane",
+   "fma": "FMA:9595",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Tympanic membrane.r": {
+   "node": "ag:tympanic_membrane",
+   "fma": "FMA:9595",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Auditory tube.l": {
+   "node": "ag:pharyngotympanic_tube",
+   "fma": "FMA:9705",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Auditory tube.r": {
+   "node": "ag:pharyngotympanic_tube",
+   "fma": "FMA:9705",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
   "Lacrimal gland.l": {
    "node": "ag:lacrimal_gland",
    "fma": "FMA:59101",
@@ -3054,6 +3231,22 @@
   "Lacrimal gland.r": {
    "node": "ag:lacrimal_gland",
    "fma": "FMA:59101",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Nasolacrimal duct.l": {
+   "node": "ag:nasolacrimal_duct",
+   "fma": "FMA:9703",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Nasolacrimal duct.r": {
+   "node": "ag:nasolacrimal_duct",
+   "fma": "FMA:9703",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3583,6 +3776,30 @@
    "note": "Z-Anatomy names each side separately.",
    "file": "vessels"
   },
+  "Oesophagus": {
+   "node": "ag:esophagus",
+   "fma": "FMA:7131",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Parotid duct.l": {
+   "node": "ag:parotid_duct",
+   "fma": "FMA:10420",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Parotid duct.r": {
+   "node": "ag:parotid_duct",
+   "fma": "FMA:10420",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
   "Parotid gland.l": {
    "node": "ag:parotid_gland",
    "fma": "FMA:59790",
@@ -3615,6 +3832,22 @@
    "mapping_status": "candidate",
    "file": "organs"
   },
+  "Submandibular duct.l": {
+   "node": "ag:submandibular_duct",
+   "fma": "FMA:86266",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Submandibular duct.r": {
+   "node": "ag:submandibular_duct",
+   "fma": "FMA:86266",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
   "Submandibular gland.l": {
    "node": "ag:submandibular_gland",
    "fma": "FMA:55093",
@@ -3631,9 +3864,50 @@
    "mapping_status": "candidate",
    "file": "organs"
   },
+  "Soft palate": {
+   "node": "ag:soft_palate",
+   "fma": "FMA:55021",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
   "Tongue": {
    "node": "ag:tongue",
    "fma": "FMA:54640",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Uvula of palate": {
+   "node": "ag:uvula",
+   "fma": "FMA:55022",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names it 'Uvula of palate', an FMA synonym of Uvula (FMA:55022).",
+   "file": "organs"
+  },
+  "Laryngopharynx": {
+   "node": "ag:laryngopharynx",
+   "fma": "FMA:54880",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Nasopharynx": {
+   "node": "ag:nasopharynx",
+   "fma": "FMA:54878",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Oropharynx": {
+   "node": "ag:oropharynx",
+   "fma": "FMA:54879",
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3705,6 +3979,15 @@
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Mucosa of nasal cavity": {
+   "node": "ag:nasal_cavity",
+   "fma": "FMA:54378",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy has no mesh for the cavity itself; it is shown by its mucosal lining. Check that this reads well on the model.",
    "file": "organs"
   },
   "Trachea": {
