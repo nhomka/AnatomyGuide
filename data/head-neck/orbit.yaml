@@ -1,0 +1,813 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Orbit walls, eyeball and its layers, central retinal artery, ciliary ganglion with its targets, and
+  two orbital pathologies.
+nodes:
+- id: ag:orbit
+  kind: structure
+  subtype: cavity
+  name: Orbit
+  synonyms:
+  - Orbital cavity
+  - Eye socket
+  xrefs:
+    fma: FMA:54379
+    ta98: A02.1.00.068
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54379 'Orbit' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull, The Orbit
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: wall_roof
+    value: Frontal bone
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull, The Orbit
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: wall_lateral
+    value: Zygomatic bone
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull, The Orbit
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: wall_floor
+    value: Maxilla mainly, with the zygomatic and palatine bones
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull, The Orbit
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: zygomatic lateral floor; maxilla medial floor with a small palatine contribution
+    - source: statpearls
+      locator: Orbital Floor Fracture, StatPearls article 26295
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'figure caption: maxilla, zygomatic and palatine form the inferior walls'
+  - key: wall_medial
+    value: Ethmoid (lamina papyracea) and lacrimal bones, with the maxilla
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull, The Orbit
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: ethmoid and lacrimal
+    - source: statpearls
+      locator: Orbital Floor Fracture, StatPearls article 26295
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: maxillary and lacrimal bones with the lamina papyracea of the ethmoid
+  - key: wall_posterior
+    value: Sphenoid bone (apex)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull, The Orbit
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:eyeball
+  kind: structure
+  subtype: organ
+  name: Eyeball
+  synonyms:
+  - Globe
+  - Eye
+  xrefs:
+    fma: FMA:12513
+    uberon: UBERON:0010230
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:12513 'Eyeball' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010230 xref FMA:12513
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sclera
+  kind: structure
+  subtype: membrane
+  name: Sclera
+  xrefs:
+    fma: FMA:58269
+    uberon: UBERON:0001773
+    ta98: A15.2.02.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58269 'Sclera' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001773 xref FMA:58269
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: layer
+    value: fibrous tunic (outer)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cornea
+  kind: structure
+  subtype: membrane
+  name: Cornea
+  xrefs:
+    fma: FMA:58238
+    uberon: UBERON:0000964
+    ta98: A15.2.02.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58238 'Cornea' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000964 xref FMA:58238
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: layer
+    value: fibrous tunic (outer)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:choroid
+  kind: structure
+  subtype: membrane
+  name: Choroid
+  xrefs:
+    fma: FMA:58298
+    uberon: UBERON:0001776
+    ta98: A15.2.03.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58298 'Choroid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001776 xref FMA:58298
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: layer
+    value: vascular tunic (uvea)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ciliary_body
+  kind: structure
+  subtype: tissue
+  name: Ciliary body
+  xrefs:
+    fma: FMA:58295
+    uberon: UBERON:0001775
+    ta98: A15.2.03.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58295 'Ciliary body' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001775 xref FMA:58295
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: layer
+    value: vascular tunic (uvea)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:iris
+  kind: structure
+  subtype: tissue
+  name: Iris
+  xrefs:
+    fma: FMA:58235
+    uberon: UBERON:0001769
+    ta98: A15.2.03.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58235 'Iris' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001769 xref FMA:58235
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: layer
+    value: vascular tunic (uvea)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:retina
+  kind: structure
+  subtype: membrane
+  name: Retina
+  xrefs:
+    fma: FMA:58301
+    uberon: UBERON:0000966
+    ta98: A15.2.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58301 'Retina' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000966 xref FMA:58301
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: layer
+    value: neural tunic (inner)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lens
+  kind: structure
+  subtype: tissue
+  name: Lens
+  xrefs:
+    fma: FMA:58241
+    uberon: UBERON:0000965
+    ta98: A15.2.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:58241 'Lens' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000965 xref FMA:58241
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Hangs from the ciliary body by zonular fibers; ciliary muscle changes its shape to focus.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: suspended from ciliary body via zonule fibers
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: ciliary body attached to the lens by suspensory ligaments, bends the lens to focus
+- id: ag:central_retinal_artery
+  kind: structure
+  subtype: artery
+  name: Central retinal artery
+  xrefs:
+    fma: FMA:49879
+    uberon: UBERON:0001620
+    ta98: A12.2.06.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49879 'Central retinal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001620 xref FMA:49879
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: course
+    value: Runs within the optic nerve to the retina
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ciliary_ganglion
+  kind: structure
+  subtype: ganglion
+  name: Ciliary ganglion
+  xrefs:
+    fma: FMA:6964
+    uberon: UBERON:0002058
+    ta98: A14.3.02.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6964 'Ciliary ganglion' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002058 xref FMA:6964
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Orbital apex, between the optic nerve and the lateral rectus
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Only the parasympathetic fibers synapse here; sensory (nasociliary) and sympathetic fibers pass straight
+      through.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:short_ciliary_nerves
+  kind: structure
+  subtype: nerve_branch
+  name: Short ciliary nerves
+  synonyms:
+  - Short ciliary nerve
+  xrefs:
+    fma: FMA:7041
+    uberon: UBERON:0022302
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7041 'Short ciliary nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0022302 xref FMA:7041
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sphincter_pupillae
+  kind: structure
+  subtype: muscle
+  name: Sphincter pupillae
+  synonyms:
+  - Pupillary sphincter
+  xrefs:
+    fma: FMA:49157
+    uberon: UBERON:0001607
+    ta98: A15.2.03.029
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49157 'Sphincter pupillae' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001607 xref FMA:49157
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ciliary_muscle
+  kind: structure
+  subtype: muscle
+  name: Ciliary muscle
+  synonyms:
+  - Ciliaris
+  xrefs:
+    fma: FMA:49151
+    uberon: UBERON:0001605
+    ta98: A15.2.03.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49151 'Ciliary muscle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001605 xref FMA:49151
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:orbital_floor_fracture
+  kind: pathology
+  name: Orbital floor fracture
+  synonyms:
+  - Blowout fracture
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Floor Fracture, StatPearls article 26295
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source so far.
+  attributes:
+  - key: classic_presentation
+    value: Diplopia and limited upward gaze, enophthalmos, numbness of the cheek and upper lip
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Orbital Floor Fracture, StatPearls article 26295
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adie_tonic_pupil
+  kind: pathology
+  name: Adie tonic pupil
+  synonyms:
+  - Adie syndrome
+  - Tonic pupil
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source so far.
+  attributes:
+  - key: classic_presentation
+    value: Dilated pupil that reacts slowly to light but still constricts with accommodation
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: part_of
+  from: ag:sclera
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58269 -> FMA:12513: is_a Fibrous layer of eyeball > constitutional_part_of Wall of eyeball > constitutional_part_of
+      Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001773 -> UBERON:0010230: part_of tunica fibrosa of eyeball > part_of eyeball of camera-type
+      eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cornea
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58238 -> FMA:12513: is_a Fibrous layer of eyeball > constitutional_part_of Wall of eyeball > constitutional_part_of
+      Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000964 -> UBERON:0010230: part_of anterior segment of eyeball > part_of eyeball of camera-type
+      eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:choroid
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58298 -> FMA:12513: regional_part_of Wall of eyeball > constitutional_part_of Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001776 -> UBERON:0010230: part_of chorioretinal region > part_of eyeball of camera-type eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ciliary_body
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58295 -> FMA:12513: regional_part_of Vascular layer of eyeball > constitutional_part_of Wall of
+      eyeball > constitutional_part_of Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001775 -> UBERON:0010230: part_of anterior uvea > part_of anterior segment of eyeball > part_of
+      eyeball of camera-type eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:iris
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58235 -> FMA:12513: regional_part_of Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001769 -> UBERON:0010230: part_of anterior uvea > part_of anterior segment of eyeball > part_of
+      eyeball of camera-type eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:retina
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58301 -> FMA:12513: regional_part_of Wall of eyeball > constitutional_part_of Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000966 -> UBERON:0010230: part_of posterior segment of eyeball > part_of eyeball of camera-type
+      eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lens
+  to: ag:eyeball
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:58241 -> FMA:12513: constitutional_part_of Eyeball'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000965 -> UBERON:0010230: part_of anterior segment of eyeball > part_of eyeball of camera-type
+      eye'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Vision
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: located_in
+  from: ag:eyeball
+  to: ag:head
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0010230 -> UBERON:0000033: part_of camera-type eye > part_of orbital region > is_a subdivision
+      of head > part_of head'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:central_retinal_artery
+  to: ag:ophthalmic_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49879 branch_of FMA:49868
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Eye, StatPearls article 21498
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: branch of the ophthalmic artery running within the optic nerve
+- type: branch_of
+  from: ag:short_ciliary_nerves
+  to: ag:ciliary_ganglion
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7041 branch_of FMA:6964
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: eight to ten short ciliary nerves leave its anterior border
+- type: part_of
+  from: ag:sphincter_pupillae
+  to: ag:iris
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49157 -> FMA:58235: regional_part_of Iris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001607 -> UBERON:0001769: is_a muscle of iris > part_of iris'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:ciliary_muscle
+  to: ag:ciliary_body
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49151 -> FMA:58295: constitutional_part_of Ciliary body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001605 -> UBERON:0001775: part_of ciliary body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: innervated_by
+  from: ag:sphincter_pupillae
+  to: ag:short_ciliary_nerves
+  qualifiers:
+    fiber: parasympathetic (postganglionic, from the ciliary ganglion)
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: 'targets: sphincter pupillae and ciliaris'
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:sphincter_pupillae
+  to: ag:oculomotor_nerve
+  qualifiers:
+    fiber: parasympathetic (preganglionic)
+    via: ciliary ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: preganglionic fibers from the Edinger-Westphal nucleus travel with CN III's branch to the inferior oblique
+  review_note: One checked source. Recorded at both levels so a 'what does CN III supply' query finds it.
+- type: innervated_by
+  from: ag:ciliary_muscle
+  to: ag:short_ciliary_nerves
+  qualifiers:
+    fiber: parasympathetic (postganglionic, from the ciliary ganglion)
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: 'targets: sphincter pupillae and ciliaris'
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:ciliary_muscle
+  to: ag:oculomotor_nerve
+  qualifiers:
+    fiber: parasympathetic (preganglionic)
+    via: ciliary ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: preganglionic fibers from the Edinger-Westphal nucleus travel with CN III's branch to the inferior oblique
+  review_note: One checked source. Recorded at both levels so a 'what does CN III supply' query finds it.
+- type: affects
+  from: ag:orbital_floor_fracture
+  to: ag:inferior_rectus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Floor Fracture, StatPearls article 26295
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: affects
+  from: ag:orbital_floor_fracture
+  to: ag:infraorbital_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Floor Fracture, StatPearls article 26295
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: affects
+  from: ag:orbital_floor_fracture
+  to: ag:orbit
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Floor Fracture, StatPearls article 26295
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: affects
+  from: ag:adie_tonic_pupil
+  to: ag:ciliary_ganglion
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Ciliary Ganglion, StatPearls article 32953
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.

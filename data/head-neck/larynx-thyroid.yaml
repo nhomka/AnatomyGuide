@@ -1,0 +1,1241 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Larynx (cartilages, folds, intrinsic muscles, arteries), thyroid parts and vessels, and the parathyroid
+  glands with calcium homeostasis.
+nodes:
+- id: ag:larynx
+  kind: structure
+  subtype: organ
+  name: Larynx
+  xrefs:
+    fma: FMA:55097
+    uberon: UBERON:0001737
+    ta98: A06.2.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55097 'Larynx' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001737 xref FMA:55097
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: vertebral_level
+    value: C3-C7; the cricoid cartilage is at C6
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Sits below the laryngopharynx and continues below as the trachea.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:thyroid_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Thyroid cartilage
+  xrefs:
+    fma: FMA:55099
+    uberon: UBERON:0001738
+    ta98: A06.2.02.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55099 'Thyroid cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001738 xref FMA:55099
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: paired
+    value: unpaired
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: thyroid, cricoid and epiglottis unpaired; arytenoid, corniculate and cuneiform paired
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: three large cartilages; arytenoids, corniculates and cuneiforms are paired
+  - key: note_for_learners
+    value: The largest laryngeal cartilage.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cricoid_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Cricoid cartilage
+  xrefs:
+    fma: FMA:9615
+    uberon: UBERON:0002375
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9615 'Cricoid cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002375 xref FMA:9615
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: paired
+    value: unpaired
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: thyroid, cricoid and epiglottis unpaired; arytenoid, corniculate and cuneiform paired
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: three large cartilages; arytenoids, corniculates and cuneiforms are paired
+  - key: note_for_learners
+    value: Forms a ring, wide posteriorly and thin anteriorly.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: vertebral_level
+    value: C6
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:epiglottis
+  kind: structure
+  subtype: cartilage
+  name: Epiglottis
+  xrefs:
+    fma: FMA:55130
+    uberon: UBERON:0000388
+    ta98: A06.2.07.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55130 'Epiglottis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000388 xref FMA:55130
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: paired
+    value: unpaired
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: thyroid, cricoid and epiglottis unpaired; arytenoid, corniculate and cuneiform paired
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: three large cartilages; arytenoids, corniculates and cuneiforms are paired
+  - key: function
+    value: Swings down over the laryngeal inlet during swallowing to keep food and liquid out of the airway
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:arytenoid_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Arytenoid cartilage
+  xrefs:
+    fma: FMA:55109
+    uberon: UBERON:0001740
+    ta98: A06.2.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55109 'Arytenoid cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001740 xref FMA:55109
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: paired
+    value: paired
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: thyroid, cricoid and epiglottis unpaired; arytenoid, corniculate and cuneiform paired
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: three large cartilages; arytenoids, corniculates and cuneiforms are paired
+- id: ag:corniculate_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Corniculate cartilage
+  xrefs:
+    fma: FMA:55110
+    uberon: UBERON:0001741
+    ta98: A06.2.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55110 'Corniculate cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001741 xref FMA:55110
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: paired
+    value: paired
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: thyroid, cricoid and epiglottis unpaired; arytenoid, corniculate and cuneiform paired
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: three large cartilages; arytenoids, corniculates and cuneiforms are paired
+- id: ag:cuneiform_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Cuneiform cartilage
+  xrefs:
+    fma: FMA:55111
+    uberon: UBERON:0011157
+    ta98: A06.2.06.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55111 'Cuneiform cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011157 xref FMA:55111
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: paired
+    value: paired
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: thyroid, cricoid and epiglottis unpaired; arytenoid, corniculate and cuneiform paired
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: three large cartilages; arytenoids, corniculates and cuneiforms are paired
+- id: ag:vocal_fold
+  kind: structure
+  subtype: mucosa
+  name: Vocal fold
+  synonyms:
+  - True vocal cord
+  - Vocal cord
+  xrefs:
+    fma: FMA:55457
+    uberon: UBERON:0003706
+    ta98: A06.2.09.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55457 'Vocal fold' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003706 xref FMA:55457
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: function
+    value: Vibrates to produce sound; the only folds that adduct
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: the inferior folds are the only pair capable of adduction
+    - source: openstax-ap2e
+      locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: free inner edges vibrate to produce sound
+- id: ag:vestibular_fold
+  kind: structure
+  subtype: mucosa
+  name: Vestibular fold
+  synonyms:
+  - False vocal cord
+  xrefs:
+    fma: FMA:55452
+    ta98: A06.2.09.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55452 'Vestibular fold' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:glottis
+  kind: structure
+  subtype: space
+  name: Glottis
+  xrefs:
+    fma: FMA:55414
+    uberon: UBERON:0002486
+    ta98: A06.2.09.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55414 'Glottis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002486 xref FMA:55414
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:cricothyroid_ligament
+  kind: structure
+  subtype: ligament
+  name: Cricothyroid ligament
+  synonyms:
+  - Cricothyroid membrane
+  xrefs:
+    fma: FMA:55233
+    uberon: UBERON:0013171
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55233 'Cricothyroid ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0013171 xref FMA:55233
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:transverse_arytenoid
+  kind: structure
+  subtype: muscle
+  name: Transverse arytenoid
+  synonyms:
+  - Transverse arytenoid muscle
+  xrefs:
+    fma: FMA:46582
+    uberon: UBERON:0008574
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46582 'Transverse arytenoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008574 xref FMA:46582
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Adducts the vocal folds
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: The only unpaired intrinsic muscle of the larynx.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:oblique_arytenoid
+  kind: structure
+  subtype: muscle
+  name: Oblique arytenoid
+  synonyms:
+  - Oblique arytenoid muscle
+  xrefs:
+    fma: FMA:46583
+    uberon: UBERON:0008575
+    ta98: A06.2.08.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46583 'Oblique arytenoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008575 xref FMA:46583
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Adducts the vocal folds
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:superior_laryngeal_artery
+  kind: structure
+  subtype: artery
+  name: Superior laryngeal artery
+  xrefs:
+    fma: FMA:49480
+    ta98: A12.2.05.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49480 'Superior laryngeal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:inferior_laryngeal_artery
+  kind: structure
+  subtype: artery
+  name: Inferior laryngeal artery
+  xrefs:
+    fma: FMA:52492
+    ta98: A12.2.08.044
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52492 'Inferior laryngeal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:inferior_thyroid_artery
+  kind: structure
+  subtype: artery
+  name: Inferior thyroid artery
+  xrefs:
+    fma: FMA:10662
+    uberon: UBERON:0007149
+    ta98: A12.2.08.043
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10662 'Inferior thyroid artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007149 xref FMA:10662
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The recurrent laryngeal nerve courses with this artery.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:thyrocervical_trunk
+  kind: structure
+  subtype: artery
+  name: Thyrocervical trunk
+  xrefs:
+    fma: FMA:3990
+    ta98: A12.2.08.042
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3990 'Thyrocervical trunk' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:superior_thyroid_vein
+  kind: structure
+  subtype: vein
+  name: Superior thyroid vein
+  xrefs:
+    fma: FMA:14323
+    uberon: UBERON:0007157
+    ta98: A12.3.05.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14323 'Superior thyroid vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007157 xref FMA:14323
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:middle_thyroid_vein
+  kind: structure
+  subtype: vein
+  name: Middle thyroid vein
+  xrefs:
+    fma: FMA:50823
+    uberon: UBERON:0034965
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50823 'Middle thyroid vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0034965 xref FMA:50823
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_thyroid_vein
+  kind: structure
+  subtype: vein
+  name: Inferior thyroid vein
+  xrefs:
+    fma: FMA:4728
+    uberon: UBERON:0007156
+    ta98: A12.3.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4728 'Inferior thyroid vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007156 xref FMA:4728
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:isthmus_of_thyroid_gland
+  kind: structure
+  subtype: organ
+  name: Isthmus of thyroid gland
+  synonyms:
+  - Thyroid isthmus
+  xrefs:
+    fma: FMA:49178
+    uberon: UBERON:0001609
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49178 'Isthmus of thyroid gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001609 xref FMA:49178
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lobe_of_thyroid_gland
+  kind: structure
+  subtype: organ
+  name: Lobe of thyroid gland
+  synonyms:
+  - Thyroid lobe
+  xrefs:
+    fma: FMA:13367
+    uberon: UBERON:0001118
+    ta98: A11.3.00.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13367 'Lobe of thyroid gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001118 xref FMA:13367
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:parathyroid_gland
+  kind: structure
+  subtype: gland
+  name: Parathyroid gland
+  synonyms:
+  - Parathyroid glands
+  xrefs:
+    fma: FMA:13890
+    uberon: UBERON:0001132
+    ta98: A11.4.00.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13890 'Parathyroid gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001132 xref FMA:13890
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 17.5 The Parathyroid Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: number
+    value: Usually four (two superior, two inferior); extra or ectopic glands occur
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 17.5 The Parathyroid Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: location
+    value: Posterior surface of the thyroid lobes
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.5 The Parathyroid Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: The inferior glands vary more in position and can sit within the thyroid, in the thymus or in the mediastinum.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: embryology
+    value: Superior glands from the 4th pharyngeal pouch, inferior glands from the 3rd
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: function
+    value: Chief cells secrete parathyroid hormone (PTH), which raises blood calcium
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 17.5 The Parathyroid Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:calcium_homeostasis
+  kind: physiology
+  name: Calcium homeostasis
+  synonyms:
+  - Blood calcium regulation
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: parathyroid glands regulate blood calcium
+  - source: openstax-ap2e
+    locator: Ch. 17.5 The Parathyroid Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: PTH regulates blood calcium
+  attributes:
+  - key: note_for_learners
+    value: 'PTH raises blood calcium: bone resorption by osteoclasts, more renal calcium reabsorption, and renal
+      calcitriol production, which raises gut absorption.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.5 The Parathyroid Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: part_of
+  from: ag:thyroid_cartilage
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55099 -> FMA:55097: member_of Set of cartilages of larynx > constitutional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001738 -> UBERON:0001737: is_a laryngeal cartilage > part_of laryngeal apparatus > part_of
+      larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: one of the 9 laryngeal cartilages
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cricoid_cartilage
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9615 -> FMA:55097: member_of Set of cartilages of larynx > constitutional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002375 -> UBERON:0001737: is_a laryngeal cartilage > part_of laryngeal apparatus > part_of
+      larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: one of the 9 laryngeal cartilages
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:epiglottis
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55130 -> FMA:55097: regional_part_of Vestibular part of larynx > regional_part_of Supraglottic
+      part of larynx > regional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: one of the 9 laryngeal cartilages
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:arytenoid_cartilage
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55109 -> FMA:55097: member_of Set of cartilages of larynx > constitutional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001740 -> UBERON:0001737: is_a laryngeal cartilage > part_of laryngeal apparatus > part_of
+      larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: one of the 9 laryngeal cartilages
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:corniculate_cartilage
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55110 -> FMA:55097: constitutional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001741 -> UBERON:0001737: is_a larynx connective tissue > part_of larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: one of the 9 laryngeal cartilages
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cuneiform_cartilage
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55111 -> FMA:55097: member_of Set of cartilages of larynx > constitutional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0011157 -> UBERON:0001737: is_a larynx connective tissue > part_of larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: one of the 9 laryngeal cartilages
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:vocal_fold
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003706 -> UBERON:0001737: part_of glottis > part_of larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:vestibular_fold
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:glottis
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55414 -> FMA:55097: regional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002486 -> UBERON:0001737: part_of larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Larynx
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cricothyroid_ligament
+  to: ag:larynx
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:55233 -> FMA:55097: regional_part_of Cricothyroid membrane complex > constitutional_part_of Larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0013171 -> UBERON:0001737: is_a ligament of larynx > part_of larynx'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:transverse_arytenoid
+  to: ag:recurrent_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46582 nerve_supply 'Nerve to transverse arytenoid', branch_of FMA:6246 Recurrent laryngeal nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: RLN supplies all intrinsic muscles except cricothyroid
+- type: innervated_by
+  from: ag:oblique_arytenoid
+  to: ag:recurrent_laryngeal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46583 nerve_supply 'Nerve to oblique arytenoid', branch_of FMA:6246 Recurrent laryngeal nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: RLN supplies all intrinsic muscles except cricothyroid
+- type: branch_of
+  from: ag:superior_laryngeal_artery
+  to: ag:superior_thyroid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49480 branch_of FMA:49472
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:inferior_laryngeal_artery
+  to: ag:inferior_thyroid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52492 branch_of FMA:10662
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:inferior_thyroid_artery
+  to: ag:thyrocervical_trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10662 branch_of 'Thyrocervical artery', of which FMA:3990 Thyrocervical trunk is the regional part
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: branching from the thyrocervical trunk
+- type: arterial_supply
+  from: ag:larynx
+  to: ag:superior_laryngeal_artery
+  qualifiers:
+    part: above the vocal folds
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: epiglottis, supraglottic region and superior folds
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:larynx
+  to: ag:inferior_laryngeal_artery
+  qualifiers:
+    part: below the vocal folds
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Larynx, StatPearls article 24061'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: subglottic region and inferior folds
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:thyroid_gland
+  to: ag:inferior_thyroid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9603 arterial_supply Right inferior thyroid artery
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:superior_thyroid_vein
+  to: ag:internal_jugular_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14323 tributary_of FMA:4724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: venous_drainage
+  from: ag:thyroid_gland
+  to: ag:superior_thyroid_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9603 venous_drainage (left/right) superior thyroid vein
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:middle_thyroid_vein
+  to: ag:internal_jugular_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50823 tributary_of FMA:4724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: venous_drainage
+  from: ag:thyroid_gland
+  to: ag:middle_thyroid_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9603 venous_drainage (left/right) middle thyroid vein
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:inferior_thyroid_vein
+  to: ag:brachiocephalic_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4728 tributary_of FMA:4723
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: venous_drainage
+  from: ag:thyroid_gland
+  to: ag:inferior_thyroid_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9603 venous_drainage (left/right) inferior thyroid vein
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Thyroid Arteries, StatPearls article 29716
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:isthmus_of_thyroid_gland
+  to: ag:thyroid_gland
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:49178 -> FMA:9603: regional_part_of Thyroid gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001609 -> UBERON:0002046: part_of thyroid gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.4 The Thyroid Gland
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: isthmus flanked by left and right lobes
+- type: part_of
+  from: ag:lobe_of_thyroid_gland
+  to: ag:thyroid_gland
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001118 -> UBERON:0002046: part_of thyroid gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.4 The Thyroid Gland
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: isthmus flanked by left and right lobes
+- type: member_of_system
+  from: ag:parathyroid_gland
+  to: ag:endocrine_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001132 -> UBERON:0000949: is_a endocrine gland > part_of endocrine system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: arterial_supply
+  from: ag:parathyroid_gland
+  to: ag:inferior_thyroid_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13890 arterial_supply FMA:10662
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: inferior thyroid arteries supply the parathyroids; superior thyroid gives collateral supply
+- type: arterial_supply
+  from: ag:parathyroid_gland
+  to: ag:superior_thyroid_artery
+  qualifiers:
+    role: collateral
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13890 arterial_supply FMA:49472
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: collateral supply
+- type: has_function
+  from: ag:parathyroid_gland
+  to: ag:calcium_homeostasis
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Parathyroid, StatPearls article 26658
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 17.5 The Parathyroid Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: member_of_system
+  from: ag:larynx
+  to: ag:respiratory_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001737 -> UBERON:0001004: is_a proximo-distal subdivision of respiratory tract > part_of respiratory
+      tract > is_a respiratory airway > part_of respiratory system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.

@@ -87,6 +87,9 @@ These are the reason a single source is never shown as high confidence:
   inferior alveolar nerve a branch of the lingual nerve. StatPearls (and
   standard anatomy) has both coming off the parent division (V1; V3 posterior
   trunk). Not encoded from FMA; the edges ship provisional on StatPearls.
+- The StatPearls eye article (21498) gives the lateral rectus to the trochlear
+  nerve and the superior oblique to the abducens nerve, reversed. It is not
+  cited for innervation.
 
 ## Decisions log
 
