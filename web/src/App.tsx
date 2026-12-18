@@ -5,7 +5,8 @@ import { LAYERS, datasetForSex, isWithin, sourceBase, type Layer, type MeshName,
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera, viewWholeBody } from './Viewer';
-import { PRESETS, applyPreset } from './presets';
+import { PRESETS, applyPreset, restoreView } from './presets';
+import { TOPICS } from './topics';
 import { CopyLabels, PieceInfo, meshName } from './Pieces';
 import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
@@ -70,7 +71,8 @@ export function App({ ds: base }: { ds: Dataset }) {
       // Typing in a field isn't a shortcut; a checkbox, button or slider with focus doesn't stop one.
       if ((e.target instanceof HTMLInputElement && !['checkbox', 'radio', 'range', 'button'].includes(e.target.type)) || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
       const st = useStore.getState();
-      if (e.key === 'Escape') { if (st.placing) { st.set({ placing: null }); return; } st.showAll(); }
+      // Esc goes back to the view in use (a topic's or a preset's); with none, it shows everything.
+      if (e.key === 'Escape') { if (st.placing) { st.set({ placing: null }); return; } if (!restoreView(ds)) st.showAll(); }
       if (e.key === '[' || e.key === '{') { nudgeSlice(ds, e.shiftKey ? -0.01 : -0.001); return; }
       if (e.key === ']' || e.key === '}') { nudgeSlice(ds, e.shiftKey ? 0.01 : 0.001); return; }
       if (st.mode !== 'explore') return;
@@ -154,6 +156,9 @@ function LayerPanel({ ds }: { ds: Dataset }) {
     useStore.getState().set({ hiddenGroups: hg.includes(key) ? hg.filter((g) => g !== key) : [...hg, key] });
   };
   const changed = hiddenGroups.length + hiddenMeshes.length + (isolated ? 1 : 0);
+  const studySet = useStore((s) => s.studySet);
+  const preset = useStore((s) => s.preset);
+  const viewName = studySet?.kind === 'topic' ? TOPICS.find((t) => t.id === studySet.id)?.name : PRESETS.find((p) => p.id === preset)?.name;
   return (
     <div className="panel">
       <h2>Layers</h2>
@@ -184,6 +189,7 @@ function LayerPanel({ ds }: { ds: Dataset }) {
       ))}
       <div className="actions">
         <button onClick={() => useStore.getState().set({ layers: { ...DEFAULT_LAYERS } })}>Reset layers</button>
+        {viewName && <button onClick={() => restoreView(ds)} title="Undo hides and layer changes, back to this view">Back to {viewName}</button>}
         <button disabled={!changed} onClick={() => useStore.getState().showAll()}>
           Show all{hiddenMeshes.length ? ` (${hiddenMeshes.length} hidden)` : ''}{isolated ? ' (isolated)' : ''}
         </button>
@@ -199,7 +205,7 @@ function LayerPanel({ ds }: { ds: Dataset }) {
           </ul>
         </details>
       )}
-      <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it, <b>Esc</b> shows all again.</p>
+      <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it. <b>Esc</b> goes back to the study topic's or chosen view, or shows everything when there is none.</p>
     </div>
   );
 }

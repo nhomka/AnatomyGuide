@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset } from './data';
 import { useStore, type Mode } from './store';
 import { useStudy } from './study';
-import { PRESETS, applyPreset } from './presets';
+import { PRESETS, applyPreset, restoreView } from './presets';
 import { TOPICS, studySetName, studySetNodes, topicMeshes, topicNodes, type StudySet } from './topics';
 import { dayKey, lastDays, masteryByNode, missedSince, startOfDay, streak, todayStats, topicStats, weakest, type Level, type Mastery, type TopicStats } from './progress';
 
@@ -112,6 +112,7 @@ export function TopicPanel({ ds }: { ds: Dataset }) {
       {stats ? (
         <>
           <StatBar s={stats} />
+          {studySet?.kind === 'topic' && <button className="link" onClick={() => restoreView(ds)}>Reset to this topic's view</button>}
           <p className="hint">Find the structure and Identify ask only from {studySet?.kind === 'drill' ? 'this list' : 'this topic'} ({stats.total} structures). Choosing a topic also sets up its view.</p>
         </>
       ) : <p className="hint">Questions come from every structure on the model. Choose a topic to focus, and the model is set up for it.</p>}

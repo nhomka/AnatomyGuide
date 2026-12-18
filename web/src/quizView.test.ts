@@ -44,3 +44,20 @@ describe('quiz view', () => {
     expect(st.hiddenGroups).not.toContain('vessels/Veins');
   });
 });
+
+describe('topic views', () => {
+  it('the orbit view shows only the orbit nerves, and restoring it undoes Show all', async () => {
+    const { PRESETS, applyPreset, restoreView } = await import('./presets');
+    const orbit = studySetNodes(ds, { kind: 'topic', id: 'orbit' })!;
+    const shownNerves = () => [...ds.meshes.values()].filter((m) => m.layer === 'nerves' && !useStore.getState().hiddenMeshes.includes(m.id)
+      && !useStore.getState().hiddenGroups.includes(`nerves/${m.group}`));
+    applyPreset(ds, PRESETS.find((p) => p.id === 'orbit')!);
+    expect(shownNerves().length).toBeGreaterThan(0);
+    expect(shownNerves().every((m) => orbit.has(ds.meshLinks.get(m.id)?.node ?? ''))).toBe(true);
+    useStore.setState({ studySet: { kind: 'topic', id: 'orbit' } });
+    useStore.getState().showAll();
+    expect(shownNerves().some((m) => !orbit.has(ds.meshLinks.get(m.id)?.node ?? ''))).toBe(true);
+    expect(restoreView(ds)).toBe(true);
+    expect(shownNerves().every((m) => orbit.has(ds.meshLinks.get(m.id)?.node ?? ''))).toBe(true);
+  });
+});
