@@ -247,6 +247,7 @@ export function faceCut(controls: CameraControls, slice: Slice, center: THREE.Ve
   // Looking along the vertical: tip the camera a hair so the front of the body is at the top of the screen.
   if (slice.axis === 'axial') p.z -= slice.remove * d * 0.002;
   controls.setLookAt(p.x, p.y, p.z, center.x, center.y, center.z, true);
+  controls.normalizeRotations(); // take the short way round, however many turns the user has spun
 }
 
 /** Centre and size of a set of cut faces. */

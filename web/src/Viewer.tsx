@@ -310,7 +310,8 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
 function SetTarget({ controls, registry }: { controls: React.RefObject<CameraControls | null>; registry: Registry }) {
   useEffect(() => {
     controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, false);
-    const reset = () => controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, true);
+    // After an animated move, drop whole extra turns so the camera takes the short way round (normalizeRotations).
+    const reset = () => { controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, true); controls.current?.normalizeRotations(); };
     // Preset views: look at the focus meshes from a direction.
     const view = (e: Event) => {
       const { ids, dir, zoom } = (e as CustomEvent<{ ids: string[]; dir: [number, number, number]; zoom: number }>).detail;
@@ -321,8 +322,9 @@ function SetTarget({ controls, registry }: { controls: React.RefObject<CameraCon
       const r = Math.max(0.03, box.getSize(new THREE.Vector3()).length() / 2);
       const p = new THREE.Vector3(...dir).normalize().multiplyScalar(r * 3.2 * zoom).add(c);
       controls.current.setLookAt(p.x, p.y, p.z, c.x, c.y, c.z, true);
+      controls.current.normalizeRotations();
     };
-    const body = () => controls.current?.setLookAt(0.9, 1.1, 2.6, 0, 0.95, 0, true);
+    const body = () => { controls.current?.setLookAt(0.9, 1.1, 2.6, 0, 0.95, 0, true); controls.current?.normalizeRotations(); };
     window.addEventListener('ag-whole-body', body);
     window.addEventListener('ag-reset-camera', reset);
     window.addEventListener('ag-view', view);
