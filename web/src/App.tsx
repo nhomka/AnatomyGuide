@@ -11,7 +11,7 @@ import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
-import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './Progress';
+import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
 import { useStudy } from './study';
 import { studySetName, studySetNodes } from './topics';
 
