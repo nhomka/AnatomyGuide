@@ -1,0 +1,328 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: 'Abdomen clinical batch: GI tract, hepatobiliary and abdominal wall conditions.'
+nodes:
+- id: ag:meckel_diverticulum
+  kind: pathology
+  name: Meckel diverticulum
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Meckel Diverticulum, StatPearls article 24816
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: rule of 2s in Meckel diverticulum'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: 'Rule of 2s: about 2% of people, about 2 inches long, about 2 feet from the ileocecal valve, and two
+      common ectopic tissues (gastric and pancreatic).'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Meckel Diverticulum, StatPearls article 24816
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: rule of 2s in Meckel diverticulum'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    confidence_note: Sources differ on how often ectopic tissue is present (StatPearls about 15%, Radiopaedia about
+      two-thirds).
+  - key: classic_presentation
+    value: Usually silent; in young children, painless rectal bleeding from ulceration caused by acid from ectopic
+      gastric mucosa.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Meckel Diverticulum, StatPearls article 24816
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: embryology
+    value: Remnant of the omphalomesenteric (vitelline) duct that failed to obliterate; a true diverticulum containing
+      all layers of the bowel wall.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Meckel Diverticulum, StatPearls article 24816
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:hypertrophic_pyloric_stenosis
+  kind: pathology
+  name: Hypertrophic pyloric stenosis
+  synonyms:
+  - Pyloric stenosis
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Pyloric Stenosis, StatPearls article 28099
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Projectile non-bilious vomiting at 3 to 6 weeks of age, often with a palpable olive-shaped pylorus.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Pyloric Stenosis, StatPearls article 28099
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Vomiting causes hypochloremic, hypokalemic metabolic alkalosis; more common in boys and first-born infants.
+      Treated by pyloromyotomy.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Pyloric Stenosis, StatPearls article 28099
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:acute_cholecystitis
+  kind: pathology
+  name: Acute cholecystitis
+  depth: boards
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia article: acute cholecystitis'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Constant right upper quadrant pain lasting more than 6 hours that can radiate to the right shoulder,
+      with nausea, vomiting and fever.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: acute cholecystitis'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Usually caused by a gallstone obstructing the neck of the gallbladder or the cystic duct.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: acute cholecystitis'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:portal_hypertension
+  kind: pathology
+  name: Portal hypertension
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Portal Hypertension, StatPearls article 27450
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: portal hypertension'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: Cirrhosis is the most common cause in Western countries.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Portal Hypertension, StatPearls article 27450
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: portal hypertension'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Splenomegaly is a dependable sign.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Portal Hypertension, StatPearls article 27450
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: portal hypertension'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: congestive splenomegaly and hypersplenism
+  - key: clinical_pearl
+    value: Portosystemic collaterals open at the gastroesophageal junction (varices), around the umbilicus (caput
+      medusae) and in the anorectal region.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Portal Hypertension, StatPearls article 27450
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Radiopaedia names paraumbilical and splenorenal collaterals only.
+- id: ag:indirect_inguinal_hernia
+  kind: pathology
+  name: Indirect inguinal hernia
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Open Inguinal Hernia Repair, StatPearls article 22822
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: clinical_pearl
+    value: Passes through the deep (internal) inguinal ring, lateral to the inferior epigastric vessels.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Open Inguinal Hernia Repair, StatPearls article 22822
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:direct_inguinal_hernia
+  kind: pathology
+  name: Direct inguinal hernia
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Open Inguinal Hernia Repair, StatPearls article 22822
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: inguinal hernia'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: Pushes through weakened transversalis fascia in the area bounded by the rectus abdominis, the inguinal
+      ligament and the inferior epigastric vessels (medial to those vessels).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Open Inguinal Hernia Repair, StatPearls article 22822
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Results from weakened abdominal wall muscle, with older age, straining or previous surgery.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: inguinal hernia'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:peptic_ulcer
+  kind: pathology
+  name: Peptic ulcer
+  synonyms:
+  - Gastric ulcer
+  depth: boards
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: clinical_pearl
+    value: Caused mainly by NSAIDs (including aspirin) or Helicobacter pylori infection; a perforated ulcer causes
+      peritonitis.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.4 The Stomach
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: affects
+  from: ag:meckel_diverticulum
+  to: ag:ileum
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Meckel Diverticulum, StatPearls article 24816
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: rule of 2s in Meckel diverticulum'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:hypertrophic_pyloric_stenosis
+  to: ag:pylorus
+  qualifiers:
+    relation: muscle layers thicken
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Pyloric Stenosis, StatPearls article 28099
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:acute_cholecystitis
+  to: ag:gallbladder
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia article: acute cholecystitis'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:acute_cholecystitis
+  to: ag:cystic_duct
+  qualifiers:
+    relation: obstructed by a gallstone
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia article: acute cholecystitis'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:portal_hypertension
+  to: ag:hepatic_portal_vein
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Portal Hypertension, StatPearls article 27450
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: portal hypertension'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:indirect_inguinal_hernia
+  to: ag:inguinal_canal
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Open Inguinal Hernia Repair, StatPearls article 22822
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:direct_inguinal_hernia
+  to: ag:inguinal_canal
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia article: inguinal hernia'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: inguinal hernias occur above the inguinal ligament and through the inguinal canal
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:peptic_ulcer
+  to: ag:stomach
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 23.4 The Stomach
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
