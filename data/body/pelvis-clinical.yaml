@@ -1,0 +1,425 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: Pelvis, kidney and reproductive clinical batch.
+nodes:
+- id: ag:testicular_torsion
+  kind: pathology
+  name: Testicular torsion
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Testicular Torsion, StatPearls article 29993
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: testicular torsion'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Sudden, severe one-sided scrotal pain, often with nausea and vomiting; the testis may lie high.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Testicular Torsion, StatPearls article 29993
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: testicular torsion'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: 'Bell clapper deformity: a high attachment of the tunica vaginalis lets the testis twist on its cord.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Testicular Torsion, StatPearls article 29993
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: testicular torsion'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Salvage is close to 100% within about 6 hours and falls steeply after 12 hours.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Testicular Torsion, StatPearls article 29993
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: testicular torsion'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Absent cremasteric reflex on the affected side.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Testicular Torsion, StatPearls article 29993
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: testicular torsion'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    confidence_note: StatPearls notes the reflex is not as sensitive as once thought and is unreliable under age
+      one.
+- id: ag:varicocele
+  kind: pathology
+  name: Varicocele
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Varicocele, StatPearls article 30986
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Dilated veins of the pampiniform plexus felt as a "bag of worms" in the scrotum.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Varicocele, StatPearls article 30986
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: '80-90% are left-sided: the left testicular vein drains into the higher-pressure left renal vein, while
+      the right drains straight into the inferior vena cava.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Varicocele, StatPearls article 30986
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The most commonly identified cause of an abnormal semen analysis.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Varicocele, StatPearls article 30986
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:horseshoe_kidney
+  kind: pathology
+  name: Horseshoe kidney
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Horseshoe Kidney, StatPearls article 23001
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: embryology
+    value: The lower poles fuse across the midline, and the inferior mesenteric artery stops the fused kidney from
+      ascending.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Horseshoe Kidney, StatPearls article 23001
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Associated with Turner syndrome and trisomy 18; ureteropelvic junction obstruction, stones and infection
+      are common complications.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Horseshoe Kidney, StatPearls article 23001
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:benign_prostatic_hyperplasia
+  kind: pathology
+  name: Benign prostatic hyperplasia
+  synonyms:
+  - BPH
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Benign Prostatic Hyperplasia, StatPearls article 18212
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: 'Lower urinary tract symptoms: nocturia, weak stream, hesitancy and incomplete emptying.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Benign Prostatic Hyperplasia, StatPearls article 18212
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The enlarging gland compresses the urethra as it runs through the prostate.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Benign Prostatic Hyperplasia, StatPearls article 18212
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Arises in the central (transition and periurethral) prostate, whereas cancer usually arises in the peripheral
+      prostate; BPH does not raise cancer risk.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Benign Prostatic Hyperplasia, StatPearls article 18212
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: OpenStax 27.1 also says BPH and prostate cancer are not linked but names no zone.
+- id: ag:cryptorchidism
+  kind: pathology
+  name: Cryptorchidism
+  synonyms:
+  - Undescended testis
+  depth: boards
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: note_for_learners
+    value: One or both testes fail to descend into the scrotum before birth.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ureteric_calculus
+  kind: pathology
+  name: Ureteric calculus
+  synonyms:
+  - Ureteral stone
+  - Kidney stone in the ureter
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ureteroscopy, StatPearls article 23688
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: urolithiasis'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: 'Stones lodge at the ureter''s narrow points: the ureteropelvic junction, where it crosses the iliac
+      vessels, and the ureterovesical junction, which is the narrowest.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Ureteroscopy, StatPearls article 23688
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The vesicoureteric junction is one of the commonest places for a stone to lodge.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Ureteroscopy, StatPearls article 23688
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: urolithiasis'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: classic_presentation
+    value: Colicky pain that can be referred to the flank, groin and scrotum or labia.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Ureteroscopy, StatPearls article 23688
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:pelvic_inflammatory_disease
+  kind: pathology
+  name: Pelvic inflammatory disease
+  synonyms:
+  - PID
+  depth: boards
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: clinical_pearl
+    value: Infection of the uterine tubes or other reproductive organs; scarring of the tubes can cause infertility.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cervical_cancer
+  kind: pathology
+  name: Cervical cancer
+  depth: boards
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: clinical_pearl
+    value: Most often caused by human papillomavirus (HPV) infection; smoking doubles the risk.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: affects
+  from: ag:testicular_torsion
+  to: ag:spermatic_cord
+  qualifiers:
+    relation: twists
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Testicular Torsion, StatPearls article 29993
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: testicular torsion'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:testicular_torsion
+  to: ag:testis
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Testicular Torsion, StatPearls article 29993
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: testicular torsion'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:varicocele
+  to: ag:left_testicular_vein
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Varicocele, StatPearls article 30986
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:horseshoe_kidney
+  to: ag:kidney
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Horseshoe Kidney, StatPearls article 23001
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:horseshoe_kidney
+  to: ag:inferior_mesenteric_artery
+  qualifiers:
+    relation: blocks ascent
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Horseshoe Kidney, StatPearls article 23001
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:benign_prostatic_hyperplasia
+  to: ag:prostate
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Benign Prostatic Hyperplasia, StatPearls article 18212
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:benign_prostatic_hyperplasia
+  to: ag:urethra
+  qualifiers:
+    relation: compresses
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Benign Prostatic Hyperplasia, StatPearls article 18212
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cryptorchidism
+  to: ag:testis
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:ureteric_calculus
+  to: ag:ureter
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ureteroscopy, StatPearls article 23688
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: urolithiasis'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:pelvic_inflammatory_disease
+  to: ag:uterine_tube
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:cervical_cancer
+  to: ag:cervix
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
