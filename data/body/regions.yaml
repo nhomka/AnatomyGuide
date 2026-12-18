@@ -112,6 +112,16 @@ nodes:
     locator: UBERON:0002355 xref FMA:9578
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Female pelvis: lighter, wider, rounder inlet, subpubic angle over 80 degrees (under 70 in males), shallower
+      lesser pelvis.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:perineum
   kind: region
   name: Perineum

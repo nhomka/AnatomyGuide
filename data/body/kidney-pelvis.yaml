@@ -1,0 +1,3891 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Whole-body pass, kidneys and pelvis: kidney regions and nephron, urine flow, adrenal zones, renal/adrenal/gonadal/iliac
+  vessels, bony pelvis and pelvic floor muscles, and the male and female reproductive organs.'
+nodes:
+- id: ag:renal_cortex
+  kind: structure
+  subtype: region
+  name: Renal cortex
+  synonyms:
+  - Cortex of kidney
+  xrefs:
+    fma: FMA:15581
+    uberon: UBERON:0001225
+    ta98: A08.1.01.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15581 'Cortex of kidney' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001225 xref FMA:15581
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_medulla
+  kind: structure
+  subtype: region
+  name: Renal medulla
+  xrefs:
+    fma: FMA:74268
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:74268 'Set of renal pyramids' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: FMA has no single 'renal medulla' class; this uses FMA's 'Set of renal pyramids', which lists
+    renal medulla as a synonym.
+  synonyms:
+  - Set of renal pyramids
+- id: ag:renal_pyramid
+  kind: structure
+  subtype: region
+  name: Renal pyramid
+  synonyms:
+  - Renal pyramids
+  xrefs:
+    fma: FMA:258870
+    uberon: UBERON:0004200
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:258870 'Renal pyramid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004200 xref FMA:258870
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_column
+  kind: structure
+  subtype: region
+  name: Renal column
+  synonyms:
+  - Renal columns
+  xrefs:
+    fma: FMA:17633
+    uberon: UBERON:0001284
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17633 'Renal column' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001284 xref FMA:17633
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_papilla
+  kind: structure
+  subtype: region
+  name: Renal papilla
+  xrefs:
+    fma: FMA:15622
+    uberon: UBERON:0001228
+    ta98: A08.1.01.027
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15622 'Renal papilla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001228 xref FMA:15622
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:minor_calyx
+  kind: structure
+  subtype: region
+  name: Minor calyx
+  synonyms:
+  - Minor calyces
+  xrefs:
+    fma: FMA:15614
+    uberon: UBERON:0001227
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15614 'Minor calyx' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001227 xref FMA:15614
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:major_calyx
+  kind: structure
+  subtype: region
+  name: Major calyx
+  synonyms:
+  - Major calyces
+  xrefs:
+    fma: FMA:15613
+    uberon: UBERON:0001226
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15613 'Major calyx' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001226 xref FMA:15613
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_pelvis
+  kind: structure
+  subtype: region
+  name: Renal pelvis
+  xrefs:
+    fma: FMA:15575
+    uberon: UBERON:0001224
+    ta98: A08.1.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15575 'Renal pelvis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001224 xref FMA:15575
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_hilum
+  kind: structure
+  subtype: region
+  name: Hilum of kidney
+  synonyms:
+  - Renal hilum
+  xrefs:
+    fma: FMA:15610
+    uberon: UBERON:0008716
+    ta98: A08.1.01.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15610 'Hilum of kidney' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008716 xref FMA:15610
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_capsule
+  kind: structure
+  subtype: membrane
+  name: Fibrous capsule of kidney
+  synonyms:
+  - Renal capsule
+  xrefs:
+    fma: FMA:66610
+    uberon: UBERON:0002015
+    ta98: A08.1.01.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:66610 'Fibrous capsule of kidney' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002015 xref FMA:66610
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:renal_fascia
+  kind: structure
+  subtype: fascia
+  name: Renal fascia
+  xrefs:
+    fma: FMA:18104
+    uberon: UBERON:0016851
+    ta98: A08.1.01.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18104 'Renal fascia' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0016851 xref FMA:18104
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:nephron
+  kind: structure
+  subtype: tissue
+  name: Nephron
+  xrefs:
+    fma: FMA:17640
+    uberon: UBERON:0001285
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17640 'Nephron' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001285 xref FMA:17640
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: About 1.3 million per kidney
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.3 Gross Anatomy of the Kidney
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: About 15% are juxtamedullary nephrons with long loops of Henle reaching deep into the medulla; cortical
+      nephrons have short loops.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.3 Gross Anatomy of the Kidney
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:glomerulus
+  kind: structure
+  subtype: tissue
+  name: Glomerulus
+  synonyms:
+  - Renal glomerulus
+  xrefs:
+    fma: FMA:15624
+    uberon: UBERON:0000074
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15624 'Glomerulus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000074 xref FMA:15624
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:glomerular_capsule
+  kind: structure
+  subtype: tissue
+  name: Glomerular capsule
+  synonyms:
+  - Bowman's capsule
+  xrefs:
+    fma: FMA:15626
+    uberon: UBERON:0001230
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15626 'Glomerular capsule' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001230 xref FMA:15626
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:proximal_convoluted_tubule
+  kind: structure
+  subtype: tissue
+  name: Proximal convoluted tubule
+  synonyms:
+  - PCT
+  xrefs:
+    fma: FMA:17693
+    uberon: UBERON:0001287
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17693 'Proximal convoluted tubule' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001287 xref FMA:17693
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:loop_of_henle
+  kind: structure
+  subtype: tissue
+  name: Loop of Henle
+  synonyms:
+  - Nephron loop
+  xrefs:
+    fma: FMA:17698
+    uberon: UBERON:0001288
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17698 'Loop of Henle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001288 xref FMA:17698
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:distal_convoluted_tubule
+  kind: structure
+  subtype: tissue
+  name: Distal convoluted tubule
+  synonyms:
+  - DCT
+  xrefs:
+    fma: FMA:17721
+    uberon: UBERON:0001292
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17721 'Distal convoluted tubule' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001292 xref FMA:17721
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ureter
+  kind: structure
+  subtype: organ
+  name: Ureter
+  xrefs:
+    fma: FMA:9704
+    uberon: UBERON:0000056
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9704 'Ureter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000056 xref FMA:9704
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: About 25-30 cm long; urine moves by peristalsis.
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: about 30 cm
+    - source: radiopaedia
+      locator: 'Radiopaedia: Ureter'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 25-30 cm
+  - key: clinical_pearl
+    value: 'Stones lodge at three narrow points: the pelviureteric junction, where it crosses the iliac vessels
+      at the pelvic brim, and the vesicoureteric junction.'
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Ureter'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: In the pelvis only the ductus deferens (male) or the uterine artery (female) crosses in front of it.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Ureter'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:urethra
+  kind: structure
+  subtype: organ
+  name: Urethra
+  xrefs:
+    fma: FMA:19667
+    uberon: UBERON:0000057
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19667 'Urethra' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000057 xref FMA:19667
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Male urethra is about 20 cm, in preprostatic, prostatic, membranous and spongy parts; female urethra
+      is about 4 cm.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:trigone_of_urinary_bladder
+  kind: structure
+  subtype: region
+  name: Trigone of urinary bladder
+  synonyms:
+  - Trigone
+  xrefs:
+    fma: FMA:15910
+    uberon: UBERON:0001257
+    ta98: A08.3.01.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15910 'Trigone of urinary bladder' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001257 xref FMA:15910
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: The triangle between the two ureteric openings and the urethral opening
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:detrusor
+  kind: structure
+  subtype: muscle
+  name: Detrusor
+  synonyms:
+  - Detrusor muscle
+  xrefs:
+    fma: FMA:68018
+    uberon: UBERON:0000381
+    ta98: A08.3.01.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:68018 'Detrusor' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000381 xref FMA:68018
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:external_urethral_sphincter
+  kind: structure
+  subtype: muscle
+  name: External urethral sphincter
+  synonyms:
+  - Sphincter urethrae
+  xrefs:
+    fma: FMA:85274
+    uberon: UBERON:0004919
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:85274 'External urethral sphincter' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004919 xref FMA:85274
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Skeletal muscle, voluntary (pudendal nerve, S2-S4). The internal urethral sphincter is smooth muscle,
+      involuntary.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adrenal_cortex
+  kind: structure
+  subtype: region
+  name: Adrenal cortex
+  xrefs:
+    fma: FMA:15632
+    uberon: UBERON:0001235
+    ta98: A11.5.00.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15632 'Adrenal cortex' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001235 xref FMA:15632
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Zones from outside in: glomerulosa, fasciculata, reticularis.'
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.6 The Adrenal Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Adrenal gland'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:adrenal_medulla
+  kind: structure
+  subtype: region
+  name: Adrenal medulla
+  xrefs:
+    fma: FMA:15633
+    uberon: UBERON:0001236
+    ta98: A11.5.00.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:15633 'Adrenal medulla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001236 xref FMA:15633
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: 'Catecholamines: epinephrine and norepinephrine'
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.6 The Adrenal Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Adrenal gland'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Chromaffin cells are modified postganglionic sympathetic neurons, driven by preganglionic sympathetic
+      fibers.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.6 The Adrenal Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:zona_glomerulosa
+  kind: structure
+  subtype: region
+  name: Zona glomerulosa
+  xrefs:
+    fma: FMA:69225
+    uberon: UBERON:0002053
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:69225 'Zona glomerulosa of adrenal gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002053 xref FMA:69225
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Mineralocorticoids, chiefly aldosterone
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.6 The Adrenal Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Zona glomerulosa of adrenal gland
+- id: ag:zona_fasciculata
+  kind: structure
+  subtype: region
+  name: Zona fasciculata
+  xrefs:
+    fma: FMA:69234
+    uberon: UBERON:0002054
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:69234 'Zona fasciculata of adrenal gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002054 xref FMA:69234
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Glucocorticoids, chiefly cortisol
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.6 The Adrenal Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Zona fasciculata of adrenal gland
+- id: ag:zona_reticularis
+  kind: structure
+  subtype: region
+  name: Zona reticularis
+  xrefs:
+    fma: FMA:69236
+    uberon: UBERON:0002055
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:69236 'Zona reticularis of adrenal gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002055 xref FMA:69236
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Androgens (small amounts)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.6 The Adrenal Glands
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Zona reticularis of adrenal gland
+- id: ag:renal_artery
+  kind: structure
+  subtype: artery
+  name: Renal artery
+  xrefs:
+    fma: FMA:14751
+    uberon: UBERON:0001184
+    ta98: A12.2.12.075
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14751 'Renal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001184 xref FMA:14751
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: vertebral_level
+    value: L1-L2, just below the superior mesenteric artery
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Renal artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: The right renal artery is longer than the left.
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Renal artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: course
+    value: The right renal artery passes behind the IVC and the right renal vein
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Renal artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Accessory renal arteries are common (about 25% of people).
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Renal artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: 'Within the kidney: segmental, then interlobar (in the renal columns), arcuate, cortical radiate arteries,
+      then afferent arterioles to each glomerulus.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.3 Gross Anatomy of the Kidney
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:renal_vein
+  kind: structure
+  subtype: vein
+  name: Renal vein
+  xrefs:
+    fma: FMA:14334
+    uberon: UBERON:0001140
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14334 'Renal vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001140 xref FMA:14334
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_renal_vein
+  kind: structure
+  subtype: vein
+  name: Left renal vein
+  xrefs:
+    fma: FMA:14336
+    uberon: UBERON:0001142
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14336 'Left renal vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001142 xref FMA:14336
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_phrenic_artery
+  kind: structure
+  subtype: artery
+  name: Inferior phrenic artery
+  xrefs:
+    fma: FMA:14734
+    uberon: UBERON:0012255
+    ta98: A12.2.12.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14734 'Inferior phrenic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012255 xref FMA:14734
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_suprarenal_artery
+  kind: structure
+  subtype: artery
+  name: Superior suprarenal artery
+  synonyms:
+  - Superior adrenal artery
+  xrefs:
+    fma: FMA:14863
+    uberon: UBERON:0001198
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14863 'Superior suprarenal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001198 xref FMA:14863
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:middle_suprarenal_artery
+  kind: structure
+  subtype: artery
+  name: Middle suprarenal artery
+  synonyms:
+  - Middle adrenal artery
+  xrefs:
+    fma: FMA:14754
+    uberon: UBERON:0012173
+    ta98: A12.2.12.074
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14754 'Middle suprarenal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012173 xref FMA:14754
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_suprarenal_artery
+  kind: structure
+  subtype: artery
+  name: Inferior suprarenal artery
+  synonyms:
+  - Inferior adrenal artery
+  xrefs:
+    fma: FMA:69264
+    uberon: UBERON:0002056
+    ta98: A12.2.12.077
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:69264 'Inferior suprarenal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002056 xref FMA:69264
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_suprarenal_vein
+  kind: structure
+  subtype: vein
+  name: Right suprarenal vein
+  synonyms:
+  - Right adrenal vein
+  xrefs:
+    fma: FMA:14343
+    uberon: UBERON:0035435
+    ta98: A12.3.09.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14343 'Right suprarenal vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035435 xref FMA:14343
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_suprarenal_vein
+  kind: structure
+  subtype: vein
+  name: Left suprarenal vein
+  synonyms:
+  - Left adrenal vein
+  xrefs:
+    fma: FMA:14349
+    uberon: UBERON:0035483
+    ta98: A12.3.09.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14349 'Left suprarenal vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035483 xref FMA:14349
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:testicular_artery
+  kind: structure
+  subtype: artery
+  name: Testicular artery
+  xrefs:
+    fma: FMA:14758
+    uberon: UBERON:0001187
+    ta98: A12.2.12.086
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14758 'Testicular artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001187 xref FMA:14758
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ovarian_artery
+  kind: structure
+  subtype: artery
+  name: Ovarian artery
+  xrefs:
+    fma: FMA:14761
+    uberon: UBERON:0001190
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14761 'Ovarian artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001190 xref FMA:14761
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_testicular_vein
+  kind: structure
+  subtype: vein
+  name: Right testicular vein
+  xrefs:
+    fma: FMA:14341
+    uberon: UBERON:0000442
+    ta98: A12.3.09.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14341 'Right testicular vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000442 xref FMA:14341
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_testicular_vein
+  kind: structure
+  subtype: vein
+  name: Left testicular vein
+  xrefs:
+    fma: FMA:14345
+    uberon: UBERON:0000443
+    ta98: A12.3.09.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14345 'Left testicular vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000443 xref FMA:14345
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:internal_iliac_artery
+  kind: structure
+  subtype: artery
+  name: Internal iliac artery
+  xrefs:
+    fma: FMA:18808
+    uberon: UBERON:0001309
+    ta98: A12.2.15.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18808 'Internal iliac artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001309 xref FMA:18808
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: supply_territory
+    value: Pelvic walls and viscera, external genitalia, perineum, buttock and medial thigh
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Internal iliac artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Divides at the greater sciatic foramen into an anterior division (visceral branches plus obturator, internal
+      pudendal, inferior gluteal) and a posterior division (iliolumbar, lateral sacral, superior gluteal).
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Internal iliac artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:external_iliac_artery
+  kind: structure
+  subtype: artery
+  name: External iliac artery
+  xrefs:
+    fma: FMA:18805
+    uberon: UBERON:0001308
+    ta98: A12.2.16.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18805 'External iliac artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001308 xref FMA:18805
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:femoral_artery
+  kind: structure
+  subtype: artery
+  name: Femoral artery
+  xrefs:
+    fma: FMA:70248
+    uberon: UBERON:0002060
+    ta98: A12.2.16.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:70248 'Femoral artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002060 xref FMA:70248
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:uterine_artery
+  kind: structure
+  subtype: artery
+  name: Uterine artery
+  xrefs:
+    fma: FMA:18829
+    uberon: UBERON:0002493
+    ta98: A12.2.15.029
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18829 'Uterine artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002493 xref FMA:18829
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:common_iliac_vein
+  kind: structure
+  subtype: vein
+  name: Common iliac vein
+  xrefs:
+    fma: FMA:14333
+    uberon: UBERON:0001139
+    ta98: A12.3.10.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14333 'Common iliac vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001139 xref FMA:14333
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:internal_iliac_vein
+  kind: structure
+  subtype: vein
+  name: Internal iliac vein
+  xrefs:
+    fma: FMA:18884
+    uberon: UBERON:0001317
+    ta98: A12.3.10.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18884 'Internal iliac vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001317 xref FMA:18884
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:external_iliac_vein
+  kind: structure
+  subtype: vein
+  name: External iliac vein
+  xrefs:
+    fma: FMA:18883
+    uberon: UBERON:0001316
+    ta98: A12.3.10.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18883 'External iliac vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001316 xref FMA:18883
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hip_bone
+  kind: structure
+  subtype: bone
+  name: Hip bone
+  synonyms:
+  - Coxal bone
+  - Os coxae
+  xrefs:
+    fma: FMA:16585
+    uberon: UBERON:0001272
+    ta98: A02.5.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16585 'Hip bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001272 xref FMA:16585
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Ilium, ischium and pubis fuse at the acetabulum in the late teens.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ilium
+  kind: structure
+  subtype: bone
+  name: Ilium
+  xrefs:
+    fma: FMA:16589
+    uberon: UBERON:0001273
+    ta98: A02.5.01.101
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16589 'Ilium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001273 xref FMA:16589
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ischium
+  kind: structure
+  subtype: bone
+  name: Ischium
+  xrefs:
+    fma: FMA:16592
+    uberon: UBERON:0001274
+    ta98: A02.5.01.201
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16592 'Ischium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001274 xref FMA:16592
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pubis
+  kind: structure
+  subtype: bone
+  name: Pubis
+  synonyms:
+  - Pubic bone
+  xrefs:
+    fma: FMA:16595
+    uberon: UBERON:0001275
+    ta98: A02.5.01.301
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16595 'Pubis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001275 xref FMA:16595
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sacrum
+  kind: structure
+  subtype: bone
+  name: Sacrum
+  xrefs:
+    fma: FMA:16202
+    uberon: UBERON:0003690
+    ta98: A02.2.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16202 'Sacrum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003690 xref FMA:16202
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:coccyx
+  kind: structure
+  subtype: bone
+  name: Coccyx
+  synonyms:
+  - Tailbone
+  xrefs:
+    fma: FMA:20229
+    uberon: UBERON:0001350
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:20229 'Coccyx' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001350 xref FMA:20229
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:obturator_foramen
+  kind: structure
+  subtype: foramen
+  name: Obturator foramen
+  xrefs:
+    fma: FMA:16999
+    uberon: UBERON:0006803
+    ta98: A02.5.01.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16999 'Obturator foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006803 xref FMA:16999
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pubic_symphysis
+  kind: structure
+  subtype: joint
+  name: Pubic symphysis
+  xrefs:
+    fma: FMA:16950
+    uberon: UBERON:0003699
+    ta98: A03.6.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16950 'Pubic symphysis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003699 xref FMA:16950
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sacroiliac_joint
+  kind: structure
+  subtype: joint
+  name: Sacro-iliac joint
+  synonyms:
+  - Sacroiliac joint
+  xrefs:
+    fma: FMA:21440
+    uberon: UBERON:0001365
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21440 'Sacro-iliac joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001365 xref FMA:21440
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:iliac_crest
+  kind: structure
+  subtype: bone_feature
+  name: Iliac crest
+  xrefs:
+    fma: FMA:16914
+    uberon: UBERON:0014437
+    ta98: A02.5.01.106
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16914 'Iliac crest' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0014437 xref FMA:16914
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anterior_superior_iliac_spine
+  kind: structure
+  subtype: bone_feature
+  name: Anterior superior iliac spine
+  synonyms:
+  - ASIS
+  xrefs:
+    fma: FMA:49465
+    uberon: UBERON:0013708
+    ta98: A02.5.01.111
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49465 'Anterior superior iliac spine' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0013708 xref FMA:49465
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ischial_tuberosity
+  kind: structure
+  subtype: bone_feature
+  name: Ischial tuberosity
+  synonyms:
+  - Tuberosity of ischium
+  xrefs:
+    fma: FMA:17010
+    uberon: UBERON:0034983
+    ta98: A02.5.01.204
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17010 'Tuberosity of ischium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0034983 xref FMA:17010
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ischial_spine
+  kind: structure
+  subtype: bone_feature
+  name: Ischial spine
+  xrefs:
+    fma: FMA:17028
+    uberon: UBERON:0009000
+    ta98: A02.5.01.205
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17028 'Ischial spine' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009000 xref FMA:17028
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_sciatic_notch
+  kind: structure
+  subtype: bone_feature
+  name: Greater sciatic notch
+  xrefs:
+    fma: FMA:16902
+    uberon: UBERON:0014411
+    ta98: A02.5.01.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16902 'Greater sciatic notch' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0014411 xref FMA:16902
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_sciatic_foramen
+  kind: structure
+  subtype: foramen
+  name: Greater sciatic foramen
+  xrefs:
+    fma: FMA:17031
+    ta98: A03.6.03.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17031 'Greater sciatic foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: The sacrospinous and sacrotuberous ligaments convert the sciatic notches into the greater and lesser
+      sciatic foramina.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lesser_sciatic_foramen
+  kind: structure
+  subtype: foramen
+  name: Lesser sciatic foramen
+  xrefs:
+    fma: FMA:17035
+    ta98: A03.6.03.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17035 'Lesser sciatic foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:sacrospinous_ligament
+  kind: structure
+  subtype: ligament
+  name: Sacrospinous ligament
+  xrefs:
+    fma: FMA:21485
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21485 'Sacrospinous ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:sacrotuberous_ligament
+  kind: structure
+  subtype: ligament
+  name: Sacrotuberous ligament
+  xrefs:
+    fma: FMA:21479
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:21479 'Sacrotuberous ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:pelvic_inlet
+  kind: structure
+  subtype: space
+  name: Pelvic inlet
+  synonyms:
+  - Superior pelvic aperture
+  - Pelvic brim
+  xrefs:
+    fma: FMA:17272
+    ta98: A02.5.02.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17272 'Superior pelvic aperture' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: Separates the greater (false) pelvis above from the lesser (true) pelvis below.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:pelvic_outlet
+  kind: structure
+  subtype: space
+  name: Pelvic outlet
+  synonyms:
+  - Inferior pelvic aperture
+  xrefs:
+    fma: FMA:17273
+    ta98: A02.5.02.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17273 'Inferior pelvic aperture' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:levator_ani
+  kind: structure
+  subtype: muscle
+  name: Levator ani
+  xrefs:
+    fma: FMA:19087
+    uberon: UBERON:0001326
+    ta98: A04.5.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19087 'Levator ani' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001326 xref FMA:19087
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:coccygeus
+  kind: structure
+  subtype: muscle
+  name: Coccygeus
+  synonyms:
+  - Ischiococcygeus
+  xrefs:
+    fma: FMA:19088
+    uberon: UBERON:0001327
+    ta98: A04.5.04.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19088 'Coccygeus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001327 xref FMA:19088
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pudendal_nerve
+  kind: structure
+  subtype: nerve
+  name: Pudendal nerve
+  xrefs:
+    fma: FMA:19037
+    uberon: UBERON:0011390
+    ta98: A14.2.07.037
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19037 'Pudendal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011390 xref FMA:19037
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: S2-S4
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:pelvic_splanchnic_nerve
+  kind: structure
+  subtype: nerve
+  name: Pelvic splanchnic nerve
+  synonyms:
+  - Pelvic splanchnic nerves
+  - Nervi erigentes
+  xrefs:
+    fma: FMA:16901
+    uberon: UBERON:0018675
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16901 'Pelvic splanchnic nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018675 xref FMA:16901
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:uterine_tube
+  kind: structure
+  subtype: organ
+  name: Uterine tube
+  synonyms:
+  - Fallopian tube
+  - Oviduct
+  xrefs:
+    fma: FMA:18245
+    uberon: UBERON:0003889
+    ta98: A09.1.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18245 'Uterine tube' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003889 xref FMA:18245
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ampulla_of_uterine_tube
+  kind: structure
+  subtype: region
+  name: Ampulla of uterine tube
+  xrefs:
+    fma: FMA:18305
+    uberon: UBERON:0012648
+    ta98: A09.1.02.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18305 'Ampulla of uterine tube' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012648 xref FMA:18305
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Usual site of fertilization.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:infundibulum_of_uterine_tube
+  kind: structure
+  subtype: region
+  name: Infundibulum of uterine tube
+  xrefs:
+    fma: FMA:18307
+    uberon: UBERON:0003984
+    ta98: A09.1.02.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18307 'Infundibulum of uterine tube' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003984 xref FMA:18307
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:isthmus_of_uterine_tube
+  kind: structure
+  subtype: region
+  name: Isthmus of uterine tube
+  xrefs:
+    fma: FMA:18306
+    uberon: UBERON:0016632
+    ta98: A09.1.02.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18306 'Isthmus of uterine tube' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0016632 xref FMA:18306
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:fimbriae_of_uterine_tube
+  kind: structure
+  subtype: region
+  name: Fimbria of uterine tube
+  synonyms:
+  - Fimbriae
+  xrefs:
+    fma: FMA:18308
+    uberon: UBERON:8410010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18308 'Fimbria of uterine tube' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8410010 xref FMA:18308
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:fundus_of_uterus
+  kind: structure
+  subtype: region
+  name: Fundus of uterus
+  xrefs:
+    fma: FMA:17561
+    ta98: A09.1.03.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17561 'Fundus of uterus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:body_of_uterus
+  kind: structure
+  subtype: region
+  name: Body of uterus
+  synonyms:
+  - Corpus uteri
+  xrefs:
+    fma: FMA:17739
+    uberon: UBERON:0009853
+    ta98: A09.1.03.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17739 'Body of uterus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009853 xref FMA:17739
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cervix
+  kind: structure
+  subtype: region
+  name: Cervix of uterus
+  synonyms:
+  - Cervix
+  xrefs:
+    fma: FMA:17740
+    uberon: UBERON:0000002
+    ta98: A09.1.03.018
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17740 'Cervix of uterus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000002 xref FMA:17740
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:endometrium
+  kind: structure
+  subtype: tissue
+  name: Endometrium
+  xrefs:
+    fma: FMA:17742
+    uberon: UBERON:0001295
+    ta98: A09.1.03.027
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17742 'Endometrium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001295 xref FMA:17742
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Thickens and sheds in the menstrual cycle
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:myometrium
+  kind: structure
+  subtype: tissue
+  name: Myometrium
+  xrefs:
+    fma: FMA:17743
+    uberon: UBERON:0001296
+    ta98: A09.1.03.025
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17743 'Myometrium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001296 xref FMA:17743
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Smooth muscle responsible for uterine contractions
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:perimetrium
+  kind: structure
+  subtype: membrane
+  name: Perimetrium
+  synonyms:
+  - Serosa of uterus
+  xrefs:
+    fma: FMA:17744
+    uberon: UBERON:0001297
+    ta98: A09.1.03.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:17744 'Serosa of uterus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001297 xref FMA:17744
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:broad_ligament
+  kind: structure
+  subtype: ligament
+  name: Broad ligament of uterus
+  synonyms:
+  - Broad ligament
+  xrefs:
+    fma: FMA:16516
+    uberon: UBERON:0012332
+    ta98: A10.1.02.505
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:16516 'Broad ligament of uterus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012332 xref FMA:16516
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Peritoneal fold; main lateral support of the uterus
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:round_ligament_of_uterus
+  kind: structure
+  subtype: ligament
+  name: Round ligament of uterus
+  xrefs:
+    fma: FMA:20420
+    uberon: UBERON:0006589
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:20420 'Round ligament of uterus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006589 xref FMA:20420
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: course
+    value: From the uterus near the uterine tubes to the labia majora
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ovarian_ligament
+  kind: structure
+  subtype: ligament
+  name: Ovarian ligament
+  synonyms:
+  - Ligament of ovary
+  xrefs:
+    fma: FMA:55422
+    uberon: UBERON:0008847
+    ta98: A09.1.01.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55422 'Ovarian ligament' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008847 xref FMA:55422
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Attaches the ovary to the uterus
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:suspensory_ligament_of_ovary
+  kind: structure
+  subtype: ligament
+  name: Suspensory ligament of ovary
+  xrefs:
+    fma: FMA:19822
+    uberon: UBERON:0006649
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19822 'Suspensory ligament of ovary' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006649 xref FMA:19822
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Carries the ovarian blood and lymph vessels.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:vagina
+  kind: structure
+  subtype: organ
+  name: Vagina
+  xrefs:
+    fma: FMA:19949
+    uberon: UBERON:0000996
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19949 'Vagina' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000996 xref FMA:19949
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ductus_deferens
+  kind: structure
+  subtype: duct
+  name: Ductus deferens
+  synonyms:
+  - Vas deferens
+  - Deferent duct
+  xrefs:
+    fma: FMA:19234
+    uberon: UBERON:0001000
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19234 'Deferent duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001000 xref FMA:19234
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:seminal_vesicle
+  kind: structure
+  subtype: gland
+  name: Seminal vesicle
+  synonyms:
+  - Seminal gland
+  xrefs:
+    fma: FMA:19386
+    uberon: UBERON:0000998
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19386 'Seminal vesicle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000998 xref FMA:19386
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Fructose-rich fluid, about 60% of semen volume
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ejaculatory_duct
+  kind: structure
+  subtype: duct
+  name: Ejaculatory duct
+  xrefs:
+    fma: FMA:19325
+    uberon: UBERON:0000999
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19325 'Ejaculatory duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000999 xref FMA:19325
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:prostate
+  kind: structure
+  subtype: gland
+  name: Prostate
+  synonyms:
+  - Prostate gland
+  xrefs:
+    fma: FMA:9600
+    uberon: UBERON:0002367
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9600 'Prostate' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002367 xref FMA:9600
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Below the bladder, in front of the rectum, surrounding the urethra
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:bulbourethral_gland
+  kind: structure
+  subtype: gland
+  name: Bulbo-urethral gland
+  synonyms:
+  - Bulbourethral gland
+  - Cowper's gland
+  xrefs:
+    fma: FMA:9599
+    uberon: UBERON:0002366
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9599 'Bulbo-urethral gland' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002366 xref FMA:9599
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Lubricating fluid released before ejaculation
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:penis
+  kind: structure
+  subtype: organ
+  name: Penis
+  xrefs:
+    fma: FMA:9707
+    uberon: UBERON:0000989
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9707 'Penis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000989 xref FMA:9707
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:corpus_cavernosum
+  kind: structure
+  subtype: tissue
+  name: Corpus cavernosum of penis
+  synonyms:
+  - Corpora cavernosa
+  xrefs:
+    fma: FMA:19618
+    uberon: UBERON:0004713
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19618 'Corpus cavernosum of penis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004713 xref FMA:19618
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:corpus_spongiosum
+  kind: structure
+  subtype: tissue
+  name: Corpus spongiosum of penis
+  xrefs:
+    fma: FMA:19617
+    uberon: UBERON:0011183
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19617 'Corpus spongiosum of penis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011183 xref FMA:19617
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Surrounds the urethra; the two corpora cavernosa form most of the penis.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:scrotum
+  kind: structure
+  subtype: organ
+  name: Scrotum
+  xrefs:
+    fma: FMA:18252
+    uberon: UBERON:0001300
+    ta98: A09.4.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18252 'Scrotum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001300 xref FMA:18252
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Keeps the testes 2-4 degrees C below core temperature
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:spermatic_cord
+  kind: structure
+  subtype: region
+  name: Spermatic cord
+  xrefs:
+    fma: FMA:19937
+    uberon: UBERON:0005352
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19937 'Spermatic cord' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005352 xref FMA:19937
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inguinal_canal
+  kind: structure
+  subtype: canal
+  name: Inguinal canal
+  xrefs:
+    fma: FMA:19928
+    uberon: UBERON:0003702
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19928 'Inguinal canal' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003702 xref FMA:19928
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:seminiferous_tubule
+  kind: structure
+  subtype: tissue
+  name: Seminiferous tubule
+  synonyms:
+  - Seminiferous tubules
+  - Seminiferous tubule of testis
+  xrefs:
+    fma: FMA:19825
+    uberon: UBERON:0001343
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:19825 'Seminiferous tubule of testis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001343 xref FMA:19825
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:sertoli_cell
+  kind: structure
+  subtype: cell
+  name: Sertoli cell
+  synonyms:
+  - Sustentacular cell
+  xrefs:
+    fma: FMA:72298
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:72298 'Sertoli cell' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: function
+    value: Support developing sperm, form the blood-testis barrier and secrete inhibin
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:leydig_cell
+  kind: structure
+  subtype: cell
+  name: Leydig cell
+  synonyms:
+  - Interstitial cell of Leydig
+  xrefs:
+    fma: FMA:72297
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:72297 'Interstitial cell of Leydig' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: function
+    value: Produce testosterone; lie between the seminiferous tubules
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: part_of
+  from: ag:renal_cortex
+  to: ag:kidney
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15581 -> FMA:7203: regional_part_of Parenchyma of kidney > constitutional_part_of Kidney'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:renal_medulla
+  to: ag:kidney
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:74268 -> FMA:7203: regional_part_of Parenchyma of kidney > constitutional_part_of Kidney'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:renal_column
+  to: ag:kidney
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:minor_calyx
+  to: ag:kidney
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:major_calyx
+  to: ag:kidney
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:renal_pelvis
+  to: ag:kidney
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15575 -> FMA:7203: constitutional_part_of Kidney'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:renal_hilum
+  to: ag:kidney
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:renal_capsule
+  to: ag:kidney
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:66610 -> FMA:7203: constitutional_part_of Kidney'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:nephron
+  to: ag:kidney
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17640 -> FMA:7203: regional_part_of Uriniferous tubule > constitutional_part_of Parenchyma of
+      kidney > constitutional_part_of Kidney'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:renal_pyramid
+  to: ag:renal_medulla
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:258870 -> FMA:74268: member_of Set of renal pyramids'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:renal_papilla
+  to: ag:renal_pyramid
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the papillae are the tips of the pyramids
+  review_note: One source so far.
+- type: part_of
+  from: ag:glomerulus
+  to: ag:nephron
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15624 -> FMA:17640: constitutional_part_of Renal corpuscle > regional_part_of Nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000074 -> UBERON:0001285: part_of renal corpuscle > part_of nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:glomerular_capsule
+  to: ag:nephron
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15626 -> FMA:17640: constitutional_part_of Glomerulus > constitutional_part_of Renal corpuscle
+      > regional_part_of Nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001230 -> UBERON:0001285: part_of renal corpuscle > part_of nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:proximal_convoluted_tubule
+  to: ag:nephron
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17693 -> FMA:17640: regional_part_of Renal tubule > regional_part_of Nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001287 -> UBERON:0001285: is_a renal convoluted tubule > is_a region of nephron tubule > is_a
+      nephron tubule > is_a nephron epithelium > part_of nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:loop_of_henle
+  to: ag:nephron
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17698 -> FMA:17640: regional_part_of Renal tubule > regional_part_of Nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001288 -> UBERON:0001285: is_a region of nephron tubule > is_a nephron tubule > is_a nephron
+      epithelium > part_of nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:distal_convoluted_tubule
+  to: ag:nephron
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17721 -> FMA:17640: regional_part_of Renal tubule > regional_part_of Nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001292 -> UBERON:0001285: is_a renal convoluted tubule > is_a region of nephron tubule > is_a
+      nephron tubule > is_a nephron epithelium > part_of nephron'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:trigone_of_urinary_bladder
+  to: ag:urinary_bladder
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15910 -> FMA:15900: regional_part_of Wall of fundus of urinary bladder > regional_part_of Wall
+      of urinary bladder > constitutional_part_of Urinary bladder'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001257 -> UBERON:0001255: part_of fundus of urinary bladder > part_of urinary bladder'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.2 Gross Anatomy of Urine Transport
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:detrusor
+  to: ag:urinary_bladder
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:68018 -> FMA:15900: regional_part_of Muscle layer of urinary bladder > constitutional_part_of
+      Wall of urinary bladder > constitutional_part_of Urinary bladder'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000381 -> UBERON:0001255: is_a urinary bladder smooth muscle > part_of urinary bladder'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.2 Gross Anatomy of Urine Transport
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:external_urethral_sphincter
+  to: ag:urethra
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0004919 -> UBERON:0000057: is_a urethral sphincter > is_a urethra muscle tissue > part_of urethra'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: part_of
+  from: ag:adrenal_cortex
+  to: ag:adrenal_gland
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15632 -> FMA:9604: regional_part_of Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001235 -> UBERON:0002369: part_of adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.6 The Adrenal Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:adrenal_medulla
+  to: ag:adrenal_gland
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:15633 -> FMA:9604: regional_part_of Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001236 -> UBERON:0002369: part_of adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.6 The Adrenal Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:zona_glomerulosa
+  to: ag:adrenal_cortex
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:69225 -> FMA:15632: regional_part_of Adrenal cortex'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002053 -> UBERON:0001235: is_a adrenal gland cortex zone > part_of adrenal cortex'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.6 The Adrenal Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:zona_fasciculata
+  to: ag:adrenal_cortex
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:69234 -> FMA:15632: regional_part_of Adrenal cortex'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002054 -> UBERON:0001235: is_a adrenal gland cortex zone > part_of adrenal cortex'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.6 The Adrenal Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:zona_reticularis
+  to: ag:adrenal_cortex
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:69236 -> FMA:15632: regional_part_of Adrenal cortex'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002055 -> UBERON:0001235: is_a adrenal gland cortex zone > part_of adrenal cortex'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 17.6 The Adrenal Glands
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ilium
+  to: ag:hip_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16589 -> FMA:16585: constitutional_part_of Hip bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001273 -> UBERON:0001272: part_of innominate bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ischium
+  to: ag:hip_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16592 -> FMA:16585: regional_part_of Hip bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001274 -> UBERON:0001272: part_of innominate bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pubis
+  to: ag:hip_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16595 -> FMA:16585: regional_part_of Hip bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001275 -> UBERON:0001272: part_of innominate bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:obturator_foramen
+  to: ag:hip_bone
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:iliac_crest
+  to: ag:ilium
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0014437 -> UBERON:0001273: part_of ilium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:anterior_superior_iliac_spine
+  to: ag:ilium
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0013708 -> UBERON:0001273: is_a anterior iliac spine > is_a iliac spine > part_of ilium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:greater_sciatic_notch
+  to: ag:ilium
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:ischial_tuberosity
+  to: ag:ischium
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17010 -> FMA:16592: regional_part_of Ramus of ischium > regional_part_of Ischium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ischial_spine
+  to: ag:ischium
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17028 -> FMA:16592: regional_part_of Ischium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0009000 -> UBERON:0001274: part_of ischium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ampulla_of_uterine_tube
+  to: ag:uterine_tube
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18305 -> FMA:18245: regional_part_of Uterine tube'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0012648 -> UBERON:0003889: part_of fallopian tube'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:infundibulum_of_uterine_tube
+  to: ag:uterine_tube
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18307 -> FMA:18245: regional_part_of Uterine tube'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:isthmus_of_uterine_tube
+  to: ag:uterine_tube
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18306 -> FMA:18245: regional_part_of Uterine tube'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0016632 -> UBERON:0003889: part_of fallopian tube'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:fimbriae_of_uterine_tube
+  to: ag:infundibulum_of_uterine_tube
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:fundus_of_uterus
+  to: ag:uterus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17561 -> FMA:17558: regional_part_of Uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:body_of_uterus
+  to: ag:uterus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17739 -> FMA:17558: regional_part_of Uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0009853 -> UBERON:0000995: part_of uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cervix
+  to: ag:uterus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17740 -> FMA:17558: regional_part_of Uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000002 -> UBERON:0000995: part_of uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:endometrium
+  to: ag:uterus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17742 -> FMA:17558: constitutional_part_of Wall of uterus > constitutional_part_of Uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001295 -> UBERON:0000995: part_of uterine wall > part_of uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:myometrium
+  to: ag:uterus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:17743 -> FMA:17558: constitutional_part_of Wall of uterus > constitutional_part_of Uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001296 -> UBERON:0000995: part_of uterine wall > part_of uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:perimetrium
+  to: ag:uterus
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001297 -> UBERON:0000995: part_of uterine wall > part_of uterus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:seminiferous_tubule
+  to: ag:testis
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001343 -> UBERON:0000473: part_of testis'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:corpus_cavernosum
+  to: ag:penis
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:19618 -> FMA:9707: constitutional_part_of Body of penis > regional_part_of Penis'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0004713 -> UBERON:0000989: part_of penis'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:corpus_spongiosum
+  to: ag:penis
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:19617 -> FMA:9707: constitutional_part_of Body of penis > regional_part_of Penis'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0011183 -> UBERON:0000989: part_of penis'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ductus_deferens
+  to: ag:spermatic_cord
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001000 -> UBERON:0005352: part_of spermatic cord'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the ductus deferens runs in the spermatic cord with vessels and nerves
+- type: continuous_with
+  from: ag:renal_papilla
+  to: ag:minor_calyx
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:minor_calyx
+  to: ag:major_calyx
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:major_calyx
+  to: ag:renal_pelvis
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:renal_pelvis
+  to: ag:ureter
+  qualifiers:
+    site: pelviureteric junction
+    relation: drains into
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Ureter'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: pelviureteric junction
+- type: continuous_with
+  from: ag:ureter
+  to: ag:urinary_bladder
+  qualifiers:
+    note: oblique passage through the wall acts as a one-way valve
+    relation: drains into
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.2 Gross Anatomy of Urine Transport
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Ureter'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: enters the posterolateral bladder wall obliquely
+- type: continuous_with
+  from: ag:urinary_bladder
+  to: ag:urethra
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.2 Gross Anatomy of Urine Transport
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:epididymis
+  to: ag:ductus_deferens
+  qualifiers:
+    relation: sperm pass into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:ductus_deferens
+  to: ag:ejaculatory_duct
+  qualifiers:
+    relation: joins to form
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the ampulla of the ductus deferens and the seminal vesicle duct form the ejaculatory duct
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:seminal_vesicle
+  to: ag:ejaculatory_duct
+  qualifiers:
+    relation: joins to form
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:ductus_deferens
+  to: ag:inguinal_canal
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:uterine_tube
+  to: ag:uterus
+  qualifiers:
+    via: isthmus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the isthmus is connected to the uterus
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:renal_artery
+  to: ag:abdominal_aorta
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Renal artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:inferior_phrenic_artery
+  to: ag:abdominal_aorta
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14734 branch_of FMA:3789
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:superior_suprarenal_artery
+  to: ag:inferior_phrenic_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14863 branch_of FMA:14734
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:middle_suprarenal_artery
+  to: ag:abdominal_aorta
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: adrenal arteries are paired branches of the abdominal aorta
+- type: branch_of
+  from: ag:inferior_suprarenal_artery
+  to: ag:renal_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:69264 branch_of FMA:14751
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:testicular_artery
+  to: ag:abdominal_aorta
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: gonadal arteries arise inferior to the renal arteries
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:ovarian_artery
+  to: ag:abdominal_aorta
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:internal_iliac_artery
+  to: ag:common_iliac_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18808 branch_of FMA:14764
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Internal iliac artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:external_iliac_artery
+  to: ag:common_iliac_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18805 branch_of FMA:14764
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Internal iliac artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:uterine_artery
+  to: ag:internal_iliac_artery
+  qualifiers:
+    part: anterior division
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:18829 branch_of Anterior division of internal iliac artery
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Internal iliac artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior division
+- type: continuous_with
+  from: ag:external_iliac_artery
+  to: ag:femoral_artery
+  qualifiers:
+    relation: continues as
+    site: behind the inguinal ligament
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: becomes the femoral artery after passing through the body wall
+  review_note: One source (OpenStax). FMA records the femoral artery as a branch_of the external iliac artery rather
+    than its continuation.
+- type: arterial_supply
+  from: ag:kidney
+  to: ag:renal_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7203 arterial_supply FMA:14751
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:adrenal_gland
+  to: ag:superior_suprarenal_artery
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:adrenal_gland
+  to: ag:middle_suprarenal_artery
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: arterial_supply
+  from: ag:adrenal_gland
+  to: ag:inferior_suprarenal_artery
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:testis
+  to: ag:testicular_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:ovary
+  to: ag:ovarian_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:uterus
+  to: ag:uterine_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:17558 arterial_supply Right uterine artery, Left uterine artery (FMA:18829 Uterine artery)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:urinary_bladder
+  to: ag:internal_iliac_artery
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Internal iliac artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: vesical branches
+- type: tributary_of
+  from: ag:renal_vein
+  to: ag:inferior_vena_cava
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14334 tributary_of FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:left_renal_vein
+  to: ag:inferior_vena_cava
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14336 tributary_of FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:right_suprarenal_vein
+  to: ag:inferior_vena_cava
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14343 tributary_of FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:left_suprarenal_vein
+  to: ag:left_renal_vein
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Adrenal gland'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:right_testicular_vein
+  to: ag:inferior_vena_cava
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14341 tributary_of FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: right gonadal vein
+- type: tributary_of
+  from: ag:left_testicular_vein
+  to: ag:left_renal_vein
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: left gonadal vein
+  review_note: One independent checked source so far.
+- type: tributary_of
+  from: ag:common_iliac_vein
+  to: ag:inferior_vena_cava
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14333 tributary_of FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the common iliac veins unite at about L5 to form the IVC
+- type: tributary_of
+  from: ag:internal_iliac_vein
+  to: ag:common_iliac_vein
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:18884 tributary_of FMA:14333
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: tributary_of
+  from: ag:external_iliac_vein
+  to: ag:common_iliac_vein
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:18883 tributary_of FMA:14333
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One independent checked source so far.
+- type: venous_drainage
+  from: ag:kidney
+  to: ag:renal_vein
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.3 Gross Anatomy of the Kidney
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:external_urethral_sphincter
+  to: ag:pudendal_nerve
+  qualifiers:
+    fiber: somatic motor
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.2 Gross Anatomy of Urine Transport
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:detrusor
+  to: ag:pelvic_splanchnic_nerve
+  qualifiers:
+    fiber: parasympathetic
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 25.2 Gross Anatomy of Urine Transport
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: parasympathetic 'pelvic nerves' cause detrusor contraction during voiding
+  review_note: One source; OpenStax says 'pelvic nerves', taken here as the pelvic splanchnic nerves.
+- type: articulates_with
+  from: ag:sacrum
+  to: ag:hip_bone
+  qualifiers:
+    via: sacro-iliac joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:sacrum
+  to: ag:coccyx
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.3 The Pelvic Girdle and Pelvis
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the pelvis is formed by the hip bones, sacrum and coccyx
+  review_note: OpenStax names the four bones of the pelvis; the sacrococcygeal joint itself needs a source.
+- type: member_of_system
+  from: ag:ureter
+  to: ag:urinary_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9704 -> FMA:7159: regional_part_of Upper urinary tract > regional_part_of Urinary system of male
+      human body > is_a Urinary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000056 -> UBERON:0001008: is_a excretory tube > part_of renal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:urethra
+  to: ag:urinary_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:19667 -> FMA:7159: regional_part_of Lower urinary tract > regional_part_of Urinary system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000057 -> UBERON:0001008: part_of lower urinary tract > part_of renal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:uterine_tube
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18245 -> FMA:7160: regional_part_of Genital system of female human body > is_a Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003889 -> UBERON:0000990: is_a subdivision of oviduct > is_a reproductive structure > part_of
+      reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:vagina
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:19949 -> FMA:7160: regional_part_of Female internal genitalia > regional_part_of Genital system
+      of female human body > is_a Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000996 -> UBERON:0000990: is_a subdivision of oviduct > is_a reproductive structure > part_of
+      reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:ductus_deferens
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:19234 -> FMA:7160: regional_part_of Male genital duct > regional_part_of Male internal genitalia
+      > regional_part_of Genital system of male human body > is_a Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001000 -> UBERON:0000990: is_a duct of male reproductive system > is_a reproductive structure
+      > part_of reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:seminal_vesicle
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:19386 -> FMA:7160: regional_part_of Male genital duct > regional_part_of Male internal genitalia
+      > regional_part_of Genital system of male human body > is_a Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000998 -> UBERON:0000990: is_a seminal fluid secreting gland > is_a male reproductive gland
+      > part_of male reproductive system > is_a reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:prostate
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9600 -> FMA:7160: constitutional_part_of Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002367 -> UBERON:0000990: is_a male accessory sex gland > is_a male reproductive gland > part_of
+      male reproductive system > is_a reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:penis
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9707 -> FMA:7160: regional_part_of Male external genitalia > regional_part_of Genital system of
+      male human body > is_a Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000989 -> UBERON:0000990: is_a intromittent organ > is_a male reproductive organ > part_of
+      male reproductive system > is_a reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:scrotum
+  to: ag:reproductive_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18252 -> FMA:7160: regional_part_of Male external genitalia > regional_part_of Genital system
+      of male human body > is_a Genital system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001300 -> UBERON:0000990: is_a reproductive structure > part_of reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:bulbourethral_gland
+  to: ag:reproductive_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002366 -> UBERON:0000990: is_a seminal fluid secreting gland > is_a male reproductive gland
+      > part_of male reproductive system > is_a reproductive system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:hip_bone
+  to: ag:skeletal_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001272 -> UBERON:0001434: is_a flat bone > is_a bone element > is_a skeletal element > part_of
+      skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:sacrum
+  to: ag:skeletal_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:16202 -> FMA:23881: regional_part_of Bony pelvis > regional_part_of Postcranial axial skeletal
+      system > regional_part_of Axial skeletal system > regional_part_of Skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003690 -> UBERON:0001434: part_of bony pelvis > is_a subdivision of skeletal system > part_of
+      skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:coccyx
+  to: ag:skeletal_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:20229 -> FMA:23881: constitutional_part_of Vertebral column > regional_part_of Postcranial axial
+      skeletal system > regional_part_of Axial skeletal system > regional_part_of Skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001350 -> UBERON:0001434: part_of bony pelvis > is_a subdivision of skeletal system > part_of
+      skeletal system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:levator_ani
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001326 -> UBERON:0000383: is_a muscle of pelvis > is_a abdominal segment muscle > is_a skeletal
+      muscle of trunk > is_a skeletal muscle organ, vertebrate > part_of skeletal musculature > part_of musculature
+      of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:coccygeus
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001327 -> UBERON:0000383: is_a muscle of pelvis > is_a abdominal segment muscle > is_a skeletal
+      muscle of trunk > is_a skeletal muscle organ, vertebrate > part_of skeletal musculature > part_of musculature
+      of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:renal_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001184 -> UBERON:0004535: is_a abdominal aorta artery > is_a systemic artery > part_of systemic
+      arterial system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:internal_iliac_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18808 -> FMA:7161: regional_part_of Common iliac artery > regional_part_of Systemic arterial tree
+      > regional_part_of Systemic arterial system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001309 -> UBERON:0004535: is_a iliac artery > is_a systemic artery > part_of systemic arterial
+      system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:external_iliac_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:18805 -> FMA:7161: regional_part_of Common iliac artery > regional_part_of Systemic arterial tree
+      > regional_part_of Systemic arterial system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001308 -> UBERON:0004535: is_a iliac artery > is_a systemic artery > part_of systemic arterial
+      system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:femoral_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002060 -> UBERON:0004535: is_a artery > is_a arterial blood vessel > part_of arterial system
+      > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:renal_vein
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:14334 -> FMA:7161: regional_part_of Inferior systemic venous tree > regional_part_of Vasculature
+      of body > constitutional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001140 -> UBERON:0004535: is_a vein > is_a venous blood vessel > part_of venous system > is_a
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:common_iliac_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001139 -> UBERON:0004535: is_a iliac vein > is_a vein > is_a venous blood vessel > part_of
+      venous system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.

@@ -296,6 +296,36 @@ nodes:
     locator: UBERON:0000082 xref FMA:7203
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: vertebral_level
+    value: About T12-L3; the right kidney sits a little lower than the left
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.3 Gross Anatomy of the Kidney
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: peritoneal_relation
+    value: Retroperitoneal
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.3 Gross Anatomy of the Kidney
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Both citations are OpenStax (one source group).
+  - key: note_for_learners
+    value: 'Coverings from inside out: fibrous capsule, perirenal fat, renal fascia.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.3 Gross Anatomy of the Kidney
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:urinary_bladder
   kind: structure
   subtype: organ
@@ -317,6 +347,16 @@ nodes:
     locator: UBERON:0001255 xref FMA:15900
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Sympathetic (hypogastric) fibers relax the detrusor during filling; parasympathetic (pelvic) fibers contract
+      it during voiding; somatic pudendal fibers keep the external sphincter closed.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 25.2 Gross Anatomy of Urine Transport
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:thymus
   kind: structure
   subtype: organ
@@ -528,6 +568,15 @@ nodes:
     locator: UBERON:0001301 xref FMA:18255
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Sperm mature and are stored here
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:mammary_gland
   kind: structure
   subtype: gland
