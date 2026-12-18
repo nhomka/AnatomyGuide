@@ -3,6 +3,7 @@ import { LAYERS, type Layer, type Sex } from './data';
 import type { Pin, Pins } from './pins';
 import type { ConfidenceFilter, Verdict } from './quiz';
 import type { StudySet } from './topics';
+import type { Axis, Slice } from './slice';
 
 export type LayerMode = 'solid' | 'ghost' | 'hidden';
 
@@ -36,7 +37,11 @@ interface State {
   hiddenGroups: string[]; // "layer/group"
   hiddenMeshes: string[];
   isolated: string[] | null; // when set, everything else is ghosted
-  clipY: number | null; // cut away everything above this height
+  slice: Slice | null; // cutting plane through the model: everything on its cut-away side is hidden and the cut faces are capped
+  sliceQuiz: { on: boolean; axis: Axis | 'any' }; // Find and Identify ask on a cut face through the structure
+  sliceMiss: string | null; // a quiz target whose meshes give no closed cut face anywhere, so it is skipped
+  aimToken: number; // bump to move the plane through the current Find or Identify structure
+  capsVersion: number; // bumped when the cut faces are rebuilt, so they get styled
   preset: string | null;
   myLabels: Record<string, string>;
   myPins: Pins; // landmark pins placed in this browser; not yet in the repo
@@ -90,7 +95,11 @@ export const useStore = create<State>((set, get) => ({
   hiddenGroups: [],
   hiddenMeshes: [],
   isolated: null,
-  clipY: null,
+  slice: null,
+  sliceQuiz: { on: false, axis: 'any' },
+  sliceMiss: null,
+  capsVersion: 0,
+  aimToken: 0,
   preset: null,
   myLabels: loadMyLabels(),
   myPins: loadMyPins(),
@@ -118,7 +127,7 @@ export const useStore = create<State>((set, get) => ({
     if (changed) set({ layers: cur });
   },
   hideMeshes: (ids) => set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null }),
-  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, clipY: null }),
+  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, slice: null }),
   unhide: (id) => set({ hiddenMeshes: get().hiddenMeshes.filter((m) => m !== id) }),
   setMyLabel: (key, label) => {
     const myLabels = { ...get().myLabels };

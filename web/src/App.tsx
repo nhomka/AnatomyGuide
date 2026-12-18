@@ -14,6 +14,8 @@ import type { PlaceHandler } from './Viewer';
 import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
 import { useStudy } from './study';
 import { studySetName, studySetNodes } from './topics';
+import { SlicePanel, SliceQuizOptions, hasBody, nudgeSlice } from './SlicePanel';
+import { sliceQuizActive } from './meshMode';
 
 export function App({ ds: base }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
@@ -39,7 +41,7 @@ export function App({ ds: base }: { ds: Dataset }) {
     st.set({ placing: null, pinNotice: notice });
     st.select(node, pinId(node, side));
   };
-  const onPick = (meshId: string, alt: boolean) => {
+  const onPick = (meshId: string, alt: boolean, cap: boolean) => {
     const st = useStore.getState();
     if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
     if (st.mode === 'explore' || st.mode === 'progress') {
@@ -48,6 +50,7 @@ export function App({ ds: base }: { ds: Dataset }) {
       return;
     }
     if (st.mode === 'identify') return; // nothing to click: the answer is typed
+    if (sliceQuizActive() && !cap) return; // on a cut face, only the cut face counts
     const { target, verdict, revealed, score } = st.quiz;
     if (!target || revealed || (verdict && verdict.kind !== 'wrong')) return;
     const v = grade(ds, target, meshId);
@@ -60,9 +63,12 @@ export function App({ ds: base }: { ds: Dataset }) {
   };
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
+      // Typing in a field isn't a shortcut; a checkbox, button or slider with focus doesn't stop one.
+      if ((e.target instanceof HTMLInputElement && !['checkbox', 'radio', 'range', 'button'].includes(e.target.type)) || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
       const st = useStore.getState();
       if (e.key === 'Escape') { if (st.placing) { st.set({ placing: null }); return; } st.showAll(); }
+      if (e.key === '[' || e.key === '{') { nudgeSlice(ds, e.shiftKey ? -0.01 : -0.001); return; }
+      if (e.key === ']' || e.key === '}') { nudgeSlice(ds, e.shiftKey ? 0.01 : 0.001); return; }
       if (st.mode !== 'explore') return;
       const sel = selectionMeshes(ds);
       if (!sel.length) return;
@@ -86,7 +92,7 @@ export function App({ ds: base }: { ds: Dataset }) {
         </nav>
       </header>
       <main>
-        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
+        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><SlicePanel ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} onPlace={onPlace} />
           <Loading />
@@ -196,7 +202,6 @@ function LayerPanel({ ds }: { ds: Dataset }) {
 
 function Presets({ ds }: { ds: Dataset }) {
   const preset = useStore((s) => s.preset);
-  const clipY = useStore((s) => s.clipY);
   const wholeBody = useStore((s) => s.wholeBody);
   const sex = useStore((s) => s.sex);
   const p = PRESETS.find((x) => x.id === preset);
@@ -224,11 +229,6 @@ function Presets({ ds }: { ds: Dataset }) {
           <option value="female">Female</option>
         </select>
         {sex === 'female' && <span className="muted"> Female pelvis and organs from the HRA Visible Human Female, fitted onto this body. No vulva, perineum or pelvic floor of her own yet.</span>}
-      </label>
-      <label className="clip">
-        <input type="checkbox" checked={clipY != null} onChange={(e) => useStore.getState().set({ clipY: e.target.checked ? 1.625 : null })} /> Cut away above
-        <input type="range" min={1.5} max={1.72} step={0.002} value={clipY ?? 1.625} disabled={clipY == null}
-          onChange={(e) => useStore.getState().set({ clipY: Number(e.target.value) })} aria-label="Cut-away height" />
       </label>
     </div>
   );
@@ -410,7 +410,9 @@ function Quiz({ ds }: { ds: Dataset }) {
   const filter = useStore((s) => s.filter);
   const studySet = useStore((s) => s.studySet);
   const wholeBody = useStore((s) => s.wholeBody);
-  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet), wholeBody), [ds, filter, studySet, wholeBody]);
+  const onCut = useStore((s) => s.sliceQuiz.on);
+  const sliceMiss = useStore((s) => s.sliceMiss);
+  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet), wholeBody).filter((n) => !onCut || hasBody(ds, n.id)), [ds, filter, studySet, wholeBody, onCut]);
   const target = quiz.target ? ds.nodes.get(quiz.target)! : null;
 
   const next = () => {
@@ -427,7 +429,11 @@ function Quiz({ ds }: { ds: Dataset }) {
       isolated: null,
     });
     st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length), shownAt: Date.now() });
+    // On a cut face: move the plane through the new structure.
+    if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
   };
+  // A structure with no closed cut face anywhere (an open mesh) can't be asked on a cut face: skip it.
+  useEffect(() => { if (onCut && sliceMiss && sliceMiss === quiz.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
   // A new question when there is none, or when the topic changes and the current one isn't in it.
   useEffect(() => {
     const t = useStore.getState().quiz.target;
@@ -452,8 +458,8 @@ function Quiz({ ds }: { ds: Dataset }) {
       </div>
       {target ? (
         <>
-          <p className="prompt">Click the <b>{target.name}</b>{target.synonyms?.find((s) => s.startsWith('CN ')) ? ` (${target.synonyms.find((s) => s.startsWith('CN '))})` : ''}.</p>
-          <p className="hint">Either side counts. If something is in the way, Alt- or Shift-click it to hide it, or ghost its layer.</p>
+          <p className="prompt">Click the <b>{target.name}</b>{target.synonyms?.find((s) => s.startsWith('CN ')) ? ` (${target.synonyms.find((s) => s.startsWith('CN '))})` : ''}{onCut ? ' on the cut face' : ''}.</p>
+          <p className="hint">{onCut ? 'Either side counts. Only clicks on the cut face count; drag to turn the model if you want to see it in 3D.' : 'Either side counts. If something is in the way, Alt- or Shift-click it to hide it, or ghost its layer.'}</p>
           {v?.kind === 'correct' && <p className="ok">Correct: {target.name}.</p>}
           {v?.kind === 'part' && <p className="ok">Correct: you clicked the {v.clicked.name}, which is part of the {target.name} in the dataset.</p>}
           {v?.kind === 'wrong' && !quiz.revealed && (
@@ -468,6 +474,7 @@ function Quiz({ ds }: { ds: Dataset }) {
           {done && <NodeInfo ds={ds} node={target} />}
         </>
       ) : <p>No structures match this filter.</p>}
+      <SliceQuizOptions />
       <StudySetLine />
       <label className="filter">Ask about facts with
         <select value={filter} onChange={(e) => useStore.getState().set({ filter: e.target.value as ConfidenceFilter })}>

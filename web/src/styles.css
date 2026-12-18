@@ -130,3 +130,15 @@ button.danger { color: var(--bad); border-color: #ff5a5a88; }
 ul.pieces li { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
 ul.pieces li input[type=checkbox] { width: auto; margin: 0; flex: none; }
 .progress input[type=checkbox] { width: auto; flex: none; }
+
+/* Slice */
+.slicepanel .seg.axes { margin: 8px 0 6px; }
+.slicepanel .seg.axes button { flex: 1; }
+.slicepanel input[type=range] { width: 100%; padding: 0; }
+.legend { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 12px; }
+.legend li { display: flex; align-items: center; gap: 4px; }
+.legend span { width: 11px; height: 11px; border-radius: 2px; display: inline-block; border: 1px solid rgba(0,0,0,.4); }
+.slicequiz { margin-top: 10px; font-size: 13px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.slicequiz input[type=checkbox] { width: auto; }
+.slicequiz select { width: auto; }
+.slicequiz .hint { flex-basis: 100%; margin: 0; }

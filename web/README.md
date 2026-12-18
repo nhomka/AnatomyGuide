@@ -26,6 +26,14 @@ Then open http://localhost:5173. Everything the page needs (dataset snapshot, me
 - **Layers and groups:** each layer is solid, ghost (see-through and not clickable) or
   hidden, and opens into groups (`scripts/mesh-groups.json`, navigation only).
   Alt/Shift-click hides a structure; the hidden list unhides them one at a time.
+- **Slice:** an axial, coronal or sagittal plane through the model. Each solid structure's
+  cut face is filled (capped) in its layer's colour (arteries and veins apart), so a section
+  reads like an atlas cross-section. Drag the plane's frame, use the slider, or press `[` / `]`
+  (Shift for 1 cm). Cut faces can be clicked like any structure. The caps are computed in the
+  browser from the meshes (`src/slice.ts`); open meshes get an outline but no fill.
+  Find and Identify have an "On a cut face" option: the plane goes through the structure and
+  the question is asked on the section, seen as scans are shown (axial from the feet,
+  coronal from the front, sagittal from the left). These are model sections, not real scans.
 - **Study views:** presets such as the interior cranial base (with a cut-away plane),
   orbit, mastication, facial nerve, tongue, brainstem and neck (`src/presets.ts`).
 - **Nerve pieces:** the source draws each nerve as one object made of several separate
