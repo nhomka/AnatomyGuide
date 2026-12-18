@@ -1,0 +1,649 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Named branches of V1, V2 and V3, the trigeminal and pterygopalatine ganglia, and what the main sensory
+  branches supply.
+nodes:
+- id: ag:trigeminal_ganglion
+  kind: structure
+  subtype: ganglion
+  name: Trigeminal ganglion
+  synonyms:
+  - Gasserian ganglion
+  - Semilunar ganglion
+  xrefs:
+    fma: FMA:52618
+    uberon: UBERON:0001675
+    ta98: A14.2.01.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52618 'Trigeminal ganglion' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001675 xref FMA:52618
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Sits in Meckel's cave, a CSF-filled dural pocket over the petrous part of the temporal bone.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lacrimal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Lacrimal nerve
+  xrefs:
+    fma: FMA:52628
+    uberon: UBERON:0011096
+    ta98: A14.2.01.018
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52628 'Lacrimal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011096 xref FMA:52628
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:frontal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Frontal nerve
+  xrefs:
+    fma: FMA:52638
+    uberon: UBERON:0000942
+    ta98: A14.2.01.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52638 'Frontal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000942 xref FMA:52638
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:nasociliary_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Nasociliary nerve
+  xrefs:
+    fma: FMA:52668
+    uberon: UBERON:0022300
+    ta98: A14.2.01.025
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52668 'Nasociliary nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0022300 xref FMA:52668
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:infraorbital_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Infraorbital nerve
+  synonyms:
+  - Infra-orbital nerve
+  xrefs:
+    fma: FMA:52978
+    uberon: UBERON:0018408
+    ta98: A14.2.01.059
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52978 'Infra-orbital nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018408 xref FMA:52978
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:zygomatic_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Zygomatic nerve
+  xrefs:
+    fma: FMA:52967
+    ta98: A14.2.01.056
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52967 'Zygomatic nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: function
+    value: Divides into the zygomaticotemporal and zygomaticofacial branches
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:posterior_superior_alveolar_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Posterior superior alveolar nerve
+  xrefs:
+    fma: FMA:52931
+    uberon: UBERON:0018401
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52931 'Posterior superior alveolar nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018401 xref FMA:52931
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:greater_palatine_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Greater palatine nerve
+  xrefs:
+    fma: FMA:52802
+    ta98: A14.2.01.045
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52802 'Greater palatine nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:lesser_palatine_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Lesser palatine nerve
+  synonyms:
+  - Lesser palatine nerves
+  xrefs:
+    fma: FMA:52805
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52805 'Lesser palatine nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:nasopalatine_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Nasopalatine nerve
+  xrefs:
+    fma: FMA:52797
+    uberon: UBERON:0008810
+    ta98: A14.2.01.043
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52797 'Nasopalatine nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0008810 xref FMA:52797
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pterygopalatine_ganglion
+  kind: structure
+  subtype: ganglion
+  name: Pterygopalatine ganglion
+  synonyms:
+  - Sphenopalatine ganglion
+  xrefs:
+    fma: FMA:6965
+    uberon: UBERON:0003962
+    ta98: A14.3.02.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:6965 'Pterygopalatine ganglion' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003962 xref FMA:6965
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Parasympathetic ganglion hung from the maxillary nerve; relays fibers to the lacrimal gland and gives
+      orbital, palatine, nasal and pharyngeal branches
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:buccal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Buccal nerve
+  xrefs:
+    fma: FMA:53066
+    uberon: UBERON:0013646
+    ta98: A14.2.01.073
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53066 'Buccal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0013646 xref FMA:53066
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Sensation from the cheek mucosa, lower buccal gingiva and sulcus
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:auriculotemporal_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Auriculotemporal nerve
+  xrefs:
+    fma: FMA:53000
+    ta98: A14.2.01.074
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53000 'Auriculotemporal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: function
+    value: Sensation from the temporomandibular joint and the skin of the auricle and temple
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lingual_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Lingual nerve
+  xrefs:
+    fma: FMA:53218
+    uberon: UBERON:0003721
+    ta98: A14.2.01.081
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53218 'Lingual nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003721 xref FMA:53218
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: General sensation from the anterior two-thirds of the tongue (not taste)
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:inferior_alveolar_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Inferior alveolar nerve
+  synonyms:
+  - Inferior dental nerve
+  xrefs:
+    fma: FMA:53243
+    uberon: UBERON:0018405
+    ta98: A14.2.01.089
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53243 'Inferior alveolar nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018405 xref FMA:53243
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Sensation from the mandibular teeth and lower alveolar ridge
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:mental_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Mental nerve
+  xrefs:
+    fma: FMA:53250
+    uberon: UBERON:0018406
+    ta98: A14.2.01.094
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53250 'Mental nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018406 xref FMA:53250
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Sensation from the chin and lower lip
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:mylohyoid_nerve
+  kind: structure
+  subtype: nerve_branch
+  name: Mylohyoid nerve
+  synonyms:
+  - Nerve to mylohyoid
+  xrefs:
+    fma: FMA:53247
+    uberon: UBERON:0011322
+    ta98: A14.2.01.090
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53247 'Mylohyoid nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011322 xref FMA:53247
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: branch_of
+  from: ag:lacrimal_nerve
+  to: ag:ophthalmic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52628 branch_of FMA:52621
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: V1 divides in the orbital apex into the lacrimal, frontal and nasociliary nerves
+- type: branch_of
+  from: ag:frontal_nerve
+  to: ag:ophthalmic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52638 branch_of FMA:52621
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: V1 divides in the orbital apex into the lacrimal, frontal and nasociliary nerves
+- type: branch_of
+  from: ag:nasociliary_nerve
+  to: ag:ophthalmic_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: V1 divides in the orbital apex into the lacrimal, frontal and nasociliary nerves
+  review_note: One checked text source. FMA lists the nasociliary nerve as a branch of the frontal nerve (FMA:52668),
+    which conflicts with StatPearls; we treat the FMA relation as an error.
+- type: branch_of
+  from: ag:infraorbital_nerve
+  to: ag:maxillary_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52978 branch_of FMA:52724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: terminal branch; the maxillary nerve continues as the infraorbital nerve
+- type: branch_of
+  from: ag:zygomatic_nerve
+  to: ag:maxillary_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52967 branch_of FMA:52724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: zygomatic branch, dividing into zygomaticotemporal and zygomaticofacial branches
+- type: branch_of
+  from: ag:posterior_superior_alveolar_nerve
+  to: ag:maxillary_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: arises directly from the maxillary nerve
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:greater_palatine_nerve
+  to: ag:maxillary_nerve
+  qualifiers:
+    via: pterygopalatine ganglion
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52802 branch_of FMA:52724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: palatine branches given off via the pterygopalatine ganglion
+- type: branch_of
+  from: ag:lesser_palatine_nerve
+  to: ag:maxillary_nerve
+  qualifiers:
+    via: pterygopalatine ganglion
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52805 branch_of FMA:52724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: palatine branches given off via the pterygopalatine ganglion
+- type: branch_of
+  from: ag:nasopalatine_nerve
+  to: ag:maxillary_nerve
+  qualifiers:
+    via: pterygopalatine ganglion
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52797 branch_of FMA:52724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Maxillary Nerve, StatPearls article 24784
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: nasal branches (posterior superior nasal and nasopalatine) via the pterygopalatine ganglion
+- type: branch_of
+  from: ag:buccal_nerve
+  to: ag:mandibular_nerve
+  qualifiers:
+    via: anterior trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53066 branch_of FMA:52996
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sensory fibers of the anterior trunk form the buccal nerve
+- type: branch_of
+  from: ag:auriculotemporal_nerve
+  to: ag:mandibular_nerve
+  qualifiers:
+    via: posterior trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53000 branch_of FMA:52996
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: given off by the posterior trunk
+- type: branch_of
+  from: ag:lingual_nerve
+  to: ag:mandibular_nerve
+  qualifiers:
+    via: posterior trunk
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53218 branch_of FMA:52996
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior trunk divides into the lingual and inferior alveolar nerves
+- type: branch_of
+  from: ag:inferior_alveolar_nerve
+  to: ag:mandibular_nerve
+  qualifiers:
+    via: posterior trunk
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior trunk divides into the lingual and inferior alveolar nerves
+  review_note: One checked text source. FMA lists the inferior alveolar nerve as a branch of the lingual nerve (FMA:53243),
+    which conflicts with StatPearls; we treat the FMA relation as an error.
+- type: branch_of
+  from: ag:mental_nerve
+  to: ag:inferior_alveolar_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:53250 branch_of FMA:53243
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: FMA only for the parent; StatPearls lists the mental nerve among V3 sensory branches without naming
+    its parent.
+- type: branch_of
+  from: ag:mylohyoid_nerve
+  to: ag:inferior_alveolar_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53247 branch_of FMA:53243
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the inferior alveolar nerve gives motor branches to mylohyoid and the anterior belly of digastric
+- type: passes_through
+  from: ag:mental_nerve
+  to: ag:mental_foramen
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: mental nerve exits the mental foramen
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:oral_part_of_tongue
+  to: ag:lingual_nerve
+  qualifiers:
+    component: general sensation
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54640 Tongue nerve_supply left/right lingual nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: 'lingual nerve: anterior two-thirds of the tongue'
