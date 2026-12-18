@@ -241,6 +241,20 @@ nodes:
       locator: StatPearls article 32313 (cervical plexus)
       checked_on: '2026-12-18'
       checked_by: claude
+  - key: action
+    value: Pulls the hyoid up and forward
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: moves the hyoid upward and forward
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: raises and pulls the hyoid anteriorly
 - id: ag:thyrohyoid
   kind: structure
   subtype: muscle
@@ -262,6 +276,19 @@ nodes:
     locator: UBERON:0001110 xref FMA:13344
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the larynx (thyroid cartilage)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
 edges:
 - type: branch_of
   from: ag:phrenic_nerve
@@ -415,8 +442,14 @@ edges:
     checked_on: '2026-12-18'
     checked_by: claude
     note: C1 fibers travel with the hypoglossal nerve to thyrohyoid
-  review_note: One checked text source. FMA files the nerve to thyrohyoid (FMA:55152) under branches of the ansa
-    cervicalis rather than the hypoglossal nerve; Gray's or Moore should settle how to present it.
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: only the thyrohyoid is innervated by C1 via the hypoglossal nerve
+  review_note: Both checked text sources are StatPearls (one group). FMA files the nerve to thyrohyoid (FMA:55152)
+    under branches of the ansa cervicalis rather than the hypoglossal nerve; Gray's or Moore should settle how to
+    present it.
 - type: member_of_system
   from: ag:diaphragm
   to: ag:muscular_system

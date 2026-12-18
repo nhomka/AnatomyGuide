@@ -83,6 +83,10 @@ These are the reason a single source is never shown as high confidence:
 - The FMA files the nerve to thyrohyoid under the ansa cervicalis, and the
   pterygoid plexus as draining to the internal jugular vein. StatPearls differs
   on both, so each edge is provisional with the difference noted.
+- The FMA makes the nasociliary nerve a branch of the frontal nerve, and the
+  inferior alveolar nerve a branch of the lingual nerve. StatPearls (and
+  standard anatomy) has both coming off the parent division (V1; V3 posterior
+  trunk). Not encoded from FMA; the edges ship provisional on StatPearls.
 
 ## Decisions log
 

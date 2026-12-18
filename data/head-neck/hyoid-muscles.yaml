@@ -1,0 +1,459 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Hyoid bone, suprahyoid and infrahyoid muscles not covered elsewhere, and tensor tympani, with innervation
+  and actions.
+nodes:
+- id: ag:hyoid_bone
+  kind: structure
+  subtype: bone
+  name: Hyoid bone
+  xrefs:
+    fma: FMA:52749
+    uberon: UBERON:0001685
+    ta98: A02.1.16.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52749 'Hyoid bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001685 xref FMA:52749
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:digastric
+  kind: structure
+  subtype: muscle
+  name: Digastric
+  synonyms:
+  - Digastric muscle
+  xrefs:
+    fma: FMA:46291
+    uberon: UBERON:0001562
+    ta98: A04.2.03.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46291 'Digastric' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001562 xref FMA:46291
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the mandible (opens the mouth) and elevates the hyoid
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:anterior_belly_of_digastric
+  kind: structure
+  subtype: muscle
+  name: Anterior belly of digastric
+  xrefs:
+    fma: FMA:46302
+    uberon: UBERON:0010943
+    ta98: A04.2.03.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46302 'Anterior belly of digastric' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010943 xref FMA:46302
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:mylohyoid
+  kind: structure
+  subtype: muscle
+  name: Mylohyoid
+  synonyms:
+  - Mylohyoid muscle
+  xrefs:
+    fma: FMA:46320
+    uberon: UBERON:0001564
+    ta98: A04.2.03.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46320 'Mylohyoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001564 xref FMA:46320
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Elevates the floor of the mouth, the tongue and the hyoid
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:sternohyoid
+  kind: structure
+  subtype: muscle
+  name: Sternohyoid
+  synonyms:
+  - Sternohyoid muscle
+  xrefs:
+    fma: FMA:13341
+    uberon: UBERON:0001107
+    ta98: A04.2.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13341 'Sternohyoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001107 xref FMA:13341
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the hyoid
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:sternothyroid
+  kind: structure
+  subtype: muscle
+  name: Sternothyroid
+  synonyms:
+  - Sternothyroid muscle
+  xrefs:
+    fma: FMA:13343
+    uberon: UBERON:0001109
+    ta98: A04.2.04.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13343 'Sternothyroid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001109 xref FMA:13343
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the thyroid cartilage (larynx)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:omohyoid
+  kind: structure
+  subtype: muscle
+  name: Omohyoid
+  synonyms:
+  - Omohyoid muscle
+  xrefs:
+    fma: FMA:13342
+    uberon: UBERON:0001108
+    ta98: A04.2.04.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13342 'Omohyoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001108 xref FMA:13342
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the hyoid
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: as an infrahyoid muscle
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Has superior and inferior bellies joined by an intermediate tendon; the inferior belly arises from the
+      superior border of the scapula.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tensor_tympani
+  kind: structure
+  subtype: muscle
+  name: Tensor tympani
+  synonyms:
+  - Tensor tympani muscle
+  xrefs:
+    fma: FMA:49028
+    uberon: UBERON:0001600
+    ta98: A15.3.02.061
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49028 'Tensor tympani' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001600 xref FMA:49028
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:anterior_belly_of_digastric
+  to: ag:digastric
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:46302 -> FMA:46291: regional_part_of Anterior part of digastric > regional_part_of Digastric'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0010943 -> UBERON:0001562: is_a muscle of digastric group > part_of digastric muscle group'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior and posterior bellies of the digastric
+- type: part_of
+  from: ag:posterior_belly_of_digastric
+  to: ag:digastric
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior and posterior bellies of the digastric
+  - source: openstax-ap2e
+    locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: digastric has anterior and posterior bellies
+- type: innervated_by
+  from: ag:mylohyoid
+  to: ag:mylohyoid_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46320 nerve_supply FMA:82560 Nerve proper to mylohyoid (is_a branch of mylohyoid nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:anterior_belly_of_digastric
+  to: ag:mylohyoid_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46291 nerve_supply FMA:82561 Branch of mylohyoid nerve to anterior belly of digastric
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:tensor_tympani
+  to: ag:mandibular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49028 nerve_supply FMA:53100 Nerve to tensor tympani, branch_of FMA:52996 Mandibular nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:sternohyoid
+  to: ag:ansa_cervicalis
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa loops give branches to the omohyoid, sternohyoid and sternothyroid
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa cervicalis (C1-C3) supplies several infrahyoid muscles; muscle not named individually
+  review_note: Checked sources are both StatPearls (one group). FMA files the nerves to these muscles under the
+    ansa cervicalis (or, for the omohyoid's superior belly, the descending branch of the hypoglossal nerve, i.e.
+    the superior root of the ansa); its structure does not yield a path we can cite automatically.
+- type: innervated_by
+  from: ag:sternothyroid
+  to: ag:ansa_cervicalis
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa loops give branches to the omohyoid, sternohyoid and sternothyroid
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa cervicalis (C1-C3) supplies several infrahyoid muscles
+  review_note: Checked sources are both StatPearls (one group). FMA files the nerves to these muscles under the
+    ansa cervicalis (or, for the omohyoid's superior belly, the descending branch of the hypoglossal nerve, i.e.
+    the superior root of the ansa); its structure does not yield a path we can cite automatically.
+- type: innervated_by
+  from: ag:omohyoid
+  to: ag:ansa_cervicalis
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Anterior Cervical Region, StatPearls article 32264'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa loops give branches to the omohyoid, sternohyoid and sternothyroid
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ansa cervicalis (C1-C3) supplies several infrahyoid muscles; muscle not named individually
+  review_note: Checked sources are both StatPearls (one group). FMA files the nerves to these muscles under the
+    ansa cervicalis (or, for the omohyoid's superior belly, the descending branch of the hypoglossal nerve, i.e.
+    the superior root of the ansa); its structure does not yield a path we can cite automatically.
+- type: member_of_system
+  from: ag:digastric
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001562 -> UBERON:0000383: is_a suprahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal
+      muscle > is_a muscle organ > part_of musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:anterior_belly_of_digastric
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0010943 -> UBERON:0000383: is_a muscle of digastric group > is_a skeletal muscle organ, vertebrate
+      > part_of skeletal musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:mylohyoid
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001564 -> UBERON:0000383: is_a trigeminal nerve muscle > is_a muscle organ > part_of musculature
+      > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:sternohyoid
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001107 -> UBERON:0000383: is_a infrahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal
+      muscle > is_a muscle organ > part_of musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:sternothyroid
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001109 -> UBERON:0000383: is_a infrahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal
+      muscle > is_a muscle organ > part_of musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:omohyoid
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001108 -> UBERON:0000383: is_a infrahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal
+      muscle > is_a muscle organ > part_of musculature > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:tensor_tympani
+  to: ag:muscular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001600 -> UBERON:0000383: is_a trigeminal nerve muscle > is_a muscle organ > part_of musculature
+      > part_of musculature of body'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.

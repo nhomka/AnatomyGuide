@@ -397,6 +397,21 @@ nodes:
     locator: UBERON:0008712 xref FMA:9625
     checked_on: '2026-12-17'
     checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Pulls the hyoid up and back
+    status: verified
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Hyoid Bone, StatPearls article 32553'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: pulls the hyoid upward and backward
+    - source: openstax-ap2e
+      locator: Ch. 11.3 Axial Muscles of the Head, Neck, and Back, Muscles of the Anterior Neck
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: moves the hyoid posteriorly, elevating the larynx
 edges:
 - type: branch_of
   from: ag:temporal_branch_of_facial_nerve
