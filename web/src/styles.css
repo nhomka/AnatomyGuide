@@ -142,3 +142,4 @@ ul.pieces li input[type=checkbox] { width: auto; margin: 0; flex: none; }
 .slicequiz input[type=checkbox] { width: auto; }
 .slicequiz select { width: auto; }
 .slicequiz .hint { flex-basis: 100%; margin: 0; }
+.linknav { margin: 4px 0 8px; font-size: 13px; padding: 6px 8px; border: 1px solid #18c96444; border-radius: 6px; }

@@ -52,8 +52,10 @@ interface State {
   filter: ConfidenceFilter;
   studySet: StudySet; // the topic or drill list the quiz modes ask from; null = everything
   masteryMap: boolean; // tint the model by how well each structure is known
-  related: string[]; // Identify: answer structures shown on the model in green
-  relatedFocus: string[]; // Identify: the answer structures the camera frames on the next focus
+  related: string[]; // structures shown on the model in green (a linked answer or fact)
+  relatedFocus: string[]; // what the camera frames on the next focus, when set
+  relatedFrom: string | null; // the linked structure clicked, when what is shown is the bone it is on
+  history: string[]; // Explore: structures visited through links, for Back
   modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
@@ -114,6 +116,8 @@ export const useStore = create<State>((set, get) => ({
   masteryMap: false,
   related: [],
   relatedFocus: [],
+  relatedFrom: null,
+  history: [],
   modelsLoaded: 0,
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
@@ -122,7 +126,7 @@ export const useStore = create<State>((set, get) => ({
   setQuiz: (p) => set({ quiz: { ...get().quiz, ...p } }),
   setIdentify: (p) => set({ identify: { ...get().identify, ...p } }),
   select: (node, mesh = null, focus = false) =>
-    set({ selectedNode: node, selectedMesh: mesh, focusToken: focus ? get().focusToken + 1 : get().focusToken }),
+    set({ selectedNode: node, selectedMesh: mesh, related: [], relatedFocus: [], relatedFrom: null, focusToken: focus ? get().focusToken + 1 : get().focusToken }),
   revealLayers: (layers) => {
     // A hidden layer's model may not be loaded at all: ghost it so the highlighted structure can show.
     const cur = { ...get().layers };
