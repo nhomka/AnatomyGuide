@@ -1,5 +1,5 @@
 {
- "_about": "Names for the pieces that nerve meshes were split into (scripts/extract-head-neck.mjs). Keyed by the source mesh name without its side, plus #piece number; a side-less key applies to both sides; a key with .l or .r (used where the two sides are modelled differently, e.g. the vagus) applies to that side only. status is 'candidate' until Nathan confirms it on the model. 'suggestions' only fills the label picker in the app.",
+ "_about": "Names for the pieces that nerve meshes were split into (scripts/extract-head-neck.mjs). Keyed by the source mesh name without its side, plus #piece number; a side-less key applies to both sides; a key with .l or .r (used where the two sides are modelled differently, e.g. the vagus) applies to that side only. status is 'candidate' until Nathan confirms it on the model. 'suggestions' only fills the label picker in the app. A key ending in #a-b (e.g. 'Olfactory nerve (I)#2-22') names that run of pieces.",
  "labels": {
   "Facial nerve (VII)#1": {
    "label": "Intratemporal course and main trunk, continuing as the marginal mandibular branch",
@@ -48,6 +48,24 @@
    "status": "candidate",
    "by": "claude",
    "note": "Low. Short stub next to the brainstem at the pontomedullary junction."
+  },
+  "Olfactory nerve (I)#1": {
+   "label": "Olfactory bulb and tract",
+   "status": "verified",
+   "by": "nathan",
+   "note": "Identified by Nathan on the model (2026-12-18). The model draws the bulb and tract as one piece, so they can't be told apart here."
+  },
+  "Olfactory nerve (I)#2-22": {
+   "label": "Olfactory nerve filaments (fila olfactoria)",
+   "status": "verified",
+   "by": "nathan",
+   "note": "Identified by Nathan on the model (2026-12-18). The 21 filaments that pass through the cribriform plate are the olfactory nerve proper."
+  },
+  "Olfactory nerve (I)#23": {
+   "label": "Olfactory stria",
+   "status": "verified",
+   "by": "nathan",
+   "note": "Identified by Nathan on the model (2026-12-18)."
   }
  },
  "suggestions": {
