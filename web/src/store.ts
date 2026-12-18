@@ -39,6 +39,8 @@ interface State {
   isolated: string[] | null; // when set, everything else is ghosted
   slice: Slice | null; // cutting plane through the model: everything on its cut-away side is hidden and the cut faces are capped
   sliceQuiz: { on: boolean; axis: Axis | 'any' }; // Find and Identify ask on a cut face through the structure
+  sliceBehind: 'full' | 'fade' | 'gray' | 'hidden'; // how the model behind the cut face is drawn
+  sliceFade: number; // metres behind the plane over which 'fade' fades the model out
   sliceMiss: string | null; // a quiz target whose meshes give no closed cut face anywhere, so it is skipped
   aimToken: number; // bump to move the plane through the current Find or Identify structure
   capsVersion: number; // bumped when the cut faces are rebuilt, so they get styled
@@ -98,6 +100,8 @@ export const useStore = create<State>((set, get) => ({
   slice: null,
   sliceQuiz: { on: false, axis: 'any' },
   sliceMiss: null,
+  sliceBehind: 'full',
+  sliceFade: 0.04,
   capsVersion: 0,
   aimToken: 0,
   preset: null,

@@ -29,7 +29,9 @@ Then open http://localhost:5173. Everything the page needs (dataset snapshot, me
 - **Slice:** an axial, coronal or sagittal plane through the model. Each solid structure's
   cut face is filled (capped) in its layer's colour (arteries and veins apart), so a section
   reads like an atlas cross-section. Drag the plane's frame, use the slider, or press `[` / `]`
-  (Shift for 1 cm). Cut faces can be clicked like any structure. The caps are computed in the
+  (Shift for 1 cm). **Behind the cut** draws the rest of the model in full colour, faded with
+  depth (fog from the cut face, exact when facing the cut), gray, or hidden (cut faces only).
+  Cut faces can be clicked like any structure. The caps are computed in the
   browser from the meshes (`src/slice.ts`); open meshes get an outline but no fill.
   Find and Identify have an "On a cut face" option: the plane goes through the structure and
   the question is asked on the section, seen as scans are shown (axial from the feet,

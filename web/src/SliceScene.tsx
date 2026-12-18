@@ -86,7 +86,7 @@ export function SliceCaps({ ds, registry, caps }: { ds: Dataset; registry: Regis
   const group = useRef<THREE.Group>(null);
   useEffect(() => {
     let raf = 0;
-    const lineMat = new THREE.LineBasicMaterial({ color: '#111318', transparent: true, opacity: 0.55 });
+    const lineMat = new THREE.LineBasicMaterial({ color: '#111318', transparent: true, opacity: 0.55, fog: false });
     const clear = () => {
       for (const c of caps.values()) {
         for (const m of c.meshes) { m.geometry.dispose(); m.removeFromParent(); }
@@ -111,7 +111,7 @@ export function SliceCaps({ ds, registry, caps }: { ds: Dataset; registry: Regis
           if (!sections.length) continue;
           const base = new THREE.Color(capColor(ds, id, e.layer));
           const rank = LAYER_RANK[e.layer] ?? 2;
-          const mat = new THREE.MeshBasicMaterial({ color: base.clone(), side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -rank, polygonOffsetUnits: -4 * rank });
+          const mat = new THREE.MeshBasicMaterial({ color: base.clone(), side: THREE.DoubleSide, fog: false, polygonOffset: true, polygonOffsetFactor: -rank, polygonOffsetUnits: -4 * rank });
           const level = slice.pos + slice.remove * 0.00008 * rank; // just on the cut-away side, so the cap covers the clipped edge
           const cap: Cap = { meshes: [], lines: [], mat, base, area: 0 };
           const v = new THREE.Vector3();
@@ -145,7 +145,7 @@ export function SliceCaps({ ds, registry, caps }: { ds: Dataset; registry: Regis
               if (!pts.length) return;
               const geo = new THREE.BufferGeometry();
               geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pts), 3));
-              const line = new THREE.LineSegments(geo, closed ? lineMat : new THREE.LineBasicMaterial({ color: base }));
+              const line = new THREE.LineSegments(geo, closed ? lineMat : new THREE.LineBasicMaterial({ color: base, fog: false }));
               line.raycast = () => {}; // outlines are never picked
               line.renderOrder = 2;
               g.add(line);
@@ -230,7 +230,7 @@ export function SliceFrame({ ds, controls }: { ds: Dataset; controls: React.RefO
           onPointerOver={(e) => { e.stopPropagation(); setHot(true); gl.domElement.style.cursor = 'grab'; }}
           onPointerOut={() => { setHot(false); gl.domElement.style.cursor = ''; }}>
           <boxGeometry args={b.size} />
-          <meshBasicMaterial color={hot ? '#7fe0ff' : '#3fa9d6'} transparent opacity={hot ? 0.95 : 0.6} depthTest={false} />
+          <meshBasicMaterial color={hot ? '#7fe0ff' : '#3fa9d6'} transparent opacity={hot ? 0.95 : 0.6} depthTest={false} fog={false} />
         </mesh>
       ))}
     </group>
