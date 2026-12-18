@@ -191,6 +191,54 @@
    "mapping_status": "candidate",
    "file": "bones"
   },
+  "Arytenoid cartilage.l": {
+   "node": "ag:arytenoid_cartilage",
+   "fma": "FMA:55109",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Arytenoid cartilage.r": {
+   "node": "ag:arytenoid_cartilage",
+   "fma": "FMA:55109",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Corniculate cartilage.l": {
+   "node": "ag:corniculate_cartilage",
+   "fma": "FMA:55110",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Corniculate cartilage.r": {
+   "node": "ag:corniculate_cartilage",
+   "fma": "FMA:55110",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Cricoid cartilage": {
+   "node": "ag:cricoid_cartilage",
+   "fma": "FMA:9615",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Thyroid cartilage": {
+   "node": "ag:thyroid_cartilage",
+   "fma": "FMA:55099",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
   "Omohyoid muscle.l": {
    "node": "ag:omohyoid",
    "fma": "FMA:13342",
@@ -255,6 +303,42 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Ary-epiglottic part of oblique arytenoid muscle.l": {
+   "node": "ag:oblique_arytenoid",
+   "fma": "FMA:46583",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Only the ary-epiglottic part is modelled (FMA:46602, a regional part of Oblique arytenoid); the oblique arytenoid proper has no mesh.",
+   "file": "muscles"
+  },
+  "Ary-epiglottic part of oblique arytenoid muscle.r": {
+   "node": "ag:oblique_arytenoid",
+   "fma": "FMA:46583",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Only the ary-epiglottic part is modelled (FMA:46602, a regional part of Oblique arytenoid); the oblique arytenoid proper has no mesh.",
+   "file": "muscles"
+  },
+  "External part of thyro-arytenoid muscle.l": {
+   "node": "ag:thyroarytenoid",
+   "fma": "FMA:46588",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the external and thyro-epiglottic parts; the internal part (vocalis) has no mesh.",
+   "file": "muscles"
+  },
+  "External part of thyro-arytenoid muscle.r": {
+   "node": "ag:thyroarytenoid",
+   "fma": "FMA:46588",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the external and thyro-epiglottic parts; the internal part (vocalis) has no mesh.",
+   "file": "muscles"
+  },
   "Lateral crico-arytenoid muscle.l": {
    "node": "ag:lateral_cricoarytenoid",
    "fma": "FMA:46579",
@@ -271,6 +355,24 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Oblique part of cricothyroid muscle.l": {
+   "node": "ag:cricothyroid",
+   "fma": "FMA:46417",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the oblique and straight parts separately.",
+   "file": "muscles"
+  },
+  "Oblique part of cricothyroid muscle.r": {
+   "node": "ag:cricothyroid",
+   "fma": "FMA:46417",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the oblique and straight parts separately.",
+   "file": "muscles"
+  },
   "Posterior crico-arytenoid muscle.l": {
    "node": "ag:posterior_cricoarytenoid",
    "fma": "FMA:46576",
@@ -284,6 +386,50 @@
    "fma": "FMA:46576",
    "side": "right",
    "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Straight part of cricothyroid muscle.l": {
+   "node": "ag:cricothyroid",
+   "fma": "FMA:46417",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the oblique and straight parts separately.",
+   "file": "muscles"
+  },
+  "Straight part of cricothyroid muscle.r": {
+   "node": "ag:cricothyroid",
+   "fma": "FMA:46417",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the oblique and straight parts separately.",
+   "file": "muscles"
+  },
+  "Thyro-epiglottic part of thyro-arytenoid muscle.l": {
+   "node": "ag:thyroarytenoid",
+   "fma": "FMA:46588",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the external and thyro-epiglottic parts; the internal part (vocalis) has no mesh.",
+   "file": "muscles"
+  },
+  "Thyro-epiglottic part of thyro-arytenoid muscle.r": {
+   "node": "ag:thyroarytenoid",
+   "fma": "FMA:46588",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the external and thyro-epiglottic parts; the internal part (vocalis) has no mesh.",
+   "file": "muscles"
+  },
+  "Transverse arytenoid muscle": {
+   "node": "ag:transverse_arytenoid",
+   "fma": "FMA:46582",
+   "side": "midline",
+   "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "muscles"
   },
@@ -2873,6 +3019,86 @@
    "mapping_status": "candidate",
    "file": "nerves"
   },
+  "Cornea.l": {
+   "node": "ag:cornea",
+   "fma": "FMA:58238",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Cornea.r": {
+   "node": "ag:cornea",
+   "fma": "FMA:58238",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Iris.l": {
+   "node": "ag:iris",
+   "fma": "FMA:58235",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Iris.r": {
+   "node": "ag:iris",
+   "fma": "FMA:58235",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Lens.l": {
+   "node": "ag:lens",
+   "fma": "FMA:58241",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Lens.r": {
+   "node": "ag:lens",
+   "fma": "FMA:58241",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Retina.l": {
+   "node": "ag:retina",
+   "fma": "FMA:58301",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Retina.r": {
+   "node": "ag:retina",
+   "fma": "FMA:58301",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Sclera.l": {
+   "node": "ag:sclera",
+   "fma": "FMA:58269",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Sclera.r": {
+   "node": "ag:sclera",
+   "fma": "FMA:58269",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
   "Ascending pharyngeal artery.l": {
    "node": "ag:ascending_pharyngeal_artery",
    "fma": "FMA:49497",
@@ -2929,6 +3155,14 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Central retinal artery.l": {
+   "node": "ag:central_retinal_artery",
+   "fma": "FMA:49879",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Ophthalmic artery.l": {
    "node": "ag:ophthalmic_artery",
    "fma": "FMA:49868",
@@ -2940,6 +3174,22 @@
   "Internal carotid artery.l": {
    "node": "ag:internal_carotid_artery",
    "fma": "FMA:3947",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Inferior thyroid artery.l": {
+   "node": "ag:inferior_thyroid_artery",
+   "fma": "FMA:10662",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Thyrocervical trunk.l": {
+   "node": "ag:thyrocervical_trunk",
+   "fma": "FMA:3990",
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3009,6 +3259,14 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Central retinal artery.r": {
+   "node": "ag:central_retinal_artery",
+   "fma": "FMA:49879",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Ophthalmic artery.r": {
    "node": "ag:ophthalmic_artery",
    "fma": "FMA:49868",
@@ -3020,6 +3278,22 @@
   "Internal carotid artery.r": {
    "node": "ag:internal_carotid_artery",
    "fma": "FMA:3947",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Inferior thyroid artery.r": {
+   "node": "ag:inferior_thyroid_artery",
+   "fma": "FMA:10662",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Thyrocervical trunk.r": {
+   "node": "ag:thyrocervical_trunk",
+   "fma": "FMA:3990",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3169,6 +3443,14 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Superior thyroid vein.l": {
+   "node": "ag:superior_thyroid_vein",
+   "fma": "FMA:14323",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Internal jugular vein.l": {
    "node": "ag:internal_jugular_vein",
    "fma": "FMA:4724",
@@ -3188,6 +3470,14 @@
   "Facial vein.r": {
    "node": "ag:facial_vein",
    "fma": "FMA:50874",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superior thyroid vein.r": {
+   "node": "ag:superior_thyroid_vein",
+   "fma": "FMA:14323",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3325,9 +3615,53 @@
    "mapping_status": "candidate",
    "file": "organs"
   },
+  "Inferior parathyroid gland.l": {
+   "node": "ag:parathyroid_gland",
+   "fma": "FMA:13890",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superior and inferior glands separately; the FMA classes both as kinds of Parathyroid gland (FMA:55558, FMA:55559).",
+   "file": "organs"
+  },
+  "Inferior parathyroid gland.r": {
+   "node": "ag:parathyroid_gland",
+   "fma": "FMA:13890",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superior and inferior glands separately; the FMA classes both as kinds of Parathyroid gland (FMA:55558, FMA:55559).",
+   "file": "organs"
+  },
+  "Superior parathyroid gland.l": {
+   "node": "ag:parathyroid_gland",
+   "fma": "FMA:13890",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superior and inferior glands separately; the FMA classes both as kinds of Parathyroid gland (FMA:55558, FMA:55559).",
+   "file": "organs"
+  },
+  "Superior parathyroid gland.r": {
+   "node": "ag:parathyroid_gland",
+   "fma": "FMA:13890",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superior and inferior glands separately; the FMA classes both as kinds of Parathyroid gland (FMA:55558, FMA:55559).",
+   "file": "organs"
+  },
   "Thyroid gland": {
    "node": "ag:thyroid_gland",
    "fma": "FMA:9603",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "organs"
+  },
+  "Epiglottis": {
+   "node": "ag:epiglottis",
+   "fma": "FMA:55130",
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -3340,6 +3674,15 @@
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "organs"
+  },
+  "Median cricothyroid ligament": {
+   "node": "ag:cricothyroid_ligament",
+   "fma": "FMA:55233",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Only the median (anterior) cricothyroid ligament is modelled. The FMA classes it as a kind of Cricothyroid ligament (FMA:55237 is_a FMA:55233); the lateral parts (conus elasticus) have no mesh.",
+   "file": "ligaments"
   },
   "Intraglandular parotid nodes.l": {
    "node": "ag:parotid_lymph_nodes",

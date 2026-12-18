@@ -51,6 +51,26 @@
    "subtype": "plexus"
   },
   {
+   "node": "ag:choroid",
+   "name": "Choroid",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:ciliary_body",
+   "name": "Ciliary body",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:ciliary_ganglion",
+   "name": "Ciliary ganglion",
+   "subtype": "ganglion"
+  },
+  {
+   "node": "ag:ciliary_muscle",
+   "name": "Ciliary muscle",
+   "subtype": "muscle"
+  },
+  {
    "node": "ag:common_carotid_artery",
    "name": "Common carotid artery",
    "subtype": "artery"
@@ -61,9 +81,9 @@
    "subtype": "bone_feature"
   },
   {
-   "node": "ag:cricothyroid",
-   "name": "Cricothyroid",
-   "subtype": "muscle"
+   "node": "ag:cuneiform_cartilage",
+   "name": "Cuneiform cartilage",
+   "subtype": "cartilage"
   },
   {
    "node": "ag:deep_cervical_lymph_nodes",
@@ -84,6 +104,11 @@
    "node": "ag:external_laryngeal_nerve",
    "name": "External laryngeal nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:eyeball",
+   "name": "Eyeball",
+   "subtype": "organ"
   },
   {
    "node": "ag:foramen_lacerum",
@@ -116,6 +141,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:glottis",
+   "name": "Glottis",
+   "subtype": "space"
+  },
+  {
    "node": "ag:great_auricular_nerve",
    "name": "Great auricular nerve",
    "subtype": "nerve"
@@ -134,6 +164,16 @@
    "node": "ag:hypoglossal_canal",
    "name": "Hypoglossal canal",
    "subtype": "canal"
+  },
+  {
+   "node": "ag:inferior_laryngeal_artery",
+   "name": "Inferior laryngeal artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:inferior_thyroid_vein",
+   "name": "Inferior thyroid vein",
+   "subtype": "vein"
   },
   {
    "node": "ag:infraorbital_foramen",
@@ -156,6 +196,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:isthmus_of_thyroid_gland",
+   "name": "Isthmus of thyroid gland",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:jugular_foramen",
    "name": "Jugular foramen",
    "subtype": "foramen"
@@ -164,6 +209,11 @@
    "node": "ag:lacrimal_nerve",
    "name": "Lacrimal nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:larynx",
+   "name": "Larynx",
+   "subtype": "organ"
   },
   {
    "node": "ag:lesser_occipital_nerve",
@@ -191,6 +241,11 @@
    "subtype": "artery"
   },
   {
+   "node": "ag:lobe_of_thyroid_gland",
+   "name": "Lobe of thyroid gland",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:lower_lip",
    "name": "Lower lip",
    "subtype": "organ"
@@ -204,6 +259,11 @@
    "node": "ag:mental_foramen",
    "name": "Mental foramen",
    "subtype": "foramen"
+  },
+  {
+   "node": "ag:middle_thyroid_vein",
+   "name": "Middle thyroid vein",
+   "subtype": "vein"
   },
   {
    "node": "ag:musculus_uvulae",
@@ -239,6 +299,11 @@
    "node": "ag:orbicularis_oculi",
    "name": "Orbicularis oculi",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:orbit",
+   "name": "Orbit",
+   "subtype": "cavity"
   },
   {
    "node": "ag:palatoglossus",
@@ -296,9 +361,19 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:short_ciliary_nerves",
+   "name": "Short ciliary nerves",
+   "subtype": "nerve_branch"
+  },
+  {
    "node": "ag:skull",
    "name": "Skull",
    "subtype": "bone"
+  },
+  {
+   "node": "ag:sphincter_pupillae",
+   "name": "Sphincter pupillae",
+   "subtype": "muscle"
   },
   {
    "node": "ag:stapedius",
@@ -314,6 +389,11 @@
    "node": "ag:stylomastoid_foramen",
    "name": "Stylomastoid foramen",
    "subtype": "foramen"
+  },
+  {
+   "node": "ag:superior_laryngeal_artery",
+   "name": "Superior laryngeal artery",
+   "subtype": "artery"
   },
   {
    "node": "ag:superior_laryngeal_nerve",
@@ -356,11 +436,6 @@
    "subtype": "muscle"
   },
   {
-   "node": "ag:thyroarytenoid",
-   "name": "Thyroarytenoid",
-   "subtype": "muscle"
-  },
-  {
    "node": "ag:transverse_cervical_nerve",
    "name": "Transverse cervical nerve",
    "subtype": "nerve"
@@ -369,6 +444,16 @@
    "node": "ag:trigeminal_ganglion",
    "name": "Trigeminal ganglion",
    "subtype": "ganglion"
+  },
+  {
+   "node": "ag:vestibular_fold",
+   "name": "Vestibular fold",
+   "subtype": "mucosa"
+  },
+  {
+   "node": "ag:vocal_fold",
+   "name": "Vocal fold",
+   "subtype": "mucosa"
   },
   {
    "node": "ag:zygomatic_branch_of_facial_nerve",

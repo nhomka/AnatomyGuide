@@ -263,6 +263,8 @@ const PHRASES: Record<string, [string, string]> = {
   lymphatic_drainage: ['Lymph drains to', 'Receives lymph from'],
   drained_by: ['Drained by', 'Drains'],
   located_in: ['Located in', 'Contains'],
+  venous_drainage: ['Venous drainage', 'Drains'],
+  has_function: ['Function', 'Carried out by'],
 };
 export function edgePhrase(type: string, outgoing: boolean): string {
   const p = PHRASES[type];
