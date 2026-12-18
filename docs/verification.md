@@ -82,6 +82,9 @@ These are the reason a single source is never shown as high confidence:
   review accepted as a source; Gray's and First Aid owned by Nathan; IX, X and
   XI confirmed through the jugular foramen; the optic nerve classed as CNS,
   with a confidence note.
+- 2026-12-18 (Nathan, checking First Aid): unilateral recurrent laryngeal
+  nerve compression causes hoarseness. Now verified, with a confidence note
+  that StatPearls differs.
 
 ## Workflow for a content batch
 

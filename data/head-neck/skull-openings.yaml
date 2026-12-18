@@ -157,6 +157,15 @@ nodes:
     locator: UBERON:0005456 xref FMA:56432
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: formed_by
+    value: Petrous part of the temporal bone anteriorly and the occipital bone posteriorly.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:hypoglossal_canal
   kind: structure
   subtype: canal

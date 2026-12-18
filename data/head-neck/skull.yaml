@@ -1,0 +1,1238 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Skull bones, more cranial foramina, which bone each opening is in, and vessels passing through them.
+nodes:
+- id: ag:skull
+  kind: structure
+  subtype: bone
+  name: Skull
+  xrefs:
+    fma: FMA:46565
+    uberon: UBERON:0003129
+    ta98: A02.1.00.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46565 'Skull' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003129 xref FMA:46565
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:frontal_bone
+  kind: structure
+  subtype: bone
+  name: Frontal bone
+  xrefs:
+    fma: FMA:52734
+    uberon: UBERON:0000209
+    ta98: A02.1.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52734 'Frontal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000209 xref FMA:52734
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: cranial (brain case)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:parietal_bone
+  kind: structure
+  subtype: bone
+  name: Parietal bone
+  xrefs:
+    fma: FMA:9613
+    uberon: UBERON:0000210
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9613 'Parietal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000210 xref FMA:9613
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: cranial (brain case)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:temporal_bone
+  kind: structure
+  subtype: bone
+  name: Temporal bone
+  xrefs:
+    fma: FMA:52737
+    uberon: UBERON:0001678
+    ta98: A02.1.06.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52737 'Temporal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001678 xref FMA:52737
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: cranial (brain case)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:occipital_bone
+  kind: structure
+  subtype: bone
+  name: Occipital bone
+  xrefs:
+    fma: FMA:52735
+    uberon: UBERON:0001676
+    ta98: A02.1.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52735 'Occipital bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001676 xref FMA:52735
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: cranial (brain case)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:sphenoid_bone
+  kind: structure
+  subtype: bone
+  name: Sphenoid bone
+  synonyms:
+  - Sphenoid
+  xrefs:
+    fma: FMA:52736
+    uberon: UBERON:0001677
+    ta98: A02.1.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52736 'Sphenoid bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001677 xref FMA:52736
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: cranial (brain case)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:ethmoid_bone
+  kind: structure
+  subtype: bone
+  name: Ethmoid bone
+  synonyms:
+  - Ethmoid
+  xrefs:
+    fma: FMA:52740
+    uberon: UBERON:0001679
+    ta98: A02.1.07.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52740 'Ethmoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001679 xref FMA:52740
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: cranial (brain case)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:maxilla
+  kind: structure
+  subtype: bone
+  name: Maxilla
+  xrefs:
+    fma: FMA:9711
+    uberon: UBERON:0002397
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9711 'Maxilla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002397 xref FMA:9711
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:mandible
+  kind: structure
+  subtype: bone
+  name: Mandible
+  xrefs:
+    fma: FMA:52748
+    uberon: UBERON:0001684
+    ta98: A02.1.15.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52748 'Mandible' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001684 xref FMA:52748
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:zygomatic_bone
+  kind: structure
+  subtype: bone
+  name: Zygomatic bone
+  xrefs:
+    fma: FMA:52747
+    uberon: UBERON:0001683
+    ta98: A02.1.14.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52747 'Zygomatic bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001683 xref FMA:52747
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:nasal_bone
+  kind: structure
+  subtype: bone
+  name: Nasal bone
+  xrefs:
+    fma: FMA:52745
+    uberon: UBERON:0001681
+    ta98: A02.1.10.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52745 'Nasal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001681 xref FMA:52745
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:lacrimal_bone
+  kind: structure
+  subtype: bone
+  name: Lacrimal bone
+  xrefs:
+    fma: FMA:52741
+    uberon: UBERON:0001680
+    ta98: A02.1.09.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52741 'Lacrimal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001680 xref FMA:52741
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:palatine_bone
+  kind: structure
+  subtype: bone
+  name: Palatine bone
+  xrefs:
+    fma: FMA:52746
+    uberon: UBERON:0001682
+    ta98: A02.1.13.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52746 'Palatine bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001682 xref FMA:52746
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:inferior_nasal_concha
+  kind: structure
+  subtype: bone
+  name: Inferior nasal concha
+  xrefs:
+    fma: FMA:54736
+    uberon: UBERON:0005922
+    ta98: A02.1.08.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54736 'Inferior nasal concha' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005922 xref FMA:54736
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:vomer
+  kind: structure
+  subtype: bone
+  name: Vomer
+  xrefs:
+    fma: FMA:9710
+    uberon: UBERON:0002396
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9710 'Vomer' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002396 xref FMA:9710
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: skull_division
+    value: facial
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: 'brain case: parietal, temporal, frontal, occipital, sphenoid, ethmoid; facial: maxilla, palatine, zygomatic,
+        nasal, lacrimal, inferior nasal conchae, vomer, mandible'
+- id: ag:foramen_spinosum
+  kind: structure
+  subtype: foramen
+  name: Foramen spinosum
+  xrefs:
+    fma: FMA:53156
+    uberon: UBERON:0016492
+    ta98: A02.1.05.038
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53156 'Foramen spinosum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0016492 xref FMA:53156
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:foramen_lacerum
+  kind: structure
+  subtype: foramen
+  name: Foramen lacerum
+  xrefs:
+    fma: FMA:54809
+    uberon: UBERON:0018651
+    ta98: A02.1.00.055
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54809 'Foramen lacerum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018651 xref FMA:54809
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Filled with cartilage in life; nothing passes all the way through it.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 7.2 The Skull
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: '''nothing passes through it'''
+    confidence_note: StatPearls (Skull Foramen) says the greater petrosal nerve passes through it, and StatPearls
+      (Middle Cranial Fossa) says the greater petrosal nerve 'courses into' it.
+- id: ag:carotid_canal
+  kind: structure
+  subtype: canal
+  name: Carotid canal
+  xrefs:
+    fma: FMA:55805
+    uberon: UBERON:0006668
+    ta98: A02.1.06.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55805 'Carotid canal' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006668 xref FMA:55805
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:foramen_magnum
+  kind: structure
+  subtype: foramen
+  name: Foramen magnum
+  xrefs:
+    fma: FMA:75306
+    uberon: UBERON:0003687
+    ta98: A02.1.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:75306 'Foramen magnum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003687 xref FMA:75306
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:supraorbital_foramen
+  kind: structure
+  subtype: foramen
+  name: Supraorbital foramen
+  xrefs:
+    fma: FMA:57412
+    ta98: A02.1.03.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57412 'Supraorbital foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: supraorbital foramen named in the frontal bone section
+- id: ag:infraorbital_foramen
+  kind: structure
+  subtype: foramen
+  name: Infraorbital foramen
+  synonyms:
+  - Infra-orbital foramen
+  xrefs:
+    fma: FMA:57718
+    uberon: UBERON:0018407
+    ta98: A02.1.12.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57718 'Infra-orbital foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0018407 xref FMA:57718
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:mental_foramen
+  kind: structure
+  subtype: foramen
+  name: Mental foramen
+  xrefs:
+    fma: FMA:53171
+    uberon: UBERON:0006812
+    ta98: A02.1.15.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53171 'Mental foramen' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006812 xref FMA:53171
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ophthalmic_artery
+  kind: structure
+  subtype: artery
+  name: Ophthalmic artery
+  xrefs:
+    fma: FMA:49868
+    uberon: UBERON:0001619
+    ta98: A12.2.06.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49868 'Ophthalmic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001619 xref FMA:49868
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:middle_meningeal_artery
+  kind: structure
+  subtype: artery
+  name: Middle meningeal artery
+  xrefs:
+    fma: FMA:49711
+    uberon: UBERON:0010250
+    ta98: A12.2.05.061
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:49711 'Middle meningeal artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010250 xref FMA:49711
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:vertebral_artery
+  kind: structure
+  subtype: artery
+  name: Vertebral artery
+  xrefs:
+    fma: FMA:3956
+    uberon: UBERON:0001535
+    ta98: A12.2.08.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3956 'Vertebral artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001535 xref FMA:3956
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:internal_jugular_vein
+  kind: structure
+  subtype: vein
+  name: Internal jugular vein
+  xrefs:
+    fma: FMA:4724
+    uberon: UBERON:0001586
+    ta98: A12.3.05.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4724 'Internal jugular vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001586 xref FMA:4724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:frontal_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52734 -> FMA:46565: constitutional_part_of Neurocranium > regional_part_of Skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000209 -> UBERON:0003129: is_a neurocranium bone > part_of neurocranium > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the eight bones of the brain case
+- type: part_of
+  from: ag:parietal_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000210 -> UBERON:0003129: is_a neurocranium bone > part_of neurocranium > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the eight bones of the brain case
+- type: part_of
+  from: ag:temporal_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001678 -> UBERON:0003129: is_a neurocranium bone > part_of neurocranium > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the eight bones of the brain case
+- type: part_of
+  from: ag:occipital_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52735 -> FMA:46565: member_of Skeleton of head > constitutional_part_of Skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001676 -> UBERON:0003129: is_a neurocranium bone > part_of neurocranium > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the eight bones of the brain case
+- type: part_of
+  from: ag:sphenoid_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52736 -> FMA:46565: member_of Skeleton of head > constitutional_part_of Skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001677 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the eight bones of the brain case
+- type: part_of
+  from: ag:ethmoid_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52740 -> FMA:46565: constitutional_part_of Viscerocranium > regional_part_of Skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001679 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the eight bones of the brain case
+- type: part_of
+  from: ag:maxilla
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002397 -> UBERON:0003129: is_a bone of upper jaw > is_a bone of jaw > is_a facial bone > part_of
+      facial skeleton > is_a primary subdivision of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:mandible
+  to: ag:skull
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52748 -> FMA:46565: constitutional_part_of Viscerocranium > regional_part_of Skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001684 -> UBERON:0003129: is_a dentary > is_a bone of lower jaw > is_a bone of jaw > is_a
+      facial bone > part_of facial skeleton > is_a primary subdivision of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:zygomatic_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001683 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:nasal_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001681 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:lacrimal_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001680 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:palatine_bone
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001682 -> UBERON:0003129: is_a bone of upper jaw > is_a bone of jaw > is_a facial bone > part_of
+      facial skeleton > is_a primary subdivision of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:inferior_nasal_concha
+  to: ag:skull
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005922 -> UBERON:0003129: is_a facial bone > part_of facial skeleton > is_a primary subdivision
+      of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:vomer
+  to: ag:skull
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9710 -> FMA:46565: constitutional_part_of Viscerocranium > regional_part_of Skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002396 -> UBERON:0003129: is_a bone of upper jaw > is_a bone of jaw > is_a facial bone > part_of
+      facial skeleton > is_a primary subdivision of skull > part_of skull'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named among the 14 facial bones
+- type: part_of
+  from: ag:optic_canal
+  to: ag:sphenoid_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005745 -> UBERON:0001677: part_of orbitosphenoid > part_of sphenoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: optic canal, sphenoid
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sphenoid, per Figure 7.10 caption
+- type: part_of
+  from: ag:superior_orbital_fissure
+  to: ag:sphenoid_bone
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: between the lesser and greater wings of the sphenoid
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sphenoid, per Figure 7.10 caption
+- type: part_of
+  from: ag:foramen_rotundum
+  to: ag:sphenoid_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005446 -> UBERON:0001677: part_of sphenoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sphenoid, per Figure 7.10 caption
+- type: part_of
+  from: ag:foramen_ovale
+  to: ag:sphenoid_bone
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sphenoid, per Figure 7.10 caption
+- type: part_of
+  from: ag:foramen_spinosum
+  to: ag:sphenoid_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0016492 -> UBERON:0001677: part_of sphenoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sphenoid, per Figure 7.10 caption
+- type: part_of
+  from: ag:carotid_canal
+  to: ag:temporal_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0006668 -> UBERON:0001678: part_of temporal bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: carotid canal in the temporal bone
+- type: part_of
+  from: ag:internal_acoustic_meatus
+  to: ag:temporal_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:53163 -> FMA:52737: regional_part_of Petromastoid part of temporal bone > regional_part_of Temporal
+      bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: petrous ridge of the temporal bone
+- type: part_of
+  from: ag:stylomastoid_foramen
+  to: ag:temporal_bone
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: between the styloid and mastoid processes of the temporal bone
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:hypoglossal_canal
+  to: ag:occipital_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0006682 -> UBERON:0001676: part_of occipital bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: hypoglossal canal, occipital
+- type: part_of
+  from: ag:foramen_magnum
+  to: ag:occipital_bone
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: foramen magnum in the occipital bone
+- type: part_of
+  from: ag:cribriform_plate
+  to: ag:ethmoid_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52890 -> FMA:52740: regional_part_of Ethmoid'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0004546 -> UBERON:0001679: part_of ethmoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cribriform plate of the ethmoid
+- type: part_of
+  from: ag:supraorbital_foramen
+  to: ag:frontal_bone
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: frontal bone section
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:infraorbital_foramen
+  to: ag:maxilla
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0018407 -> UBERON:0002397: part_of maxilla'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior maxilla below the orbit
+- type: part_of
+  from: ag:mental_foramen
+  to: ag:mandible
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0006812 -> UBERON:0001684: part_of mandible'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: mental foramen of the mandible
+- type: passes_through
+  from: ag:middle_meningeal_artery
+  to: ag:foramen_spinosum
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''middle meningeal artery and vein, and the meningeal branch of CN V'''
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Middle Cranial Fossa, StatPearls article 36656
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''entry point for an important artery that supplies the covering layers surrounding the brain'' (described,
+      not named)'
+- type: passes_through
+  from: ag:internal_carotid_artery
+  to: ag:carotid_canal
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Middle Cranial Fossa, StatPearls article 36656
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''one of the major arteries that supplies the brain'' (described, not named)'
+- type: passes_through
+  from: ag:ophthalmic_artery
+  to: ag:optic_canal
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''optic nerve (CN II) and ophthalmic artery'''
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Middle Cranial Fossa, StatPearls article 36656
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: OpenStax 7.2 instead describes the artery to the eyeball as passing through the superior orbital
+    fissure; StatPearls places the ophthalmic artery in the optic canal.
+  review_note: Both checked citations are StatPearls (one group).
+- type: passes_through
+  from: ag:vertebral_artery
+  to: ag:foramen_magnum
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''paired vertebral arteries'''
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:spinal_cord
+  to: ag:foramen_magnum
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''provides for passage of the spinal cord'''
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Skull Foramen, StatPearls article 56569
+    note: Names the medulla, not the spinal cord, so it does not count as support here.
+  confidence_note: OpenStax says the spinal cord passes through; StatPearls names the medulla.
+  review_note: Only OpenStax names the spinal cord here.
+- type: passes_through
+  from: ag:internal_jugular_vein
+  to: ag:jugular_foramen
+  status: verified
+  citations:
+  - source: statpearls
+    locator: 'Anatomy, Head and Neck: Jugular Foramen, StatPearls article 36073'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: '''the internal jugular veins, which drain blood from the brain'''
+  - source: openstax-ap2e
+    locator: Ch. 7.2 The Skull
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: exit point for the venous return from the brain (vein not named)
+- type: branch_of
+  from: ag:middle_meningeal_artery
+  to: ag:maxillary_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:49711 branch_of FMA:49675 Maxillary artery
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: FMA only; needs a text source.
+- type: branch_of
+  from: ag:ophthalmic_artery
+  to: ag:internal_carotid_artery
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:49868 branch_of FMA:3947
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: FMA only; needs a text source.

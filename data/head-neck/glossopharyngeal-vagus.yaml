@@ -225,18 +225,22 @@ nodes:
       checked_by: claude
     note: Both citations are StatPearls (one independence group).
   - key: lesion_sign
-    value: Bilateral injury can cause complete loss of airway protection and aspiration risk; unilateral injury
-      does not usually cause hoarseness (per StatPearls).
-    status: disputed
+    value: Unilateral injury or compression causes hoarseness. Bilateral injury can cause loss of airway protection
+      and aspiration.
+    status: verified
     citations:
+    - source: first-aid-step1-2026
+      locator: Recurrent laryngeal nerve compression (checked by Nathan)
+      checked_on: '2026-12-18'
+      checked_by: human:nathan
+      note: Compression of one recurrent laryngeal nerve is expected to cause hoarseness.
     - source: statpearls
       locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
       checked_on: '2026-12-17'
       checked_by: claude
-      note: Injury section
-    confidence_note: 'Sources disagree on unilateral injury: StatPearls (Laryngeal Nerves) says it does not usually
-      cause hoarseness, while hoarseness is widely taught as the classic sign. Not yet checked against First Aid
-      or Gray''s.'
+      note: Supports the bilateral finding; differs on unilateral hoarseness (see confidence_note).
+    confidence_note: StatPearls (Laryngeal Nerves) says unilateral injury does not usually cause hoarseness. First
+      Aid says unilateral compression causes hoarseness; this dataset follows First Aid (Nathan's review, 2026-12-18).
 - id: ag:levator_veli_palatini
   kind: structure
   subtype: muscle
