@@ -107,6 +107,8 @@ export function buildQuestions(ds: Dataset, node: GraphNode, filter: ConfidenceF
     const id = `${type}:${outgoing ? 'out' : 'in'}`;
     let prompt = expected.length > 1 ? many : one;
     if (id === 'innervated_by:in' && expected.every((f) => f.node.subtype === 'muscle')) prompt = expected.length > 1 ? 'Which muscles does it innervate?' : 'Which muscle does it innervate?';
+    const OPENINGS = ['foramen', 'canal', 'fissure', 'meatus'];
+    if (id === 'part_of:in' && expected.every((f) => OPENINGS.includes(f.node.subtype ?? ''))) prompt = expected.length > 1 ? 'Which foramina and openings are in it?' : 'Which opening is in it?';
     qs.push({ id, kind: 'list', prompt, expected, extra: facts.filter((f) => !ok(f.confidence)), openEnded: OPEN_ENDED.has(id) });
   }
   for (const a of node.attributes ?? []) {

@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { LAYERS, type Layer } from './data';
+import type { Pin, Pins } from './pins';
 import type { ConfidenceFilter, Verdict } from './quiz';
 
 export type LayerMode = 'solid' | 'ghost' | 'hidden';
@@ -32,7 +33,10 @@ interface State {
   isolated: string[] | null; // when set, everything else is ghosted
   clipY: number | null; // cut away everything above this height
   preset: string | null;
-  myLabels: Record<string, string>; // piece labels typed in this browser, by pieceKey; not yet in the repo
+  myLabels: Record<string, string>;
+  myPins: Pins; // landmark pins placed in this browser; not yet in the repo
+  placing: string | null; // node id whose pin the next click on a bone places
+  pinNotice: string | null; // feedback on the last pin placed // piece labels typed in this browser, by pieceKey; not yet in the repo
   filter: ConfidenceFilter;
   quiz: QuizState;
   identify: IdentifyState;
@@ -45,14 +49,20 @@ interface State {
   showAll: () => void;
   unhide: (id: string) => void;
   setMyLabel: (key: string, label: string) => void;
+  setMyPin: (node: string, side: string, pin: Pin | null) => void;
 }
 
 const LABELS_KEY = 'ag-piece-labels-v1';
+const PINS_KEY = 'ag-landmark-pins-v1';
+function loadMyPins(): Pins {
+  try { return JSON.parse(localStorage.getItem(PINS_KEY) ?? '{}'); } catch { return {}; }
+}
 function loadMyLabels(): Record<string, string> {
   try { return JSON.parse(localStorage.getItem(LABELS_KEY) ?? '{}'); } catch { return {}; }
 }
 
 export const DEFAULT_LAYERS: Record<Layer, LayerMode> = {
+  landmarks: 'solid',
   bones: 'ghost', muscles: 'solid', nerves: 'solid', brain: 'ghost', senses: 'solid', vessels: 'hidden',
   organs: 'solid', ligaments: 'hidden', lymphatics: 'hidden',
 };
@@ -70,6 +80,9 @@ export const useStore = create<State>((set, get) => ({
   clipY: null,
   preset: null,
   myLabels: loadMyLabels(),
+  myPins: loadMyPins(),
+  placing: null,
+  pinNotice: null,
   filter: 'high+moderate',
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [] },
   identify: { target: null, recent: [], score: { points: 0, max: 0 } },
@@ -87,6 +100,13 @@ export const useStore = create<State>((set, get) => ({
     if (label.trim()) myLabels[key] = label.trim(); else delete myLabels[key];
     try { localStorage.setItem(LABELS_KEY, JSON.stringify(myLabels)); } catch { /* storage may be unavailable */ }
     set({ myLabels });
+  },
+  setMyPin: (node, side, pin) => {
+    const myPins: Pins = { ...get().myPins, [node]: { ...get().myPins[node] } };
+    if (pin) myPins[node][side] = pin; else delete myPins[node][side];
+    if (!Object.keys(myPins[node]).length) delete myPins[node];
+    try { localStorage.setItem(PINS_KEY, JSON.stringify(myPins)); } catch { /* storage may be unavailable */ }
+    set({ myPins });
   },
 }));
 

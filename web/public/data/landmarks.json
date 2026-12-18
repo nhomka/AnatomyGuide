@@ -1,0 +1,4 @@
+{
+  "_about": "Landmark pins for bone features that have no mesh (foramina, canals, fissures). Each pin was placed by a person clicking the model in the app's Place pin mode, never computed or guessed. Keys: dataset node id, then side ('l' = model's left, +X; 'r'; 'm' = midline). Points are model coordinates in metres. A pin stays 'candidate' until its reviewer confirms it.",
+  "pins": {}
+}

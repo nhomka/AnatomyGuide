@@ -8,9 +8,32 @@ import { Viewer, resetCamera } from './Viewer';
 import { PRESETS, applyPreset } from './presets';
 import { CopyLabels, PieceInfo, meshName } from './Pieces';
 import { Identify } from './Identify';
+import { Landmarks } from './Landmarks';
+import { pinId, sideOf, withPins } from './pins';
+import type { PlaceHandler } from './Viewer';
 
-export function App({ ds }: { ds: Dataset }) {
+export function App({ ds: base }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
+  const myPins = useStore((s) => s.myPins);
+  // Landmark pins become marker meshes: the repo's pins, then any placed in this browser.
+  const ds = useMemo(() => withPins(base, base.pinFile, myPins), [base, myPins]);
+  const onPlace: PlaceHandler = (meshId, point, normal) => {
+    const st = useStore.getState();
+    const node = st.placing;
+    if (!node) return;
+    const side = sideOf(point[0]);
+    st.setMyPin(node, side, { point, ...(normal ? { normal } : {}), on: meshId.replace(/\.(l|r)$/, ''), status: 'candidate', by: 'you' });
+    // Check the click against the dataset: a feature should be on the bone it is part of.
+    const bones = (ds.out.get(node) ?? []).filter((e) => e.type === 'part_of').map((e) => e.to);
+    const clicked = ds.meshLinks.get(meshId)?.node;
+    const sideName = side === 'l' ? 'left' : side === 'r' ? 'right' : 'midline';
+    const where = clicked ? ds.nodes.get(clicked)!.name : meshId.replace(/\.(l|r)$/, '');
+    const notice = bones.length && clicked && !bones.includes(clicked)
+      ? `Placed on the ${where} (${sideName}), but the dataset says the ${ds.nodes.get(node)!.name} is part of the ${bones.map((b) => ds.nodes.get(b)?.name).join(' or ')}. Check it, or place it again.`
+      : `Placed on the ${where} (${sideName}).`;
+    st.set({ placing: null, pinNotice: notice });
+    st.select(node, pinId(node, side));
+  };
   const onPick = (meshId: string, alt: boolean) => {
     const st = useStore.getState();
     if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
@@ -29,7 +52,7 @@ export function App({ ds }: { ds: Dataset }) {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
       const st = useStore.getState();
-      if (e.key === 'Escape') st.showAll();
+      if (e.key === 'Escape') { if (st.placing) { st.set({ placing: null }); return; } st.showAll(); }
       if (st.mode !== 'explore') return;
       const sel = selectionMeshes(ds);
       if (!sel.length) return;
@@ -50,9 +73,9 @@ export function App({ ds }: { ds: Dataset }) {
         </nav>
       </header>
       <main>
-        <aside className="left"><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Gaps ds={ds} /></aside>
+        <aside className="left"><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
-          <Viewer ds={ds} onPick={onPick} />
+          <Viewer ds={ds} onPick={onPick} onPlace={onPlace} />
           <Loading />
           <HoverName ds={ds} />
           <button className="reset" onClick={resetCamera}>Reset view</button>
@@ -91,7 +114,7 @@ function HoverName({ ds }: { ds: Dataset }) {
 export const prettyMesh = (id: string) => id.replace(/\.l$/, ' (left)').replace(/\.r$/, ' (right)');
 
 const MODES: LayerMode[] = ['solid', 'ghost', 'hidden'];
-const LAYER_LABEL: Record<string, string> = { senses: 'Eye and ear', brain: 'Brain' };
+const LAYER_LABEL: Record<string, string> = { senses: 'Eye and ear', brain: 'Brain', landmarks: 'Landmark pins' };
 function LayerPanel({ ds }: { ds: Dataset }) {
   const layers = useStore((s) => s.layers);
   const setLayer = useStore((s) => s.setLayer);
@@ -196,6 +219,15 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
   const reviewed = links.every((l) => l.mapping_status === 'verified');
   const method = links[0].mapping_method;
+  if (method === 'pin') {
+    const bys = [...new Set(meshes.map((m) => ds.pins[node]?.[m.endsWith('.l') ? 'l' : m.endsWith('.r') ? 'r' : 'm']?.by).filter(Boolean))];
+    return (
+      <div className="mapping">
+        <span className={`badge ${reviewed ? 'high' : 'unreviewed'}`}>{reviewed ? 'Pin position reviewed' : 'Pin position not yet reviewed'}</span>
+        <span className="muted"> Model: a landmark pin placed by hand ({links.map((l) => l.side).join(', ')}{bys.length ? `; placed by ${bys.join(', ')}` : ''}).</span>
+      </div>
+    );
+  }
   const how = method === 'name-parts' ? 'drawn from its named parts' : 'matched by name';
   return (
     <div className="mapping">

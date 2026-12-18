@@ -62,7 +62,7 @@ export interface MeshLink {
   fma: string | null;
   side: 'left' | 'right' | 'midline';
   file: ModelFile;
-  mapping_method: 'name-exact' | 'name-plus-muscle' | 'name-parts';
+  mapping_method: 'name-exact' | 'name-plus-muscle' | 'name-parts' | 'pin';
   mapping_status: 'candidate' | 'verified' | 'rejected';
   note?: string;
 }
@@ -77,7 +77,7 @@ export interface MeshInfo {
   max: [number, number, number];
 }
 
-export const LAYERS = ['bones', 'muscles', 'nerves', 'brain', 'senses', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
+export const LAYERS = ['landmarks', 'bones', 'muscles', 'nerves', 'brain', 'senses', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
 export type Layer = (typeof LAYERS)[number];
 export const FILES = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
 export type ModelFile = (typeof FILES)[number];
@@ -111,6 +111,8 @@ export interface Dataset {
   meshNames: Map<string, MeshName>; // by source mesh name (no side or piece suffix)
   latinByNode: Map<string, MeshName>; // dataset node -> FMA names, where a mesh name matched the node's own FMA id
   unmapped: { node: string; name: string; subtype: string | null }[];
+  pins: import('./pins').Pins; // landmark pins in use, by node and side
+  pinFile: import('./pins').Pins; // the repo's pins (data/landmarks.json)
   meshSource: { repo: string; commit: string };
 }
 
@@ -163,6 +165,8 @@ export function buildDataset(
     meshNames: new Map(Object.entries(meshNames.names)),
     latinByNode: latin,
     unmapped: gaps.unmapped,
+    pins: {},
+    pinFile: {},
     meshSource: meshMap.source,
   };
 }
@@ -195,15 +199,16 @@ function groupsByLayer(meshes: MeshInfo[]) {
 
 export async function loadDataset(): Promise<Dataset> {
   const base = import.meta.env.BASE_URL;
-  const [graph, meshMap, meshes, gaps, labels, names] = await Promise.all([
+  const [graph, meshMap, meshes, gaps, labels, names, pinFile] = await Promise.all([
     getJSON<Parameters<typeof buildDataset>[0]>(`${base}data/graph.json`),
     getJSON<Parameters<typeof buildDataset>[1]>(`${base}data/mesh-map.json`),
     getJSON<MeshInfo[]>(`${base}models/head-neck/meshes.json`),
     getJSON<Parameters<typeof buildDataset>[3]>(`${base}data/mesh-gaps.json`),
     getJSON<PartLabels>(`${base}data/part-labels.json`),
     getJSON<MeshNames>(`${base}data/mesh-names.json`).catch(() => ({ names: {} })),
+    getJSON<import('./pins').PinFile>(`${base}data/landmarks.json`).catch(() => ({ pins: {} })),
   ]);
-  return buildDataset(graph, meshMap, meshes, gaps, labels, names);
+  return { ...buildDataset(graph, meshMap, meshes, gaps, labels, names), pinFile: pinFile.pins };
 }
 
 /** Is `node` the target, or a branch or part of it (directly or further down)? */

@@ -7,7 +7,7 @@ export interface Preset {
   id: string;
   name: string;
   note: string;
-  layers: Partial<Record<Layer, LayerMode>>; // unlisted layers are hidden
+  layers: Partial<Record<Layer, LayerMode>>; // unlisted layers are hidden, except landmark pins, which stay shown
   groups?: Partial<Record<Layer, string[]>>; // only these groups of a layer are shown
   clipY?: number; // cut away everything above this height (metres, model space)
   dir: [number, number, number]; // camera direction from the focus (+x model's left, +y up, +z front)
@@ -72,7 +72,7 @@ export const PRESETS: Preset[] = [
 ];
 
 export function applyPreset(ds: Dataset, p: Preset) {
-  const layers = Object.fromEntries(Object.keys(DEFAULT_LAYERS).map((l) => [l, p.layers[l as Layer] ?? 'hidden'])) as Record<Layer, LayerMode>;
+  const layers = Object.fromEntries(Object.keys(DEFAULT_LAYERS).map((l) => [l, p.layers[l as Layer] ?? (l === 'landmarks' ? 'solid' : 'hidden')])) as Record<Layer, LayerMode>;
   const hiddenGroups: string[] = [];
   for (const [layer, keep] of Object.entries(p.groups ?? {}) as [Layer, string[]][]) {
     for (const g of ds.groups.get(layer) ?? []) if (!keep.includes(g)) hiddenGroups.push(`${layer}/${g}`);

@@ -111,3 +111,18 @@ describe('Latin names and search', () => {
     }
   });
 });
+
+describe('landmark pins', () => {
+  it('a pin makes a bone feature a studyable structure', async () => {
+    const { withPins, pinId } = await import('./pins');
+    const { quizPool } = await import('./quiz');
+    const node = 'ag:foramen_ovale';
+    expect(quizPool(ds, 'all').some((n) => n.id === node)).toBe(false);
+    const d2 = withPins(ds, { [node]: { l: { point: [0.02, 1.6, 0.01], status: 'candidate', by: 'test' } } });
+    expect(d2.meshesByNode.get(node)).toEqual([pinId(node, 'l')]);
+    expect(d2.meshLinks.get('pin:ag:foramen_ovale.l')?.side).toBe('left');
+    expect(quizPool(d2, 'all').some((n) => n.id === node)).toBe(true);
+    expect(d2.unmapped.some((u) => u.node === node)).toBe(false);
+    expect(ds.meshesByNode.has(node)).toBe(false); // the original is untouched
+  });
+});
