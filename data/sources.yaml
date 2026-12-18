@@ -112,3 +112,12 @@ sources:
     independence_group: openstax
     access: open
     notes: Same independence group as the 2nd edition. Used where the 1st-edition page was the one read (Ch. 11.3 muscle tables).
+  - id: radiopaedia
+    title: Radiopaedia.org
+    publisher: Radiopaedia Australia Pty Ltd
+    url: https://radiopaedia.org/
+    license: CC BY-NC-SA 3.0
+    kind: review_article
+    independence_group: radiopaedia
+    access: open
+    notes: Editor-reviewed open radiology and anatomy reference. Locator holds the article id. Added 2026-12-18 to back laryngeal muscle actions.

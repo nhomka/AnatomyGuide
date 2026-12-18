@@ -113,6 +113,10 @@ review_note instead.
 - 2026-12-18 (Nathan, checking First Aid): unilateral recurrent laryngeal
   nerve compression causes hoarseness. Now verified, with a confidence note
   that StatPearls differs.
+- 2026-12-18 (Nathan): cervical plexus roots C1-C5 (C5 via the phrenic nerve;
+  sources vary); nasociliary nerve from V1; inferior alveolar nerve from V3;
+  cavernous sinus contains the ICA and CN III, IV, VI, V1, V2. Radiopaedia
+  added as an open source to back laryngeal muscle actions.
 
 ## Workflow for a content batch
 
