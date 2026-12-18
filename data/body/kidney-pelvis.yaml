@@ -1334,6 +1334,16 @@ nodes:
     locator: UBERON:0014437 xref FMA:16914
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: The line joining the iliac crests (Tuffier line) usually crosses the L4 spinous process, a landmark for
+      lumbar puncture.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Lumbar Puncture, StatPearls article 24460
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:anterior_superior_iliac_spine
   kind: structure
   subtype: bone_feature
