@@ -1,6 +1,11 @@
 {
  "unmapped": [
   {
+   "node": "ag:angle_of_mandible",
+   "name": "Angle of mandible",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:ansa_cervicalis",
    "name": "Ansa cervicalis",
    "subtype": "nerve"
@@ -9,6 +14,11 @@
    "node": "ag:auriculotemporal_nerve",
    "name": "Auriculotemporal nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:body_of_hyoid",
+   "name": "Body of hyoid bone",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:buccal_branch_of_facial_nerve",
@@ -76,6 +86,16 @@
    "subtype": "artery"
   },
   {
+   "node": "ag:condylar_process_of_mandible",
+   "name": "Condylar process of mandible",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:coronoid_process_of_mandible",
+   "name": "Coronoid process of mandible",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:cribriform_plate",
    "name": "Cribriform plate",
    "subtype": "bone_feature"
@@ -99,6 +119,11 @@
    "node": "ag:digastric",
    "name": "Digastric",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:digastric_fossa",
+   "name": "Digastric fossa",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:external_laryngeal_nerve",
@@ -151,6 +176,11 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:greater_horn_of_hyoid",
+   "name": "Greater horn of hyoid bone",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:greater_palatine_nerve",
    "name": "Greater palatine nerve",
    "subtype": "nerve_branch"
@@ -161,6 +191,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:greater_wing_of_sphenoid",
+   "name": "Greater wing of sphenoid",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:hypoglossal_canal",
    "name": "Hypoglossal canal",
    "subtype": "canal"
@@ -169,6 +204,11 @@
    "node": "ag:inferior_laryngeal_artery",
    "name": "Inferior laryngeal artery",
    "subtype": "artery"
+  },
+  {
+   "node": "ag:inferior_mental_spine",
+   "name": "Inferior mental spine",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:inferior_thyroid_vein",
@@ -216,6 +256,11 @@
    "subtype": "organ"
   },
   {
+   "node": "ag:lateral_pterygoid_plate",
+   "name": "Lateral plate of pterygoid process",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:lesser_occipital_nerve",
    "name": "Lesser occipital nerve",
    "subtype": "nerve"
@@ -256,6 +301,21 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:mastoid_notch",
+   "name": "Mastoid notch",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:mastoid_process",
+   "name": "Mastoid process",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:maxillary_tuberosity",
+   "name": "Maxillary tuberosity",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:mental_foramen",
    "name": "Mental foramen",
    "subtype": "foramen"
@@ -271,6 +331,11 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:mylohyoid_line",
+   "name": "Mylohyoid line",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:nasociliary_nerve",
    "name": "Nasociliary nerve",
    "subtype": "nerve_branch"
@@ -284,6 +349,11 @@
    "node": "ag:nerve_to_stapedius",
    "name": "Nerve to stapedius",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:oblique_line_of_thyroid_cartilage",
+   "name": "Oblique line of thyroid cartilage",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:optic_canal",
@@ -341,6 +411,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:pterygoid_fovea",
+   "name": "Pterygoid fovea",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:pterygoid_plexus",
    "name": "Pterygoid venous plexus",
    "subtype": "vein"
@@ -349,6 +424,11 @@
    "node": "ag:pterygopalatine_ganglion",
    "name": "Pterygopalatine ganglion",
    "subtype": "ganglion"
+  },
+  {
+   "node": "ag:ramus_of_mandible",
+   "name": "Ramus of mandible",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:recurrent_laryngeal_nerve",
@@ -381,9 +461,19 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:sternum",
+   "name": "Sternum",
+   "subtype": "bone"
+  },
+  {
    "node": "ag:styloglossus",
    "name": "Styloglossus",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:styloid_process",
+   "name": "Styloid process of temporal bone",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:stylomastoid_foramen",
@@ -399,6 +489,11 @@
    "node": "ag:superior_laryngeal_nerve",
    "name": "Superior laryngeal nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:superior_nuchal_line",
+   "name": "Superior nuchal line",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:superior_orbital_fissure",
@@ -424,6 +519,11 @@
    "node": "ag:temporal_branch_of_facial_nerve",
    "name": "Temporal branch of facial nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:temporal_fossa",
+   "name": "Temporal fossa",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:tensor_tympani",
@@ -454,6 +554,11 @@
    "node": "ag:vocal_fold",
    "name": "Vocal fold",
    "subtype": "mucosa"
+  },
+  {
+   "node": "ag:zygomatic_arch",
+   "name": "Zygomatic arch",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:zygomatic_branch_of_facial_nerve",

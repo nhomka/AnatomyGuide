@@ -50,6 +50,19 @@ export function innervates(ds: Dataset, id: string): Fact[] {
   return [...best.values()];
 }
 
+/** Muscles attached to a bone or landmark, directly or on any of its parts. One fact per muscle, a direct attachment preferred. */
+export function attachedHere(ds: Dataset, id: string, type: 'origin' | 'insertion'): Fact[] {
+  const best = new Map<string, Fact>();
+  const places = [ds.nodes.get(id)!, ...[...ds.nodes.values()].filter((n) => n.id !== id && isWithin(ds, n.id, id) === 'part')];
+  for (const place of places) for (const e of ds.in.get(place.id) ?? []) {
+    if (e.type !== type || !ds.nodes.has(e.from)) continue;
+    const f: Fact = { node: ds.nodes.get(e.from)!, edge: e, confidence: e.confidence, confidence_note: e.confidence_note, ...(place.id !== id ? { via: place } : {}) };
+    const old = best.get(f.node.id);
+    if (!old || (old.via && !f.via) || (!!old.via === !!f.via && RANK[f.confidence] > RANK[old.confidence])) best.set(f.node.id, f);
+  }
+  return [...best.values()];
+}
+
 export type Question =
   | { id: string; kind: 'list'; prompt: string; expected: Fact[]; extra: Fact[]; openEnded: boolean }
   | { id: string; kind: 'choice'; prompt: string; options: string[]; answer: string; confidence: Confidence; confidence_note?: string }
@@ -70,6 +83,10 @@ const EDGE_QUESTIONS: [string, boolean, string, string][] = [
   ['part_of', false, 'Name its part.', 'Name its parts.'],
   ['supplied_by', true, 'What is its arterial supply?', 'What is its arterial supply?'],
   ['arterial_supply', true, 'What artery supplies it?', 'Which arteries supply it?'],
+  ['origin', true, 'Where does it originate?', 'Name its origins.'],
+  ['insertion', true, 'Where does it insert?', 'Name its insertions.'],
+  ['origin', false, 'Which muscle originates here?', 'Which muscles originate here?'],
+  ['insertion', false, 'Which muscle inserts here?', 'Which muscles insert here?'],
   ['venous_drainage', true, 'Which vein drains it?', 'Which veins drain it?'],
   ['has_function', true, 'What physiological function does it serve?', 'What physiological functions does it serve?'],
   ['has_function', false, 'Which structure carries out this function?', 'Which structures carry out this function?'],
@@ -82,7 +99,7 @@ const EDGE_QUESTIONS: [string, boolean, string, string][] = [
 ];
 
 // Lists the dataset is known not to hold in full yet: answers outside them may still be right.
-const OPEN_ENDED = new Set(['tributary_of:in', 'lymphatic_drainage:in', 'innervated_by:in', 'affects:in', 'branch_of:in', 'part_of:in', 'passes_through:in']);
+const OPEN_ENDED = new Set(['origin:in', 'insertion:in', 'tributary_of:in', 'lymphatic_drainage:in', 'innervated_by:in', 'affects:in', 'branch_of:in', 'part_of:in', 'passes_through:in']);
 
 const RECALL: Record<string, string> = {
   action: 'What is its main action?',
@@ -109,6 +126,7 @@ export function buildQuestions(ds: Dataset, node: GraphNode, filter: ConfidenceF
   for (const [type, outgoing, one, many] of EDGE_QUESTIONS) {
     const edges = (outgoing ? ds.out.get(node.id) : ds.in.get(node.id))?.filter((e) => e.type === type) ?? [];
     const facts: Fact[] = type === 'innervated_by' && !outgoing ? innervates(ds, node.id)
+      : (type === 'origin' || type === 'insertion') && !outgoing ? attachedHere(ds, node.id, type)
       : edges.filter((e) => ds.nodes.has(outgoing ? e.to : e.from))
         .map((edge) => ({ edge, node: ds.nodes.get(outgoing ? edge.to : edge.from)!, confidence: edge.confidence, confidence_note: edge.confidence_note }));
     const expected = facts.filter((f) => ok(f.confidence));
