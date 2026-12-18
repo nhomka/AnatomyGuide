@@ -5,6 +5,8 @@ import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
 import { FILES, type Dataset, type Layer, type ModelFile } from './data';
 import { useStore, type LayerMode } from './store';
+import { useStudy } from './study';
+import { MASTERY_COLOR, masteryByNode, type Level } from './progress';
 
 const BASE = import.meta.env.BASE_URL;
 // Where each layer's GLB is served. A host that can't serve .glb next to the page
@@ -27,7 +29,7 @@ const HL = { piece: new THREE.Color('#ff9f1a'), selected: new THREE.Color('#2f7d
 // These hold the head and neck essentials; vessels, ligaments and lymphatics load when first shown.
 const ALWAYS_LOAD: ModelFile[] = ['bones', 'muscles', 'nerves', 'organs'];
 
-interface Entry { meshes: THREE.Mesh[]; layer: Layer; materials: THREE.MeshStandardMaterial[] }
+interface Entry { meshes: THREE.Mesh[]; layer: Layer; materials: THREE.MeshStandardMaterial[]; base?: THREE.Color[] }
 export type Registry = Map<string, Entry>;
 
 function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; registry: Registry }) {
@@ -48,10 +50,12 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
         m.userData.meshId = id;
         return mat;
       });
-      registry.set(id, { meshes, layer: ds.meshes.get(id)?.layer ?? file, materials });
+      registry.set(id, { meshes, layer: ds.meshes.get(id)?.layer ?? file, materials, base: materials.map((m) => m.color.clone()) });
     });
     return root;
   }, [gltf, file, ds, registry]);
+  // A layer that loads late (vessels, ligaments, lymphatics) needs styling once its meshes are registered.
+  useEffect(() => { useStore.setState((s) => ({ modelsLoaded: s.modelsLoaded + 1 })); }, [scene]);
   return <primitive object={scene} />;
 }
 
@@ -69,8 +73,17 @@ function meshMode(ds: Dataset, id: string, layer: Layer): LayerMode {
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, masteryMap, modelsLoaded } = useStore();
+  const log = useStudy((s) => s.log);
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
+  // Mastery map: each structure in its mastery colour, meshes outside the dataset dimmed. Never while being quizzed.
+  const tint = useMemo(() => {
+    if (!masteryMap || (mode !== 'explore' && mode !== 'progress')) return null;
+    const m = masteryByNode(log);
+    const colors = { strong: new THREE.Color(MASTERY_COLOR.strong), shaky: new THREE.Color(MASTERY_COLOR.shaky), weak: new THREE.Color(MASTERY_COLOR.weak), unseen: new THREE.Color(MASTERY_COLOR.unseen) };
+    const dim = new THREE.Color('#3b4048');
+    return (id: string) => { const node = ds.meshLinks.get(id)?.node; return node ? colors[(m.get(node)?.level ?? 'unseen') as Level] : dim; };
+  }, [masteryMap, mode, log, ds]);
   useEffect(() => {
     const answerMeshes = new Set(quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
     const wrongMesh = mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
@@ -96,7 +109,9 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
       // Highlighted structures are drawn "x-ray" style, on top of whatever covers them.
       const xray = !!forceShow;
       e.meshes.forEach((m) => { m.visible = visible; m.renderOrder = xray ? 10 : ghost ? 5 : 0; });
-      for (const mat of e.materials) {
+      const t = tint ? tint(id) : null;
+      for (const [i, mat] of e.materials.entries()) {
+        if (t) mat.color.copy(t); else if (e.base?.[i]) mat.color.copy(e.base[i]);
         mat.transparent = ghost || xray;
         mat.opacity = ghost ? 0.13 : xray ? 0.92 : 1;
         mat.depthWrite = !ghost && !xray;
@@ -110,7 +125,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
         mat.needsUpdate = true;
       }
     }
-  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, plane]);
+  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, plane, tint, modelsLoaded]);
   return null;
 }
 

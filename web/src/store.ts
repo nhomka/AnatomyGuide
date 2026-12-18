@@ -2,6 +2,7 @@ import { create } from 'zustand';
 import { LAYERS, type Layer } from './data';
 import type { Pin, Pins } from './pins';
 import type { ConfidenceFilter, Verdict } from './quiz';
+import type { StudySet } from './topics';
 
 export type LayerMode = 'solid' | 'ghost' | 'hidden';
 
@@ -11,15 +12,17 @@ interface QuizState {
   revealed: boolean;
   score: { right: number; tries: number };
   recent: string[];
+  shownAt: number; // when the current question appeared, for answer timing
 }
 
 export interface IdentifyState {
   target: string | null;
   recent: string[];
+  shownAt: number;
   score: { points: number; max: number };
 }
 
-export type Mode = 'explore' | 'quiz' | 'identify';
+export type Mode = 'explore' | 'quiz' | 'identify' | 'progress';
 
 interface State {
   mode: Mode;
@@ -38,6 +41,9 @@ interface State {
   placing: string | null; // node id whose pin the next click on a bone places
   pinNotice: string | null; // feedback on the last pin placed // piece labels typed in this browser, by pieceKey; not yet in the repo
   filter: ConfidenceFilter;
+  studySet: StudySet; // the topic or drill list the quiz modes ask from; null = everything
+  masteryMap: boolean; // tint the model by how well each structure is known
+  modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
   set: (p: Partial<State>) => void;
@@ -85,8 +91,11 @@ export const useStore = create<State>((set, get) => ({
   placing: null,
   pinNotice: null,
   filter: 'high+moderate',
-  quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [] },
-  identify: { target: null, recent: [], score: { points: 0, max: 0 } },
+  studySet: null,
+  masteryMap: false,
+  modelsLoaded: 0,
+  quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
+  identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
   setQuiz: (p) => set({ quiz: { ...get().quiz, ...p } }),

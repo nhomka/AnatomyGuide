@@ -94,3 +94,36 @@ textarea { resize: vertical; }
 .official { margin: 6px 0; }
 .landmarks { list-style: none; padding: 0; margin: 6px 0; font-size: 13px; max-height: 260px; overflow: auto; }
 .landmarks li { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; margin: 2px 0; }
+
+/* Study progress */
+.today { display: inline-flex; align-items: center; gap: 6px; }
+.today .ring { width: 14px; height: 14px; border-radius: 50%; display: inline-block; mask: radial-gradient(circle, transparent 3px, #000 4px); -webkit-mask: radial-gradient(circle, transparent 3px, #000 4px); }
+.breakbanner { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); background: #1f2a1f; border: 1px solid #18c96466; color: var(--ink); padding: 8px 14px; border-radius: 8px; z-index: 5; display: flex; gap: 12px; align-items: center; max-width: 90%; }
+.statbar { display: flex; flex-direction: column; gap: 3px; margin-top: 6px; min-width: 120px; }
+.statbar .bar { display: flex; height: 7px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.statbar .bar span { display: block; height: 100%; }
+.statbar .strong, .lvl.strong { background: #2fbf71; }
+.statbar .shaky, .lvl.shaky { background: #f0b429; }
+.statbar .weak, .lvl.weak { background: #ff5a5a; }
+.lvl.unseen { background: #8a919c; }
+.statbar .muted { font-size: 12px; }
+.lvl { display: inline-block; font-size: 11px; font-weight: 600; color: #111; padding: 0 7px; border-radius: 99px; vertical-align: 1px; }
+.progress section { margin: 14px 0 18px; }
+.progress h3 { margin: 0 0 6px; font-size: 14px; }
+.progress h3 select { font-size: 13px; margin-left: 4px; }
+.progress .days { display: flex; gap: 3px; height: 46px; align-items: flex-end; margin: 8px 0 4px; }
+.progress .day { flex: 1; height: 100%; display: flex; align-items: flex-end; background: #ffffff08; border-radius: 3px; }
+.progress .day span { display: block; width: 100%; background: #5a84c8; border-radius: 3px; min-height: 0; }
+.progress .day.met span { background: #2fbf71; }
+.progress .settings { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+.progress .settings input[type=number] { width: 60px; }
+.progress table.topics { width: 100%; border-collapse: collapse; }
+.progress table.topics td { padding: 4px 4px 6px 0; vertical-align: top; }
+.progress table.topics td:first-child { width: 48%; }
+.progress table.topics tr.on td:first-child button { font-weight: 700; }
+.progress ul.weak { margin: 4px 0; padding-left: 18px; }
+.progress ul.weak li { margin: 2px 0; }
+.progress .legend { display: flex; gap: 6px; flex-wrap: wrap; }
+.studyset { font-size: 13px; color: var(--muted); }
+button.danger { color: var(--bad); border-color: #ff5a5a88; }
+.progress label { display: flex; gap: 6px; align-items: center; }
