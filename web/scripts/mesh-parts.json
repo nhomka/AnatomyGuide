@@ -94,5 +94,38 @@
       "Right brachiocephalic vein"
     ],
     "note": "Z-Anatomy names each side separately."
+  },
+  "ag:parathyroid_gland": {
+    "parts": [
+      "Superior parathyroid gland",
+      "Inferior parathyroid gland"
+    ],
+    "note": "Z-Anatomy models the superior and inferior glands separately; the FMA classes both as kinds of Parathyroid gland (FMA:55558, FMA:55559)."
+  },
+  "ag:cricothyroid_ligament": {
+    "parts": [
+      "Median cricothyroid ligament"
+    ],
+    "note": "Only the median (anterior) cricothyroid ligament is modelled. The FMA classes it as a kind of Cricothyroid ligament (FMA:55237 is_a FMA:55233); the lateral parts (conus elasticus) have no mesh."
+  },
+  "ag:oblique_arytenoid": {
+    "parts": [
+      "Ary-epiglottic part of oblique arytenoid muscle"
+    ],
+    "note": "Only the ary-epiglottic part is modelled (FMA:46602, a regional part of Oblique arytenoid); the oblique arytenoid proper has no mesh."
+  },
+  "ag:cricothyroid": {
+    "parts": [
+      "Oblique part of cricothyroid muscle",
+      "Straight part of cricothyroid muscle"
+    ],
+    "note": "Z-Anatomy models the oblique and straight parts separately."
+  },
+  "ag:thyroarytenoid": {
+    "parts": [
+      "External part of thyro-arytenoid muscle",
+      "Thyro-epiglottic part of thyro-arytenoid muscle"
+    ],
+    "note": "Z-Anatomy models the external and thyro-epiglottic parts; the internal part (vocalis) has no mesh."
   }
 }
