@@ -382,12 +382,111 @@
    "note": "Main septal cartilage mesh only. Z-Anatomy also has 'Lateral process of nasal septal cartilage' meshes (the upper lateral cartilages), which the FMA does not class as parts of the septal cartilage, so they are left out.",
    "file": "bones"
   },
+  "First rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "bones"
+  },
+  "First rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "bones"
+  },
   "Manubrium of sternum": {
    "node": "ag:manubrium",
    "fma": "FMA:7486",
    "side": "midline",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Atlas (C1)": {
+   "node": "ag:atlas",
+   "fma": "FMA:12519",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds the vertebra number.",
+   "file": "bones"
+  },
+  "Axis (C2)": {
+   "node": "ag:axis",
+   "fma": "FMA:12520",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds the vertebra number.",
+   "file": "bones"
+  },
+  "Vertebra C3": {
+   "node": "ag:cervical_vertebrae",
+   "fma": "FMA:9915",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "C3 to C6; C1, C2 and C7 are mapped to the atlas, axis and vertebra prominens, which are parts of this node.",
+   "file": "bones"
+  },
+  "Vertebra C4": {
+   "node": "ag:cervical_vertebrae",
+   "fma": "FMA:9915",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "C3 to C6; C1, C2 and C7 are mapped to the atlas, axis and vertebra prominens, which are parts of this node.",
+   "file": "bones"
+  },
+  "Vertebra C5": {
+   "node": "ag:cervical_vertebrae",
+   "fma": "FMA:9915",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "C3 to C6; C1, C2 and C7 are mapped to the atlas, axis and vertebra prominens, which are parts of this node.",
+   "file": "bones"
+  },
+  "Vertebra C6": {
+   "node": "ag:cervical_vertebrae",
+   "fma": "FMA:9915",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "C3 to C6; C1, C2 and C7 are mapped to the atlas, axis and vertebra prominens, which are parts of this node.",
+   "file": "bones"
+  },
+  "Vertebra C7": {
+   "node": "ag:vertebra_prominens",
+   "fma": "FMA:12525",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "C7 is the vertebra prominens.",
+   "file": "bones"
+  },
+  "Vertebra T1": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "bones"
+  },
+  "Vertebra T2": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
    "file": "bones"
   },
   "Superficial investing cervical fascia.l": {
@@ -1066,6 +1165,42 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Orbital part of orbicularis oculi.l": {
+   "node": "ag:orbicularis_oculi",
+   "fma": "FMA:46779",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the orbital and palpebral parts; the lacrimal part has no mesh.",
+   "file": "muscles"
+  },
+  "Orbital part of orbicularis oculi.r": {
+   "node": "ag:orbicularis_oculi",
+   "fma": "FMA:46779",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the orbital and palpebral parts; the lacrimal part has no mesh.",
+   "file": "muscles"
+  },
+  "Palpebral part of orbicularis oculi.l": {
+   "node": "ag:orbicularis_oculi",
+   "fma": "FMA:46779",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the orbital and palpebral parts; the lacrimal part has no mesh.",
+   "file": "muscles"
+  },
+  "Palpebral part of orbicularis oculi.r": {
+   "node": "ag:orbicularis_oculi",
+   "fma": "FMA:46779",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the orbital and palpebral parts; the lacrimal part has no mesh.",
+   "file": "muscles"
+  },
   "Zygomaticus major muscle.l": {
    "node": "ag:zygomaticus_major",
    "fma": "FMA:46810",
@@ -1077,6 +1212,180 @@
   "Zygomaticus major muscle.r": {
    "node": "ag:zygomaticus_major",
    "fma": "FMA:46810",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Iliocostalis colli muscle": {
+   "node": "ag:iliocostalis",
+   "fma": "FMA:77177",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Iliocostalis colli muscle.r": {
+   "node": "ag:iliocostalis",
+   "fma": "FMA:77177",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Longissimus capitis muscle.l": {
+   "node": "ag:longissimus",
+   "fma": "FMA:77178",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Longissimus capitis muscle.r": {
+   "node": "ag:longissimus",
+   "fma": "FMA:77178",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Longissimus colli muscle.l": {
+   "node": "ag:longissimus",
+   "fma": "FMA:77178",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Longissimus colli muscle.r": {
+   "node": "ag:longissimus",
+   "fma": "FMA:77178",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Spinalis capitis muscle.l": {
+   "node": "ag:spinalis",
+   "fma": "FMA:77179",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Spinalis capitis muscle.r": {
+   "node": "ag:spinalis",
+   "fma": "FMA:77179",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Spinalis colli muscle.l": {
+   "node": "ag:spinalis",
+   "fma": "FMA:77179",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Spinalis colli muscle.r": {
+   "node": "ag:spinalis",
+   "fma": "FMA:77179",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Splenius capitis muscle.l": {
+   "node": "ag:splenius_capitis",
+   "fma": "FMA:22653",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Splenius capitis muscle.r": {
+   "node": "ag:splenius_capitis",
+   "fma": "FMA:22653",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Multifidus colli muscle.l": {
+   "node": "ag:multifidus",
+   "fma": "FMA:22827",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Multifidus colli muscle.r": {
+   "node": "ag:multifidus",
+   "fma": "FMA:22827",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "muscles"
+  },
+  "Semispinalis colli muscle.l": {
+   "node": "ag:semispinalis",
+   "fma": "FMA:22823",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its colli and thoracis parts; Z-Anatomy has no separate semispinalis capitis mesh.",
+   "file": "muscles"
+  },
+  "Semispinalis colli muscle.r": {
+   "node": "ag:semispinalis",
+   "fma": "FMA:22823",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its colli and thoracis parts; Z-Anatomy has no separate semispinalis capitis mesh.",
+   "file": "muscles"
+  },
+  "Levator scapulae.l": {
+   "node": "ag:levator_scapulae",
+   "fma": "FMA:32519",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Levator scapulae.r": {
+   "node": "ag:levator_scapulae",
+   "fma": "FMA:32519",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Rhomboid minor muscle.l": {
+   "node": "ag:rhomboid_minor",
+   "fma": "FMA:13380",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Rhomboid minor muscle.r": {
+   "node": "ag:rhomboid_minor",
+   "fma": "FMA:13380",
    "side": "right",
    "mapping_method": "name-plus-muscle",
    "mapping_status": "candidate",
@@ -3080,6 +3389,54 @@
    "file": "nerves",
    "piece_of": "Vestibulocochlear nerve (VIII).r"
   },
+  "Inferior trunk of brachial plexus.l": {
+   "node": "ag:lower_trunk_of_brachial_plexus",
+   "fma": "FMA:65217",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Inferior trunk of brachial plexus.r": {
+   "node": "ag:lower_trunk_of_brachial_plexus",
+   "fma": "FMA:65217",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Middle trunk of brachial plexus.l": {
+   "node": "ag:middle_trunk_of_brachial_plexus",
+   "fma": "FMA:65218",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Middle trunk of brachial plexus.r": {
+   "node": "ag:middle_trunk_of_brachial_plexus",
+   "fma": "FMA:65218",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Superior trunk of brachial plexus.l": {
+   "node": "ag:upper_trunk_of_brachial_plexus",
+   "fma": "FMA:65216",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Superior trunk of brachial plexus.r": {
+   "node": "ag:upper_trunk_of_brachial_plexus",
+   "fma": "FMA:65216",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
   "Accessory nerve (XI).l#1": {
    "node": "ag:accessory_nerve",
    "fma": "FMA:6720",
@@ -3436,6 +3793,15 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Left subclavian artery": {
+   "node": "ag:subclavian_artery",
+   "fma": "FMA:3951",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
+   "file": "vessels"
+  },
   "Ascending pharyngeal artery.r": {
    "node": "ag:ascending_pharyngeal_artery",
    "fma": "FMA:49497",
@@ -3538,6 +3904,15 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Right subclavian artery": {
+   "node": "ag:subclavian_artery",
+   "fma": "FMA:3951",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
    "file": "vessels"
   },
   "Inferior petrosal sinus.l": {
@@ -4034,6 +4409,158 @@
    "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included.",
    "file": "ligaments"
   },
+  "Intervertebral disc C2-C3": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc C3-C4": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc C4-C5": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc C5-C6": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc C6-C7": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc C7-T1": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc T1-T2": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Intervertebral disc T2-T3": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus C2-C3": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus C3-C4": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus C4-C5": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus C5-C6": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus C6-C7": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus C7-T1": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus T1-T2": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nucleus pulposus T2-T3": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "ligaments"
+  },
+  "Nuchal ligament": {
+   "node": "ag:ligamentum_nuchae",
+   "fma": "FMA:13427",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "ligaments"
+  },
   "Median cricothyroid ligament": {
    "node": "ag:cricothyroid_ligament",
    "fma": "FMA:55233",
@@ -4202,6 +4729,5201 @@
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "lymphatics"
+  },
+  "Fifth metatarsal bone.l": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Fifth metatarsal bone.r": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "First metatarsal bone.l": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "First metatarsal bone.r": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Fourth metatarsal bone.l": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Fourth metatarsal bone.r": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Second metatarsal bone.l": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Second metatarsal bone.r": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Third metatarsal bone.l": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Third metatarsal bone.r": {
+   "node": "ag:metatarsal_bones",
+   "fma": "FMA:24492",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metatarsals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fifth finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fifth finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of first finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of first finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fourth finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fourth finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of second finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of second finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of third finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of third finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fifth finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fifth finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fourth finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fourth finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of second finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of second finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of third finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of third finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fifth finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fifth finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of first finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of first finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fourth finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fourth finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of second finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of second finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of third finger of foot.l": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of third finger of foot.r": {
+   "node": "ag:phalanges_of_foot",
+   "fma": "FMA:24493",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Calcaneus.l": {
+   "node": "ag:calcaneus",
+   "fma": "FMA:24496",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Calcaneus.r": {
+   "node": "ag:calcaneus",
+   "fma": "FMA:24496",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Cuboid bone.l": {
+   "node": "ag:cuboid",
+   "fma": "FMA:24527",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Cuboid bone.r": {
+   "node": "ag:cuboid",
+   "fma": "FMA:24527",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Intermediate cuneiform bone.l": {
+   "node": "ag:intermediate_cuneiform",
+   "fma": "FMA:24519",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Intermediate cuneiform bone.r": {
+   "node": "ag:intermediate_cuneiform",
+   "fma": "FMA:24519",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Lateral cuneiform bone.l": {
+   "node": "ag:lateral_cuneiform",
+   "fma": "FMA:24520",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Lateral cuneiform bone.r": {
+   "node": "ag:lateral_cuneiform",
+   "fma": "FMA:24520",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Medial cuneiform bone.l": {
+   "node": "ag:medial_cuneiform",
+   "fma": "FMA:24518",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Medial cuneiform bone.r": {
+   "node": "ag:medial_cuneiform",
+   "fma": "FMA:24518",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Navicular bone.l": {
+   "node": "ag:navicular_bone_of_foot",
+   "fma": "FMA:24499",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's 'Navicular bone' is in the foot (the hand's is named Scaphoid bone).",
+   "file": "body-bones"
+  },
+  "Navicular bone.r": {
+   "node": "ag:navicular_bone_of_foot",
+   "fma": "FMA:24499",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's 'Navicular bone' is in the foot (the hand's is named Scaphoid bone).",
+   "file": "body-bones"
+  },
+  "Talus.l": {
+   "node": "ag:talus",
+   "fma": "FMA:9708",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Talus.r": {
+   "node": "ag:talus",
+   "fma": "FMA:9708",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Femur.l": {
+   "node": "ag:femur",
+   "fma": "FMA:9611",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Femur.r": {
+   "node": "ag:femur",
+   "fma": "FMA:9611",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Fibula.l": {
+   "node": "ag:fibula",
+   "fma": "FMA:24479",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Fibula.r": {
+   "node": "ag:fibula",
+   "fma": "FMA:24479",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Patella.l": {
+   "node": "ag:patella",
+   "fma": "FMA:24485",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Patella.r": {
+   "node": "ag:patella",
+   "fma": "FMA:24485",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Tibia.l": {
+   "node": "ag:tibia",
+   "fma": "FMA:24476",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Tibia.r": {
+   "node": "ag:tibia",
+   "fma": "FMA:24476",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Hip bone.l": {
+   "node": "ag:hip_bone",
+   "fma": "FMA:16585",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Hip bone.r": {
+   "node": "ag:hip_bone",
+   "fma": "FMA:16585",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Capitate bone.l": {
+   "node": "ag:capitate",
+   "fma": "FMA:23727",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Capitate bone.r": {
+   "node": "ag:capitate",
+   "fma": "FMA:23727",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fifth finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fifth finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of first finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of first finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fourth finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of fourth finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of second finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of second finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of third finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Distal phalanx of third finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Fifth metacarpal bone.l": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Fifth metacarpal bone.r": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "First metacarpal bone.l": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "First metacarpal bone.r": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Fourth metacarpal bone.l": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Fourth metacarpal bone.r": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Hamate bone.l": {
+   "node": "ag:hamate",
+   "fma": "FMA:23730",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Hamate bone.r": {
+   "node": "ag:hamate",
+   "fma": "FMA:23730",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Humerus.l": {
+   "node": "ag:humerus",
+   "fma": "FMA:13303",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Humerus.r": {
+   "node": "ag:humerus",
+   "fma": "FMA:13303",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Lunate bone.l": {
+   "node": "ag:lunate",
+   "fma": "FMA:23712",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Lunate bone.r": {
+   "node": "ag:lunate",
+   "fma": "FMA:23712",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fifth finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fifth finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fourth finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of fourth finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of second finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of second finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of third finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Middle phalanx of third finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Pisiform bone.l": {
+   "node": "ag:pisiform",
+   "fma": "FMA:23718",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Pisiform bone.r": {
+   "node": "ag:pisiform",
+   "fma": "FMA:23718",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fifth finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fifth finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of first finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of first finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fourth finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of fourth finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of second finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of second finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of third finger of hand.l": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Proximal phalanx of third finger of hand.r": {
+   "node": "ag:phalanges_of_hand",
+   "fma": "FMA:23914",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx).",
+   "file": "body-bones"
+  },
+  "Radius.l": {
+   "node": "ag:radius",
+   "fma": "FMA:23463",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Radius.r": {
+   "node": "ag:radius",
+   "fma": "FMA:23463",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Scaphoid bone.l": {
+   "node": "ag:scaphoid",
+   "fma": "FMA:23709",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Scaphoid bone.r": {
+   "node": "ag:scaphoid",
+   "fma": "FMA:23709",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Second metacarpal bone.l": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Second metacarpal bone.r": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Third metacarpal bone.l": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Third metacarpal bone.r": {
+   "node": "ag:metacarpal_bones",
+   "fma": "FMA:9612",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The five metacarpals, modelled separately.",
+   "file": "body-bones"
+  },
+  "Trapezium bone.l": {
+   "node": "ag:trapezium",
+   "fma": "FMA:23721",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Trapezium bone.r": {
+   "node": "ag:trapezium",
+   "fma": "FMA:23721",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Trapezoid bone.l": {
+   "node": "ag:trapezoid",
+   "fma": "FMA:23724",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Trapezoid bone.r": {
+   "node": "ag:trapezoid",
+   "fma": "FMA:23724",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Triquetrum bone.l": {
+   "node": "ag:triquetrum",
+   "fma": "FMA:23715",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Triquetrum bone.r": {
+   "node": "ag:triquetrum",
+   "fma": "FMA:23715",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy adds 'bone' to the name.",
+   "file": "body-bones"
+  },
+  "Ulna.l": {
+   "node": "ag:ulna",
+   "fma": "FMA:23466",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Ulna.r": {
+   "node": "ag:ulna",
+   "fma": "FMA:23466",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Eighth rib.l": {
+   "node": "ag:false_rib",
+   "fma": "FMA:7594",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only.",
+   "file": "body-bones"
+  },
+  "Eighth rib.r": {
+   "node": "ag:false_rib",
+   "fma": "FMA:7594",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only.",
+   "file": "body-bones"
+  },
+  "Eleventh rib.l": {
+   "node": "ag:floating_rib",
+   "fma": "FMA:7595",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 11 and 12.",
+   "file": "body-bones"
+  },
+  "Eleventh rib.r": {
+   "node": "ag:floating_rib",
+   "fma": "FMA:7595",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 11 and 12.",
+   "file": "body-bones"
+  },
+  "Twelfth rib.l": {
+   "node": "ag:floating_rib",
+   "fma": "FMA:7595",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 11 and 12.",
+   "file": "body-bones"
+  },
+  "Twelfth rib.r": {
+   "node": "ag:floating_rib",
+   "fma": "FMA:7595",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 11 and 12.",
+   "file": "body-bones"
+  },
+  "Ninth rib.l": {
+   "node": "ag:false_rib",
+   "fma": "FMA:7594",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only.",
+   "file": "body-bones"
+  },
+  "Ninth rib.r": {
+   "node": "ag:false_rib",
+   "fma": "FMA:7594",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only.",
+   "file": "body-bones"
+  },
+  "Tenth rib.l": {
+   "node": "ag:false_rib",
+   "fma": "FMA:7594",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only.",
+   "file": "body-bones"
+  },
+  "Tenth rib.r": {
+   "node": "ag:false_rib",
+   "fma": "FMA:7594",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only.",
+   "file": "body-bones"
+  },
+  "Fifth rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Fifth rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Fourth rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Fourth rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Second rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Second rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Seventh rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Seventh rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Sixth rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Sixth rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Third rib.l": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Third rib.r": {
+   "node": "ag:true_rib",
+   "fma": "FMA:7592",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Ribs 1 to 7.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of eighth rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of eighth rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of fifth rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of fifth rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of first rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of first rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of fourth rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of fourth rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of ninth rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of ninth rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of second rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of second rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of seventh rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of seventh rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of sixth rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of sixth rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of tenth rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of tenth rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of third rib.l": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Costal cartilage of third rib.r": {
+   "node": "ag:costal_cartilage",
+   "fma": "FMA:7591",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Costal cartilages of ribs 1 to 10, modelled separately.",
+   "file": "body-bones"
+  },
+  "Coccyx": {
+   "node": "ag:coccyx",
+   "fma": "FMA:20229",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Vertebra L1": {
+   "node": "ag:lumbar_vertebrae",
+   "fma": "FMA:9921",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "L1 to L5, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra L2": {
+   "node": "ag:lumbar_vertebrae",
+   "fma": "FMA:9921",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "L1 to L5, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra L3": {
+   "node": "ag:lumbar_vertebrae",
+   "fma": "FMA:9921",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "L1 to L5, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra L4": {
+   "node": "ag:lumbar_vertebrae",
+   "fma": "FMA:9921",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "L1 to L5, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra L5": {
+   "node": "ag:lumbar_vertebrae",
+   "fma": "FMA:9921",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "L1 to L5, modelled separately.",
+   "file": "body-bones"
+  },
+  "Sacrum": {
+   "node": "ag:sacrum",
+   "fma": "FMA:16202",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-bones"
+  },
+  "Vertebra T3": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T4": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T5": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T6": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T7": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T8": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T9": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T10": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T11": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Vertebra T12": {
+   "node": "ag:thoracic_vertebrae",
+   "fma": "FMA:9139",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "T1 to T12, modelled separately.",
+   "file": "body-bones"
+  },
+  "Flexor retinaculum of wrist.l": {
+   "node": "ag:flexor_retinaculum_of_wrist",
+   "fma": "FMA:39988",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Flexor retinaculum of wrist.r": {
+   "node": "ag:flexor_retinaculum_of_wrist",
+   "fma": "FMA:39988",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Inguinal ligament.l": {
+   "node": "ag:inguinal_ligament",
+   "fma": "FMA:19855",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "External abdominal oblique muscle.l": {
+   "node": "ag:external_oblique",
+   "fma": "FMA:13335",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's TA98 name.",
+   "file": "body-muscles"
+  },
+  "Inguinal ligament.r": {
+   "node": "ag:inguinal_ligament",
+   "fma": "FMA:19855",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "External abdominal oblique muscle.r": {
+   "node": "ag:external_oblique",
+   "fma": "FMA:13335",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's TA98 name.",
+   "file": "body-muscles"
+  },
+  "Internal abdominal oblique muscle.l": {
+   "node": "ag:internal_oblique",
+   "fma": "FMA:13891",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's TA98 name.",
+   "file": "body-muscles"
+  },
+  "Internal abdominal oblique muscle.r": {
+   "node": "ag:internal_oblique",
+   "fma": "FMA:13891",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy's TA98 name.",
+   "file": "body-muscles"
+  },
+  "Linea alba": {
+   "node": "ag:linea_alba",
+   "fma": "FMA:11336",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Quadratus lumborum muscle.l": {
+   "node": "ag:quadratus_lumborum",
+   "fma": "FMA:15569",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Quadratus lumborum muscle.r": {
+   "node": "ag:quadratus_lumborum",
+   "fma": "FMA:15569",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rectus abdominis muscle.l": {
+   "node": "ag:rectus_abdominis",
+   "fma": "FMA:9628",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rectus abdominis muscle.r": {
+   "node": "ag:rectus_abdominis",
+   "fma": "FMA:9628",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Transversus abdominis muscle.l": {
+   "node": "ag:transversus_abdominis",
+   "fma": "FMA:15570",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Transversus abdominis muscle.r": {
+   "node": "ag:transversus_abdominis",
+   "fma": "FMA:15570",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Iliocostalis lumborum muscle.l": {
+   "node": "ag:iliocostalis",
+   "fma": "FMA:77177",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Iliocostalis lumborum muscle.r": {
+   "node": "ag:iliocostalis",
+   "fma": "FMA:77177",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Iliocostalis thoracis muscle.l": {
+   "node": "ag:iliocostalis",
+   "fma": "FMA:77177",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Iliocostalis thoracis muscle.r": {
+   "node": "ag:iliocostalis",
+   "fma": "FMA:77177",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Longissimus thoracis muscle.l": {
+   "node": "ag:longissimus",
+   "fma": "FMA:77178",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Longissimus thoracis muscle.r": {
+   "node": "ag:longissimus",
+   "fma": "FMA:77178",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Spinalis thoracis muscle.l": {
+   "node": "ag:spinalis",
+   "fma": "FMA:77179",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Spinalis thoracis muscle.r": {
+   "node": "ag:spinalis",
+   "fma": "FMA:77179",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its capitis, colli and thoracis parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Multifidus lumborum muscle.l": {
+   "node": "ag:multifidus",
+   "fma": "FMA:22827",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Multifidus lumborum muscle.r": {
+   "node": "ag:multifidus",
+   "fma": "FMA:22827",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Multifidus thoracis muscle.l": {
+   "node": "ag:multifidus",
+   "fma": "FMA:22827",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Multifidus thoracis muscle.r": {
+   "node": "ag:multifidus",
+   "fma": "FMA:22827",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its cervical, thoracic and lumbar parts, modelled separately.",
+   "file": "body-muscles"
+  },
+  "Rotatores.l": {
+   "node": "ag:rotatores",
+   "fma": "FMA:71305",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rotatores.r": {
+   "node": "ag:rotatores",
+   "fma": "FMA:71305",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Semispinalis thoracis muscle.l": {
+   "node": "ag:semispinalis",
+   "fma": "FMA:22823",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its colli and thoracis parts; Z-Anatomy has no separate semispinalis capitis mesh.",
+   "file": "body-muscles"
+  },
+  "Semispinalis thoracis muscle.r": {
+   "node": "ag:semispinalis",
+   "fma": "FMA:22823",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Its colli and thoracis parts; Z-Anatomy has no separate semispinalis capitis mesh.",
+   "file": "body-muscles"
+  },
+  "Latissimus dorsi muscle.l": {
+   "node": "ag:latissimus_dorsi",
+   "fma": "FMA:13357",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Latissimus dorsi muscle.r": {
+   "node": "ag:latissimus_dorsi",
+   "fma": "FMA:13357",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rhomboid major muscle.l": {
+   "node": "ag:rhomboid_major",
+   "fma": "FMA:13379",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rhomboid major muscle.r": {
+   "node": "ag:rhomboid_major",
+   "fma": "FMA:13379",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Extensor digitorum longus.l": {
+   "node": "ag:extensor_digitorum_longus",
+   "fma": "FMA:22534",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Extensor digitorum longus.r": {
+   "node": "ag:extensor_digitorum_longus",
+   "fma": "FMA:22534",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Extensor hallucis longus.l": {
+   "node": "ag:extensor_hallucis_longus",
+   "fma": "FMA:22533",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Extensor hallucis longus.r": {
+   "node": "ag:extensor_hallucis_longus",
+   "fma": "FMA:22533",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Tibialis anterior muscle.l": {
+   "node": "ag:tibialis_anterior",
+   "fma": "FMA:22532",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Tibialis anterior muscle.r": {
+   "node": "ag:tibialis_anterior",
+   "fma": "FMA:22532",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rectus femoris muscle.l": {
+   "node": "ag:rectus_femoris",
+   "fma": "FMA:22430",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Rectus femoris muscle.r": {
+   "node": "ag:rectus_femoris",
+   "fma": "FMA:22430",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Sartorius muscle.l": {
+   "node": "ag:sartorius",
+   "fma": "FMA:22353",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Sartorius muscle.r": {
+   "node": "ag:sartorius",
+   "fma": "FMA:22353",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Vastus intermedius muscle.l": {
+   "node": "ag:vastus_intermedius",
+   "fma": "FMA:22433",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Vastus intermedius muscle.r": {
+   "node": "ag:vastus_intermedius",
+   "fma": "FMA:22433",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Vastus lateralis muscle.l": {
+   "node": "ag:vastus_lateralis",
+   "fma": "FMA:22431",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Vastus lateralis muscle.r": {
+   "node": "ag:vastus_lateralis",
+   "fma": "FMA:22431",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Vastus medialis muscle.l": {
+   "node": "ag:vastus_medialis",
+   "fma": "FMA:22432",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Vastus medialis muscle.r": {
+   "node": "ag:vastus_medialis",
+   "fma": "FMA:22432",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Piriformis muscle.l": {
+   "node": "ag:piriformis",
+   "fma": "FMA:19082",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Piriformis muscle.r": {
+   "node": "ag:piriformis",
+   "fma": "FMA:19082",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Iliacus muscle.l": {
+   "node": "ag:iliacus",
+   "fma": "FMA:22310",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Iliacus muscle.r": {
+   "node": "ag:iliacus",
+   "fma": "FMA:22310",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Psoas major.l": {
+   "node": "ag:psoas_major",
+   "fma": "FMA:18060",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Psoas major.r": {
+   "node": "ag:psoas_major",
+   "fma": "FMA:18060",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Fibularis brevis muscle.l": {
+   "node": "ag:fibularis_brevis",
+   "fma": "FMA:22540",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Fibularis brevis muscle.r": {
+   "node": "ag:fibularis_brevis",
+   "fma": "FMA:22540",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Fibularis longus muscle.l": {
+   "node": "ag:fibularis_longus",
+   "fma": "FMA:22539",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Fibularis longus muscle.r": {
+   "node": "ag:fibularis_longus",
+   "fma": "FMA:22539",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Adductor brevis.l": {
+   "node": "ag:adductor_brevis",
+   "fma": "FMA:22442",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Adductor brevis.r": {
+   "node": "ag:adductor_brevis",
+   "fma": "FMA:22442",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Adductor longus.l": {
+   "node": "ag:adductor_longus",
+   "fma": "FMA:22441",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Adductor longus.r": {
+   "node": "ag:adductor_longus",
+   "fma": "FMA:22441",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Adductor magnus.l": {
+   "node": "ag:adductor_magnus",
+   "fma": "FMA:22443",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Adductor magnus.r": {
+   "node": "ag:adductor_magnus",
+   "fma": "FMA:22443",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gracilis muscle.l": {
+   "node": "ag:gracilis",
+   "fma": "FMA:43882",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gracilis muscle.r": {
+   "node": "ag:gracilis",
+   "fma": "FMA:43882",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Popliteus muscle.l": {
+   "node": "ag:popliteus",
+   "fma": "FMA:22590",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Popliteus muscle.r": {
+   "node": "ag:popliteus",
+   "fma": "FMA:22590",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Tibialis posterior muscle.l": {
+   "node": "ag:tibialis_posterior",
+   "fma": "FMA:51099",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Tibialis posterior muscle.r": {
+   "node": "ag:tibialis_posterior",
+   "fma": "FMA:51099",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Calcaneal tendon.l": {
+   "node": "ag:calcaneal_tendon",
+   "fma": "FMA:51061",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Calcaneal tendon.r": {
+   "node": "ag:calcaneal_tendon",
+   "fma": "FMA:51061",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Lateral head of gastrocnemius.l": {
+   "node": "ag:gastrocnemius",
+   "fma": "FMA:22541",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Lateral head of gastrocnemius.r": {
+   "node": "ag:gastrocnemius",
+   "fma": "FMA:22541",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Medial head of gastrocnemius.l": {
+   "node": "ag:gastrocnemius",
+   "fma": "FMA:22541",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Medial head of gastrocnemius.r": {
+   "node": "ag:gastrocnemius",
+   "fma": "FMA:22541",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Soleus muscle.l": {
+   "node": "ag:soleus",
+   "fma": "FMA:22542",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Soleus muscle.r": {
+   "node": "ag:soleus",
+   "fma": "FMA:22542",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Long head of biceps femoris.l": {
+   "node": "ag:biceps_femoris",
+   "fma": "FMA:22356",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Long head of biceps femoris.r": {
+   "node": "ag:biceps_femoris",
+   "fma": "FMA:22356",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Semimembranosus muscle.l": {
+   "node": "ag:semimembranosus",
+   "fma": "FMA:22438",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Semimembranosus muscle.r": {
+   "node": "ag:semimembranosus",
+   "fma": "FMA:22438",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Semitendinosus muscle.l": {
+   "node": "ag:semitendinosus",
+   "fma": "FMA:22357",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Semitendinosus muscle.r": {
+   "node": "ag:semitendinosus",
+   "fma": "FMA:22357",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Short head of biceps femoris.l": {
+   "node": "ag:biceps_femoris",
+   "fma": "FMA:22356",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Short head of biceps femoris.r": {
+   "node": "ag:biceps_femoris",
+   "fma": "FMA:22356",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Gluteus maximus muscle.l": {
+   "node": "ag:gluteus_maximus",
+   "fma": "FMA:22314",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gluteus maximus muscle.r": {
+   "node": "ag:gluteus_maximus",
+   "fma": "FMA:22314",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gluteus medius muscle.l": {
+   "node": "ag:gluteus_medius",
+   "fma": "FMA:22315",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gluteus medius muscle.r": {
+   "node": "ag:gluteus_medius",
+   "fma": "FMA:22315",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gluteus minimus muscle.l": {
+   "node": "ag:gluteus_minimus",
+   "fma": "FMA:22317",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Gluteus minimus muscle.r": {
+   "node": "ag:gluteus_minimus",
+   "fma": "FMA:22317",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Iliotibial tract.l": {
+   "node": "ag:iliotibial_tract",
+   "fma": "FMA:51048",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Tensor fasciae latae.l": {
+   "node": "ag:tensor_fasciae_latae",
+   "fma": "FMA:22423",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Iliotibial tract.r": {
+   "node": "ag:iliotibial_tract",
+   "fma": "FMA:51048",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Tensor fasciae latae.r": {
+   "node": "ag:tensor_fasciae_latae",
+   "fma": "FMA:22423",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Long head of biceps brachii.l": {
+   "node": "ag:biceps_brachii",
+   "fma": "FMA:37670",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Long head of biceps brachii.r": {
+   "node": "ag:biceps_brachii",
+   "fma": "FMA:37670",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Short head of biceps brachii.l": {
+   "node": "ag:biceps_brachii",
+   "fma": "FMA:37670",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Short head of biceps brachii.r": {
+   "node": "ag:biceps_brachii",
+   "fma": "FMA:37670",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two heads separately.",
+   "file": "body-muscles"
+  },
+  "Brachialis muscle.l": {
+   "node": "ag:brachialis",
+   "fma": "FMA:37667",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Brachialis muscle.r": {
+   "node": "ag:brachialis",
+   "fma": "FMA:37667",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Coracobrachialis muscle.l": {
+   "node": "ag:coracobrachialis",
+   "fma": "FMA:37664",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Coracobrachialis muscle.r": {
+   "node": "ag:coracobrachialis",
+   "fma": "FMA:37664",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Lateral head of triceps brachii.l": {
+   "node": "ag:triceps_brachii",
+   "fma": "FMA:37688",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the three heads separately.",
+   "file": "body-muscles"
+  },
+  "Lateral head of triceps brachii.r": {
+   "node": "ag:triceps_brachii",
+   "fma": "FMA:37688",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the three heads separately.",
+   "file": "body-muscles"
+  },
+  "Long head of triceps brachii.l": {
+   "node": "ag:triceps_brachii",
+   "fma": "FMA:37688",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the three heads separately.",
+   "file": "body-muscles"
+  },
+  "Long head of triceps brachii.r": {
+   "node": "ag:triceps_brachii",
+   "fma": "FMA:37688",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the three heads separately.",
+   "file": "body-muscles"
+  },
+  "Medial head of triceps brachii.l": {
+   "node": "ag:triceps_brachii",
+   "fma": "FMA:37688",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the three heads separately.",
+   "file": "body-muscles"
+  },
+  "Medial head of triceps brachii.r": {
+   "node": "ag:triceps_brachii",
+   "fma": "FMA:37688",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the three heads separately.",
+   "file": "body-muscles"
+  },
+  "Brachioradialis muscle.l": {
+   "node": "ag:brachioradialis",
+   "fma": "FMA:38485",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Brachioradialis muscle.r": {
+   "node": "ag:brachioradialis",
+   "fma": "FMA:38485",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Acromial part of deltoid muscle.l": {
+   "node": "ag:deltoid",
+   "fma": "FMA:32521",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately.",
+   "file": "body-muscles"
+  },
+  "Acromial part of deltoid muscle.r": {
+   "node": "ag:deltoid",
+   "fma": "FMA:32521",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately.",
+   "file": "body-muscles"
+  },
+  "Clavicular part of deltoid muscle.l": {
+   "node": "ag:deltoid",
+   "fma": "FMA:32521",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately.",
+   "file": "body-muscles"
+  },
+  "Clavicular part of deltoid muscle.r": {
+   "node": "ag:deltoid",
+   "fma": "FMA:32521",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately.",
+   "file": "body-muscles"
+  },
+  "Scapular spinal part of deltoid muscle.l": {
+   "node": "ag:deltoid",
+   "fma": "FMA:32521",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately.",
+   "file": "body-muscles"
+  },
+  "Scapular spinal part of deltoid muscle.r": {
+   "node": "ag:deltoid",
+   "fma": "FMA:32521",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately.",
+   "file": "body-muscles"
+  },
+  "Infraspinatus muscle.l": {
+   "node": "ag:infraspinatus",
+   "fma": "FMA:32546",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Infraspinatus muscle.r": {
+   "node": "ag:infraspinatus",
+   "fma": "FMA:32546",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Subscapularis muscle.l": {
+   "node": "ag:subscapularis",
+   "fma": "FMA:13413",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Subscapularis muscle.r": {
+   "node": "ag:subscapularis",
+   "fma": "FMA:13413",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Supraspinatus muscle.l": {
+   "node": "ag:supraspinatus",
+   "fma": "FMA:9629",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Supraspinatus muscle.r": {
+   "node": "ag:supraspinatus",
+   "fma": "FMA:9629",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Teres minor muscle.l": {
+   "node": "ag:teres_minor",
+   "fma": "FMA:32550",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Teres minor muscle.r": {
+   "node": "ag:teres_minor",
+   "fma": "FMA:32550",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Teres major muscle.l": {
+   "node": "ag:teres_major",
+   "fma": "FMA:32549",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Teres major muscle.r": {
+   "node": "ag:teres_major",
+   "fma": "FMA:32549",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Coccygeus muscle.l": {
+   "node": "ag:coccygeus",
+   "fma": "FMA:19088",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Coccygeus muscle.r": {
+   "node": "ag:coccygeus",
+   "fma": "FMA:19088",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Iliococcygeus muscle.l": {
+   "node": "ag:levator_ani",
+   "fma": "FMA:19087",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models iliococcygeus and pubococcygeus; puborectalis has no mesh.",
+   "file": "body-muscles"
+  },
+  "Iliococcygeus muscle.r": {
+   "node": "ag:levator_ani",
+   "fma": "FMA:19087",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models iliococcygeus and pubococcygeus; puborectalis has no mesh.",
+   "file": "body-muscles"
+  },
+  "Pubococcygeus muscle.l": {
+   "node": "ag:levator_ani",
+   "fma": "FMA:19087",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models iliococcygeus and pubococcygeus; puborectalis has no mesh.",
+   "file": "body-muscles"
+  },
+  "Pubococcygeus muscle.r": {
+   "node": "ag:levator_ani",
+   "fma": "FMA:19087",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models iliococcygeus and pubococcygeus; puborectalis has no mesh.",
+   "file": "body-muscles"
+  },
+  "External anal sphincter.l": {
+   "node": "ag:external_anal_sphincter",
+   "fma": "FMA:21930",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "External anal sphincter.r": {
+   "node": "ag:external_anal_sphincter",
+   "fma": "FMA:21930",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Diaphragm": {
+   "node": "ag:diaphragm",
+   "fma": "FMA:13295",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "External intercostal muscles.l": {
+   "node": "ag:external_intercostal",
+   "fma": "FMA:9756",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "All external intercostals as one mesh per side.",
+   "file": "body-muscles"
+  },
+  "External intercostal muscles.r": {
+   "node": "ag:external_intercostal",
+   "fma": "FMA:9756",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "All external intercostals as one mesh per side.",
+   "file": "body-muscles"
+  },
+  "Innermost intercostal muscles.l": {
+   "node": "ag:innermost_intercostal",
+   "fma": "FMA:9758",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "All innermost intercostals as one mesh per side.",
+   "file": "body-muscles"
+  },
+  "Innermost intercostal muscles.r": {
+   "node": "ag:innermost_intercostal",
+   "fma": "FMA:9758",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "All innermost intercostals as one mesh per side.",
+   "file": "body-muscles"
+  },
+  "Internal intercostal muscles.l": {
+   "node": "ag:internal_intercostal",
+   "fma": "FMA:9757",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "All internal intercostals as one mesh per side.",
+   "file": "body-muscles"
+  },
+  "Internal intercostal muscles.r": {
+   "node": "ag:internal_intercostal",
+   "fma": "FMA:9757",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "All internal intercostals as one mesh per side.",
+   "file": "body-muscles"
+  },
+  "(Abdominal part of pectoralis major muscle).l": {
+   "node": "ag:pectoralis_major",
+   "fma": "FMA:9627",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately.",
+   "file": "body-muscles"
+  },
+  "(Abdominal part of pectoralis major muscle).r": {
+   "node": "ag:pectoralis_major",
+   "fma": "FMA:9627",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately.",
+   "file": "body-muscles"
+  },
+  "Clavicular head of pectoralis major muscle.l": {
+   "node": "ag:pectoralis_major",
+   "fma": "FMA:9627",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately.",
+   "file": "body-muscles"
+  },
+  "Clavicular head of pectoralis major muscle.r": {
+   "node": "ag:pectoralis_major",
+   "fma": "FMA:9627",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately.",
+   "file": "body-muscles"
+  },
+  "Sternocostal head of pectoralis major muscle.l": {
+   "node": "ag:pectoralis_major",
+   "fma": "FMA:9627",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately.",
+   "file": "body-muscles"
+  },
+  "Sternocostal head of pectoralis major muscle.r": {
+   "node": "ag:pectoralis_major",
+   "fma": "FMA:9627",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately.",
+   "file": "body-muscles"
+  },
+  "Pectoralis minor muscle.l": {
+   "node": "ag:pectoralis_minor",
+   "fma": "FMA:13109",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Pectoralis minor muscle.r": {
+   "node": "ag:pectoralis_minor",
+   "fma": "FMA:13109",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Serratus anterior muscle.l": {
+   "node": "ag:serratus_anterior",
+   "fma": "FMA:13397",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Serratus anterior muscle.r": {
+   "node": "ag:serratus_anterior",
+   "fma": "FMA:13397",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "body-muscles"
+  },
+  "Spinal ganglion.l": {
+   "node": "ag:dorsal_root_ganglion",
+   "fma": "FMA:5888",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Spinal ganglion.r": {
+   "node": "ag:dorsal_root_ganglion",
+   "fma": "FMA:5888",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Cauda equina": {
+   "node": "ag:cauda_equina",
+   "fma": "FMA:52590",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Anterior root of spinal nerve.l": {
+   "node": "ag:anterior_root_of_spinal_nerve",
+   "fma": "FMA:5979",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Anterior root of spinal nerve.r": {
+   "node": "ag:anterior_root_of_spinal_nerve",
+   "fma": "FMA:5979",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Lateral pectoral nerve.l": {
+   "node": "ag:lateral_pectoral_nerve",
+   "fma": "FMA:65296",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Lateral pectoral nerve.r": {
+   "node": "ag:lateral_pectoral_nerve",
+   "fma": "FMA:65296",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Musculocutaneous nerve.l": {
+   "node": "ag:musculocutaneous_nerve",
+   "fma": "FMA:37064",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Musculocutaneous nerve.r": {
+   "node": "ag:musculocutaneous_nerve",
+   "fma": "FMA:37064",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Medial pectoral nerve.l": {
+   "node": "ag:medial_pectoral_nerve",
+   "fma": "FMA:65293",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Medial pectoral nerve.r": {
+   "node": "ag:medial_pectoral_nerve",
+   "fma": "FMA:65293",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Ulnar nerve.l": {
+   "node": "ag:ulnar_nerve",
+   "fma": "FMA:37319",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Ulnar nerve.r": {
+   "node": "ag:ulnar_nerve",
+   "fma": "FMA:37319",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Axillary nerve.l": {
+   "node": "ag:axillary_nerve",
+   "fma": "FMA:37072",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Axillary nerve.r": {
+   "node": "ag:axillary_nerve",
+   "fma": "FMA:37072",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Inferior subscapular nerve.l": {
+   "node": "ag:lower_subscapular_nerve",
+   "fma": "FMA:65307",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Inferior subscapular nerve.r": {
+   "node": "ag:lower_subscapular_nerve",
+   "fma": "FMA:65307",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Radial nerve.l": {
+   "node": "ag:radial_nerve",
+   "fma": "FMA:37069",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Radial nerve.r": {
+   "node": "ag:radial_nerve",
+   "fma": "FMA:37069",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Superior subscapular nerve.l": {
+   "node": "ag:upper_subscapular_nerve",
+   "fma": "FMA:65304",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Thoracodorsal nerve.l": {
+   "node": "ag:thoracodorsal_nerve",
+   "fma": "FMA:65290",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Thoracodorsal nerve.r": {
+   "node": "ag:thoracodorsal_nerve",
+   "fma": "FMA:65290",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Posterior cord of brachial plexus.l": {
+   "node": "ag:posterior_cord_of_brachial_plexus",
+   "fma": "FMA:45237",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Posterior cord of brachial plexus.r": {
+   "node": "ag:posterior_cord_of_brachial_plexus",
+   "fma": "FMA:45237",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Median nerve.l": {
+   "node": "ag:median_nerve",
+   "fma": "FMA:14385",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Median nerve.r": {
+   "node": "ag:median_nerve",
+   "fma": "FMA:14385",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Dorsal scapular nerve.l": {
+   "node": "ag:dorsal_scapular_nerve",
+   "fma": "FMA:65279",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Dorsal scapular nerve.r": {
+   "node": "ag:dorsal_scapular_nerve",
+   "fma": "FMA:65279",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Long thoracic nerve.l": {
+   "node": "ag:long_thoracic_nerve",
+   "fma": "FMA:65275",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Long thoracic nerve.r": {
+   "node": "ag:long_thoracic_nerve",
+   "fma": "FMA:65275",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Suprascapular nerve.l": {
+   "node": "ag:suprascapular_nerve",
+   "fma": "FMA:37025",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Suprascapular nerve.r": {
+   "node": "ag:suprascapular_nerve",
+   "fma": "FMA:37025",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Obturator nerve.l": {
+   "node": "ag:obturator_nerve",
+   "fma": "FMA:16487",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Obturator nerve.r": {
+   "node": "ag:obturator_nerve",
+   "fma": "FMA:16487",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Saphenous nerve.l": {
+   "node": "ag:saphenous_nerve",
+   "fma": "FMA:45262",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Femoral nerve.l": {
+   "node": "ag:femoral_nerve",
+   "fma": "FMA:16486",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Saphenous nerve.r": {
+   "node": "ag:saphenous_nerve",
+   "fma": "FMA:45262",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Femoral nerve.r": {
+   "node": "ag:femoral_nerve",
+   "fma": "FMA:16486",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Lateral femoral cutaneous nerve.l": {
+   "node": "ag:lateral_femoral_cutaneous_nerve",
+   "fma": "FMA:16485",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Lateral femoral cutaneous nerve.r": {
+   "node": "ag:lateral_femoral_cutaneous_nerve",
+   "fma": "FMA:16485",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Superior subscapular nerve.r": {
+   "node": "ag:upper_subscapular_nerve",
+   "fma": "FMA:65304",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Pudendal nerve.l": {
+   "node": "ag:pudendal_nerve",
+   "fma": "FMA:19037",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Pudendal nerve.r": {
+   "node": "ag:pudendal_nerve",
+   "fma": "FMA:19037",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Deep fibular nerve.l": {
+   "node": "ag:deep_fibular_nerve",
+   "fma": "FMA:44771",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Superficial fibular nerve.l": {
+   "node": "ag:superficial_fibular_nerve",
+   "fma": "FMA:44699",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Common fibular nerve.l": {
+   "node": "ag:common_fibular_nerve",
+   "fma": "FMA:19039",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Sural nerve.l": {
+   "node": "ag:sural_nerve",
+   "fma": "FMA:44688",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Tibial nerve.l": {
+   "node": "ag:tibial_nerve",
+   "fma": "FMA:19035",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Sciatic nerve.l": {
+   "node": "ag:sciatic_nerve",
+   "fma": "FMA:19034",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Deep fibular nerve.r": {
+   "node": "ag:deep_fibular_nerve",
+   "fma": "FMA:44771",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Superficial fibular nerve.r": {
+   "node": "ag:superficial_fibular_nerve",
+   "fma": "FMA:44699",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Common fibular nerve.r": {
+   "node": "ag:common_fibular_nerve",
+   "fma": "FMA:19039",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Sural nerve.r": {
+   "node": "ag:sural_nerve",
+   "fma": "FMA:44688",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Tibial nerve.r": {
+   "node": "ag:tibial_nerve",
+   "fma": "FMA:19035",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Sciatic nerve.r": {
+   "node": "ag:sciatic_nerve",
+   "fma": "FMA:19034",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Superior gluteal nerve.l": {
+   "node": "ag:superior_gluteal_nerve",
+   "fma": "FMA:16510",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Superior gluteal nerve.r": {
+   "node": "ag:superior_gluteal_nerve",
+   "fma": "FMA:16510",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Posterior root of spinal nerve.l": {
+   "node": "ag:posterior_root_of_spinal_nerve",
+   "fma": "FMA:5980",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Posterior root of spinal nerve.r": {
+   "node": "ag:posterior_root_of_spinal_nerve",
+   "fma": "FMA:5980",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-nerves"
+  },
+  "Intercostal nerves.l": {
+   "node": "ag:intercostal_nerve",
+   "fma": "FMA:6028",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the intercostal nerves as one mesh per side (FMA: Set of intercostal nerves).",
+   "file": "body-nerves"
+  },
+  "Intercostal nerves.r": {
+   "node": "ag:intercostal_nerve",
+   "fma": "FMA:6028",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the intercostal nerves as one mesh per side (FMA: Set of intercostal nerves).",
+   "file": "body-nerves"
+  },
+  "Anterior interventricular artery": {
+   "node": "ag:anterior_interventricular_artery",
+   "fma": "FMA:3862",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Same artery (the LAD); Z-Anatomy uses the TA98 short name.",
+   "file": "body-vessels"
+  },
+  "Circumflex artery of heart": {
+   "node": "ag:circumflex_artery",
+   "fma": "FMA:3895",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Same artery; Z-Anatomy's name for the circumflex branch of the left coronary artery.",
+   "file": "body-vessels"
+  },
+  "Left coronary artery": {
+   "node": "ag:left_coronary_artery",
+   "fma": "FMA:50040",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right coronary artery": {
+   "node": "ag:right_coronary_artery",
+   "fma": "FMA:50039",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left atrium": {
+   "node": "ag:left_atrium",
+   "fma": "FMA:7097",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left ventricle": {
+   "node": "ag:left_ventricle",
+   "fma": "FMA:7101",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right atrium": {
+   "node": "ag:right_atrium",
+   "fma": "FMA:7096",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right ventricle": {
+   "node": "ag:right_ventricle",
+   "fma": "FMA:7098",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Inferior leaflet of right atrioventricular valve": {
+   "node": "ag:tricuspid_valve",
+   "fma": "FMA:7234",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Only the septal and inferior (posterior) leaflets have meshes; the anterior leaflet is missing from the export.",
+   "file": "body-vessels"
+  },
+  "Posterior leaflet of left atrioventricular valve": {
+   "node": "ag:mitral_valve",
+   "fma": "FMA:7235",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Only the posterior leaflet has a mesh; the anterior leaflet is missing from the export.",
+   "file": "body-vessels"
+  },
+  "Septal leaflet of right atrioventricular valve": {
+   "node": "ag:tricuspid_valve",
+   "fma": "FMA:7234",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Only the septal and inferior (posterior) leaflets have meshes; the anterior leaflet is missing from the export.",
+   "file": "body-vessels"
+  },
+  "Left coronary leaflet": {
+   "node": "ag:aortic_valve",
+   "fma": "FMA:7236",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The valve is modelled as its three cusps (named by the coronary arteries).",
+   "file": "body-vessels"
+  },
+  "Non-coronary leaflet": {
+   "node": "ag:aortic_valve",
+   "fma": "FMA:7236",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The valve is modelled as its three cusps (named by the coronary arteries).",
+   "file": "body-vessels"
+  },
+  "Right coronary leaflet": {
+   "node": "ag:aortic_valve",
+   "fma": "FMA:7236",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The valve is modelled as its three cusps (named by the coronary arteries).",
+   "file": "body-vessels"
+  },
+  "Anterior semilunar leaflet of pulmonary valve": {
+   "node": "ag:pulmonary_valve",
+   "fma": "FMA:7246",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The valve is modelled as its three semilunar leaflets (cusps).",
+   "file": "body-vessels"
+  },
+  "Left semilunar leaflet of pulmonary valve": {
+   "node": "ag:pulmonary_valve",
+   "fma": "FMA:7246",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The valve is modelled as its three semilunar leaflets (cusps).",
+   "file": "body-vessels"
+  },
+  "Right semilunar leaflet of pulmonary valve": {
+   "node": "ag:pulmonary_valve",
+   "fma": "FMA:7246",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The valve is modelled as its three semilunar leaflets (cusps).",
+   "file": "body-vessels"
+  },
+  "Left pulmonary artery": {
+   "node": "ag:pulmonary_artery",
+   "fma": "FMA:66326",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
+   "file": "body-vessels"
+  },
+  "Pulmonary trunk": {
+   "node": "ag:pulmonary_trunk",
+   "fma": "FMA:8612",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right pulmonary artery": {
+   "node": "ag:pulmonary_artery",
+   "fma": "FMA:66326",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
+   "file": "body-vessels"
+  },
+  "Gastroduodenal artery": {
+   "node": "ag:gastroduodenal_artery",
+   "fma": "FMA:14775",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Common hepatic artery": {
+   "node": "ag:common_hepatic_artery",
+   "fma": "FMA:14771",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left gastric artery": {
+   "node": "ag:left_gastric_artery",
+   "fma": "FMA:14768",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Splenic artery": {
+   "node": "ag:splenic_artery",
+   "fma": "FMA:14773",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Coeliac trunk": {
+   "node": "ag:celiac_trunk",
+   "fma": "FMA:14812",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left colic artery": {
+   "node": "ag:left_colic_artery",
+   "fma": "FMA:14826",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Inferior mesenteric artery": {
+   "node": "ag:inferior_mesenteric_artery",
+   "fma": "FMA:14750",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Inferior phrenic artery": {
+   "node": "ag:inferior_phrenic_artery",
+   "fma": "FMA:14734",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Inferior suprarenal artery.l": {
+   "node": "ag:inferior_suprarenal_artery",
+   "fma": "FMA:69264",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left renal artery": {
+   "node": "ag:renal_artery",
+   "fma": "FMA:14751",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
+   "file": "body-vessels"
+  },
+  "Inferior suprarenal artery.r": {
+   "node": "ag:inferior_suprarenal_artery",
+   "fma": "FMA:69264",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right renal artery": {
+   "node": "ag:renal_artery",
+   "fma": "FMA:14751",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
+   "file": "body-vessels"
+  },
+  "Appendicular artery": {
+   "node": "ag:appendicular_artery",
+   "fma": "FMA:14818",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Ileocolic artery": {
+   "node": "ag:ileocolic_artery",
+   "fma": "FMA:14815",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Middle colic artery": {
+   "node": "ag:middle_colic_artery",
+   "fma": "FMA:14810",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right colic artery": {
+   "node": "ag:right_colic_artery",
+   "fma": "FMA:14811",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Superior mesenteric artery": {
+   "node": "ag:superior_mesenteric_artery",
+   "fma": "FMA:14749",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Abdominal aorta": {
+   "node": "ag:abdominal_aorta",
+   "fma": "FMA:3789",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Brachiocephalic trunk": {
+   "node": "ag:brachiocephalic_trunk",
+   "fma": "FMA:3932",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Aortic arch": {
+   "node": "ag:arch_of_aorta",
+   "fma": "FMA:3768",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "External iliac artery.l": {
+   "node": "ag:external_iliac_artery",
+   "fma": "FMA:18805",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Internal iliac artery.l": {
+   "node": "ag:internal_iliac_artery",
+   "fma": "FMA:18808",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Common iliac artery.l": {
+   "node": "ag:common_iliac_artery",
+   "fma": "FMA:14764",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "External iliac artery.r": {
+   "node": "ag:external_iliac_artery",
+   "fma": "FMA:18805",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Internal iliac artery.r": {
+   "node": "ag:internal_iliac_artery",
+   "fma": "FMA:18808",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Common iliac artery.r": {
+   "node": "ag:common_iliac_artery",
+   "fma": "FMA:14764",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Ascending aorta": {
+   "node": "ag:ascending_aorta",
+   "fma": "FMA:3736",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Thoracic aorta": {
+   "node": "ag:thoracic_aorta",
+   "fma": "FMA:3786",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Deep femoral artery.l": {
+   "node": "ag:deep_femoral_artery",
+   "fma": "FMA:20741",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Dorsalis pedis artery.l": {
+   "node": "ag:dorsalis_pedis_artery",
+   "fma": "FMA:43915",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Anterior tibial artery.l": {
+   "node": "ag:anterior_tibial_artery",
+   "fma": "FMA:43894",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Fibular artery.l": {
+   "node": "ag:fibular_artery",
+   "fma": "FMA:43921",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Posterior tibial artery.l": {
+   "node": "ag:posterior_tibial_artery",
+   "fma": "FMA:43895",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Popliteal artery.l": {
+   "node": "ag:popliteal_artery",
+   "fma": "FMA:77155",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Femoral artery.l": {
+   "node": "ag:femoral_artery",
+   "fma": "FMA:70248",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Deep femoral artery.r": {
+   "node": "ag:deep_femoral_artery",
+   "fma": "FMA:20741",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Dorsalis pedis artery.r": {
+   "node": "ag:dorsalis_pedis_artery",
+   "fma": "FMA:43915",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Anterior tibial artery.r": {
+   "node": "ag:anterior_tibial_artery",
+   "fma": "FMA:43894",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Fibular artery.r": {
+   "node": "ag:fibular_artery",
+   "fma": "FMA:43921",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Posterior tibial artery.r": {
+   "node": "ag:posterior_tibial_artery",
+   "fma": "FMA:43895",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Popliteal artery.r": {
+   "node": "ag:popliteal_artery",
+   "fma": "FMA:77155",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Femoral artery.r": {
+   "node": "ag:femoral_artery",
+   "fma": "FMA:70248",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Deep brachial artery.l": {
+   "node": "ag:deep_artery_of_arm",
+   "fma": "FMA:76999",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Same artery under another name (profunda brachii). The FMA holds it twice: Deep artery of arm (FMA:76999, used by the dataset) and Deep brachial artery (FMA:22695).",
+   "file": "body-vessels"
+  },
+  "Deep palmar arch.l": {
+   "node": "ag:deep_palmar_arch",
+   "fma": "FMA:22838",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Radial artery.l": {
+   "node": "ag:radial_artery",
+   "fma": "FMA:22730",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Superficial palmar arch.l": {
+   "node": "ag:superficial_palmar_arch",
+   "fma": "FMA:22834",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Ulnar artery.l": {
+   "node": "ag:ulnar_artery",
+   "fma": "FMA:22796",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Brachial artery.l": {
+   "node": "ag:brachial_artery",
+   "fma": "FMA:22689",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Axillary artery.l": {
+   "node": "ag:axillary_artery",
+   "fma": "FMA:22654",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Deep brachial artery.r": {
+   "node": "ag:deep_artery_of_arm",
+   "fma": "FMA:76999",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Same artery under another name (profunda brachii). The FMA holds it twice: Deep artery of arm (FMA:76999, used by the dataset) and Deep brachial artery (FMA:22695).",
+   "file": "body-vessels"
+  },
+  "Deep palmar arch.r": {
+   "node": "ag:deep_palmar_arch",
+   "fma": "FMA:22838",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Radial artery.r": {
+   "node": "ag:radial_artery",
+   "fma": "FMA:22730",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Superficial palmar arch.r": {
+   "node": "ag:superficial_palmar_arch",
+   "fma": "FMA:22834",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Ulnar artery.r": {
+   "node": "ag:ulnar_artery",
+   "fma": "FMA:22796",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Brachial artery.r": {
+   "node": "ag:brachial_artery",
+   "fma": "FMA:22689",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Axillary artery.r": {
+   "node": "ag:axillary_artery",
+   "fma": "FMA:22654",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Coronary sinus": {
+   "node": "ag:coronary_sinus",
+   "fma": "FMA:4706",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left inferior pulmonary vein": {
+   "node": "ag:pulmonary_vein",
+   "fma": "FMA:66643",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The four pulmonary veins, modelled separately.",
+   "file": "body-vessels"
+  },
+  "Left superior pulmonary vein": {
+   "node": "ag:pulmonary_vein",
+   "fma": "FMA:66643",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The four pulmonary veins, modelled separately.",
+   "file": "body-vessels"
+  },
+  "Right inferior pulmonary vein": {
+   "node": "ag:pulmonary_vein",
+   "fma": "FMA:66643",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The four pulmonary veins, modelled separately.",
+   "file": "body-vessels"
+  },
+  "Right superior pulmonary vein": {
+   "node": "ag:pulmonary_vein",
+   "fma": "FMA:66643",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The four pulmonary veins, modelled separately.",
+   "file": "body-vessels"
+  },
+  "Great saphenous vein.l": {
+   "node": "ag:great_saphenous_vein",
+   "fma": "FMA:21376",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Small saphenous vein.l": {
+   "node": "ag:small_saphenous_vein",
+   "fma": "FMA:44333",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Popliteal vein.l": {
+   "node": "ag:popliteal_vein",
+   "fma": "FMA:44327",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Femoral vein.l": {
+   "node": "ag:femoral_vein",
+   "fma": "FMA:21185",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Great saphenous vein.r": {
+   "node": "ag:great_saphenous_vein",
+   "fma": "FMA:21376",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Small saphenous vein.r": {
+   "node": "ag:small_saphenous_vein",
+   "fma": "FMA:44333",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Popliteal vein.r": {
+   "node": "ag:popliteal_vein",
+   "fma": "FMA:44327",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Femoral vein.r": {
+   "node": "ag:femoral_vein",
+   "fma": "FMA:21185",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Hepatic portal vein": {
+   "node": "ag:hepatic_portal_vein",
+   "fma": "FMA:50735",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Inferior mesenteric vein": {
+   "node": "ag:inferior_mesenteric_vein",
+   "fma": "FMA:15391",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Splenic vein": {
+   "node": "ag:splenic_vein",
+   "fma": "FMA:14331",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Superior mesenteric vein": {
+   "node": "ag:superior_mesenteric_vein",
+   "fma": "FMA:14332",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Hepatic veins": {
+   "node": "ag:hepatic_vein",
+   "fma": "FMA:14337",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the hepatic veins as one mesh (FMA: Set of hepatic veins).",
+   "file": "body-vessels"
+  },
+  "External iliac vein.l": {
+   "node": "ag:external_iliac_vein",
+   "fma": "FMA:18883",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Internal iliac vein.l": {
+   "node": "ag:internal_iliac_vein",
+   "fma": "FMA:18884",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Common iliac vein.l": {
+   "node": "ag:common_iliac_vein",
+   "fma": "FMA:14333",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "External iliac vein.r": {
+   "node": "ag:external_iliac_vein",
+   "fma": "FMA:18883",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Internal iliac vein.r": {
+   "node": "ag:internal_iliac_vein",
+   "fma": "FMA:18884",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Common iliac vein.r": {
+   "node": "ag:common_iliac_vein",
+   "fma": "FMA:14333",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left testicular vein": {
+   "node": "ag:left_testicular_vein",
+   "fma": "FMA:14345",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Left renal vein": {
+   "node": "ag:left_renal_vein",
+   "fma": "FMA:14336",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Right testicular vein": {
+   "node": "ag:right_testicular_vein",
+   "fma": "FMA:14341",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Inferior vena cava (abdominal part)": {
+   "node": "ag:inferior_vena_cava",
+   "fma": "FMA:10951",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the abdominal and thoracic parts separately.",
+   "file": "body-vessels"
+  },
+  "Inferior vena cava (thoracic part)": {
+   "node": "ag:inferior_vena_cava",
+   "fma": "FMA:10951",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the abdominal and thoracic parts separately.",
+   "file": "body-vessels"
+  },
+  "Median cubital vein.l": {
+   "node": "ag:median_cubital_vein",
+   "fma": "FMA:22963",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Basilic vein.l": {
+   "node": "ag:basilic_vein",
+   "fma": "FMA:22908",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Brachial veins.l": {
+   "node": "ag:brachial_vein",
+   "fma": "FMA:22934",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the paired brachial veins as one mesh per side (FMA: Set of brachial veins).",
+   "file": "body-vessels"
+  },
+  "Cephalic vein.l": {
+   "node": "ag:cephalic_vein",
+   "fma": "FMA:13324",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Axillary vein.l": {
+   "node": "ag:axillary_vein",
+   "fma": "FMA:13329",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Median cubital vein.r": {
+   "node": "ag:median_cubital_vein",
+   "fma": "FMA:22963",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Basilic vein.r": {
+   "node": "ag:basilic_vein",
+   "fma": "FMA:22908",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Brachial veins.r": {
+   "node": "ag:brachial_vein",
+   "fma": "FMA:22934",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the paired brachial veins as one mesh per side (FMA: Set of brachial veins).",
+   "file": "body-vessels"
+  },
+  "Cephalic vein.r": {
+   "node": "ag:cephalic_vein",
+   "fma": "FMA:13324",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Axillary vein.r": {
+   "node": "ag:axillary_vein",
+   "fma": "FMA:13329",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Azygos vein": {
+   "node": "ag:azygos_vein",
+   "fma": "FMA:4838",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Superior vena cava": {
+   "node": "ag:superior_vena_cava",
+   "fma": "FMA:4720",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-vessels"
+  },
+  "Greater omentum": {
+   "node": "ag:greater_omentum",
+   "fma": "FMA:9580",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Lesser omentum": {
+   "node": "ag:lesser_omentum",
+   "fma": "FMA:9715",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ascending colon": {
+   "node": "ag:ascending_colon",
+   "fma": "FMA:14545",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Descending colon": {
+   "node": "ag:descending_colon",
+   "fma": "FMA:14547",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Sigmoid colon": {
+   "node": "ag:sigmoid_colon",
+   "fma": "FMA:14548",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Transverse colon": {
+   "node": "ag:transverse_colon",
+   "fma": "FMA:14546",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Vermiform appendix": {
+   "node": "ag:appendix",
+   "fma": "FMA:14542",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Duodenum": {
+   "node": "ag:duodenum",
+   "fma": "FMA:7206",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Jejunum": {
+   "node": "ag:jejunum",
+   "fma": "FMA:7207",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Stomach": {
+   "node": "ag:stomach",
+   "fma": "FMA:7148",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Bile duct": {
+   "node": "ag:common_bile_duct",
+   "fma": "FMA:14667",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA98 term 'bile duct' (ductus choledochus), which is the common bile duct. The FMA's 'Bile duct' (FMA:9706) is the general class.",
+   "file": "body-organs"
+  },
+  "Gallbladder": {
+   "node": "ag:gallbladder",
+   "fma": "FMA:7202",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Liver": {
+   "node": "ag:liver",
+   "fma": "FMA:7197",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Accessory pancreatic duct": {
+   "node": "ag:accessory_pancreatic_duct",
+   "fma": "FMA:14534",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Pancreatic duct": {
+   "node": "ag:main_pancreatic_duct",
+   "fma": "FMA:16003",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA98 term 'pancreatic duct' (ductus pancreaticus), the main duct. The FMA's 'Pancreatic duct' (FMA:10419) is the general class.",
+   "file": "body-organs"
+  },
+  "Pancreas": {
+   "node": "ag:pancreas",
+   "fma": "FMA:7198",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Suprarenal gland.l": {
+   "node": "ag:adrenal_gland",
+   "fma": "FMA:9604",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Suprarenal gland.r": {
+   "node": "ag:adrenal_gland",
+   "fma": "FMA:9604",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Corpus cavernosum of penis": {
+   "node": "ag:corpus_cavernosum",
+   "fma": "FMA:19618",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Corpus spongiosum of penis": {
+   "node": "ag:corpus_spongiosum",
+   "fma": "FMA:19617",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ductus deferens.l": {
+   "node": "ag:ductus_deferens",
+   "fma": "FMA:19234",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ductus deferens.r": {
+   "node": "ag:ductus_deferens",
+   "fma": "FMA:19234",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ejaculatory duct.l": {
+   "node": "ag:ejaculatory_duct",
+   "fma": "FMA:19325",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ejaculatory duct.r": {
+   "node": "ag:ejaculatory_duct",
+   "fma": "FMA:19325",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Epididymis.l": {
+   "node": "ag:epididymis",
+   "fma": "FMA:18255",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Epididymis.r": {
+   "node": "ag:epididymis",
+   "fma": "FMA:18255",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Prostate": {
+   "node": "ag:prostate",
+   "fma": "FMA:9600",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Seminal gland.l": {
+   "node": "ag:seminal_vesicle",
+   "fma": "FMA:19386",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Seminal gland.r": {
+   "node": "ag:seminal_vesicle",
+   "fma": "FMA:19386",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Testis.l": {
+   "node": "ag:testis",
+   "fma": "FMA:7210",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Testis.r": {
+   "node": "ag:testis",
+   "fma": "FMA:7210",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Inferior lobe of left lung": {
+   "node": "ag:lower_lobe_of_left_lung",
+   "fma": "FMA:7371",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Superior lobe of left lung": {
+   "node": "ag:upper_lobe_of_left_lung",
+   "fma": "FMA:7370",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Inferior lobe of right lung": {
+   "node": "ag:lower_lobe_of_right_lung",
+   "fma": "FMA:7337",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Middle lobe of right lung": {
+   "node": "ag:middle_lobe_of_right_lung",
+   "fma": "FMA:7383",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Superior lobe of right lung": {
+   "node": "ag:upper_lobe_of_right_lung",
+   "fma": "FMA:7333",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Left main bronchus": {
+   "node": "ag:left_main_bronchus",
+   "fma": "FMA:7396",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Right main bronchus": {
+   "node": "ag:right_main_bronchus",
+   "fma": "FMA:7395",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Kidney.l": {
+   "node": "ag:kidney",
+   "fma": "FMA:7203",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Kidney.r": {
+   "node": "ag:kidney",
+   "fma": "FMA:7203",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Renal pelvis.l": {
+   "node": "ag:renal_pelvis",
+   "fma": "FMA:15575",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Renal pelvis.r": {
+   "node": "ag:renal_pelvis",
+   "fma": "FMA:15575",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ureter.l": {
+   "node": "ag:ureter",
+   "fma": "FMA:9704",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Ureter.r": {
+   "node": "ag:ureter",
+   "fma": "FMA:9704",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Urethra": {
+   "node": "ag:urethra",
+   "fma": "FMA:19667",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Urinary bladder": {
+   "node": "ag:urinary_bladder",
+   "fma": "FMA:15900",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-organs"
+  },
+  "Anterior cruciate ligament.l": {
+   "node": "ag:anterior_cruciate_ligament",
+   "fma": "FMA:44614",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Anterior cruciate ligament.r": {
+   "node": "ag:anterior_cruciate_ligament",
+   "fma": "FMA:44614",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Deep part of tibial collateral ligament.l": {
+   "node": "ag:tibial_collateral_ligament",
+   "fma": "FMA:44600",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superficial and deep parts separately.",
+   "file": "body-ligaments"
+  },
+  "Deep part of tibial collateral ligament.r": {
+   "node": "ag:tibial_collateral_ligament",
+   "fma": "FMA:44600",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superficial and deep parts separately.",
+   "file": "body-ligaments"
+  },
+  "Fibular collateral ligament.l": {
+   "node": "ag:fibular_collateral_ligament",
+   "fma": "FMA:9660",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Fibular collateral ligament.r": {
+   "node": "ag:fibular_collateral_ligament",
+   "fma": "FMA:9660",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Lateral meniscus.l": {
+   "node": "ag:lateral_meniscus",
+   "fma": "FMA:44631",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Lateral meniscus.r": {
+   "node": "ag:lateral_meniscus",
+   "fma": "FMA:44631",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Medial meniscus.l": {
+   "node": "ag:medial_meniscus",
+   "fma": "FMA:44620",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Medial meniscus.r": {
+   "node": "ag:medial_meniscus",
+   "fma": "FMA:44620",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Posterior cruciate ligament.l": {
+   "node": "ag:posterior_cruciate_ligament",
+   "fma": "FMA:44617",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Posterior cruciate ligament.r": {
+   "node": "ag:posterior_cruciate_ligament",
+   "fma": "FMA:44617",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Superficial part of tibial collateral ligament.l": {
+   "node": "ag:tibial_collateral_ligament",
+   "fma": "FMA:44600",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superficial and deep parts separately.",
+   "file": "body-ligaments"
+  },
+  "Superficial part of tibial collateral ligament.r": {
+   "node": "ag:tibial_collateral_ligament",
+   "fma": "FMA:44600",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the superficial and deep parts separately.",
+   "file": "body-ligaments"
+  },
+  "Pubic symphysis": {
+   "node": "ag:pubic_symphysis",
+   "fma": "FMA:16950",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Sacrospinous ligament.l": {
+   "node": "ag:sacrospinous_ligament",
+   "fma": "FMA:21485",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Sacrospinous ligament.r": {
+   "node": "ag:sacrospinous_ligament",
+   "fma": "FMA:21485",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Sacrotuberous ligament.l": {
+   "node": "ag:sacrotuberous_ligament",
+   "fma": "FMA:21479",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Sacrotuberous ligament.r": {
+   "node": "ag:sacrotuberous_ligament",
+   "fma": "FMA:21479",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc L1-L2": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc L2-L3": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc L3-L4": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc L4-L5": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc L5-S1": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T3-T4": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T4-T5": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T5-T6": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T6-T7": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T7-T8": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T8-T9": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T9-T10": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T10-T11": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T11-T12": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Intervertebral disc T12-L1": {
+   "node": "ag:intervertebral_disc",
+   "fma": "FMA:10446",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc).",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus L1-L2": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus L2-L3": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus L3-L4": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus L4-L5": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus L5-S1": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T3-T4": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T4-T5": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T5-T6": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T6-T7": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T7-T8": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T8-T9": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T9-T10": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T10-T11": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T11-T12": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Nucleus pulposus T12-L1": {
+   "node": "ag:nucleus_pulposus",
+   "fma": "FMA:76703",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The nucleus pulposus of each disc, modelled separately.",
+   "file": "body-ligaments"
+  },
+  "Anterior longitudinal ligament": {
+   "node": "ag:anterior_longitudinal_ligament",
+   "fma": "FMA:31893",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Posterior longitudinal ligament": {
+   "node": "ag:posterior_longitudinal_ligament",
+   "fma": "FMA:31894",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-ligaments"
+  },
+  "Left lobe of thymus": {
+   "node": "ag:thymus",
+   "fma": "FMA:9607",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two lobes separately.",
+   "file": "body-lymphatics"
+  },
+  "Right lobe of thymus": {
+   "node": "ag:thymus",
+   "fma": "FMA:9607",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy models the two lobes separately.",
+   "file": "body-lymphatics"
+  },
+  "Spleen": {
+   "node": "ag:spleen",
+   "fma": "FMA:7196",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "body-lymphatics"
   }
  }
 }

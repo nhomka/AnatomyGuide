@@ -1,6 +1,6 @@
 // Pure quiz logic for the "find the structure" mode, kept free of React and three.js
 // so it can be unit tested.
-import { isWithin, type Confidence, type Dataset, type GraphNode } from './data';
+import { isBodyFile, isWithin, type Confidence, type Dataset, type GraphNode } from './data';
 
 export type ConfidenceFilter = 'high' | 'high+moderate' | 'all';
 
@@ -10,11 +10,13 @@ const allowed: Record<ConfidenceFilter, Confidence[]> = {
   all: ['high', 'moderate', 'contested'],
 };
 
-/** Structures that can be asked: they have at least one mesh on the model, pass the confidence filter and are in the study set, if one is chosen. */
-export function quizPool(ds: Dataset, filter: ConfidenceFilter, only: Set<string> | null = null): GraphNode[] {
-  return [...ds.meshesByNode.keys()]
-    .filter((id) => !only || only.has(id))
-    .map((id) => ds.nodes.get(id)!)
+/** Structures that can be asked: they have at least one mesh on the model, pass the confidence filter and are in the study set, if one is chosen.
+ * With no study set and without the whole body, only structures with a mesh in the head and neck set. */
+export function quizPool(ds: Dataset, filter: ConfidenceFilter, only: Set<string> | null = null, wholeBody = true): GraphNode[] {
+  return [...ds.meshesByNode.entries()]
+    .filter(([id]) => !only || only.has(id))
+    .filter(([, ids]) => only || wholeBody || ids.some((m) => { const f = ds.meshes.get(m)?.file; return !f || !isBodyFile(f); }))
+    .map(([id]) => ds.nodes.get(id)!)
     .filter((n) => allowed[filter].includes(n.confidence))
     .sort((a, b) => a.name.localeCompare(b.name));
 }

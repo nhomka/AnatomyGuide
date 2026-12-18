@@ -4,7 +4,7 @@ import { search } from './search';
 import { LAYERS, isWithin, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
-import { Viewer, resetCamera } from './Viewer';
+import { Viewer, resetCamera, viewWholeBody } from './Viewer';
 import { PRESETS, applyPreset } from './presets';
 import { CopyLabels, PieceInfo, meshName } from './Pieces';
 import { Identify } from './Identify';
@@ -195,6 +195,7 @@ function LayerPanel({ ds }: { ds: Dataset }) {
 function Presets({ ds }: { ds: Dataset }) {
   const preset = useStore((s) => s.preset);
   const clipY = useStore((s) => s.clipY);
+  const wholeBody = useStore((s) => s.wholeBody);
   const p = PRESETS.find((x) => x.id === preset);
   return (
     <div className="panel">
@@ -204,6 +205,10 @@ function Presets({ ds }: { ds: Dataset }) {
         {PRESETS.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
       </select>
       {p && <p className="hint">{p.note}</p>}
+      <label className="clip">
+        <input type="checkbox" checked={wholeBody} onChange={(e) => { useStore.getState().set({ wholeBody: e.target.checked }); if (e.target.checked) viewWholeBody(); else resetCamera(); }} /> Whole body
+        <span className="muted"> (loads the rest of the body; head and neck stays in depth)</span>
+      </label>
       <label className="clip">
         <input type="checkbox" checked={clipY != null} onChange={(e) => useStore.getState().set({ clipY: e.target.checked ? 1.625 : null })} /> Cut away above
         <input type="range" min={1.5} max={1.72} step={0.002} value={clipY ?? 1.625} disabled={clipY == null}
@@ -388,7 +393,8 @@ function Quiz({ ds }: { ds: Dataset }) {
   const quiz = useStore((s) => s.quiz);
   const filter = useStore((s) => s.filter);
   const studySet = useStore((s) => s.studySet);
-  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet)), [ds, filter, studySet]);
+  const wholeBody = useStore((s) => s.wholeBody);
+  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet), wholeBody), [ds, filter, studySet, wholeBody]);
   const target = quiz.target ? ds.nodes.get(quiz.target)! : null;
 
   const next = () => {

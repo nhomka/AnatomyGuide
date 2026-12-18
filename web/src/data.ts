@@ -79,8 +79,13 @@ export interface MeshInfo {
 
 export const LAYERS = ['landmarks', 'bones', 'muscles', 'nerves', 'brain', 'senses', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
 export type Layer = (typeof LAYERS)[number];
-export const FILES = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
-export type ModelFile = (typeof FILES)[number];
+export const BASE_FILES = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
+export type BaseFile = (typeof BASE_FILES)[number];
+/** Head and neck files load first; the body-* files hold the rest of the body and load when the whole body is shown. */
+export const FILES = [...BASE_FILES, ...BASE_FILES.map((f) => `body-${f}` as const)] as const;
+export type ModelFile = BaseFile | `body-${BaseFile}`;
+export const isBodyFile = (f: ModelFile) => f.startsWith('body-');
+export const baseFile = (f: ModelFile) => f.replace(/^body-/, '') as BaseFile;
 
 export const SUPPORTED_FORMAT = 2;
 

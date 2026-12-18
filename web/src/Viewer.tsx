@@ -3,7 +3,7 @@ import { CameraControls, useGLTF } from '@react-three/drei';
 import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
-import { FILES, type Dataset, type Layer, type ModelFile } from './data';
+import { FILES, baseFile, isBodyFile, type BaseFile, type Dataset, type Layer, type ModelFile } from './data';
 import { useStore, type LayerMode } from './store';
 import { useStudy } from './study';
 import { MASTERY_COLOR, masteryByNode, type Level } from './progress';
@@ -18,16 +18,16 @@ export async function loadModelUrls() {
     if (res.ok) Object.assign(modelUrls, await res.json());
   } catch { /* optional file */ }
 }
-const url = (l: ModelFile) => modelUrls[l] ?? `${BASE}models/head-neck/${l}.glb`;
+const url = (l: ModelFile) => modelUrls[l] ?? (isBodyFile(l) ? `${BASE}models/body/${baseFile(l)}.glb` : `${BASE}models/head-neck/${l}.glb`);
 
-const LAYER_COLOR: Record<ModelFile, string> = {
+const LAYER_COLOR: Record<BaseFile, string> = {
   bones: '#e9e1cf', muscles: '#b8524a', nerves: '#f2cf3a', vessels: '#c0392b',
   organs: '#d99a86', ligaments: '#9fb6c9', lymphatics: '#6fae6a',
 };
 const HL = { piece: new THREE.Color('#ff9f1a'), selected: new THREE.Color('#2f7dff'), hover: new THREE.Color('#5a5a5a'), wrong: new THREE.Color('#ff2d2d'), answer: new THREE.Color('#18c964') };
 
 // These hold the head and neck essentials; vessels, ligaments and lymphatics load when first shown.
-const ALWAYS_LOAD: ModelFile[] = ['bones', 'muscles', 'nerves', 'organs'];
+const ALWAYS_LOAD: BaseFile[] = ['bones', 'muscles', 'nerves', 'organs'];
 
 interface Entry { meshes: THREE.Mesh[]; layer: Layer; materials: THREE.MeshStandardMaterial[]; base?: THREE.Color[] }
 export type Registry = Map<string, Entry>;
@@ -44,13 +44,13 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
       const materials = meshes.map((m) => {
         // Keep Z-Anatomy's own colour (eyeballs, cartilage, etc.); fall back to the layer colour.
         const orig = (Array.isArray(m.material) ? m.material[0] : m.material) as THREE.MeshStandardMaterial | undefined;
-        const color = orig?.color ? orig.color.clone() : new THREE.Color(LAYER_COLOR[file]);
+        const color = orig?.color ? orig.color.clone() : new THREE.Color(LAYER_COLOR[baseFile(file)]);
         const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.65, metalness: 0 });
         m.material = mat;
         m.userData.meshId = id;
         return mat;
       });
-      registry.set(id, { meshes, layer: ds.meshes.get(id)?.layer ?? file, materials, base: materials.map((m) => m.color.clone()) });
+      registry.set(id, { meshes, layer: ds.meshes.get(id)?.layer ?? (baseFile(file) as Layer), materials, base: materials.map((m) => m.color.clone()) });
     });
     return root;
   }, [gltf, file, ds, registry]);
@@ -129,6 +129,27 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
   return null;
 }
 
+/** Loads the rest of the body when the structure on show is stored there. */
+function BodyLoader({ ds }: { ds: Dataset }) {
+  const selectedNode = useStore((s) => s.selectedNode);
+  const selectedMesh = useStore((s) => s.selectedMesh);
+  const quizTarget = useStore((s) => s.quiz.target);
+  const identifyTarget = useStore((s) => s.identify.target);
+  const mode = useStore((s) => s.mode);
+  useEffect(() => {
+    const node = mode === 'quiz' ? quizTarget : mode === 'identify' ? identifyTarget : selectedNode;
+    if (useStore.getState().wholeBody) return;
+    const ids = node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
+    if (ids.some((id) => { const f = ds.meshes.get(id)?.file; return f && isBodyFile(f); })) useStore.getState().set({ wholeBody: true });
+  }, [ds, mode, selectedNode, selectedMesh, quizTarget, identifyTarget]);
+  return null;
+}
+
+/** Shows the whole body from the front. */
+export function viewWholeBody() {
+  window.dispatchEvent(new Event('ag-whole-body'));
+}
+
 /** Frames the camera on the current selection or quiz answer whenever focusToken changes. */
 function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; controls: React.RefObject<CameraControls | null> }) {
   const focusToken = useStore((s) => s.focusToken);
@@ -143,7 +164,7 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
     const frame = () => {
       const box = new THREE.Box3();
       for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
-      if (box.isEmpty()) { if (tries++ < 40) timer = window.setTimeout(frame, 250); return; }
+      if (box.isEmpty()) { if (tries++ < 160) timer = window.setTimeout(frame, 250); return; }
       fit(box);
     };
     const fit = (box: THREE.Box3) => {
@@ -182,6 +203,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
   const registry = useMemo<Registry>(() => new Map(), []);
   const controls = useRef<CameraControls | null>(null);
   const layers = useStore((s) => s.layers);
+  const wholeBody = useStore((s) => s.wholeBody);
   const set = useStore((s) => s.set);
   const hoverRef = useRef<string | null>(null);
 
@@ -240,12 +262,13 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
           <PinMarker key={m.id} id={m.id} registry={registry}
             center={[(m.min[0] + m.max[0]) / 2, (m.min[1] + m.max[1]) / 2, (m.min[2] + m.max[2]) / 2]} />
         ))}
-        {FILES.map((f) => (ALWAYS_LOAD.includes(f) || layers[f as Layer] !== 'hidden') && (
+        {FILES.map((f) => (!isBodyFile(f) || wholeBody) && (ALWAYS_LOAD.includes(baseFile(f)) || layers[baseFile(f) as Layer] !== 'hidden') && (
           <Suspense key={f} fallback={null}><FileModel file={f} ds={ds} registry={registry} /></Suspense>
         ))}
       </group>
       <Styler ds={ds} registry={registry} />
       <Focus ds={ds} registry={registry} controls={controls} />
+      <BodyLoader ds={ds} />
     </Canvas>
   );
 }
@@ -266,9 +289,11 @@ function SetTarget({ controls, registry }: { controls: React.RefObject<CameraCon
       const p = new THREE.Vector3(...dir).normalize().multiplyScalar(r * 3.2 * zoom).add(c);
       controls.current.setLookAt(p.x, p.y, p.z, c.x, c.y, c.z, true);
     };
+    const body = () => controls.current?.setLookAt(0.9, 1.1, 2.6, 0, 0.95, 0, true);
+    window.addEventListener('ag-whole-body', body);
     window.addEventListener('ag-reset-camera', reset);
     window.addEventListener('ag-view', view);
-    return () => { window.removeEventListener('ag-reset-camera', reset); window.removeEventListener('ag-view', view); };
+    return () => { window.removeEventListener('ag-whole-body', body); window.removeEventListener('ag-reset-camera', reset); window.removeEventListener('ag-view', view); };
   }, [controls, registry]);
   return null;
 }

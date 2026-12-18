@@ -166,5 +166,525 @@
       "Superficial investing cervical fascia"
     ],
     "note": "Z-Anatomy's 'Superficial investing cervical fascia'. The FMA has two overlapping classes for this layer (FMA:57805 Superficial layer of cervical fascia, used by the dataset, and FMA:21791 Investing cervical fascia)."
+  },
+  "ag:deep_artery_of_arm": {
+    "parts": [
+      "Deep brachial artery"
+    ],
+    "note": "Same artery under another name (profunda brachii). The FMA holds it twice: Deep artery of arm (FMA:76999, used by the dataset) and Deep brachial artery (FMA:22695)."
+  },
+  "ag:hepatic_vein": {
+    "parts": [
+      "Hepatic veins"
+    ],
+    "note": "Z-Anatomy models the hepatic veins as one mesh (FMA: Set of hepatic veins)."
+  },
+  "ag:brachial_vein": {
+    "parts": [
+      "Brachial veins"
+    ],
+    "note": "Z-Anatomy models the paired brachial veins as one mesh per side (FMA: Set of brachial veins)."
+  },
+  "ag:common_bile_duct": {
+    "parts": [
+      "Bile duct"
+    ],
+    "note": "Z-Anatomy uses the TA98 term 'bile duct' (ductus choledochus), which is the common bile duct. The FMA's 'Bile duct' (FMA:9706) is the general class."
+  },
+  "ag:main_pancreatic_duct": {
+    "parts": [
+      "Pancreatic duct"
+    ],
+    "note": "Z-Anatomy uses the TA98 term 'pancreatic duct' (ductus pancreaticus), the main duct. The FMA's 'Pancreatic duct' (FMA:10419) is the general class."
+  },
+  "ag:biceps_brachii": {
+    "parts": [
+      "Long head of biceps brachii",
+      "Short head of biceps brachii"
+    ],
+    "note": "Z-Anatomy models the two heads separately."
+  },
+  "ag:biceps_femoris": {
+    "parts": [
+      "Long head of biceps femoris",
+      "Short head of biceps femoris"
+    ],
+    "note": "Z-Anatomy models the two heads separately."
+  },
+  "ag:triceps_brachii": {
+    "parts": [
+      "Long head of triceps brachii",
+      "Lateral head of triceps brachii",
+      "Medial head of triceps brachii"
+    ],
+    "note": "Z-Anatomy models the three heads separately."
+  },
+  "ag:gastrocnemius": {
+    "parts": [
+      "Medial head of gastrocnemius",
+      "Lateral head of gastrocnemius"
+    ],
+    "note": "Z-Anatomy models the two heads separately."
+  },
+  "ag:deltoid": {
+    "parts": [
+      "Clavicular part of deltoid muscle",
+      "Acromial part of deltoid muscle",
+      "Scapular spinal part of deltoid muscle"
+    ],
+    "note": "Z-Anatomy models the clavicular, acromial and spinal parts separately."
+  },
+  "ag:pectoralis_major": {
+    "parts": [
+      "Clavicular head of pectoralis major muscle",
+      "Sternocostal head of pectoralis major muscle",
+      "(Abdominal part of pectoralis major muscle)"
+    ],
+    "note": "Z-Anatomy models the clavicular and sternocostal heads and a bracketed (variable) abdominal part separately."
+  },
+  "ag:orbicularis_oculi": {
+    "parts": [
+      "Orbital part of orbicularis oculi",
+      "Palpebral part of orbicularis oculi"
+    ],
+    "note": "Z-Anatomy models the orbital and palpebral parts; the lacrimal part has no mesh."
+  },
+  "ag:tibial_collateral_ligament": {
+    "parts": [
+      "Superficial part of tibial collateral ligament",
+      "Deep part of tibial collateral ligament"
+    ],
+    "note": "Z-Anatomy models the superficial and deep parts separately."
+  },
+  "ag:thymus": {
+    "parts": [
+      "Left lobe of thymus",
+      "Right lobe of thymus"
+    ],
+    "note": "Z-Anatomy models the two lobes separately."
+  },
+  "ag:anterior_interventricular_artery": {
+    "parts": [
+      "Anterior interventricular artery"
+    ],
+    "note": "Same artery (the LAD); Z-Anatomy uses the TA98 short name."
+  },
+  "ag:circumflex_artery": {
+    "parts": [
+      "Circumflex artery of heart"
+    ],
+    "note": "Same artery; Z-Anatomy's name for the circumflex branch of the left coronary artery."
+  },
+  "ag:inferior_vena_cava": {
+    "parts": [
+      "Inferior vena cava (abdominal part)",
+      "Inferior vena cava (thoracic part)"
+    ],
+    "note": "Z-Anatomy models the abdominal and thoracic parts separately."
+  },
+  "ag:subclavian_artery": {
+    "parts": [
+      "Left subclavian artery",
+      "Right subclavian artery"
+    ],
+    "note": "Z-Anatomy names each side separately."
+  },
+  "ag:renal_artery": {
+    "parts": [
+      "Left renal artery",
+      "Right renal artery"
+    ],
+    "note": "Z-Anatomy names each side separately."
+  },
+  "ag:pulmonary_artery": {
+    "parts": [
+      "Left pulmonary artery",
+      "Right pulmonary artery"
+    ],
+    "note": "Z-Anatomy names each side separately."
+  },
+  "ag:pulmonary_vein": {
+    "parts": [
+      "Left superior pulmonary vein",
+      "Left inferior pulmonary vein",
+      "Right superior pulmonary vein",
+      "Right inferior pulmonary vein"
+    ],
+    "note": "The four pulmonary veins, modelled separately."
+  },
+  "ag:pulmonary_valve": {
+    "parts": [
+      "Anterior semilunar leaflet of pulmonary valve",
+      "Left semilunar leaflet of pulmonary valve",
+      "Right semilunar leaflet of pulmonary valve"
+    ],
+    "note": "The valve is modelled as its three semilunar leaflets (cusps)."
+  },
+  "ag:aortic_valve": {
+    "parts": [
+      "Left coronary leaflet",
+      "Right coronary leaflet",
+      "Non-coronary leaflet"
+    ],
+    "note": "The valve is modelled as its three cusps (named by the coronary arteries)."
+  },
+  "ag:tricuspid_valve": {
+    "parts": [
+      "Septal leaflet of right atrioventricular valve",
+      "Inferior leaflet of right atrioventricular valve"
+    ],
+    "note": "Only the septal and inferior (posterior) leaflets have meshes; the anterior leaflet is missing from the export."
+  },
+  "ag:mitral_valve": {
+    "parts": [
+      "Posterior leaflet of left atrioventricular valve"
+    ],
+    "note": "Only the posterior leaflet has a mesh; the anterior leaflet is missing from the export."
+  },
+  "ag:metacarpal_bones": {
+    "parts": [
+      "First metacarpal bone",
+      "Second metacarpal bone",
+      "Third metacarpal bone",
+      "Fourth metacarpal bone",
+      "Fifth metacarpal bone"
+    ],
+    "note": "The five metacarpals, modelled separately."
+  },
+  "ag:metatarsal_bones": {
+    "parts": [
+      "First metatarsal bone",
+      "Second metatarsal bone",
+      "Third metatarsal bone",
+      "Fourth metatarsal bone",
+      "Fifth metatarsal bone"
+    ],
+    "note": "The five metatarsals, modelled separately."
+  },
+  "ag:phalanges_of_hand": {
+    "parts": [
+      "Proximal phalanx of first finger of hand",
+      "Proximal phalanx of second finger of hand",
+      "Proximal phalanx of third finger of hand",
+      "Proximal phalanx of fourth finger of hand",
+      "Proximal phalanx of fifth finger of hand",
+      "Middle phalanx of second finger of hand",
+      "Middle phalanx of third finger of hand",
+      "Middle phalanx of fourth finger of hand",
+      "Middle phalanx of fifth finger of hand",
+      "Distal phalanx of first finger of hand",
+      "Distal phalanx of second finger of hand",
+      "Distal phalanx of third finger of hand",
+      "Distal phalanx of fourth finger of hand",
+      "Distal phalanx of fifth finger of hand"
+    ],
+    "note": "The fourteen phalanges of the hand, modelled separately (the thumb has no middle phalanx)."
+  },
+  "ag:phalanges_of_foot": {
+    "parts": [
+      "Proximal phalanx of first finger of foot",
+      "Proximal phalanx of second finger of foot",
+      "Proximal phalanx of third finger of foot",
+      "Proximal phalanx of fourth finger of foot",
+      "Proximal phalanx of fifth finger of foot",
+      "Middle phalanx of second finger of foot",
+      "Middle phalanx of third finger of foot",
+      "Middle phalanx of fourth finger of foot",
+      "Middle phalanx of fifth finger of foot",
+      "Distal phalanx of first finger of foot",
+      "Distal phalanx of second finger of foot",
+      "Distal phalanx of third finger of foot",
+      "Distal phalanx of fourth finger of foot",
+      "Distal phalanx of fifth finger of foot"
+    ],
+    "note": "The fourteen phalanges of the foot, modelled separately (Z-Anatomy says 'finger of foot' for toe; the great toe has no middle phalanx)."
+  },
+  "ag:navicular_bone_of_foot": {
+    "parts": [
+      "Navicular bone"
+    ],
+    "note": "Z-Anatomy's 'Navicular bone' is in the foot (the hand's is named Scaphoid bone)."
+  },
+  "ag:levator_ani": {
+    "parts": [
+      "Iliococcygeus muscle",
+      "Pubococcygeus muscle"
+    ],
+    "note": "Z-Anatomy models iliococcygeus and pubococcygeus; puborectalis has no mesh."
+  },
+  "ag:scaphoid": {
+    "parts": [
+      "Scaphoid bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:lunate": {
+    "parts": [
+      "Lunate bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:triquetrum": {
+    "parts": [
+      "Triquetrum bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:pisiform": {
+    "parts": [
+      "Pisiform bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:trapezium": {
+    "parts": [
+      "Trapezium bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:trapezoid": {
+    "parts": [
+      "Trapezoid bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:capitate": {
+    "parts": [
+      "Capitate bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:hamate": {
+    "parts": [
+      "Hamate bone"
+    ],
+    "note": "Z-Anatomy adds 'bone' to the name."
+  },
+  "ag:atlas": {
+    "parts": [
+      "Atlas (C1)"
+    ],
+    "note": "Z-Anatomy adds the vertebra number."
+  },
+  "ag:axis": {
+    "parts": [
+      "Axis (C2)"
+    ],
+    "note": "Z-Anatomy adds the vertebra number."
+  },
+  "ag:vertebra_prominens": {
+    "parts": [
+      "Vertebra C7"
+    ],
+    "note": "C7 is the vertebra prominens."
+  },
+  "ag:cervical_vertebrae": {
+    "parts": [
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6"
+    ],
+    "note": "C3 to C6; C1, C2 and C7 are mapped to the atlas, axis and vertebra prominens, which are parts of this node."
+  },
+  "ag:thoracic_vertebrae": {
+    "parts": [
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12"
+    ],
+    "note": "T1 to T12, modelled separately."
+  },
+  "ag:lumbar_vertebrae": {
+    "parts": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5"
+    ],
+    "note": "L1 to L5, modelled separately."
+  },
+  "ag:intervertebral_disc": {
+    "parts": [
+      "Intervertebral disc C2-C3",
+      "Intervertebral disc C3-C4",
+      "Intervertebral disc C4-C5",
+      "Intervertebral disc C5-C6",
+      "Intervertebral disc C6-C7",
+      "Intervertebral disc C7-T1",
+      "Intervertebral disc L1-L2",
+      "Intervertebral disc L2-L3",
+      "Intervertebral disc L3-L4",
+      "Intervertebral disc L4-L5",
+      "Intervertebral disc L5-S1",
+      "Intervertebral disc T1-T2",
+      "Intervertebral disc T10-T11",
+      "Intervertebral disc T11-T12",
+      "Intervertebral disc T12-L1",
+      "Intervertebral disc T2-T3",
+      "Intervertebral disc T3-T4",
+      "Intervertebral disc T4-T5",
+      "Intervertebral disc T5-T6",
+      "Intervertebral disc T6-T7",
+      "Intervertebral disc T7-T8",
+      "Intervertebral disc T8-T9",
+      "Intervertebral disc T9-T10"
+    ],
+    "note": "Every disc from C2-C3 to L5-S1, each a separate mesh (the anulus is not modelled apart from the disc)."
+  },
+  "ag:nucleus_pulposus": {
+    "parts": [
+      "Nucleus pulposus C2-C3",
+      "Nucleus pulposus C3-C4",
+      "Nucleus pulposus C4-C5",
+      "Nucleus pulposus C5-C6",
+      "Nucleus pulposus C6-C7",
+      "Nucleus pulposus C7-T1",
+      "Nucleus pulposus L1-L2",
+      "Nucleus pulposus L2-L3",
+      "Nucleus pulposus L3-L4",
+      "Nucleus pulposus L4-L5",
+      "Nucleus pulposus L5-S1",
+      "Nucleus pulposus T1-T2",
+      "Nucleus pulposus T10-T11",
+      "Nucleus pulposus T11-T12",
+      "Nucleus pulposus T12-L1",
+      "Nucleus pulposus T2-T3",
+      "Nucleus pulposus T3-T4",
+      "Nucleus pulposus T4-T5",
+      "Nucleus pulposus T5-T6",
+      "Nucleus pulposus T6-T7",
+      "Nucleus pulposus T7-T8",
+      "Nucleus pulposus T8-T9",
+      "Nucleus pulposus T9-T10"
+    ],
+    "note": "The nucleus pulposus of each disc, modelled separately."
+  },
+  "ag:costal_cartilage": {
+    "parts": [
+      "Costal cartilage of eighth rib",
+      "Costal cartilage of fifth rib",
+      "Costal cartilage of first rib",
+      "Costal cartilage of fourth rib",
+      "Costal cartilage of ninth rib",
+      "Costal cartilage of second rib",
+      "Costal cartilage of seventh rib",
+      "Costal cartilage of sixth rib",
+      "Costal cartilage of tenth rib",
+      "Costal cartilage of third rib"
+    ],
+    "note": "Costal cartilages of ribs 1 to 10, modelled separately."
+  },
+  "ag:true_rib": {
+    "parts": [
+      "First rib",
+      "Second rib",
+      "Third rib",
+      "Fourth rib",
+      "Fifth rib",
+      "Sixth rib",
+      "Seventh rib"
+    ],
+    "note": "Ribs 1 to 7."
+  },
+  "ag:false_rib": {
+    "parts": [
+      "Eighth rib",
+      "Ninth rib",
+      "Tenth rib"
+    ],
+    "note": "Ribs 8 to 10. Ribs 11 and 12 are also false ribs, but are mapped to the floating ribs, since a mesh can belong to one structure only."
+  },
+  "ag:floating_rib": {
+    "parts": [
+      "Eleventh rib",
+      "Twelfth rib"
+    ],
+    "note": "Ribs 11 and 12."
+  },
+  "ag:iliocostalis": {
+    "parts": [
+      "Iliocostalis colli muscle",
+      "Iliocostalis thoracis muscle",
+      "Iliocostalis lumborum muscle"
+    ],
+    "note": "Its cervical, thoracic and lumbar parts, modelled separately."
+  },
+  "ag:longissimus": {
+    "parts": [
+      "Longissimus capitis muscle",
+      "Longissimus colli muscle",
+      "Longissimus thoracis muscle"
+    ],
+    "note": "Its capitis, colli and thoracis parts, modelled separately."
+  },
+  "ag:spinalis": {
+    "parts": [
+      "Spinalis capitis muscle",
+      "Spinalis colli muscle",
+      "Spinalis thoracis muscle"
+    ],
+    "note": "Its capitis, colli and thoracis parts, modelled separately."
+  },
+  "ag:semispinalis": {
+    "parts": [
+      "Semispinalis colli muscle",
+      "Semispinalis thoracis muscle"
+    ],
+    "note": "Its colli and thoracis parts; Z-Anatomy has no separate semispinalis capitis mesh."
+  },
+  "ag:multifidus": {
+    "parts": [
+      "Multifidus colli muscle",
+      "Multifidus thoracis muscle",
+      "Multifidus lumborum muscle"
+    ],
+    "note": "Its cervical, thoracic and lumbar parts, modelled separately."
+  },
+  "ag:external_oblique": {
+    "parts": [
+      "External abdominal oblique muscle"
+    ],
+    "note": "Z-Anatomy's TA98 name."
+  },
+  "ag:internal_oblique": {
+    "parts": [
+      "Internal abdominal oblique muscle"
+    ],
+    "note": "Z-Anatomy's TA98 name."
+  },
+  "ag:external_intercostal": {
+    "parts": [
+      "External intercostal muscles"
+    ],
+    "note": "All external intercostals as one mesh per side."
+  },
+  "ag:internal_intercostal": {
+    "parts": [
+      "Internal intercostal muscles"
+    ],
+    "note": "All internal intercostals as one mesh per side."
+  },
+  "ag:innermost_intercostal": {
+    "parts": [
+      "Innermost intercostal muscles"
+    ],
+    "note": "All innermost intercostals as one mesh per side."
+  },
+  "ag:intercostal_nerve": {
+    "parts": [
+      "Intercostal nerves"
+    ],
+    "note": "Z-Anatomy models the intercostal nerves as one mesh per side (FMA: Set of intercostal nerves)."
   }
 }
