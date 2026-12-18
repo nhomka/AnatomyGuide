@@ -73,7 +73,7 @@ function meshMode(ds: Dataset, id: string, layer: Layer): LayerMode {
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, masteryMap, modelsLoaded } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, masteryMap, modelsLoaded, related } = useStore();
   const log = useStudy((s) => s.log);
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   // Mastery map: each structure in its mastery colour, meshes outside the dataset dimmed. Never while being quizzed.
@@ -91,6 +91,8 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
     if (mode === 'explore' && selectedMesh) selected.add(selectedMesh);
     // Identify: the structure to name is highlighted like a selection.
     if (mode === 'identify' && identify.target) for (const id of ds.meshesByNode.get(identify.target) ?? []) selected.add(id);
+    // Identify: answer structures asked to be shown on the model, in green.
+    if (mode === 'identify') for (const n of related) for (const id of ds.meshesByNode.get(n) ?? []) answerMeshes.add(id);
     // A clicked piece of a split nerve stands out from the rest of its nerve.
     const piece = mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
     const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
@@ -125,7 +127,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
         mat.needsUpdate = true;
       }
     }
-  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, plane, tint, modelsLoaded]);
+  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, plane, tint, modelsLoaded, related]);
   return null;
 }
 
@@ -136,12 +138,14 @@ function BodyLoader({ ds }: { ds: Dataset }) {
   const quizTarget = useStore((s) => s.quiz.target);
   const identifyTarget = useStore((s) => s.identify.target);
   const mode = useStore((s) => s.mode);
+  const related = useStore((s) => s.related);
   useEffect(() => {
     const node = mode === 'quiz' ? quizTarget : mode === 'identify' ? identifyTarget : selectedNode;
     if (useStore.getState().wholeBody) return;
-    const ids = node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
+    const ids = [...(node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : []),
+      ...(mode === 'identify' ? related.flatMap((n) => ds.meshesByNode.get(n) ?? []) : [])];
     if (ids.some((id) => { const f = ds.meshes.get(id)?.file; return f && isBodyFile(f); })) useStore.getState().set({ wholeBody: true });
-  }, [ds, mode, selectedNode, selectedMesh, quizTarget, identifyTarget]);
+  }, [ds, mode, selectedNode, selectedMesh, quizTarget, identifyTarget, related]);
   return null;
 }
 
@@ -155,9 +159,11 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
   const focusToken = useStore((s) => s.focusToken);
   useEffect(() => {
     if (!focusToken || !controls.current) return;
-    const { mode, selectedNode, selectedMesh, quiz, identify } = useStore.getState();
+    const { mode, selectedNode, selectedMesh, quiz, identify, relatedFocus } = useStore.getState();
+    // An answer structure picked in Identify ("show it on the model") takes the camera; else the question's target.
     const node = mode === 'quiz' ? quiz.target : mode === 'identify' ? identify.target : selectedNode;
-    const ids = node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
+    const ids = mode === 'identify' && relatedFocus.length ? relatedFocus.flatMap((n) => ds.meshesByNode.get(n) ?? [])
+      : node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
     // The structure's model file may still be loading (a layer just switched on): retry for a while.
     let tries = 0;
     let timer = 0;

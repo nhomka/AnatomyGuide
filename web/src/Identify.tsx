@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Dataset, GraphNode } from './data';
 import { useStore } from './store';
 import { pickNext, quizPool, type ConfidenceFilter } from './quiz';
-import { buildQuestions, checkName, gradeAttempt, parseCnNumber, relation, type Fact, type Feedback, type Question } from './identify';
+import { buildQuestions, checkName, onModel, gradeAttempt, parseCnNumber, relation, type Fact, type Feedback, type Question } from './identify';
 import { Badge, NodeInfo, StudySetLine, layersOf } from './App';
 import { useStudy } from './study';
 import { studySetNodes } from './topics';
@@ -22,7 +22,7 @@ export function Identify({ ds }: { ds: Dataset }) {
     const n = pickNext(pool, st.identify.recent);
     if (!n) return;
     const ids = ds.meshesByNode.get(n.id)!;
-    st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null });
+    st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
     st.revealLayers(layersOf(ds, ids));
     st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length), shownAt: Date.now() });
     useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
@@ -70,6 +70,7 @@ function Round({ ds, target, filter, onScore, onNext }: { ds: Dataset; target: G
   const [step, setStep] = useState(0); // index into questions once named
   const [finished, setFinished] = useState(false);
   const advance = (points: number) => {
+    clearShown();
     onScore(points, questions[step].id);
     if (step + 1 < questions.length) setStep(step + 1); else setFinished(true);
   };
@@ -153,15 +154,37 @@ function QuestionStep({ ds, q, onDone }: { ds: Dataset; q: Question; onDone: (po
   return <RecallStep q={q} onDone={onDone} />;
 }
 
-function FactRow({ f, mark }: { f: Fact; mark: string }) {
+/** Shows answer structures on the model in green, makes sure they can be seen and frames the camera on them. */
+export function showOnModel(ds: Dataset, nodes: string[]) {
+  const st = useStore.getState();
+  const meshes = nodes.flatMap((n) => ds.meshesByNode.get(n) ?? []);
+  st.revealLayers(layersOf(ds, meshes));
+  st.set({ related: nodes, relatedFocus: nodes, hiddenMeshes: st.hiddenMeshes.filter((m) => !meshes.includes(m)) });
+  useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+}
+
+/** Back to the structure being asked about. */
+export function clearShown() {
+  const st = useStore.getState();
+  if (!st.related.length && !st.relatedFocus.length) return;
+  st.set({ related: [], relatedFocus: [] });
+  useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+}
+
+function FactRow({ ds, f, mark }: { ds: Dataset; f: Fact; mark: string }) {
+  const where = onModel(ds, f.node.id);
+  const shown = useStore((s) => s.relatedFocus.length === 1 && s.relatedFocus[0] === where?.node);
   return (
-    <li>{mark} {f.node.name}{f.via && <span className="muted"> ({f.edge.type === 'origin' || f.edge.type === 'insertion' ? 'on the' : 'via the'} {f.via.name})</span>}{f.edge.qualifiers && !f.via && <span className="muted"> ({Object.values(f.edge.qualifiers).map(String).join(', ')})</span>} <Badge c={f.confidence} />
+    <li>{mark} {where ? <button className={`link${shown ? ' current' : ''}`} title={where.via ? `Not on the model itself: shows the ${where.via.name}` : 'Show it on the model'}
+      onClick={() => showOnModel(ds, [where.node])}>{f.node.name}</button> : f.node.name}
+      {where?.via && shown && <span className="muted"> (shown: the {where.via.name}; the {f.node.name} itself isn't on the model yet)</span>}{f.via && <span className="muted"> ({f.edge.type === 'origin' || f.edge.type === 'insertion' ? 'on the' : 'via the'} {f.via.name})</span>}{f.edge.qualifiers && !f.via && <span className="muted"> ({Object.values(f.edge.qualifiers).map(String).join(', ')})</span>} <Badge c={f.confidence} />
       {f.confidence_note && <p className="note">{f.confidence_note}</p>}</li>
   );
 }
 
-function FeedbackLine({ f, onAccept }: { f: Feedback; onAccept: (n: GraphNode) => void }) {
+function FeedbackLine({ f, onAccept, accepted }: { f: Feedback; onAccept: (n: GraphNode) => void; accepted?: boolean }) {
   if (f.kind === 'hit') return <li className="ok">✓ {f.node.name}</li>;
+  if (f.kind === 'close' && accepted) return <li className="ok">✓ {f.node.name} <span className="muted">(you wrote "{f.typed}")</span></li>;
   if (f.kind === 'close') return <li>"{f.typed}": did you mean <b>{f.node.name}</b>? <button className="link" onClick={() => onAccept(f.node)}>Yes</button></li>;
   if (f.kind === 'more') {
     const text = f.why === 'broader' ? `Yes, it's in the ${f.said!.name}. Can you be more specific?`
@@ -206,7 +229,7 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
       {(many || q.openEnded) && <p className="muted">The dataset lists {q.expected.length}{q.openEnded ? ' so far' : ''}.{goal < q.expected.length ? ` Name at least ${goal} for full credit.` : many ? ' Name as many as you can.' : ''}</p>}
       {/* Once the answer list is shown it carries the ticks, so only the remarks stay here. */}
       {shownFeedback.length > 0 && (
-        <ul className="feedback">{shownFeedback.map((f, i) => <FeedbackLine key={i} f={f} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
+        <ul className="feedback">{shownFeedback.map((f, i) => <FeedbackLine key={i} f={f} accepted={f.kind === 'close' && credit[f.node.id] != null} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
       )}
       {last.some((f) => f.kind === 'unlisted') && q.openEnded && (
         <p className="hint">The dataset's list here isn't complete yet, so an answer it doesn't list isn't necessarily wrong. It just can't be graded.</p>
@@ -225,13 +248,14 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
         </>
       ) : (
         <>
+          <ShowAll ds={ds} facts={[...q.expected, ...q.extra]} />
           <ul className="edges answers">
-            {q.expected.map((f) => <FactRow key={f.node.id} f={f} mark={credit[f.node.id] != null ? '✓' : '○'} />)}
+            {q.expected.map((f) => <FactRow key={f.node.id} ds={ds} f={f} mark={credit[f.node.id] != null ? '✓' : '○'} />)}
           </ul>
           {q.extra.length > 0 && (
             <>
               <p className="muted">Also in the dataset, below your confidence filter (not asked):</p>
-              <ul className="edges">{q.extra.map((f) => <FactRow key={f.node.id} f={f} mark="·" />)}</ul>
+              <ul className="edges">{q.extra.map((f) => <FactRow key={f.node.id} ds={ds} f={f} mark="·" />)}</ul>
             </>
           )}
           <p className={total >= goal ? 'ok' : 'muted'}>{Object.keys(credit).length} of {q.expected.length} named{total < Object.keys(credit).length ? ` (${Math.round(total * 10) / 10} points)` : ''}.</p>
@@ -311,5 +335,24 @@ function RecallStep({ q, onDone }: { q: Extract<Question, { kind: 'recall' }>; o
         </>
       )}
     </>
+  );
+}
+
+/** "Show all on the model": every answer that can be drawn, in green. Names in the list show one at a time. */
+function ShowAll({ ds, facts }: { ds: Dataset; facts: Fact[] }) {
+  const related = useStore((s) => s.related);
+  const where = facts.map((f) => onModel(ds, f.node.id)).filter((w): w is NonNullable<typeof w> => !!w);
+  const nodes = [...new Set(where.map((w) => w.node))];
+  const missing = facts.length - where.length;
+  if (!nodes.length) return <p className="hint">None of these are on the model yet.</p>;
+  const viaBone = where.some((w) => w.via);
+  return (
+    <div className="showall">
+      <div className="actions">
+        <button onClick={() => showOnModel(ds, nodes)}>Show {nodes.length > 1 ? `all ${nodes.length}` : 'it'} on the model</button>
+        {related.length > 0 && <button onClick={clearShown}>Back to the structure</button>}
+      </div>
+      <p className="hint">Shown in green. Click a name to show just that one.{viaBone ? ' Openings and other bone features have no model of their own yet, so the bone they are on is shown instead.' : ''}{missing ? ` ${missing} ${missing === 1 ? 'isn\'t' : 'aren\'t'} on the model at all.` : ''}</p>
+    </div>
   );
 }

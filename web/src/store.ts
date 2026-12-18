@@ -44,6 +44,8 @@ interface State {
   filter: ConfidenceFilter;
   studySet: StudySet; // the topic or drill list the quiz modes ask from; null = everything
   masteryMap: boolean; // tint the model by how well each structure is known
+  related: string[]; // Identify: answer structures shown on the model in green
+  relatedFocus: string[]; // Identify: the answer structures the camera frames on the next focus
   modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
@@ -95,6 +97,8 @@ export const useStore = create<State>((set, get) => ({
   filter: 'high+moderate',
   studySet: null,
   masteryMap: false,
+  related: [],
+  relatedFocus: [],
   modelsLoaded: 0,
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },

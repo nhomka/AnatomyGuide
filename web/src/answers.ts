@@ -48,11 +48,15 @@ export function names(n: GraphNode): string[] {
 }
 
 /** Every accepted spelling of a node: full names, plus the names without a generic last word. */
-function forms(n: GraphNode): { full: string[]; short: string[] } {
+function forms(n: GraphNode): { full: string[]; short: string[]; loose: string[] } {
   const full = names(n).map(normalize);
   const short = full.map((f) => f.replace(GENERIC_TAIL, '')).filter((f) => f && !full.includes(f));
-  return { full, short };
+  const loose = [...new Set(full.map(dropGeneric))].filter((f) => f && !full.includes(f) && !short.includes(f));
+  return { full, short, loose };
 }
+
+/** The name without generic words anywhere: "oculomotor nerve palsy" -> "oculomotor palsy". */
+const dropGeneric = (s: string) => s.split(' ').filter((w) => !GENERIC_WORDS.has(w)).join(' ');
 
 export function editDistance(a: string, b: string): number {
   if (a === b) return 0;
@@ -88,11 +92,19 @@ export function matchAnswer(typed: string, candidates: GraphNode[], all: GraphNo
   if (short.length === 1) return candidates.includes(short[0]) ? { kind: 'exact', node: short[0] } : { kind: 'other', node: short[0] };
   const shortCand = candidates.filter((c) => short.includes(c));
   if (shortCand.length === 1) return { kind: 'exact', node: shortCand[0] };
+  // Same for generic words left out of the middle ("oculomotor palsy" for "Oculomotor nerve palsy").
+  const lt = dropGeneric(t);
+  if (lt) {
+    const loose = all.filter((n) => forms(n).loose.includes(lt) || (lt !== t && forms(n).full.some((f) => dropGeneric(f) === lt)));
+    if (loose.length === 1) return candidates.includes(loose[0]) ? { kind: 'exact', node: loose[0] } : { kind: 'other', node: loose[0] };
+    const looseCand = candidates.filter((c) => loose.includes(c));
+    if (looseCand.length === 1) return { kind: 'exact', node: looseCand[0] };
+  }
 
   let best: { node: GraphNode; d: number } | null = null;
   for (const c of candidates) {
     const f = forms(c);
-    for (const nx of [...f.full, ...f.short]) {
+    for (const nx of [...f.full, ...f.short, ...f.loose]) {
       const d = editDistance(nx, t);
       if (d <= tolerance(nx) && (!best || d < best.d)) best = { node: c, d };
     }
