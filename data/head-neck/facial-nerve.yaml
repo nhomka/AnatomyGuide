@@ -19,7 +19,7 @@ nodes:
     checked_on: '2026-12-17'
     checked_by: claude
     note: names the temporal branch among the five terminal branches
-  - source: grays-42
+  - source: grays-students-5
     locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
 - id: ag:zygomatic_branch_of_facial_nerve
   kind: structure
@@ -39,7 +39,7 @@ nodes:
     checked_on: '2026-12-17'
     checked_by: claude
     note: names the zygomatic branch among the five terminal branches
-  - source: grays-42
+  - source: grays-students-5
     locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
 - id: ag:buccal_branch_of_facial_nerve
   kind: structure
@@ -59,7 +59,7 @@ nodes:
     checked_on: '2026-12-17'
     checked_by: claude
     note: names the buccal branch among the five terminal branches
-  - source: grays-42
+  - source: grays-students-5
     locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
 - id: ag:marginal_mandibular_branch_of_facial_nerve
   kind: structure
@@ -80,7 +80,7 @@ nodes:
     checked_on: '2026-12-17'
     checked_by: claude
     note: names the mandibular branch among the five terminal branches
-  - source: grays-42
+  - source: grays-students-5
     locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
 - id: ag:cervical_branch_of_facial_nerve
   kind: structure
@@ -101,7 +101,7 @@ nodes:
     checked_on: '2026-12-17'
     checked_by: claude
     note: names the cervical branch among the five terminal branches
-  - source: grays-42
+  - source: grays-students-5
     locator: 'Face: facial nerve branches (pointer; Nathan owns a copy)'
 - id: ag:greater_petrosal_nerve
   kind: structure

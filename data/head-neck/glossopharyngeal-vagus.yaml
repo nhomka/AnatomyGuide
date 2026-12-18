@@ -764,7 +764,7 @@ edges:
 - type: innervated_by
   from: ag:superior_pharyngeal_constrictor
   to: ag:vagus_nerve
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
@@ -772,18 +772,40 @@ edges:
     checked_by: claude
     note: vagus supplies the muscles of the pharynx and soft palate except tensor veli palatini (constrictors not
       named)
-  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Pharynx, StatPearls article 36358
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: CN X supplies all pharyngeal muscles except stylopharyngeus
+  - source: radiopaedia
+    locator: 'Radiopaedia: Pharynx'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: pharyngeal plexus (vagus and glossopharyngeal branches)
+  qualifiers:
+    via: pharyngeal plexus
 - type: innervated_by
   from: ag:middle_pharyngeal_constrictor
   to: ag:vagus_nerve
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
     checked_on: '2026-12-17'
     checked_by: claude
     note: vagus supplies the muscles of the pharynx (constrictors not named)
-  review_note: FMA gives no nerve-supply path to this nerve; one text source.
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Pharynx, StatPearls article 36358
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: CN X supplies all pharyngeal muscles except stylopharyngeus
+  - source: radiopaedia
+    locator: 'Radiopaedia: Pharynx'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: pharyngeal plexus (vagus and glossopharyngeal branches)
+  qualifiers:
+    via: pharyngeal plexus
 - type: innervated_by
   from: ag:inferior_pharyngeal_constrictor
   to: ag:vagus_nerve
@@ -799,6 +821,18 @@ edges:
     checked_on: '2026-12-17'
     checked_by: claude
     note: vagus supplies the muscles of the pharynx (constrictors not named)
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Pharynx, StatPearls article 36358
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: CN X supplies all pharyngeal muscles except stylopharyngeus
+  - source: radiopaedia
+    locator: 'Radiopaedia: Pharynx'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: pharyngeal plexus (vagus and glossopharyngeal branches)
+  qualifiers:
+    via: pharyngeal plexus
 - type: innervated_by
   from: ag:cricothyroid
   to: ag:external_laryngeal_nerve

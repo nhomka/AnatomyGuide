@@ -1259,7 +1259,7 @@ edges:
     checked_on: '2026-12-16'
     checked_by: human:nathan
     note: IX, X and XI all pass through the jugular foramen
-  - source: grays-42
+  - source: grays-students-5
     locator: Cranial base / jugular foramen (pointer; Nathan owns a copy)
 - type: passes_through
   from: ag:vagus_nerve
@@ -1281,7 +1281,7 @@ edges:
     checked_on: '2026-12-16'
     checked_by: human:nathan
     note: IX, X and XI all pass through the jugular foramen
-  - source: grays-42
+  - source: grays-students-5
     locator: Cranial base / jugular foramen (pointer; Nathan owns a copy)
 - type: passes_through
   from: ag:accessory_nerve
@@ -1303,7 +1303,7 @@ edges:
     checked_on: '2026-12-16'
     checked_by: human:nathan
     note: IX, X and XI all pass through the jugular foramen
-  - source: grays-42
+  - source: grays-students-5
     locator: Cranial base / jugular foramen (pointer; Nathan owns a copy)
 - type: passes_through
   from: ag:hypoglossal_nerve

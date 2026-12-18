@@ -1,0 +1,1766 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: Nasal cavity and paranasal sinuses with drainage, external/middle/inner ear, neck triangles and deep
+  cervical fascia with the carotid sheath.
+nodes:
+- id: ag:nasal_cavity
+  kind: structure
+  subtype: cavity
+  name: Nasal cavity
+  xrefs:
+    fma: FMA:54378
+    uberon: UBERON:0001707
+    ta98: A06.1.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54378 'Nasal cavity' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001707 xref FMA:54378
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:nasal_septum
+  kind: structure
+  subtype: organ
+  name: Nasal septum
+  xrefs:
+    fma: FMA:54375
+    uberon: UBERON:0001706
+    ta98: A06.1.02.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54375 'Nasal septum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001706 xref FMA:54375
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:septal_nasal_cartilage
+  kind: structure
+  subtype: cartilage
+  name: Septal nasal cartilage
+  synonyms:
+  - Septal cartilage
+  xrefs:
+    fma: FMA:59503
+    uberon: UBERON:0003407
+    ta98: A06.1.01.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:59503 'Septal nasal cartilage' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003407 xref FMA:59503
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:perpendicular_plate_of_ethmoid
+  kind: structure
+  subtype: bone_feature
+  name: Perpendicular plate of ethmoid
+  xrefs:
+    fma: FMA:52891
+    uberon: UBERON:0011244
+    ta98: A02.1.07.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52891 'Perpendicular plate of ethmoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011244 xref FMA:52891
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_nasal_concha
+  kind: structure
+  subtype: bone_feature
+  name: Superior nasal concha
+  synonyms:
+  - Superior turbinate
+  xrefs:
+    fma: FMA:57458
+    uberon: UBERON:0005920
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57458 'Superior nasal concha' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005920 xref FMA:57458
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:middle_nasal_concha
+  kind: structure
+  subtype: bone_feature
+  name: Middle nasal concha
+  synonyms:
+  - Middle turbinate
+  xrefs:
+    fma: FMA:57459
+    uberon: UBERON:0005921
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57459 'Middle nasal concha' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005921 xref FMA:57459
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_nasal_meatus
+  kind: structure
+  subtype: space
+  name: Superior nasal meatus
+  xrefs:
+    fma: FMA:53138
+    uberon: UBERON:0007163
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53138 'Superior nasal meatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007163 xref FMA:53138
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:middle_nasal_meatus
+  kind: structure
+  subtype: space
+  name: Middle nasal meatus
+  xrefs:
+    fma: FMA:53139
+    uberon: UBERON:0015219
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53139 'Middle nasal meatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015219 xref FMA:53139
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_nasal_meatus
+  kind: structure
+  subtype: space
+  name: Inferior nasal meatus
+  xrefs:
+    fma: FMA:53140
+    uberon: UBERON:0015220
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:53140 'Inferior nasal meatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0015220 xref FMA:53140
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:semilunar_hiatus
+  kind: structure
+  subtype: space
+  name: Semilunar hiatus
+  synonyms:
+  - Hiatus semilunaris
+  xrefs:
+    fma: FMA:77281
+    ta98: A06.1.02.028
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:77281 'Semilunar hiatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Maxillary sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:ethmoidal_bulla
+  kind: structure
+  subtype: bone_feature
+  name: Ethmoidal bulla
+  xrefs:
+    fma: FMA:57487
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57487 'Ethmoidal bulla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Ethmoidal air cells'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:nasolacrimal_duct
+  kind: structure
+  subtype: organ
+  name: Nasolacrimal duct
+  xrefs:
+    fma: FMA:9703
+    uberon: UBERON:0002392
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9703 'Nasolacrimal duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002392 xref FMA:9703
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:frontal_sinus
+  kind: structure
+  subtype: cavity
+  name: Frontal sinus
+  xrefs:
+    fma: FMA:57417
+    uberon: UBERON:0001760
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57417 'Frontal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001760 xref FMA:57417
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: development
+    value: Not present at birth; pneumatizes in early childhood
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: does not appear until age 5-6
+    - source: radiopaedia
+      locator: 'Radiopaedia: Frontal sinus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: pneumatization from 1-2 years
+    confidence_note: StatPearls says the frontal sinus appears at 5-6 years; Radiopaedia says pneumatization starts
+      at 1-2 years.
+- id: ag:maxillary_sinus
+  kind: structure
+  subtype: cavity
+  name: Maxillary sinus
+  synonyms:
+  - Antrum of Highmore
+  xrefs:
+    fma: FMA:57715
+    uberon: UBERON:0001764
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57715 'Maxillary sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001764 xref FMA:57715
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The largest paranasal sinus.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Maxillary sinus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: ostium
+    value: High on the medial wall, at the superior end of the sinus
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Maxillary sinus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ethmoidal_sinus
+  kind: structure
+  subtype: cavity
+  name: Ethmoidal sinus
+  synonyms:
+  - Ethmoidal air cells
+  - Ethmoid sinus
+  xrefs:
+    fma: FMA:84115
+    uberon: UBERON:0002453
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:84115 'Ethmoidal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002453 xref FMA:84115
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: development
+    value: Present at birth (3-4 air cells)
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Ethmoidal air cells'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:sphenoidal_sinus
+  kind: structure
+  subtype: cavity
+  name: Sphenoidal sinus
+  synonyms:
+  - Sphenoid sinus
+  xrefs:
+    fma: FMA:54683
+    uberon: UBERON:0001724
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:54683 'Sphenoidal sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001724 xref FMA:54683
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:external_ear
+  kind: structure
+  subtype: organ
+  name: External ear
+  synonyms:
+  - Outer ear
+  xrefs:
+    fma: FMA:52781
+    uberon: UBERON:0001691
+    ta98: A15.3.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52781 'External ear' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001691 xref FMA:52781
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:tympanic_membrane
+  kind: structure
+  subtype: membrane
+  name: Tympanic membrane
+  synonyms:
+  - Ear drum
+  xrefs:
+    fma: FMA:9595
+    uberon: UBERON:0002364
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9595 'Tympanic membrane' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002364 xref FMA:9595
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Vibrates with incoming sound and passes it to the ossicles
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Hearing
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:middle_ear
+  kind: structure
+  subtype: organ
+  name: Middle ear
+  xrefs:
+    fma: FMA:56513
+    uberon: UBERON:0001756
+    ta98: A15.3.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:56513 'Middle ear' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001756 xref FMA:56513
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: walls
+    value: 'Roof: tegmen tympani. Floor: thin bone over the jugular bulb. Anterior: carotid canal and auditory tube
+      opening. Medial: promontory, oval and round windows. Posterior: aditus to the mastoid antrum.'
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Middle ear'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tympanic_cavity
+  kind: structure
+  subtype: cavity
+  name: Tympanic cavity
+  xrefs:
+    fma: FMA:56461
+    uberon: UBERON:0004114
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:56461 'Tympanic cavity' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0004114 xref FMA:56461
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:malleus
+  kind: structure
+  subtype: bone
+  name: Malleus
+  xrefs:
+    fma: FMA:52753
+    uberon: UBERON:0001689
+    ta98: A15.3.02.043
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52753 'Malleus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001689 xref FMA:52753
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Attached to the tympanic membrane.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Hearing
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The chorda tympani runs across the neck of the malleus.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Middle ear'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:incus
+  kind: structure
+  subtype: bone
+  name: Incus
+  xrefs:
+    fma: FMA:52752
+    uberon: UBERON:0001688
+    ta98: A15.3.02.038
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52752 'Incus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001688 xref FMA:52752
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:stapes
+  kind: structure
+  subtype: bone
+  name: Stapes
+  xrefs:
+    fma: FMA:52751
+    uberon: UBERON:0001687
+    ta98: A15.3.02.033
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:52751 'Stapes' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001687 xref FMA:52751
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Its footplate sits in the oval window and passes vibration to the inner ear.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Hearing
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:oval_window
+  kind: structure
+  subtype: foramen
+  name: Oval window
+  synonyms:
+  - Vestibular window
+  xrefs:
+    fma: FMA:56913
+    uberon: UBERON:0002501
+    ta98: A15.3.02.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:56913 'Oval window' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002501 xref FMA:56913
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:round_window
+  kind: structure
+  subtype: foramen
+  name: Round window
+  synonyms:
+  - Cochlear window
+  xrefs:
+    fma: FMA:56932
+    uberon: UBERON:0002502
+    ta98: A15.3.02.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:56932 'Round window' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002502 xref FMA:56932
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:mastoid_antrum
+  kind: structure
+  subtype: cavity
+  name: Mastoid antrum
+  xrefs:
+    fma: FMA:55711
+    ta98: A15.3.02.028
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:55711 'Mastoid antrum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:tegmen_tympani
+  kind: structure
+  subtype: bone_feature
+  name: Tegmen tympani
+  xrefs:
+    fma: FMA:56002
+    uberon: UBERON:0006837
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:56002 'Tegmen tympani' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006837 xref FMA:56002
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:internal_ear
+  kind: structure
+  subtype: organ
+  name: Internal ear
+  synonyms:
+  - Inner ear
+  xrefs:
+    fma: FMA:60909
+    uberon: UBERON:0001846
+    ta98: A15.3.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:60909 'Internal ear' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001846 xref FMA:60909
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cochlea
+  kind: structure
+  subtype: organ
+  name: Cochlea
+  xrefs:
+    fma: FMA:60201
+    uberon: UBERON:0001844
+    ta98: A15.3.03.025
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:60201 'Cochlea' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001844 xref FMA:60201
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Hearing
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Hearing
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:semicircular_canal
+  kind: structure
+  subtype: organ
+  name: Semicircular canal
+  synonyms:
+  - Semicircular canals
+  xrefs:
+    fma: FMA:60186
+    uberon: UBERON:0001840
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:60186 'Semicircular canal' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001840 xref FMA:60186
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Sense rotational head movement
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Hearing
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:anterior_triangle_of_neck
+  kind: structure
+  subtype: space
+  name: Anterior triangle of neck
+  synonyms:
+  - Anterior cervical triangle
+  xrefs:
+    fma: FMA:57777
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57777 'Anterior triangle of neck' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: boundaries
+    value: Anterior border of SCM, inferior border of the mandible, and the midline
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:posterior_triangle_of_neck
+  kind: structure
+  subtype: space
+  name: Posterior triangle of neck
+  synonyms:
+  - Posterior cervical triangle
+  xrefs:
+    fma: FMA:57778
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57778 'Posterior triangle of neck' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: boundaries
+    value: Posterior border of SCM, anterior border of trapezius, and the middle third of the clavicle
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:carotid_triangle
+  kind: structure
+  subtype: space
+  name: Carotid triangle
+  xrefs:
+    fma: FMA:61598
+    ta98: A01.2.02.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61598 'Carotid triangle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: boundaries
+    value: Anterior border of SCM, superior belly of omohyoid, posterior belly of digastric
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:submandibular_triangle
+  kind: structure
+  subtype: space
+  name: Submandibular triangle
+  synonyms:
+  - Digastric triangle
+  xrefs:
+    fma: FMA:57779
+    uberon: UBERON:0035775
+    ta98: A01.2.02.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57779 'Submandibular triangle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035775 xref FMA:57779
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: boundaries
+    value: Inferior border of the mandible and the two bellies of the digastric
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:submental_triangle
+  kind: structure
+  subtype: space
+  name: Submental triangle
+  xrefs:
+    fma: FMA:61604
+    ta98: A01.2.02.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61604 'Submental triangle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: boundaries
+    value: Hyoid, anterior belly of digastric, and the midline
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:muscular_triangle
+  kind: structure
+  subtype: space
+  name: Muscular triangle
+  synonyms:
+  - Omotracheal triangle
+  xrefs:
+    fma: FMA:61601
+    ta98: A01.2.02.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:61601 'Muscular triangle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: boundaries
+    value: Anterior border of SCM, superior belly of omohyoid, the hyoid and the midline
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:investing_layer_of_cervical_fascia
+  kind: structure
+  subtype: fascia
+  name: Superficial layer of cervical fascia
+  synonyms:
+  - Investing layer of deep cervical fascia
+  xrefs:
+    fma: FMA:57805
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:57805 'Superficial layer of cervical fascia' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: encloses
+    value: Sternocleidomastoid and trapezius, the submandibular gland, digastric and stylohyoid; extends around
+      the parotid
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:pretracheal_fascia
+  kind: structure
+  subtype: fascia
+  name: Pretracheal layer of cervical fascia
+  synonyms:
+  - Pretracheal fascia
+  xrefs:
+    fma: FMA:46559
+    ta98: A04.2.05.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46559 'Pretracheal layer of cervical fascia' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: encloses
+    value: 'Muscular part: the strap muscles. Visceral part: thyroid, parathyroids, trachea and esophagus'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:prevertebral_fascia
+  kind: structure
+  subtype: fascia
+  name: Prevertebral layer of cervical fascia
+  synonyms:
+  - Prevertebral fascia
+  xrefs:
+    fma: FMA:46560
+    uberon: UBERON:0013492
+    ta98: A04.2.05.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46560 'Prevertebral layer of cervical fascia' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0013492 xref FMA:46560
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: encloses
+    value: The vertebrae and the muscles of the vertebral column
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:carotid_sheath
+  kind: structure
+  subtype: fascia
+  name: Carotid sheath
+  xrefs:
+    fma: FMA:46561
+    ta98: A04.2.05.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:46561 'Carotid sheath' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Carotid sheath'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: formed_by
+    value: Contributions from all three layers of the deep cervical fascia
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Carotid sheath'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:retropharyngeal_space
+  kind: structure
+  subtype: space
+  name: Retropharyngeal space
+  xrefs:
+    fma: FMA:286702
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:286702 'Retropharyngeal space' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: location
+    value: Between the buccopharyngeal and alar fasciae; holds loose areolar tissue and lymph nodes
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Behind it lies the danger space (between the alar and prevertebral fasciae), which opens freely into
+      the posterior mediastinum.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: part_of
+  from: ag:nasal_septum
+  to: ag:nasal_cavity
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Ontology path only.
+- type: part_of
+  from: ag:septal_nasal_cartilage
+  to: ag:nasal_septum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:59503 -> FMA:54375: regional_part_of Cartilaginous skeleton of nasal septum > member_of Skeleton
+      of nasal septum > constitutional_part_of Nasal septum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0003407 -> UBERON:0001706: part_of nasal septum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: septum formed anteriorly by septal cartilage
+- type: part_of
+  from: ag:perpendicular_plate_of_ethmoid
+  to: ag:nasal_septum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52891 -> FMA:54375: member_of Osseous skeleton of nasal septum > member_of Skeleton of nasal septum
+      > constitutional_part_of Nasal septum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posteriorly by the perpendicular plate of the ethmoid
+- type: part_of
+  from: ag:vomer
+  to: ag:nasal_septum
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9710 -> FMA:54375: member_of Osseous skeleton of nasal septum > member_of Skeleton of nasal septum
+      > constitutional_part_of Nasal septum'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: thin vomer in the posterior septum
+- type: part_of
+  from: ag:perpendicular_plate_of_ethmoid
+  to: ag:ethmoid_bone
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52891 -> FMA:52740: regional_part_of Ethmoid'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0011244 -> UBERON:0001679: part_of ethmoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:superior_nasal_concha
+  to: ag:ethmoid_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005920 -> UBERON:0001679: is_a nasal concha of ethmoid bone > part_of ethmoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: superior and middle conchae are parts of the ethmoid
+- type: part_of
+  from: ag:middle_nasal_concha
+  to: ag:ethmoid_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0005921 -> UBERON:0001679: is_a nasal concha of ethmoid bone > part_of ethmoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: superior and middle conchae are parts of the ethmoid
+- type: part_of
+  from: ag:frontal_sinus
+  to: ag:frontal_bone
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: named for the bone it is in
+- type: part_of
+  from: ag:maxillary_sinus
+  to: ag:maxilla
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001764 -> UBERON:0002397: part_of maxilla'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ethmoidal_sinus
+  to: ag:ethmoid_bone
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:sphenoidal_sinus
+  to: ag:sphenoid_bone
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001724 -> UBERON:0001677: part_of body of sphenoid > part_of sphenoid bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Sphenoid sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: central body of the sphenoid
+  - source: openstax-ap2e
+    locator: Ch. 22.1 Organs and Structures of the Respiratory System, The Nose and its Adjacent Structures
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:frontal_sinus
+  to: ag:middle_nasal_meatus
+  qualifiers:
+    via: frontal recess
+    relation: drains into
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: via the frontal recess, into the middle meatus or the ethmoid infundibulum
+  - source: radiopaedia
+    locator: 'Radiopaedia: Frontal sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: via the frontal recess into the infundibulum and semilunar hiatus, or directly into the middle meatus
+- type: continuous_with
+  from: ag:maxillary_sinus
+  to: ag:semilunar_hiatus
+  qualifiers:
+    via: maxillary ostium and ethmoid infundibulum
+    relation: drains into
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Maxillary sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ostium -> infundibulum -> semilunar hiatus -> middle meatus
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ostium into the middle meatus
+- type: continuous_with
+  from: ag:semilunar_hiatus
+  to: ag:middle_nasal_meatus
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Maxillary sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:maxillary_sinus
+  to: ag:middle_nasal_meatus
+  qualifiers:
+    via: semilunar hiatus
+    relation: drains into
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Maxillary sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:ethmoidal_sinus
+  to: ag:middle_nasal_meatus
+  qualifiers:
+    part: anterior ethmoidal cells
+    relation: drains into
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior cells drain to the ethmoid infundibulum in the middle meatus
+  - source: radiopaedia
+    locator: 'Radiopaedia: Ethmoidal air cells'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: anterior cells drain to the hiatus semilunaris and middle meatus
+- type: continuous_with
+  from: ag:ethmoidal_sinus
+  to: ag:superior_nasal_meatus
+  qualifiers:
+    part: posterior ethmoidal cells
+    relation: drains into
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior cells drain to the sphenoethmoidal recess in the superior meatus
+  - source: radiopaedia
+    locator: 'Radiopaedia: Ethmoidal air cells'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: posterior cells drain to the superior meatus and sphenoethmoidal recess
+- type: continuous_with
+  from: ag:sphenoidal_sinus
+  to: ag:superior_nasal_meatus
+  qualifiers:
+    via: sphenoethmoidal recess
+    relation: drains into
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: sphenoethmoidal recess located within the superior meatus
+  review_note: StatPearls places the sphenoethmoidal recess in the superior meatus; Radiopaedia describes the sinus
+    as draining via that recess into the roof of the nasal cavity.
+- type: continuous_with
+  from: ag:nasolacrimal_duct
+  to: ag:inferior_nasal_meatus
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: inferior meatus contains the nasolacrimal duct orifice
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:maxillary_sinus
+  to: ag:maxillary_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: superior alveolar and infraorbital branches
+  - source: radiopaedia
+    locator: 'Radiopaedia: Maxillary sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: superior alveolar, greater palatine and infraorbital nerves
+- type: innervated_by
+  from: ag:maxillary_sinus
+  to: ag:infraorbital_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Nose Paranasal Sinuses, StatPearls article 26627
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Maxillary sinus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: member_of_system
+  from: ag:nasal_cavity
+  to: ag:respiratory_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:54378 -> FMA:7158: constitutional_part_of Nasal conduit > regional_part_of Upper respiratory tract
+      > regional_part_of Respiratory tract > constitutional_part_of Respiratory system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001707 -> UBERON:0001004: part_of olfactory apparatus chamber > is_a upper respiratory conduit
+      > part_of upper respiratory tract > is_a proximo-distal subdivision of respiratory tract > part_of respiratory
+      tract > is_a respiratory airway > part_of respiratory system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:tympanic_cavity
+  to: ag:middle_ear
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:56461 -> FMA:56513: constitutional_part_of Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0004114 -> UBERON:0001756: part_of middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: middle ear a.k.a. tympanic cavity
+- type: part_of
+  from: ag:malleus
+  to: ag:middle_ear
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52753 -> FMA:56513: constitutional_part_of Skeletal system of middle ear > constitutional_part_of
+      Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001689 -> UBERON:0001756: is_a auditory ossicle bone > is_a auditory ossicle endochondral
+      element > part_of middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:incus
+  to: ag:middle_ear
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52752 -> FMA:56513: constitutional_part_of Skeletal system of middle ear > constitutional_part_of
+      Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001688 -> UBERON:0001756: is_a auditory ossicle bone > is_a auditory ossicle endochondral
+      element > part_of middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:stapes
+  to: ag:middle_ear
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:52751 -> FMA:56513: constitutional_part_of Skeletal system of middle ear > constitutional_part_of
+      Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001687 -> UBERON:0001756: is_a auditory ossicle bone > is_a auditory ossicle endochondral
+      element > part_of middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:cochlea
+  to: ag:internal_ear
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:60201 -> FMA:60909: regional_part_of Bony labyrinth > regional_part_of Internal ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001844 -> UBERON:0001846: part_of bony labyrinth > part_of internal ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:semicircular_canal
+  to: ag:internal_ear
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001840 -> UBERON:0001846: part_of membranous labyrinth > part_of internal ear'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:tegmen_tympani
+  to: ag:temporal_bone
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: thin plate of petrous bone
+  review_note: One source so far.
+- type: part_of
+  from: ag:mastoid_antrum
+  to: ag:temporal_bone
+  status: provisional
+  citations:
+  - source: fma
+    locator: 'FMA:55711 -> FMA:52737: regional_part_of Petromastoid part of temporal bone > regional_part_of Temporal
+      bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: One source so far.
+- type: articulates_with
+  from: ag:malleus
+  to: ag:incus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: malleus articulates with the incus
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:incus
+  to: ag:stapes
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: incus articulates with the stapes
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:pharyngotympanic_tube
+  to: ag:tympanic_cavity
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: opens in the anterior wall
+  - source: openstax-ap2e
+    locator: Ch. 14.1 Sensory Perception, Hearing
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: connects the middle ear to the pharynx
+- type: continuous_with
+  from: ag:mastoid_antrum
+  to: ag:tympanic_cavity
+  qualifiers:
+    via: aditus
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: via the aditus in the posterior wall
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:chorda_tympani
+  to: ag:tympanic_cavity
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Middle ear'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: enters through the posterior wall, crosses the tympanic membrane and malleus neck
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:carotid_triangle
+  to: ag:anterior_triangle_of_neck
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:61598 -> FMA:57777: regional_part_of Anterior triangle of neck'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:submandibular_triangle
+  to: ag:anterior_triangle_of_neck
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:57779 -> FMA:57777: regional_part_of Anterior triangle of neck'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:submental_triangle
+  to: ag:anterior_triangle_of_neck
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:61604 -> FMA:57777: regional_part_of Anterior triangle of neck'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:muscular_triangle
+  to: ag:anterior_triangle_of_neck
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:61601 -> FMA:57777: regional_part_of Anterior triangle of neck'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:accessory_nerve
+  to: ag:posterior_triangle_of_neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: traverses the posterior triangle before passing deep to trapezius
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:great_auricular_nerve
+  to: ag:posterior_triangle_of_neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branches of the cervical plexus
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:lesser_occipital_nerve
+  to: ag:posterior_triangle_of_neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branches of the cervical plexus
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:transverse_cervical_nerve
+  to: ag:posterior_triangle_of_neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branches of the cervical plexus
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:supraclavicular_nerves
+  to: ag:posterior_triangle_of_neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: cutaneous branches of the cervical plexus
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:hypoglossal_nerve
+  to: ag:carotid_triangle
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: crosses the internal and external carotid arteries in the triangle
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:common_carotid_artery
+  to: ag:carotid_sheath
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Carotid sheath'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:internal_carotid_artery
+  to: ag:carotid_sheath
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Carotid sheath'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:internal_jugular_vein
+  to: ag:carotid_sheath
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Carotid sheath'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:vagus_nerve
+  to: ag:carotid_sheath
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Deep Cervical Neck Fascia, StatPearls article 679
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Carotid sheath'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:ansa_cervicalis
+  to: ag:carotid_sheath
+  qualifiers:
+    site: embedded in the anterior wall
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Carotid sheath'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: embedded in the anterior wall
+  review_note: One independent checked source so far.
+- type: located_in
+  from: ag:anterior_triangle_of_neck
+  to: ag:neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: located_in
+  from: ag:posterior_triangle_of_neck
+  to: ag:neck
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Head and Neck, Neck Triangle, StatPearls article 36071
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
