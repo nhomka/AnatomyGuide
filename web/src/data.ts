@@ -104,6 +104,7 @@ export interface Dataset {
   sources: Map<string, Source>;
   meshLinks: Map<string, MeshLink>;
   meshesByNode: Map<string, string[]>;
+  derivedFromParts: Set<string>; // nodes drawn from their dataset parts' meshes
   meshes: Map<string, MeshInfo>;
   groups: Map<Layer, string[]>; // groups per layer, in rule order
   pieces: Map<string, string[]>; // source mesh -> its pieces, largest first
@@ -154,7 +155,22 @@ export function buildDataset(
     if (!meshesByNode.has(link.node)) meshesByNode.set(link.node, []);
     meshesByNode.get(link.node)!.push(mesh);
   }
+  // A structure with no mesh of its own is drawn from the meshes of its dataset parts (part_of),
+  // e.g. the digastric from its two bellies. Its mesh links stay with the parts.
+  const derivedFromParts = new Set<string>();
+  const partsMeshes = (id: string, seen: Set<string>): string[] => {
+    if (meshesByNode.has(id)) return meshesByNode.get(id)!;
+    if (seen.has(id)) return [];
+    seen.add(id);
+    return (inc.get(id) ?? []).filter((e) => e.type === 'part_of' && e.status !== 'rejected').flatMap((e) => partsMeshes(e.from, seen));
+  };
+  for (const id of nodes.keys()) {
+    if (meshesByNode.has(id)) continue;
+    const ms = [...new Set(partsMeshes(id, new Set()))];
+    if (ms.length) { meshesByNode.set(id, ms); derivedFromParts.add(id); }
+  }
   return {
+    derivedFromParts,
     nodes, edges: graph.edges, out, in: inc,
     sources: new Map(graph.sources.map((s) => [s.id, s])),
     meshLinks, meshesByNode,
@@ -164,7 +180,7 @@ export function buildDataset(
     partLabels,
     meshNames: new Map(Object.entries(meshNames.names)),
     latinByNode: latin,
-    unmapped: gaps.unmapped,
+    unmapped: gaps.unmapped.filter((u) => !meshesByNode.has(u.node)),
     pins: {},
     pinFile: {},
     meshSource: meshMap.source,

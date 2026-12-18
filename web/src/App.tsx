@@ -221,6 +221,15 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
   const reviewed = links.every((l) => l.mapping_status === 'verified');
   const method = links[0].mapping_method;
+  if (ds.derivedFromParts.has(node)) {
+    const parts = [...new Set(links.map((l) => ds.nodes.get(l.node)!.name))];
+    return (
+      <div className="mapping">
+        <span className="badge unreviewed">Drawn from its parts</span>
+        <span className="muted"> Model: no mesh of its own, so it is shown as its parts in the dataset ({parts.join(', ')}).</span>
+      </div>
+    );
+  }
   if (method === 'pin') {
     const bys = [...new Set(meshes.map((m) => ds.pins[node]?.[m.endsWith('.l') ? 'l' : m.endsWith('.r') ? 'r' : 'm']?.by).filter(Boolean))];
     return (

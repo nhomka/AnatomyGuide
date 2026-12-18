@@ -126,3 +126,13 @@ describe('landmark pins', () => {
     expect(ds.meshesByNode.has(node)).toBe(false); // the original is untouched
   });
 });
+
+describe('structures drawn from their parts', () => {
+  it('the digastric is drawn from its bellies, and clicking a belly counts', async () => {
+    const { grade } = await import('./quiz');
+    expect(ds.derivedFromParts.has('ag:digastric')).toBe(true);
+    const belly = ds.meshesByNode.get('ag:anterior_belly_of_digastric')![0];
+    expect(ds.meshesByNode.get('ag:digastric')).toContain(belly);
+    expect(grade(ds, 'ag:digastric', belly).kind).toBe('part');
+  });
+});
