@@ -5,6 +5,184 @@
   "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749"
  },
  "meshes": {
+  "Ethmoid bone": {
+   "node": "ag:ethmoid_bone",
+   "fma": "FMA:52740",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Frontal bone": {
+   "node": "ag:frontal_bone",
+   "fma": "FMA:52734",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Inferior nasal concha bone.l": {
+   "node": "ag:inferior_nasal_concha",
+   "fma": "FMA:54736",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names this mesh 'Inferior nasal concha bone'; the dataset node is the bone.",
+   "file": "bones"
+  },
+  "Inferior nasal concha bone.r": {
+   "node": "ag:inferior_nasal_concha",
+   "fma": "FMA:54736",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names this mesh 'Inferior nasal concha bone'; the dataset node is the bone.",
+   "file": "bones"
+  },
+  "Lacrimal bone.l": {
+   "node": "ag:lacrimal_bone",
+   "fma": "FMA:52741",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Lacrimal bone.r": {
+   "node": "ag:lacrimal_bone",
+   "fma": "FMA:52741",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Maxilla.l": {
+   "node": "ag:maxilla",
+   "fma": "FMA:9711",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Maxilla.r": {
+   "node": "ag:maxilla",
+   "fma": "FMA:9711",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Nasal bone.l": {
+   "node": "ag:nasal_bone",
+   "fma": "FMA:52745",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Nasal bone.r": {
+   "node": "ag:nasal_bone",
+   "fma": "FMA:52745",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Occipital bone": {
+   "node": "ag:occipital_bone",
+   "fma": "FMA:52735",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Palatine bone.l": {
+   "node": "ag:palatine_bone",
+   "fma": "FMA:52746",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Palatine bone.r": {
+   "node": "ag:palatine_bone",
+   "fma": "FMA:52746",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Parietal bone.l": {
+   "node": "ag:parietal_bone",
+   "fma": "FMA:9613",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Parietal bone.r": {
+   "node": "ag:parietal_bone",
+   "fma": "FMA:9613",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Sphenoid bone": {
+   "node": "ag:sphenoid_bone",
+   "fma": "FMA:52736",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Temporal bone.l": {
+   "node": "ag:temporal_bone",
+   "fma": "FMA:52737",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Temporal bone.r": {
+   "node": "ag:temporal_bone",
+   "fma": "FMA:52737",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Vomer": {
+   "node": "ag:vomer",
+   "fma": "FMA:9710",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Zygomatic bone.l": {
+   "node": "ag:zygomatic_bone",
+   "fma": "FMA:52747",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Zygomatic bone.r": {
+   "node": "ag:zygomatic_bone",
+   "fma": "FMA:52747",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
+  "Mandible": {
+   "node": "ag:mandible",
+   "fma": "FMA:52748",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
   "Lateral crico-arytenoid muscle.l": {
    "node": "ag:lateral_cricoarytenoid",
    "fma": "FMA:46579",
@@ -2271,6 +2449,14 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Middle meningeal artery.l": {
+   "node": "ag:middle_meningeal_artery",
+   "fma": "FMA:49711",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Maxillary artery.l": {
    "node": "ag:maxillary_artery",
    "fma": "FMA:49675",
@@ -2303,9 +2489,25 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Ophthalmic artery.l": {
+   "node": "ag:ophthalmic_artery",
+   "fma": "FMA:49868",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Internal carotid artery.l": {
    "node": "ag:internal_carotid_artery",
    "fma": "FMA:3947",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Vertebral artery.l": {
+   "node": "ag:vertebral_artery",
+   "fma": "FMA:3956",
    "side": "left",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -2322,6 +2524,14 @@
   "Facial artery.r": {
    "node": "ag:facial_artery",
    "fma": "FMA:49549",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Middle meningeal artery.r": {
+   "node": "ag:middle_meningeal_artery",
+   "fma": "FMA:49711",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -2359,9 +2569,41 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Ophthalmic artery.r": {
+   "node": "ag:ophthalmic_artery",
+   "fma": "FMA:49868",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Internal carotid artery.r": {
    "node": "ag:internal_carotid_artery",
    "fma": "FMA:3947",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Vertebral artery.r": {
+   "node": "ag:vertebral_artery",
+   "fma": "FMA:3956",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Internal jugular vein.l": {
+   "node": "ag:internal_jugular_vein",
+   "fma": "FMA:4724",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Internal jugular vein.r": {
+   "node": "ag:internal_jugular_vein",
+   "fma": "FMA:4724",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",

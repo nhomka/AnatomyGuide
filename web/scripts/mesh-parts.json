@@ -1,11 +1,41 @@
 {
   "_about": "Dataset nodes that have no single Z-Anatomy mesh but are drawn as the union of named part meshes. Each entry was written by hand from the mesh names alone (Claude, 2026-12-16) and is UNREVIEWED: every mapping it produces has mapping_status 'candidate' until Nathan checks it on the model.",
-  "ag:masseter": { "parts": ["Superficial part of masseter", "Deep part of masseter"] },
-  "ag:lateral_pterygoid": { "parts": ["Superior head of lateral pterygoid muscle", "Inferior head of lateral pterygoid muscle"] },
-  "ag:trapezius": { "parts": ["Descending part of trapezius muscle", "Transverse part of trapezius muscle", "Ascending part of trapezius muscle"] },
-  "ag:pituitary_gland": { "parts": ["Adenohypophysis", "Neurohypophysis"] },
+  "ag:masseter": {
+    "parts": [
+      "Superficial part of masseter",
+      "Deep part of masseter"
+    ]
+  },
+  "ag:lateral_pterygoid": {
+    "parts": [
+      "Superior head of lateral pterygoid muscle",
+      "Inferior head of lateral pterygoid muscle"
+    ]
+  },
+  "ag:trapezius": {
+    "parts": [
+      "Descending part of trapezius muscle",
+      "Transverse part of trapezius muscle",
+      "Ascending part of trapezius muscle"
+    ]
+  },
+  "ag:pituitary_gland": {
+    "parts": [
+      "Adenohypophysis",
+      "Neurohypophysis"
+    ]
+  },
   "ag:mandibular_nerve": {
-    "parts": ["Anterior division of mandibular nerve", "Posterior division of mandibular nerve"],
+    "parts": [
+      "Anterior division of mandibular nerve",
+      "Posterior division of mandibular nerve"
+    ],
     "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve."
+  },
+  "ag:inferior_nasal_concha": {
+    "parts": [
+      "Inferior nasal concha bone"
+    ],
+    "note": "Z-Anatomy names this mesh 'Inferior nasal concha bone'; the dataset node is the bone."
   }
 }

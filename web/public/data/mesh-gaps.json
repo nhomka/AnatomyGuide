@@ -16,6 +16,11 @@
    "subtype": "organ"
   },
   {
+   "node": "ag:carotid_canal",
+   "name": "Carotid canal",
+   "subtype": "canal"
+  },
+  {
    "node": "ag:carotid_sinus",
    "name": "Carotid sinus",
    "subtype": "artery"
@@ -51,6 +56,16 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:foramen_lacerum",
+   "name": "Foramen lacerum",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:foramen_magnum",
+   "name": "Foramen magnum",
+   "subtype": "foramen"
+  },
+  {
    "node": "ag:foramen_ovale",
    "name": "Foramen ovale",
    "subtype": "foramen"
@@ -58,6 +73,11 @@
   {
    "node": "ag:foramen_rotundum",
    "name": "Foramen rotundum",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:foramen_spinosum",
+   "name": "Foramen spinosum",
    "subtype": "foramen"
   },
   {
@@ -69,6 +89,11 @@
    "node": "ag:hypoglossal_canal",
    "name": "Hypoglossal canal",
    "subtype": "canal"
+  },
+  {
+   "node": "ag:infraorbital_foramen",
+   "name": "Infraorbital foramen",
+   "subtype": "foramen"
   },
   {
    "node": "ag:internal_acoustic_meatus",
@@ -104,6 +129,11 @@
    "node": "ag:marginal_mandibular_branch_of_facial_nerve",
    "name": "Marginal mandibular branch of facial nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:mental_foramen",
+   "name": "Mental foramen",
+   "subtype": "foramen"
   },
   {
    "node": "ag:musculus_uvulae",
@@ -166,6 +196,11 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:skull",
+   "name": "Skull",
+   "subtype": "bone"
+  },
+  {
    "node": "ag:stapedius",
    "name": "Stapedius",
    "subtype": "muscle"
@@ -194,6 +229,11 @@
    "node": "ag:superior_thyroid_artery",
    "name": "Superior thyroid artery",
    "subtype": "artery"
+  },
+  {
+   "node": "ag:supraorbital_foramen",
+   "name": "Supraorbital foramen",
+   "subtype": "foramen"
   },
   {
    "node": "ag:temporal_branch_of_facial_nerve",
