@@ -8,6 +8,7 @@ import { buildQuestions, checkName, onModel, gradeAttempt, parseCnNumber, relati
 import { Badge, NodeInfo, StudySetLine, layersOf } from './App';
 import { useStudy } from './study';
 import { studySetNodes } from './topics';
+import { clearShown, showOnModel } from './related';
 import { SliceQuizOptions, hasBody, showSolid } from './SlicePanel';
 
 export function Identify({ ds }: { ds: Dataset }) {
@@ -159,23 +160,6 @@ function QuestionStep({ ds, q, onDone }: { ds: Dataset; q: Question; onDone: (po
   if (q.kind === 'choice') return <ChoiceStep q={q} onDone={onDone} />;
   if (q.kind === 'number') return <NumberStep q={q} onDone={onDone} />;
   return <RecallStep q={q} onDone={onDone} />;
-}
-
-/** Shows answer structures on the model in green, makes sure they can be seen and frames the camera on them. */
-export function showOnModel(ds: Dataset, nodes: string[]) {
-  const st = useStore.getState();
-  const meshes = nodes.flatMap((n) => ds.meshesByNode.get(n) ?? []);
-  st.revealLayers(layersOf(ds, meshes));
-  st.set({ related: nodes, relatedFocus: nodes, hiddenMeshes: st.hiddenMeshes.filter((m) => !meshes.includes(m)) });
-  useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
-}
-
-/** Back to the structure being asked about. */
-export function clearShown() {
-  const st = useStore.getState();
-  if (!st.related.length && !st.relatedFocus.length) return;
-  st.set({ related: [], relatedFocus: [] });
-  useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
 }
 
 function FactRow({ ds, f, mark }: { ds: Dataset; f: Fact; mark: string }) {

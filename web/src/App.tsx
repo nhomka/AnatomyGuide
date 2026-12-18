@@ -11,6 +11,8 @@ import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
+import { clearShown, goBack, goTo } from './related';
+import { onModel } from './identify';
 import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
 import { useStudy } from './study';
 import { studySetName, studySetNodes } from './topics';
@@ -46,6 +48,7 @@ export function App({ ds: base }: { ds: Dataset }) {
     if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
     if (st.mode === 'explore' || st.mode === 'progress') {
       st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
+      st.set({ history: [] });
       if (st.mode === 'progress') st.set({ mode: 'explore' });
       return;
     }
@@ -355,7 +358,7 @@ function EdgeRow({ ds, e, outgoing, onGo }: { ds: Dataset; e: GraphEdge; outgoin
   const q = e.qualifiers ? Object.entries(e.qualifiers).map(([k, v]) => `${k}: ${attrValue(v)}`).join(', ') : '';
   return (
     <li>
-      {other && ds.meshesByNode.has(other.id) ? <button className="link" onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
+      {other && onModel(ds, other.id) ? <button className="link" title={ds.meshesByNode.has(other.id) ? 'Show it on the model' : `Not on the model itself: shows the ${onModel(ds, other.id)!.via?.name}`} onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
       {q && <span className="muted"> ({q})</span>} <Badge c={e.confidence} />
       {e.confidence_note && <p className="note">{e.confidence_note}</p>}
     </li>
@@ -366,9 +369,10 @@ export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
   const groups = new Map<string, { e: GraphEdge; outgoing: boolean }[]>();
   for (const e of ds.out.get(node.id) ?? []) { const k = edgePhrase(e.type, true); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: true }]); }
   for (const e of ds.in.get(node.id) ?? []) { const k = edgePhrase(e.type, false); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: false }]); }
-  const go = (id: string) => { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(id) ?? [])); useStore.getState().select(id, null, true); };
+  const go = (id: string) => goTo(ds, id);
   return (
     <div className="info">
+      <LinkNav ds={ds} />
       <h3>{node.name}</h3>
       {node.synonyms?.length ? <p className="muted">Also: {node.synonyms.join(', ')}</p> : null}
       {ds.latinByNode.get(node.id)?.latin && <p className="latin">{ds.latinByNode.get(node.id)!.latin} <span className="muted">(TA98 {ds.latinByNode.get(node.id)!.ta98}, via the FMA)</span></p>}
@@ -428,6 +432,7 @@ function Quiz({ ds }: { ds: Dataset }) {
       hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
       isolated: null,
     });
+    st.set({ related: [], relatedFocus: [] });
     st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length), shownAt: Date.now() });
     // On a cut face: move the plane through the new structure.
     if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
@@ -495,5 +500,31 @@ export function StudySetLine() {
   return (
     <p className="studyset">Studying: <b>{studySetName(studySet)}</b>{' '}
       <button className="link" onClick={() => useStore.getState().set({ studySet: null })}>study everything</button></p>
+  );
+}
+
+/** Above the info panel: what a followed link is showing, and the way back. */
+function LinkNav({ ds }: { ds: Dataset }) {
+  const mode = useStore((s) => s.mode);
+  const history = useStore((s) => s.history);
+  const related = useStore((s) => s.related);
+  const from = useStore((s) => s.relatedFrom);
+  const shownName = related.map((n) => ds.nodes.get(n)?.name ?? n).join(', ');
+  const prev = history[history.length - 1];
+  if (mode === 'explore') {
+    if (!prev && !related.length) return null;
+    return (
+      <div className="linknav">
+        {prev && <button className="link" onClick={() => goBack(ds)}>← Back to {ds.nodes.get(prev)?.name ?? prev}</button>}
+        {related.length > 0 && <span className="muted"> No model of its own yet: the {shownName}, which it is part of, is shown in green.</span>}
+      </div>
+    );
+  }
+  if (!related.length) return null;
+  return (
+    <div className="linknav">
+      <span>{from ? <>The <b>{ds.nodes.get(from)?.name}</b> has no model of its own yet, so the <b>{shownName}</b> it is part of is shown in green.</> : <>Showing <b>{shownName}</b> in green.</>}</span>{' '}
+      <button className="link" onClick={clearShown}>Back to the question</button>
+    </div>
   );
 }

@@ -87,7 +87,7 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
     // Identify: the structure to name is highlighted like a selection.
     if (mode === 'identify' && identify.target) for (const id of ds.meshesByNode.get(identify.target) ?? []) selected.add(id);
     // Identify: answer structures asked to be shown on the model, in green.
-    if (mode === 'identify') for (const n of related) for (const id of ds.meshesByNode.get(n) ?? []) answerMeshes.add(id);
+    for (const n of related) for (const id of ds.meshesByNode.get(n) ?? []) answerMeshes.add(id);
     // A clicked piece of a split nerve stands out from the rest of its nerve.
     const piece = mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
     const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
@@ -156,7 +156,7 @@ function BodyLoader({ ds }: { ds: Dataset }) {
     if (node && ds.otherSexNodes.has(node)) { useStore.getState().set({ sex: ds.sex === 'male' ? 'female' : 'male', wholeBody: true }); return; }
     if (useStore.getState().wholeBody) return;
     const ids = [...(node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : []),
-      ...(mode === 'identify' ? related.flatMap((n) => ds.meshesByNode.get(n) ?? []) : [])];
+      ...related.flatMap((n) => ds.meshesByNode.get(n) ?? [])];
     if (ids.some((id) => { const f = ds.meshes.get(id)?.file; return f && isBodyFile(f); })) useStore.getState().set({ wholeBody: true });
   }, [ds, mode, selectedNode, selectedMesh, quizTarget, identifyTarget, related]);
   return null;
@@ -175,7 +175,7 @@ function Focus({ ds, registry, caps, controls }: { ds: Dataset; registry: Regist
     const { mode, selectedNode, selectedMesh, quiz, identify, relatedFocus } = useStore.getState();
     // An answer structure picked in Identify ("show it on the model") takes the camera; else the question's target.
     const node = mode === 'quiz' ? quiz.target : mode === 'identify' ? identify.target : selectedNode;
-    const ids = mode === 'identify' && relatedFocus.length ? relatedFocus.flatMap((n) => ds.meshesByNode.get(n) ?? [])
+    const ids = relatedFocus.length ? relatedFocus.flatMap((n) => ds.meshesByNode.get(n) ?? [])
       : node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
     // On a cut face, "zoom to it" frames the structure's cut face, seen straight on; a new question aims the plane instead (SliceAim).
     const slice = useStore.getState().slice;
