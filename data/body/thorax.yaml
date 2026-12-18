@@ -1,0 +1,1977 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Whole-body pass, thorax: heart chambers, valves, coronary arteries and blood-flow order; aorta and
+  arch branches; venae cavae, azygos and thoracic duct; lungs, lobes, main bronchi, pleura and mediastinum.'
+nodes:
+- id: ag:right_atrium
+  kind: structure
+  subtype: cavity
+  name: Right atrium
+  xrefs:
+    fma: FMA:7096
+    uberon: UBERON:0002078
+    ta98: A12.1.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7096 'Right atrium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002078 xref FMA:7096
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_ventricle
+  kind: structure
+  subtype: cavity
+  name: Right ventricle
+  xrefs:
+    fma: FMA:7098
+    uberon: UBERON:0002080
+    ta98: A12.1.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7098 'Right ventricle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002080 xref FMA:7098
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_atrium
+  kind: structure
+  subtype: cavity
+  name: Left atrium
+  xrefs:
+    fma: FMA:7097
+    uberon: UBERON:0002079
+    ta98: A12.1.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7097 'Left atrium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002079 xref FMA:7097
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_ventricle
+  kind: structure
+  subtype: cavity
+  name: Left ventricle
+  xrefs:
+    fma: FMA:7101
+    uberon: UBERON:0002084
+    ta98: A12.1.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7101 'Left ventricle' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002084 xref FMA:7101
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:tricuspid_valve
+  kind: structure
+  subtype: organ
+  name: Tricuspid valve
+  synonyms:
+  - Right atrioventricular valve
+  xrefs:
+    fma: FMA:7234
+    uberon: UBERON:0002134
+    ta98: A12.1.02.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7234 'Tricuspid valve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002134 xref FMA:7234
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Between the right atrium and right ventricle
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:pulmonary_valve
+  kind: structure
+  subtype: organ
+  name: Pulmonary valve
+  synonyms:
+  - Pulmonary semilunar valve
+  xrefs:
+    fma: FMA:7246
+    uberon: UBERON:0002146
+    ta98: A12.1.02.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7246 'Pulmonary valve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002146 xref FMA:7246
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Between the right ventricle and the pulmonary trunk
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:mitral_valve
+  kind: structure
+  subtype: organ
+  name: Mitral valve
+  synonyms:
+  - Bicuspid valve
+  - Left atrioventricular valve
+  xrefs:
+    fma: FMA:7235
+    uberon: UBERON:0002135
+    ta98: A12.1.04.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7235 'Mitral valve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002135 xref FMA:7235
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Between the left atrium and left ventricle
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:aortic_valve
+  kind: structure
+  subtype: organ
+  name: Aortic valve
+  synonyms:
+  - Aortic semilunar valve
+  xrefs:
+    fma: FMA:7236
+    uberon: UBERON:0002137
+    ta98: A12.1.04.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7236 'Aortic valve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002137 xref FMA:7236
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Between the left ventricle and the aorta
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:interventricular_septum
+  kind: structure
+  subtype: tissue
+  name: Interventricular septum
+  xrefs:
+    fma: FMA:7133
+    uberon: UBERON:0002094
+    ta98: A12.1.00.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7133 'Interventricular septum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002094 xref FMA:7133
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pericardium
+  kind: structure
+  subtype: membrane
+  name: Pericardium
+  xrefs:
+    fma: FMA:9869
+    uberon: UBERON:0002407
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9869 'Pericardium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002407 xref FMA:9869
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Outer fibrous layer; inner serous layer with a parietal layer fused to the fibrous pericardium and a
+      visceral layer (epicardium) on the heart; the pericardial cavity lies between them.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:fibrous_pericardium
+  kind: structure
+  subtype: membrane
+  name: Fibrous pericardium
+  xrefs:
+    fma: FMA:9586
+    uberon: UBERON:0002359
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9586 'Fibrous pericardium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002359 xref FMA:9586
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:serous_pericardium
+  kind: structure
+  subtype: membrane
+  name: Serous pericardium
+  xrefs:
+    fma: FMA:9582
+    uberon: UBERON:0002357
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9582 'Serous pericardium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002357 xref FMA:9582
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:coronary_sinus
+  kind: structure
+  subtype: vein
+  name: Coronary sinus
+  xrefs:
+    fma: FMA:4706
+    uberon: UBERON:0005438
+    ta98: A12.3.01.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4706 'Coronary sinus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005438 xref FMA:4706
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:right_coronary_artery
+  kind: structure
+  subtype: artery
+  name: Right coronary artery
+  synonyms:
+  - RCA
+  xrefs:
+    fma: FMA:50039
+    uberon: UBERON:0001625
+    ta98: A12.2.03.101
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50039 'Right coronary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001625 xref FMA:50039
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_coronary_artery
+  kind: structure
+  subtype: artery
+  name: Left coronary artery
+  synonyms:
+  - Left main coronary artery
+  xrefs:
+    fma: FMA:50040
+    uberon: UBERON:0001626
+    ta98: A12.2.03.201
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50040 'Left coronary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001626 xref FMA:50040
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anterior_interventricular_artery
+  kind: structure
+  subtype: artery
+  name: Anterior interventricular branch of left coronary artery
+  synonyms:
+  - Left anterior descending artery
+  - LAD
+  xrefs:
+    fma: FMA:3862
+    uberon: UBERON:8600102
+    ta98: A12.2.03.202
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3862 'Anterior interventricular branch of left coronary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:8600102 xref FMA:3862
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:circumflex_artery
+  kind: structure
+  subtype: artery
+  name: Circumflex branch of left coronary artery
+  synonyms:
+  - Circumflex artery
+  - Left circumflex artery
+  xrefs:
+    fma: FMA:3895
+    uberon: UBERON:0035422
+    ta98: A12.2.03.206
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3895 'Circumflex branch of left coronary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035422 xref FMA:3895
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:posterior_interventricular_artery
+  kind: structure
+  subtype: artery
+  name: Posterior interventricular branch of right coronary artery
+  synonyms:
+  - Posterior descending artery
+  - PDA
+  xrefs:
+    fma: FMA:3840
+    ta98: A12.2.03.108
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3840 'Posterior interventricular branch of right coronary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:aorta
+  kind: structure
+  subtype: artery
+  name: Aorta
+  xrefs:
+    fma: FMA:3734
+    uberon: UBERON:0000947
+    ta98: A12.2.02.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3734 'Aorta' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000947 xref FMA:3734
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ascending_aorta
+  kind: structure
+  subtype: artery
+  name: Ascending aorta
+  xrefs:
+    fma: FMA:3736
+    uberon: UBERON:0001496
+    ta98: A12.2.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3736 'Ascending aorta' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001496 xref FMA:3736
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:arch_of_aorta
+  kind: structure
+  subtype: artery
+  name: Arch of aorta
+  synonyms:
+  - Aortic arch
+  xrefs:
+    fma: FMA:3768
+    uberon: UBERON:0001508
+    ta98: A12.2.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3768 'Arch of aorta' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001508 xref FMA:3768
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Three branches, in order: brachiocephalic trunk, left common carotid, left subclavian.'
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Aortic arch'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: vertebral_level
+    value: Ends at the lower border of T4.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Aortic arch'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    note: Radiopaedia only.
+- id: ag:thoracic_aorta
+  kind: structure
+  subtype: artery
+  name: Thoracic aorta
+  synonyms:
+  - Descending thoracic aorta
+  xrefs:
+    fma: FMA:3786
+    uberon: UBERON:0001515
+    ta98: A12.2.11.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3786 'Thoracic aorta' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001515 xref FMA:3786
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:abdominal_aorta
+  kind: structure
+  subtype: artery
+  name: Abdominal aorta
+  xrefs:
+    fma: FMA:3789
+    uberon: UBERON:0001516
+    ta98: A12.2.12.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3789 'Abdominal aorta' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001516 xref FMA:3789
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:brachiocephalic_trunk
+  kind: structure
+  subtype: artery
+  name: Brachiocephalic artery
+  synonyms:
+  - Brachiocephalic trunk
+  - Innominate artery
+  xrefs:
+    fma: FMA:3932
+    uberon: UBERON:0001529
+    ta98: A12.2.04.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3932 'Brachiocephalic artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001529 xref FMA:3932
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:subclavian_artery
+  kind: structure
+  subtype: artery
+  name: Subclavian artery
+  xrefs:
+    fma: FMA:3951
+    uberon: UBERON:0001533
+    ta98: A12.2.08.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3951 'Subclavian artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001533 xref FMA:3951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pulmonary_trunk
+  kind: structure
+  subtype: artery
+  name: Pulmonary trunk
+  xrefs:
+    fma: FMA:8612
+    uberon: UBERON:0002333
+    ta98: A12.2.01.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:8612 'Pulmonary trunk' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002333 xref FMA:8612
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pulmonary_artery
+  kind: structure
+  subtype: artery
+  name: Pulmonary artery
+  synonyms:
+  - Pulmonary arteries
+  xrefs:
+    fma: FMA:66326
+    uberon: UBERON:0002012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:66326 'Pulmonary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002012 xref FMA:66326
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pulmonary_vein
+  kind: structure
+  subtype: vein
+  name: Pulmonary vein
+  synonyms:
+  - Pulmonary veins
+  xrefs:
+    fma: FMA:66643
+    uberon: UBERON:0002016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:66643 'Pulmonary vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002016 xref FMA:66643
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superior_vena_cava
+  kind: structure
+  subtype: vein
+  name: Superior vena cava
+  synonyms:
+  - SVC
+  xrefs:
+    fma: FMA:4720
+    uberon: UBERON:0001585
+    ta98: A12.3.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4720 'Superior vena cava' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001585 xref FMA:4720
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:inferior_vena_cava
+  kind: structure
+  subtype: vein
+  name: Inferior vena cava
+  synonyms:
+  - IVC
+  xrefs:
+    fma: FMA:10951
+    uberon: UBERON:0001072
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10951 'Inferior vena cava' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001072 xref FMA:10951
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:azygos_vein
+  kind: structure
+  subtype: vein
+  name: Azygos vein
+  xrefs:
+    fma: FMA:4838
+    uberon: UBERON:0001594
+    ta98: A12.3.07.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4838 'Azygos vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001594 xref FMA:4838
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:thoracic_duct
+  kind: structure
+  subtype: lymphatic_vessel
+  name: Thoracic duct
+  xrefs:
+    fma: FMA:5031
+    uberon: UBERON:0001631
+    ta98: A12.4.01.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5031 'Thoracic duct' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001631 xref FMA:5031
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:cisterna_chyli
+  kind: structure
+  subtype: lymphatic_vessel
+  name: Cisterna chyli
+  xrefs:
+    fma: FMA:5835
+    uberon: UBERON:0005435
+    ta98: A12.4.01.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5835 'Cisterna chyli' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005435 xref FMA:5835
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ligamentum_arteriosum
+  kind: structure
+  subtype: ligament
+  name: Ligamentum arteriosum
+  xrefs:
+    fma: FMA:13421
+    uberon: UBERON:0007642
+    ta98: A12.2.01.202
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13421 'Ligamentum arteriosum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0007642 xref FMA:13421
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Remnant of the fetal ductus arteriosus, running from the underside of the aortic arch to the pulmonary
+      trunk.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Aortic arch'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:right_lung
+  kind: structure
+  subtype: organ
+  name: Right lung
+  xrefs:
+    fma: FMA:7309
+    uberon: UBERON:0002167
+    ta98: A06.5.01.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7309 'Right lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002167 xref FMA:7309
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Three lobes: upper, middle and lower.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.2 The Lungs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:left_lung
+  kind: structure
+  subtype: organ
+  name: Left lung
+  xrefs:
+    fma: FMA:7310
+    uberon: UBERON:0002168
+    ta98: A06.5.01.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7310 'Left lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002168 xref FMA:7310
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Two lobes and a cardiac notch that makes room for the heart.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.2 The Lungs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:upper_lobe_of_right_lung
+  kind: structure
+  subtype: organ
+  name: Upper lobe of right lung
+  synonyms:
+  - Superior lobe of right lung
+  xrefs:
+    fma: FMA:7333
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7333 'Upper lobe of right lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:middle_lobe_of_right_lung
+  kind: structure
+  subtype: organ
+  name: Middle lobe of right lung
+  xrefs:
+    fma: FMA:7383
+    uberon: UBERON:0002174
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7383 'Middle lobe of right lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002174 xref FMA:7383
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lower_lobe_of_right_lung
+  kind: structure
+  subtype: organ
+  name: Lower lobe of right lung
+  synonyms:
+  - Inferior lobe of right lung
+  xrefs:
+    fma: FMA:7337
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7337 'Lower lobe of right lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:upper_lobe_of_left_lung
+  kind: structure
+  subtype: organ
+  name: Upper lobe of left lung
+  synonyms:
+  - Superior lobe of left lung
+  xrefs:
+    fma: FMA:7370
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7370 'Upper lobe of left lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:lower_lobe_of_left_lung
+  kind: structure
+  subtype: organ
+  name: Lower lobe of left lung
+  synonyms:
+  - Inferior lobe of left lung
+  xrefs:
+    fma: FMA:7371
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7371 'Lower lobe of left lung' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:right_main_bronchus
+  kind: structure
+  subtype: organ
+  name: Right main bronchus
+  synonyms:
+  - Right principal bronchus
+  xrefs:
+    fma: FMA:7395
+    uberon: UBERON:0002177
+    ta98: A06.4.01.003
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7395 'Right main bronchus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002177 xref FMA:7395
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:left_main_bronchus
+  kind: structure
+  subtype: organ
+  name: Left main bronchus
+  synonyms:
+  - Left principal bronchus
+  xrefs:
+    fma: FMA:7396
+    uberon: UBERON:0002178
+    ta98: A06.4.01.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:7396 'Left main bronchus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002178 xref FMA:7396
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:visceral_pleura
+  kind: structure
+  subtype: membrane
+  name: Visceral pleura
+  xrefs:
+    fma: FMA:9734
+    uberon: UBERON:0002401
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9734 'Visceral pleura' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002401 xref FMA:9734
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:parietal_pleura
+  kind: structure
+  subtype: membrane
+  name: Parietal pleura
+  xrefs:
+    fma: FMA:9733
+    uberon: UBERON:0002400
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9733 'Parietal pleura' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002400 xref FMA:9733
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pleural_cavity
+  kind: structure
+  subtype: cavity
+  name: Pleural cavity
+  synonyms:
+  - Pleural space
+  xrefs:
+    fma: FMA:9740
+    uberon: UBERON:0002402
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9740 'Pleural cavity' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002402 xref FMA:9740
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Between the visceral pleura (on the lung) and the parietal pleura (on the chest wall, mediastinum and
+      diaphragm)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 22.2 The Lungs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:mediastinum
+  kind: structure
+  subtype: space
+  name: Mediastinum
+  xrefs:
+    fma: FMA:9826
+    uberon: UBERON:0003728
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9826 'Mediastinum' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003728 xref FMA:9826
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The plane through the sternal angle (T4-T5) divides the superior from the inferior mediastinum.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Thorax, StatPearls article 30085
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: part_of
+  from: ag:right_atrium
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7096 -> FMA:7088: regional_part_of Right side of heart > regional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002078 -> UBERON:0000948: is_a cardiac atrium > is_a cardiac chamber > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:right_ventricle
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7098 -> FMA:7088: regional_part_of Right side of heart > regional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002080 -> UBERON:0000948: is_a cardiac ventricle > is_a cardiac chamber > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:left_atrium
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7097 -> FMA:7088: regional_part_of Left side of heart > regional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002079 -> UBERON:0000948: is_a cardiac atrium > is_a cardiac chamber > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:left_ventricle
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7101 -> FMA:7088: regional_part_of Left side of heart > regional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002084 -> UBERON:0000948: is_a cardiac ventricle > is_a cardiac chamber > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:tricuspid_valve
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7234 -> FMA:7088: constitutional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002134 -> UBERON:0000948: is_a atrioventricular valve > is_a cardiac valve > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:pulmonary_valve
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7246 -> FMA:7088: constitutional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002146 -> UBERON:0000948: is_a semi-lunar valve > is_a cardiac valve > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:mitral_valve
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7235 -> FMA:7088: constitutional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002135 -> UBERON:0000948: is_a atrioventricular valve > is_a cardiac valve > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:aortic_valve
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7236 -> FMA:7088: constitutional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002137 -> UBERON:0000948: is_a semi-lunar valve > is_a cardiac valve > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:interventricular_septum
+  to: ag:heart
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7133 -> FMA:7088: constitutional_part_of Heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002094 -> UBERON:0000948: is_a cardiac septum > part_of heart'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:fibrous_pericardium
+  to: ag:pericardium
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9586 -> FMA:9869: constitutional_part_of Pericardium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002359 -> UBERON:0002407: part_of pericardium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:serous_pericardium
+  to: ag:pericardium
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:9582 -> FMA:9869: constitutional_part_of Pericardial sac > constitutional_part_of Pericardium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002357 -> UBERON:0002407: part_of pericardial sac > part_of pericardium'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:ascending_aorta
+  to: ag:aorta
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:3736 -> FMA:3734: regional_part_of Aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001496 -> UBERON:0000947: is_a thoracic aorta > is_a section of aorta > part_of aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:arch_of_aorta
+  to: ag:aorta
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:3768 -> FMA:3734: regional_part_of Aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001508 -> UBERON:0000947: is_a thoracic aorta > is_a section of aorta > part_of aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:thoracic_aorta
+  to: ag:aorta
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001515 -> UBERON:0000947: is_a section of aorta > part_of aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:abdominal_aorta
+  to: ag:aorta
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:3789 -> FMA:3734: regional_part_of Descending aorta > regional_part_of Aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001516 -> UBERON:0000947: is_a section of aorta > part_of aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:upper_lobe_of_right_lung
+  to: ag:right_lung
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7333 -> FMA:7309: regional_part_of Right lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002170 -> UBERON:0002167: is_a right lung lobe > part_of right lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:middle_lobe_of_right_lung
+  to: ag:right_lung
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7383 -> FMA:7309: regional_part_of Right lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002174 -> UBERON:0002167: is_a right lung lobe > part_of right lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lower_lobe_of_right_lung
+  to: ag:right_lung
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7337 -> FMA:7309: regional_part_of Right lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002171 -> UBERON:0002167: is_a right lung lobe > part_of right lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:upper_lobe_of_left_lung
+  to: ag:left_lung
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7370 -> FMA:7310: regional_part_of Left lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0008952 -> UBERON:0002168: is_a left lung lobe > part_of left lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lower_lobe_of_left_lung
+  to: ag:left_lung
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7371 -> FMA:7310: regional_part_of Left lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0008953 -> UBERON:0002168: is_a left lung lobe > part_of left lung'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:superior_vena_cava
+  to: ag:right_atrium
+  qualifiers:
+    relation: blood flows into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4720 continuous_with FMA:7096
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:inferior_vena_cava
+  to: ag:right_atrium
+  qualifiers:
+    relation: blood flows into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:10951 continuous_with FMA:7096
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:coronary_sinus
+  to: ag:right_atrium
+  qualifiers:
+    relation: blood flows into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:4706 continuous_with FMA:7096
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:right_atrium
+  to: ag:right_ventricle
+  qualifiers:
+    via: tricuspid valve
+    relation: blood flows into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for the flow step; FMA has no matching relation.
+- type: continuous_with
+  from: ag:right_ventricle
+  to: ag:pulmonary_trunk
+  qualifiers:
+    via: pulmonary valve
+    relation: blood flows into
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:8612 continuous_with FMA:7098 Right ventricle
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:pulmonary_vein
+  to: ag:left_atrium
+  qualifiers:
+    relation: blood flows into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for the flow step; FMA has no matching relation.
+- type: continuous_with
+  from: ag:left_atrium
+  to: ag:left_ventricle
+  qualifiers:
+    via: mitral valve
+    relation: blood flows into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source group (OpenStax) for the flow step; FMA has no matching relation.
+- type: continuous_with
+  from: ag:left_ventricle
+  to: ag:ascending_aorta
+  qualifiers:
+    via: aortic valve
+    relation: blood flows into
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: ascending aorta rises from the left ventricle
+  review_note: One source group (OpenStax) for the flow step; FMA has no matching relation.
+- type: branch_of
+  from: ag:right_coronary_artery
+  to: ag:ascending_aorta
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50039 branch_of FMA:3736
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: coronary arteries arise from the base of the aorta
+- type: branch_of
+  from: ag:left_coronary_artery
+  to: ag:ascending_aorta
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:50040 branch_of FMA:3736
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:anterior_interventricular_artery
+  to: ag:left_coronary_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3862 branch_of FMA:50040
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:circumflex_artery
+  to: ag:left_coronary_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3895 branch_of FMA:50040
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:posterior_interventricular_artery
+  to: ag:right_coronary_artery
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:3840 branch_of FMA:50039
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:brachiocephalic_trunk
+  to: ag:arch_of_aorta
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Aortic arch'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:common_carotid_artery
+  to: ag:arch_of_aorta
+  qualifiers:
+    side: left
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: left common carotid
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Aortic arch'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:subclavian_artery
+  to: ag:arch_of_aorta
+  qualifiers:
+    side: left
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: left subclavian
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Aortic arch'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:common_carotid_artery
+  to: ag:brachiocephalic_trunk
+  qualifiers:
+    side: right
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: brachiocephalic artery branches into the right subclavian and right common carotid
+  - source: radiopaedia
+    locator: 'Radiopaedia: Aortic arch'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:subclavian_artery
+  to: ag:brachiocephalic_trunk
+  qualifiers:
+    side: right
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Aortic arch'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:pulmonary_artery
+  to: ag:pulmonary_trunk
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: bifurcates into right and left pulmonary arteries
+  - source: openstax-ap2e
+    locator: Ch. 22.2 The Lungs
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: tributary_of
+  from: ag:brachiocephalic_vein
+  to: ag:superior_vena_cava
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: two brachiocephalic veins combine to form the SVC
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:azygos_vein
+  to: ag:superior_vena_cava
+  status: verified
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: flows into the SVC at about T2
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:thoracic_duct
+  to: ag:brachiocephalic_vein
+  qualifiers:
+    relation: drains into
+    site: left venous angle (junction of left IJV and subclavian vein)
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5031 drains_into Left brachiocephalic vein
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: drains into the junction of the left subclavian and internal jugular veins
+- type: continuous_with
+  from: ag:cisterna_chyli
+  to: ag:thoracic_duct
+  qualifiers:
+    relation: drains into
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the thoracic duct begins at the cisterna chyli
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:thoracic_duct
+  to: ag:diaphragm
+  qualifiers:
+    via: aortic hiatus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Thorax, StatPearls article 30085
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: pierces the diaphragm through the aortic hiatus
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:abdominal_aorta
+  to: ag:diaphragm
+  qualifiers:
+    via: aortic hiatus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: passes through the aortic hiatus
+  review_note: Strictly the aorta becomes 'abdominal' as it passes the hiatus; one source.
+- type: arterial_supply
+  from: ag:left_atrium
+  to: ag:left_coronary_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:left_ventricle
+  to: ag:left_coronary_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:interventricular_septum
+  to: ag:left_coronary_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:right_atrium
+  to: ag:right_coronary_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:right_ventricle
+  to: ag:right_coronary_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: arterial_supply
+  from: ag:interventricular_septum
+  to: ag:posterior_interventricular_artery
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: member_of_system
+  from: ag:aorta
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:3734 -> FMA:7161: regional_part_of Systemic arterial tree > regional_part_of Systemic arterial
+      system > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000947 -> UBERON:0004535: is_a arterial blood vessel > part_of arterial system > is_a vascular
+      system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:pulmonary_trunk
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:8612 -> FMA:7161: regional_part_of Left pulmonary vascular system > is_a Pulmonary vascular system
+      > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002333 -> UBERON:0004535: part_of pulmonary vascular system > is_a vascular system > part_of
+      cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:superior_vena_cava
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:4720 -> FMA:7161: regional_part_of Superior systemic venous tree > regional_part_of Vasculature
+      of body > constitutional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001585 -> UBERON:0004535: is_a vena cava > is_a thoracic cavity vein > is_a vein > is_a venous
+      blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:inferior_vena_cava
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:10951 -> FMA:7161: regional_part_of Inferior systemic venous tree > regional_part_of Vasculature
+      of body > constitutional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001072 -> UBERON:0004535: is_a vena cava > is_a thoracic cavity vein > is_a vein > is_a venous
+      blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:coronary_sinus
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:4706 -> FMA:7161: constitutional_part_of Heart > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0005438 -> UBERON:0004535: is_a venous blood vessel > part_of venous system > is_a vascular
+      system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:right_coronary_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50039 -> FMA:7161: constitutional_part_of Heart > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001625 -> UBERON:0004535: is_a coronary artery > is_a systemic artery > part_of systemic arterial
+      system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:left_coronary_artery
+  to: ag:cardiovascular_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:50040 -> FMA:7161: constitutional_part_of Heart > regional_part_of Cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001626 -> UBERON:0004535: is_a coronary artery > is_a systemic artery > part_of systemic arterial
+      system > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:right_main_bronchus
+  to: ag:respiratory_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7395 -> FMA:7158: regional_part_of Right bronchial tree > regional_part_of Tracheobronchial tree
+      > regional_part_of Lower respiratory tract > regional_part_of Respiratory tract > constitutional_part_of Respiratory
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002177 -> UBERON:0001004: is_a main bronchus > is_a bronchus > is_a respiratory tube > part_of
+      respiratory tract > is_a respiratory airway > part_of respiratory system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:left_main_bronchus
+  to: ag:respiratory_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:7396 -> FMA:7158: regional_part_of Left bronchial tree > regional_part_of Tracheobronchial tree
+      > regional_part_of Lower respiratory tract > regional_part_of Respiratory tract > constitutional_part_of Respiratory
+      system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002178 -> UBERON:0001004: is_a main bronchus > is_a bronchus > is_a respiratory tube > part_of
+      respiratory tract > is_a respiratory airway > part_of respiratory system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:thoracic_duct
+  to: ag:lymphatic_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:5031 -> FMA:7162: regional_part_of Thoracic duct tree > member_of Lymphatic system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001631 -> UBERON:0006558: is_a lymphatic vessel > part_of lymph vasculature > part_of lymphatic
+      part of lymphoid system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: member_of_system
+  from: ag:cisterna_chyli
+  to: ag:lymphatic_system
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:5835 -> FMA:7162: regional_part_of Abdominal part of thoracic duct > regional_part_of Thoracic
+      duct > regional_part_of Thoracic duct tree > member_of Lymphatic system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0005435 -> UBERON:0006558: part_of thoracic duct > is_a lymphatic vessel > part_of lymph vasculature
+      > part_of lymphatic part of lymphoid system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
