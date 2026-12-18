@@ -41,6 +41,7 @@ Then open http://localhost:5173. Everything the page needs (dataset snapshot, me
 | `public/models/head-neck/*.glb` | `npm run assets` | Z-Anatomy head and neck subset, see `LICENSE-ASSETS.md` there |
 | `public/data/mesh-map.json` | `npm run assets` | Mesh name → dataset node |
 | `public/data/mesh-gaps.json` | `npm run assets` | Dataset structures with no mesh |
+| `public/models/female/*.glb`, `public/data/female-mesh-map.json` | `npm run female` (after `assets`) | Female pelvis set from the HRA Visible Human Female (CC BY 4.0), see `LICENSE-ASSETS.md` there |
 | `scripts/mesh-parts.json` | by hand | Structures drawn as the union of named part meshes |
 
 **Mesh mapping rule.** A mesh is linked to a dataset node only by name: the exact name or
@@ -68,3 +69,9 @@ candidate, used for display and search and never graded. Rebuild with:
 ## Whole body
 
 `npm run assets` also writes `public/models/body/*.glb`: every Z-Anatomy mesh outside the head and neck set, one file per source layer. They load only when "Whole body" is ticked, or when the structure on show has a mesh there (`BodyLoader` in `src/Viewer.tsx`). Body meshes are grouped by rough region (`regionOf` in the extractor; navigation only), and body fasciae and sheaths are filed under the ligaments layer so they don't cover the muscles. Nodes from the whole-body dataset batches (`data/body/{thorax,abdomen,kidney-pelvis,upper-limb,lower-limb,back-trunk}.yaml`) never pull their meshes into the head and neck set. Without "Whole body", Find and Identify ask only structures with a head and neck mesh, unless a study topic is chosen.
+
+### Female pelvis
+
+The Z-Anatomy body is male. `npm run female` (`scripts/build-female.mjs`) adds a female pelvis from the HuBMAP Human Reference Atlas Visible Human Female: hip bones (as ilium, ischium and pubis), sacrum, coccyx, uterus, uterine tubes, ovaries, vagina, uterine ligaments and uterine vessels. One similarity transform (rotation, translation, uniform scale; no warping) fits the HRA pelvis onto Z-Anatomy's, by ICP on the bone near the hip and lumbosacral joints, and moves the organs with it; the fit and how well it sits are recorded under `fit` in `public/data/female-mesh-map.json`. Its meshes map to dataset nodes through a hand table of the HRA's own names (`mapping_method: "source-name"`, all candidate). `male_only` there lists the Z-Anatomy meshes (male organs and the pelvic bones the female ones replace) that are left out of the female body.
+
+The "Pelvis" choice under Study views switches bodies. The app builds the dataset for the chosen body (`datasetForSex` in `src/data.ts`): meshes of the other body are dropped, so wholes such as the hip bone and the uterus are drawn from the parts that body has, and Find and Identify ask only what is on it. Showing a structure only the other body has (the uterus in the male body) switches bodies. Not in the female set yet: external genitalia, perineum and pelvic floor, mammary gland, ovarian vessels, female urethra; the Z-Anatomy bladder, rectum and perineal muscles stay.

@@ -62,7 +62,7 @@ export interface MeshLink {
   fma: string | null;
   side: 'left' | 'right' | 'midline';
   file: ModelFile;
-  mapping_method: 'name-exact' | 'name-plus-muscle' | 'name-parts' | 'pin';
+  mapping_method: 'name-exact' | 'name-plus-muscle' | 'name-parts' | 'source-name' | 'pin';
   mapping_status: 'candidate' | 'verified' | 'rejected';
   note?: string;
 }
@@ -73,6 +73,7 @@ export interface MeshInfo {
   file: ModelFile; // the GLB it is stored in
   layer: Layer; // viewer layer and group, from scripts/mesh-groups.json (navigation only)
   group: string;
+  sex?: Sex; // only in this body: female pelvis meshes, and the male organs and pelvic bones they replace
   min: [number, number, number];
   max: [number, number, number];
 }
@@ -81,11 +82,16 @@ export const LAYERS = ['landmarks', 'bones', 'muscles', 'nerves', 'brain', 'sens
 export type Layer = (typeof LAYERS)[number];
 export const BASE_FILES = ['bones', 'muscles', 'nerves', 'vessels', 'organs', 'ligaments', 'lymphatics'] as const;
 export type BaseFile = (typeof BASE_FILES)[number];
+export type Sex = 'male' | 'female';
+/** The female pelvis set (HRA Visible Human Female, fitted onto the Z-Anatomy body). */
+export const FEMALE_FILES = ['female-bones', 'female-organs', 'female-ligaments', 'female-vessels'] as const;
 /** Head and neck files load first; the body-* files hold the rest of the body and load when the whole body is shown. */
-export const FILES = [...BASE_FILES, ...BASE_FILES.map((f) => `body-${f}` as const)] as const;
-export type ModelFile = BaseFile | `body-${BaseFile}`;
-export const isBodyFile = (f: ModelFile) => f.startsWith('body-');
-export const baseFile = (f: ModelFile) => f.replace(/^body-/, '') as BaseFile;
+export const FILES = [...BASE_FILES, ...BASE_FILES.map((f) => `body-${f}` as const), ...FEMALE_FILES] as const;
+export type ModelFile = BaseFile | `body-${BaseFile}` | (typeof FEMALE_FILES)[number];
+export const isFemaleFile = (f: ModelFile) => f.startsWith('female-');
+/** Files outside the head and neck set: they load when the whole body is shown. */
+export const isBodyFile = (f: ModelFile) => f.startsWith('body-') || isFemaleFile(f);
+export const baseFile = (f: ModelFile) => f.replace(/^(body|female)-/, '') as BaseFile;
 
 export const SUPPORTED_FORMAT = 2;
 
@@ -120,6 +126,10 @@ export interface Dataset {
   pins: import('./pins').Pins; // landmark pins in use, by node and side
   pinFile: import('./pins').Pins; // the repo's pins (data/landmarks.json)
   meshSource: { repo: string; commit: string };
+  sex: Sex; // which body the meshes are for
+  hiddenBySex: Set<string>; // meshes of the other body, left out of this one
+  otherSexNodes: Set<string>; // structures with meshes only in the other body (the uterus, when male)
+  raw: Parameters<typeof buildDataset>; // the inputs, to build the other body from
 }
 
 async function getJSON<T>(url: string): Promise<T> {
@@ -135,7 +145,11 @@ export function buildDataset(
   gaps: { unmapped: Dataset['unmapped'] },
   partLabels: PartLabels = { labels: {}, suggestions: {} },
   meshNames: MeshNames = { names: {} },
+  sex: Sex = 'male',
 ): Dataset {
+  const raw = [graph, meshMap, meshes, gaps, partLabels, meshNames, sex] as Parameters<typeof buildDataset>;
+  const hiddenBySex = new Set(meshes.filter((m) => m.sex && m.sex !== sex).map((m) => m.id));
+  meshes = meshes.filter((m) => !hiddenBySex.has(m.id));
   if (graph.format_version !== SUPPORTED_FORMAT) {
     throw new Error(`graph.json format_version ${graph.format_version} is not supported (expected ${SUPPORTED_FORMAT}).`);
   }
@@ -153,8 +167,10 @@ export function buildDataset(
   }
   const meshLinks = new Map<string, MeshLink>();
   const meshesByNode = new Map<string, string[]>();
+  const otherSexNodes = new Set<string>();
   for (const [mesh, link] of Object.entries(meshMap.meshes)) {
     if (link.mapping_status === 'rejected') continue;
+    if (hiddenBySex.has(mesh)) { otherSexNodes.add(link.node); continue; }
     if (!nodes.has(link.node)) throw new Error(`mesh-map: ${mesh} points to unknown node ${link.node}`);
     meshLinks.set(mesh, link);
     if (!meshesByNode.has(link.node)) meshesByNode.set(link.node, []);
@@ -174,6 +190,13 @@ export function buildDataset(
     const ms = [...new Set(partsMeshes(id, new Set()))];
     if (ms.length) { meshesByNode.set(id, ms); derivedFromParts.add(id); }
   }
+  for (const id of meshesByNode.keys()) otherSexNodes.delete(id);
+  // A whole drawn from parts that only the other body has (the uterus from its body, fundus and cervix).
+  for (const id of nodes.keys()) {
+    if (meshesByNode.has(id) || otherSexNodes.has(id)) continue;
+    const parts = (inc.get(id) ?? []).filter((e) => e.type === 'part_of' && e.status !== 'rejected').map((e) => e.from);
+    if (parts.length && parts.some((p) => otherSexNodes.has(p)) && parts.every((p) => otherSexNodes.has(p) || !meshesByNode.has(p))) otherSexNodes.add(id);
+  }
   return {
     derivedFromParts,
     nodes, edges: graph.edges, out, in: inc,
@@ -185,10 +208,11 @@ export function buildDataset(
     partLabels,
     meshNames: new Map(Object.entries(meshNames.names)),
     latinByNode: latin,
-    unmapped: gaps.unmapped.filter((u) => !meshesByNode.has(u.node)),
+    unmapped: gaps.unmapped.filter((u) => !meshesByNode.has(u.node) && !otherSexNodes.has(u.node)),
     pins: {},
     pinFile: {},
     meshSource: meshMap.source,
+    sex, hiddenBySex, otherSexNodes, raw,
   };
 }
 
@@ -229,7 +253,33 @@ export async function loadDataset(): Promise<Dataset> {
     getJSON<MeshNames>(`${base}data/mesh-names.json`).catch(() => ({ names: {} })),
     getJSON<import('./pins').PinFile>(`${base}data/landmarks.json`).catch(() => ({ pins: {} })),
   ]);
-  return { ...buildDataset(graph, meshMap, meshes, gaps, labels, names), pinFile: pinFile.pins };
+  // The female pelvis set: its own meshes and mesh links, and the Z-Anatomy meshes only the male body has.
+  const female = await getJSON<FemaleMap>(`${base}data/female-mesh-map.json`).catch(() => null);
+  const femaleMeshes = female ? await getJSON<MeshInfo[]>(`${base}models/female/meshes.json`).catch(() => []) : [];
+  const merged = female ? mergeFemale(meshMap, meshes, female, femaleMeshes) : { meshMap, meshes };
+  return { ...buildDataset(graph, merged.meshMap, merged.meshes, gaps, labels, names), pinFile: pinFile.pins };
+}
+
+export interface FemaleMap { source: unknown; male_only: string[]; meshes: Record<string, MeshLink> }
+
+/** Adds the female pelvis set to the Z-Anatomy mesh list and map, and marks the male-only meshes. */
+export function mergeFemale(
+  meshMap: { source: { repo: string; commit: string }; meshes: Record<string, MeshLink> },
+  meshes: MeshInfo[], female: FemaleMap, femaleMeshes: MeshInfo[],
+) {
+  const male = new Set(female.male_only);
+  return {
+    meshMap: { ...meshMap, meshes: { ...meshMap.meshes, ...female.meshes } },
+    meshes: [...meshes.map((m) => (male.has(m.parent ?? m.id) ? { ...m, sex: 'male' as const } : m)), ...femaleMeshes],
+  };
+}
+
+/** The same dataset for the other body. */
+export function datasetForSex(ds: Dataset, sex: Sex): Dataset {
+  if (ds.sex === sex) return ds;
+  const r = [...ds.raw] as Parameters<typeof buildDataset>;
+  r[6] = sex;
+  return { ...buildDataset(...r), pinFile: ds.pinFile };
 }
 
 /** Is `node` the target, or a branch or part of it (directly or further down)? */

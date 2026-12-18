@@ -1,7 +1,7 @@
 // Contract test: the shipped graph, mesh map and mesh list fit together.
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
-import { buildDataset } from './data';
+import { buildDataset, datasetForSex, mergeFemale } from './data';
 import { pieceLabel, similarPieces } from './Pieces';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
@@ -51,5 +51,33 @@ describe('nerve pieces', () => {
   it('look-alike pieces are offered for labelling together', () => {
     expect(similarPieces(ds, 'Olfactory nerve (I).l#5')).toHaveLength(21);
     expect(similarPieces(ds, 'Olfactory nerve (I).l#1')).toEqual(['Olfactory nerve (I).l#1']);
+  });
+});
+
+describe('female pelvis', () => {
+  const female = read('data/female-mesh-map.json');
+  const merged = mergeFemale(read('data/mesh-map.json'), read('models/head-neck/meshes.json'), female, read('models/female/meshes.json'));
+  const male = buildDataset(read('data/graph.json'), merged.meshMap, merged.meshes, read('data/mesh-gaps.json'));
+  const fem = datasetForSex(male, 'female');
+  it('each body shows only its own pelvic organs', () => {
+    expect(male.meshesByNode.has('ag:prostate')).toBe(true);
+    expect(male.meshesByNode.has('ag:uterus')).toBe(false);
+    expect(fem.meshesByNode.has('ag:prostate')).toBe(false);
+    expect(fem.meshesByNode.get('ag:ovary')).toEqual(['Ovary.l', 'Ovary.r']);
+  });
+  it('wholes are drawn from the female parts', () => {
+    expect(fem.derivedFromParts.has('ag:uterus')).toBe(true);
+    expect(fem.derivedFromParts.has('ag:hip_bone')).toBe(true);
+    expect(fem.meshesByNode.get('ag:hip_bone')).toContain('Ilium (female).l');
+  });
+  it('a structure only the other body has is known, not a gap', () => {
+    expect(male.otherSexNodes.has('ag:uterus')).toBe(true);
+    expect(male.otherSexNodes.has('ag:cervix')).toBe(true);
+    expect(fem.otherSexNodes.has('ag:testis')).toBe(true);
+    expect(male.unmapped.some((u) => u.node === 'ag:uterus')).toBe(false);
+  });
+  it('every female mapped mesh exists, and male-only meshes exist in Z-Anatomy', () => {
+    for (const id of Object.keys(female.meshes)) expect(fem.meshes.has(id), id).toBe(true);
+    for (const id of female.male_only) expect(male.meshes.has(id), id).toBe(true);
   });
 });

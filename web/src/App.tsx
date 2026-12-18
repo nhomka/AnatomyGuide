@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useProgress } from '@react-three/drei';
 import { search } from './search';
-import { LAYERS, isWithin, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
+import { LAYERS, datasetForSex, isWithin, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera, viewWholeBody } from './Viewer';
@@ -18,8 +18,9 @@ import { studySetName, studySetNodes } from './topics';
 export function App({ ds: base }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
   const myPins = useStore((s) => s.myPins);
+  const sex = useStore((s) => s.sex);
   // Landmark pins become marker meshes: the repo's pins, then any placed in this browser.
-  const ds = useMemo(() => withPins(base, base.pinFile, myPins), [base, myPins]);
+  const ds = useMemo(() => withPins(datasetForSex(base, sex), base.pinFile, myPins), [base, sex, myPins]);
   const onPlace: PlaceHandler = (meshId, point, normal) => {
     const st = useStore.getState();
     const node = st.placing;
@@ -100,6 +101,7 @@ export function App({ ds: base }: { ds: Dataset }) {
         <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noreferrer">BodyParts3D</a> (DBCLS, CC BY-SA 2.1 JP), cranial nerves from the
         University of Dundee CAHID (CC BY 4.0); GLB export by{' '}
         <a href={`https://github.com/${ds.meshSource.repo}`} target="_blank" rel="noreferrer">{ds.meshSource.repo}</a>. Head and neck subset, recompressed.
+        Female pelvis: <a href="https://humanatlas.io/3d-reference-library" target="_blank" rel="noreferrer">HuBMAP Human Reference Atlas</a> Visible Human Female reference organs (K. Browne, H. Schlehlein et al., NIH OT2OD026671; CC BY 4.0), moved and scaled to fit this body.
         Latin and official names: <a href="https://bioportal.bioontology.org/ontologies/FMA" target="_blank" rel="noreferrer">Foundational Model of Anatomy</a> (University of Washington, CC BY 3.0), matched by name.
         Study aid only, not for clinical use.
       </footer>
@@ -196,6 +198,7 @@ function Presets({ ds }: { ds: Dataset }) {
   const preset = useStore((s) => s.preset);
   const clipY = useStore((s) => s.clipY);
   const wholeBody = useStore((s) => s.wholeBody);
+  const sex = useStore((s) => s.sex);
   const p = PRESETS.find((x) => x.id === preset);
   return (
     <div className="panel">
@@ -208,6 +211,19 @@ function Presets({ ds }: { ds: Dataset }) {
       <label className="clip">
         <input type="checkbox" checked={wholeBody} onChange={(e) => { useStore.getState().set({ wholeBody: e.target.checked }); if (e.target.checked) viewWholeBody(); else resetCamera(); }} /> Whole body
         <span className="muted"> (loads the rest of the body; head and neck stays in depth)</span>
+      </label>
+      <label className="clip">
+        Pelvis{' '}
+        <select value={sex} aria-label="Pelvis" onChange={(e) => {
+          const st = useStore.getState();
+          st.set({ sex: e.target.value as 'male' | 'female', wholeBody: true });
+          // Show the pelvis that just changed.
+          st.select(e.target.value === 'female' ? 'ag:uterus' : 'ag:prostate', null, true);
+        }}>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+        {sex === 'female' && <span className="muted"> Female pelvis and organs from the HRA Visible Human Female, fitted onto this body. No vulva, perineum or pelvic floor of her own yet.</span>}
       </label>
       <label className="clip">
         <input type="checkbox" checked={clipY != null} onChange={(e) => useStore.getState().set({ clipY: e.target.checked ? 1.625 : null })} /> Cut away above
@@ -257,7 +273,7 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
       </div>
     );
   }
-  const how = method === 'name-parts' ? 'drawn from its named parts' : 'matched by name';
+  const how = method === 'name-parts' ? 'drawn from its named parts' : method === 'source-name' ? 'named by its source model (HRA Visible Human Female)' : 'matched by name';
   return (
     <div className="mapping">
       <span className={`badge ${reviewed ? 'high' : 'unreviewed'}`}>{reviewed ? 'Mesh label reviewed' : 'Mesh label not yet reviewed'}</span>
