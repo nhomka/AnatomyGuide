@@ -7,19 +7,19 @@
 #   section pointers (checked_on: null) until a human confirms them.
 sources:
   # --- Primary texts (preferred; paywalled: pointers until a human checks) ---
-  - id: grays-42
-    title: "Gray's Anatomy: The Anatomical Basis of Clinical Practice"
-    authors: Standring S (ed.)
-    edition: "42nd"
+  - id: grays-students-5
+    title: "Gray's Anatomy for Students"
+    authors: Drake RL, Vogl AW, Mitchell AWM
+    edition: "5th"
     publisher: Elsevier
-    year: 2020
+    year: 2024
     kind: primary_text
     independence_group: grays
     access: paywalled
     owned_by: [nathan]
     notes: >-
-      Nathan owns a copy (edition to confirm; a 43rd edition is listed by Elsevier).
-      Locators are by chapter/section title so they carry across editions.
+      The edition Nathan owns (confirmed 2026-12-18). Locators are by chapter/section
+      title. Was registered as grays-42 (the reference work) until the edition was confirmed.
   - id: moore-coa-9
     title: Moore's Clinically Oriented Anatomy
     authors: Moore KL, Dalley AF, Agur AMR

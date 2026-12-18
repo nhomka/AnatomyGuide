@@ -243,6 +243,15 @@ nodes:
     locator: UBERON:0002373 xref FMA:9610
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Between the palatoglossal and palatopharyngeal arches
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.3 The Mouth, Pharynx, and Esophagus
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:lower_lip
   kind: structure
   subtype: organ

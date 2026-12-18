@@ -40,7 +40,7 @@ Every node, edge and attribute has a `status`. The build turns it into a
 | StatPearls (NCBI Bookshelf) | open, read online | Anatomy facts, clinical correlates, pathologies |
 | OpenStax Anatomy & Physiology 2e | open, read online | Foundation-level anatomy and physiology |
 | **Expert review** (`expert-nathan`) | a person in the project | Settles well-established facts and classification choices. Counts as one independent source. It must be marked `checked_by: human:<name>`. |
-| Gray's, First Aid (Nathan owns copies) | paywalled | Pointers until Nathan checks a locator, which turns them into checked sources |
+| Gray's Anatomy for Students 5e, First Aid (Nathan owns copies) | paywalled | Pointers until Nathan checks a locator, which turns them into checked sources |
 | Moore, Netter | paywalled | Pointers only |
 
 Two further limits apply:
@@ -117,6 +117,9 @@ review_note instead.
   sources vary); nasociliary nerve from V1; inferior alveolar nerve from V3;
   cavernous sinus contains the ICA and CN III, IV, VI, V1, V2. Radiopaedia
   added as an open source to back laryngeal muscle actions.
+- 2026-12-18 (Nathan, via the project chat): his Gray's is Gray's Anatomy for
+  Students, 5th edition (source id `grays-students-5`, was `grays-42`).
+  Radiopaedia approved as a source.
 
 ## Workflow for a content batch
 

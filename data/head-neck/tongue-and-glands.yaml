@@ -39,6 +39,19 @@ nodes:
     locator: UBERON:0001736 xref FMA:55093
     checked_on: '2026-12-17'
     checked_by: claude-machine
+  attributes:
+  - key: secretion
+    value: Mixed serous and mucous, mostly serous
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.3 The Mouth, Pharynx, and Esophagus
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Anatomy, Head and Neck, Submandibular Gland, StatPearls article 29633
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:sublingual_gland
   kind: structure
   subtype: gland
@@ -58,6 +71,15 @@ nodes:
     locator: UBERON:0001832 xref FMA:59791
     checked_on: '2026-12-17'
     checked_by: claude-machine
+  attributes:
+  - key: secretion
+    value: Mostly mucous (thickest saliva)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.3 The Mouth, Pharynx, and Esophagus
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:parotid_gland
   kind: structure
   subtype: gland
@@ -77,6 +99,15 @@ nodes:
     locator: UBERON:0001831 xref FMA:59790
     checked_on: '2026-12-17'
     checked_by: claude-machine
+  attributes:
+  - key: secretion
+    value: Serous (watery, amylase-rich)
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.3 The Mouth, Pharynx, and Esophagus
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:tongue
   kind: structure
   subtype: organ

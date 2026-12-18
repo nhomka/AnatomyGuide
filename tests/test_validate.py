@@ -54,7 +54,7 @@ def test_pointer_does_not_count(tmp_path, monkeypatch):
 
 
 def test_paywalled_needs_human(tmp_path, monkeypatch):
-    cits = [{"source": "fma", **CHECKED}, {"source": "grays-42", "checked_on": "2026-12-15", "checked_by": "claude"}]
+    cits = [{"source": "fma", **CHECKED}, {"source": "grays-students-5", "checked_on": "2026-12-15", "checked_by": "claude"}]
     assert any("paywalled" in e for e in run(tmp_path, monkeypatch, {"nodes": [node("ag:a", cits=cits)]}))
     cits[1]["checked_by"] = "human:nathan"
     assert run(tmp_path, monkeypatch, {"nodes": [node("ag:a", cits=cits)]}) == []
@@ -94,7 +94,7 @@ def test_ontologies_alone_cannot_verify_innervation(tmp_path, monkeypatch):
 def test_provisional_needs_one_checked_source(tmp_path, monkeypatch):
     one = [{"source": "statpearls", "locator": "x", **CHECKED}]
     assert run(tmp_path, monkeypatch, {"nodes": [node("ag:a", status="provisional", cits=one)]}) == []
-    pointer = [{"source": "grays-42", "locator": "Ch 1"}]
+    pointer = [{"source": "grays-students-5", "locator": "Ch 1"}]
     errs = run(tmp_path, monkeypatch, {"nodes": [node("ag:a", status="provisional", cits=pointer)]})
     assert any("no citation is checked" in e for e in errs)
 
