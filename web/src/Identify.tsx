@@ -8,13 +8,16 @@ import { buildQuestions, checkName, onModel, gradeAttempt, parseCnNumber, relati
 import { Badge, NodeInfo, StudySetLine, layersOf } from './App';
 import { useStudy } from './study';
 import { studySetNodes } from './topics';
+import { SliceQuizOptions, hasBody, showSolid } from './SlicePanel';
 
 export function Identify({ ds }: { ds: Dataset }) {
   const identify = useStore((s) => s.identify);
   const filter = useStore((s) => s.filter);
   const studySet = useStore((s) => s.studySet);
   const wholeBody = useStore((s) => s.wholeBody);
-  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet), wholeBody), [ds, filter, studySet, wholeBody]);
+  const onCut = useStore((s) => s.sliceQuiz.on);
+  const sliceMiss = useStore((s) => s.sliceMiss);
+  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet), wholeBody).filter((n) => !onCut || hasBody(ds, n.id)), [ds, filter, studySet, wholeBody, onCut]);
   const target = identify.target ? ds.nodes.get(identify.target) ?? null : null;
 
   const next = () => {
@@ -23,10 +26,13 @@ export function Identify({ ds }: { ds: Dataset }) {
     if (!n) return;
     const ids = ds.meshesByNode.get(n.id)!;
     st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
-    st.revealLayers(layersOf(ds, ids));
+    // On a cut face the structure's layer must be solid to be capped; otherwise a ghost layer is enough to see it.
+    if (st.sliceQuiz.on) showSolid(ds, ids); else st.revealLayers(layersOf(ds, ids));
     st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length), shownAt: Date.now() });
-    useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+    if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
+    else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   };
+  useEffect(() => { if (onCut && sliceMiss && sliceMiss === identify.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     const t = useStore.getState().identify.target;
     if (!t || !pool.some((n) => n.id === t)) next();
@@ -51,6 +57,7 @@ export function Identify({ ds }: { ds: Dataset }) {
       </div>
       {target ? <Round key={identify.recent.join('|')} ds={ds} target={target} filter={filter} onScore={score} onNext={next} />
         : <p>No structures match this filter.</p>}
+      <SliceQuizOptions />
       <StudySetLine />
       <label className="filter">Ask about facts with
         <select value={filter} onChange={(e) => useStore.getState().set({ filter: e.target.value as ConfidenceFilter })}>
@@ -142,7 +149,7 @@ function NameStep({ ds, target, onDone: done }: { ds: Dataset; target: GraphNode
         <button className="primary" disabled={!text.trim()} onClick={check}>Check</button>
         <button onClick={() => onDone(0)}>Show answer</button>
       </div>
-      <p className="hint">The structure is drawn in blue, on top of whatever covers it, on both sides where there are two. Rotate to look at it.{tries > 0 && !prompted ? ' A right answer after a miss scores half.' : ''}</p>
+      <p className="hint">{useStore.getState().sliceQuiz.on ? 'Its cut face is drawn in blue (both sides, where the plane crosses both).' : 'The structure is drawn in blue, on top of whatever covers it, on both sides where there are two. Rotate to look at it.'}{tries > 0 && !prompted ? ' A right answer after a miss scores half.' : ''}</p>
     </>
   );
 }

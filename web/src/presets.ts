@@ -135,7 +135,7 @@ export function applyPreset(ds: Dataset, p: Preset, frame: string[] = []) {
     for (const g of ds.groups.get(layer) ?? []) if (!keep.includes(g)) hiddenGroups.push(`${layer}/${g}`);
   }
   useStore.getState().set({
-    layers, hiddenGroups, hiddenMeshes: [], clipY: p.clipY ?? null,
+    layers, hiddenGroups, hiddenMeshes: [], slice: p.clipY != null ? { axis: 'axial', pos: p.clipY, remove: 1 } : null,
     selectedNode: null, selectedMesh: null, preset: p.id,
     isolated: p.isolate ? [...ds.meshes.keys()].filter((id) => p.isolate!.test(id)) : null,
   });

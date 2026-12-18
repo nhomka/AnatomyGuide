@@ -4,7 +4,10 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
 import { FILES, baseFile, isBodyFile, isFemaleFile, type BaseFile, type Dataset, type Layer, type ModelFile } from './data';
-import { useStore, type LayerMode } from './store';
+import { useStore } from './store';
+import { meshMode, showSolid, sliceQuizActive } from './meshMode';
+import { isCutAway, planeOf } from './slice';
+import { SliceCaps, SliceFrame, aimThrough, capsBox, faceCut, type Caps } from './SliceScene';
 import { useStudy } from './study';
 import { MASTERY_COLOR, masteryByNode, type Level } from './progress';
 
@@ -63,21 +66,9 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
   return <primitive object={scene} />;
 }
 
-/** How one mesh is drawn now: its layer's mode, overridden by hidden groups, hidden meshes and isolation. */
-function meshMode(ds: Dataset, id: string, layer: Layer): LayerMode {
-  const st = useStore.getState();
-  const lm = st.layers[layer];
-  if (lm === 'hidden') return 'hidden';
-  if (st.hiddenMeshes.includes(id)) return 'hidden';
-  const group = ds.meshes.get(id)?.group;
-  if (group && st.hiddenGroups.includes(`${layer}/${group}`)) return 'hidden';
-  if (st.isolated && !st.isolated.includes(id)) return 'ghost';
-  return lm;
-}
-
 /** Applies layer modes and highlight colours to every registered mesh. */
-function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, masteryMap, modelsLoaded, related } = useStore();
+function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps: Caps }) {
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, capsVersion, masteryMap, modelsLoaded, related } = useStore();
   const log = useStudy((s) => s.log);
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   // Mastery map: each structure in its mastery colour, meshes outside the dataset dimmed. Never while being quizzed.
@@ -100,6 +91,9 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
     // A clicked piece of a split nerve stands out from the rest of its nerve.
     const piece = mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
     const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
+    // On a cut face, highlights stay on the cut: nothing is drawn through it, which would give the answer away.
+    const onCut = !!slice && sliceQuizActive();
+    if (slice) { const p = planeOf(slice); plane.normal.set(...p.normal); plane.constant = p.constant; }
     for (const [id, e] of registry) {
       const lm = meshMode(ds, id, e.layer);
       let emissive: THREE.Color | null = null;
@@ -113,7 +107,7 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
       const visible = lm !== 'hidden' || !!forceShow;
       const ghost = lm === 'ghost' && !forceShow;
       // Highlighted structures are drawn "x-ray" style, on top of whatever covers them.
-      const xray = !!forceShow;
+      const xray = !!forceShow && !onCut;
       e.meshes.forEach((m) => { m.visible = visible; m.renderOrder = xray ? 10 : ghost ? 5 : 0; });
       const t = tint ? tint(id) : null;
       for (const [i, mat] of e.materials.entries()) {
@@ -122,16 +116,26 @@ function Styler({ ds, registry }: { ds: Dataset; registry: Registry }) {
         mat.opacity = ghost ? 0.13 : xray ? 0.92 : 1;
         mat.depthWrite = !ghost && !xray;
         mat.depthTest = !xray;
-        // Cut-away: clip everything above clipY, except highlighted structures.
-        plane.constant = clipY ?? 0;
-        mat.clippingPlanes = clipY != null && !xray ? [plane] : null;
+        // Slice: clip everything on the cut-away side, except structures highlighted through it.
+        mat.clippingPlanes = slice && !xray ? [plane] : null;
         mat.clipShadows = false;
         mat.emissive.copy(emissive ?? new THREE.Color(0));
         mat.emissiveIntensity = emissive ? intensity : 0;
         mat.needsUpdate = true;
       }
+      // The structure's cut face: its layer colour, tinted by any highlight; hidden while the whole structure is drawn through the cut.
+      const cap = caps.get(id);
+      if (cap) {
+        const show = visible && !xray && !ghost;
+        for (const m of cap.meshes) m.visible = show;
+        for (const l of cap.lines) l.visible = show;
+        const c = t ? t.clone() : cap.base.clone();
+        if (emissive === HL.hover) c.lerp(new THREE.Color('#ffffff'), 0.3);
+        else if (emissive) c.lerp(emissive, 0.7);
+        cap.mat.color.copy(c);
+      }
     }
-  }, [ds, registry, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, clipY, plane, tint, modelsLoaded, related]);
+  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, capsVersion, plane, tint, modelsLoaded, related]);
   return null;
 }
 
@@ -161,7 +165,7 @@ export function viewWholeBody() {
 }
 
 /** Frames the camera on the current selection or quiz answer whenever focusToken changes. */
-function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; controls: React.RefObject<CameraControls | null> }) {
+function Focus({ ds, registry, caps, controls }: { ds: Dataset; registry: Registry; caps: Caps; controls: React.RefObject<CameraControls | null> }) {
   const focusToken = useStore((s) => s.focusToken);
   useEffect(() => {
     if (!focusToken || !controls.current) return;
@@ -170,6 +174,13 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
     const node = mode === 'quiz' ? quiz.target : mode === 'identify' ? identify.target : selectedNode;
     const ids = mode === 'identify' && relatedFocus.length ? relatedFocus.flatMap((n) => ds.meshesByNode.get(n) ?? [])
       : node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
+    // On a cut face, "zoom to it" frames the structure's cut face, seen straight on; a new question aims the plane instead (SliceAim).
+    const slice = useStore.getState().slice;
+    if (slice && sliceQuizActive()) {
+      const box = capsBox(caps, ids);
+      if (!box.isEmpty()) faceCut(controls.current, slice, box.getCenter(new THREE.Vector3()), Math.max(0.07, box.getSize(new THREE.Vector3()).length() * 4));
+      return;
+    }
     // The structure's model file may still be loading (a layer just switched on): retry for a while.
     let tries = 0;
     let timer = 0;
@@ -211,8 +222,9 @@ function PinMarker({ id, center, registry }: { id: string; center: Vec3; registr
 
 export type PlaceHandler = (meshId: string, point: Vec3, normal: Vec3 | undefined) => void;
 
-export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: string, alt: boolean) => void; onPlace: PlaceHandler }) {
+export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: string, alt: boolean, cap: boolean) => void; onPlace: PlaceHandler }) {
   const registry = useMemo<Registry>(() => new Map(), []);
+  const caps = useMemo<Caps>(() => new Map(), []);
   const controls = useRef<CameraControls | null>(null);
   const layers = useStore((s) => s.layers);
   const wholeBody = useStore((s) => s.wholeBody);
@@ -226,11 +238,12 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
     const e = registry.get(id);
     return e && meshMode(ds, id, e.layer) === 'solid' ? id : null;
   };
-  const firstPick = (e: ThreeEvent<PointerEvent | MouseEvent>) => {
-    const clipY = useStore.getState().clipY;
+  const firstPick = (e: ThreeEvent<PointerEvent | MouseEvent>): { id: string; cap: boolean } | null => {
+    const slice = useStore.getState().slice;
     for (const hit of e.intersections) {
-      if (clipY != null && hit.point.y > clipY) continue; // that part is cut away
-      const id = pickable(hit.object); if (id) return id;
+      const cap = !!hit.object.userData.cap;
+      if (slice && !cap && isCutAway(slice, hit.point)) continue; // that part is cut away
+      const id = pickable(hit.object); if (id) return { id, cap };
     }
     return null;
   };
@@ -247,7 +260,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
       <group
         onPointerMove={(e) => {
           e.stopPropagation();
-          const id = firstPick(e);
+          const id = firstPick(e)?.id ?? null;
           if (id !== hoverRef.current) { hoverRef.current = id; set({ hoverMesh: id }); }
         }}
         onPointerOut={() => { hoverRef.current = null; set({ hoverMesh: null }); }}
@@ -256,9 +269,9 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
           if (e.delta > 4) return; // it was a drag to rotate, not a click
           if (useStore.getState().placing) {
             // Placing a landmark pin: the first visible bone under the cursor, even a ghosted one.
-            const clipY = useStore.getState().clipY;
+            const slice = useStore.getState().slice;
             for (const hit of e.intersections) {
-              if (clipY != null && hit.point.y > clipY) continue;
+              if (hit.object.userData.cap || (slice && isCutAway(slice, hit.point))) continue;
               const id = hit.object.userData.meshId as string | undefined;
               if (!id || !hit.object.visible || registry.get(id)?.layer !== 'bones') continue;
               const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : null;
@@ -268,19 +281,22 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
             }
             return;
           }
-          const id = firstPick(e);
-          if (id) onPick(id, e.altKey || e.shiftKey);
+          const hit = firstPick(e);
+          if (hit) onPick(hit.id, e.altKey || e.shiftKey, hit.cap);
         }}>
         {[...ds.meshes.values()].filter((m) => isPin(m.id)).map((m) => (
           <PinMarker key={m.id} id={m.id} registry={registry}
             center={[(m.min[0] + m.max[0]) / 2, (m.min[1] + m.max[1]) / 2, (m.min[2] + m.max[2]) / 2]} />
         ))}
+        <SliceCaps ds={ds} registry={registry} caps={caps} />
         {FILES.map((f) => (!isBodyFile(f) || wholeBody) && (!isFemaleFile(f) || sex === 'female') && (ALWAYS_LOAD.includes(baseFile(f)) || layers[baseFile(f) as Layer] !== 'hidden') && (
           <Suspense key={f} fallback={null}><FileModel file={f} ds={ds} registry={registry} /></Suspense>
         ))}
       </group>
-      <Styler ds={ds} registry={registry} />
-      <Focus ds={ds} registry={registry} controls={controls} />
+      <SliceFrame ds={ds} controls={controls} />
+      <Styler ds={ds} registry={registry} caps={caps} />
+      <Focus ds={ds} registry={registry} caps={caps} controls={controls} />
+      <SliceAim ds={ds} registry={registry} caps={caps} controls={controls} />
       <BodyLoader ds={ds} />
     </Canvas>
   );
@@ -313,4 +329,61 @@ function SetTarget({ controls, registry }: { controls: React.RefObject<CameraCon
 
 export function resetCamera() {
   window.dispatchEvent(new Event('ag-reset-camera'));
+}
+
+/**
+ * Moves the plane through the quiz structure when a new cut-face question starts (aimToken),
+ * and faces the cut on request ("ag-face-cut").
+ */
+function SliceAim({ ds, registry, caps, controls }: { ds: Dataset; registry: Registry; caps: Caps; controls: React.RefObject<CameraControls | null> }) {
+  const aimToken = useStore((s) => s.aimToken);
+  const mode = useStore((s) => s.mode);
+  useEffect(() => {
+    if (!aimToken) return;
+    const { mode, quiz, identify, sliceQuiz } = useStore.getState();
+    const node = mode === 'quiz' ? quiz.target : mode === 'identify' ? identify.target : null;
+    if (!node || !sliceQuiz.on) return;
+    const ids = (ds.meshesByNode.get(node) ?? []).filter((id) => !isPin(id));
+    showSolid(ds, ids); // only solid layers get cut faces
+    let tries = 0;
+    let timer = 0;
+    const go = () => {
+      const meshes = ids.map((id) => registry.get(id)?.meshes ?? []).filter((m) => m.length);
+      // The structure's model file may still be loading: wait for it.
+      if (meshes.length < ids.length && tries++ < 160) { timer = window.setTimeout(go, 250); return; }
+      const aim = aimThrough(meshes, sliceQuiz.axis, Math.random);
+      if (!aim) { useStore.getState().set({ sliceMiss: node }); return; }
+      useStore.getState().set({ slice: aim.slice, sliceMiss: null });
+      if (!controls.current) return;
+      // Identify: frame the structure with some context. Find: a wider view, not centred on the answer.
+      const size = mode === 'identify' ? Math.max(0.1, aim.size * 4) : Math.max(0.16, aim.size * 6);
+      const c = aim.center.clone();
+      if (mode === 'quiz') {
+        const jitter = new THREE.Vector3((Math.random() - 0.5), (Math.random() - 0.5), (Math.random() - 0.5)).multiplyScalar(size * 0.5);
+        jitter.setComponent(['sagittal', 'axial', 'coronal'].indexOf(aim.slice.axis), 0);
+        c.add(jitter);
+      }
+      faceCut(controls.current, aim.slice, c, size);
+    };
+    go();
+    return () => window.clearTimeout(timer);
+  }, [aimToken, mode, ds, registry, controls]);
+  useEffect(() => {
+    const face = () => {
+      const slice = useStore.getState().slice;
+      if (!slice || !controls.current) return;
+      const box = capsBox(caps);
+      if (box.isEmpty()) return;
+      const size = box.getSize(new THREE.Vector3());
+      faceCut(controls.current, slice, box.getCenter(new THREE.Vector3()), Math.max(size.x, size.y, size.z) * 1.15);
+    };
+    window.addEventListener('ag-face-cut', face);
+    return () => window.removeEventListener('ag-face-cut', face);
+  }, [caps, controls]);
+  return null;
+}
+
+/** Turns the camera to look straight at the cut face. */
+export function faceTheCut() {
+  window.dispatchEvent(new Event('ag-face-cut'));
 }
