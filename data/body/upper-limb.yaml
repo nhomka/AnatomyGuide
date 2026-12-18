@@ -1,0 +1,3865 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md). Edit by hand from now on.
+file_notes: 'Whole-body pass, upper limb: bones and key landmarks, shoulder/elbow/wrist joints, brachial plexus
+  with its branches and their muscles, main shoulder and arm muscles with actions, and the arteries and veins of
+  the limb.'
+nodes:
+- id: ag:humerus
+  kind: structure
+  subtype: bone
+  name: Humerus
+  xrefs:
+    fma: FMA:13303
+    uberon: UBERON:0000976
+    ta98: A02.4.04.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13303 'Humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000976 xref FMA:13303
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:radius
+  kind: structure
+  subtype: bone
+  name: Radius
+  xrefs:
+    fma: FMA:23463
+    uberon: UBERON:0001423
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23463 'Radius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001423 xref FMA:23463
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ulna
+  kind: structure
+  subtype: bone
+  name: Ulna
+  xrefs:
+    fma: FMA:23466
+    uberon: UBERON:0001424
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23466 'Ulna' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001424 xref FMA:23466
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:carpal_bones
+  kind: structure
+  subtype: bone
+  name: Carpal bones
+  synonyms:
+  - Carpal bone
+  - Carpals
+  xrefs:
+    fma: FMA:23889
+    uberon: UBERON:0001435
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23889 'Carpal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001435 xref FMA:23889
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Proximal row, lateral to medial: scaphoid, lunate, triquetrum, pisiform. Distal row: trapezium, trapezoid,
+      capitate, hamate.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.2 Bones of the Upper Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:scaphoid
+  kind: structure
+  subtype: bone
+  name: Scaphoid
+  xrefs:
+    fma: FMA:23709
+    uberon: UBERON:0001427
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23709 'Scaphoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001427 xref FMA:23709
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: Most commonly fractured carpal bone; poor blood supply risks avascular necrosis
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.2 Bones of the Upper Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lunate
+  kind: structure
+  subtype: bone
+  name: Lunate
+  xrefs:
+    fma: FMA:23712
+    uberon: UBERON:0001428
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23712 'Lunate' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001428 xref FMA:23712
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:triquetrum
+  kind: structure
+  subtype: bone
+  name: Triquetrum
+  synonyms:
+  - Triquetral
+  xrefs:
+    fma: FMA:23715
+    uberon: UBERON:0002445
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23715 'Triquetral' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002445 xref FMA:23715
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pisiform
+  kind: structure
+  subtype: bone
+  name: Pisiform
+  xrefs:
+    fma: FMA:23718
+    uberon: UBERON:0001429
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23718 'Pisiform' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001429 xref FMA:23718
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:trapezium
+  kind: structure
+  subtype: bone
+  name: Trapezium
+  xrefs:
+    fma: FMA:23721
+    uberon: UBERON:0001430
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23721 'Trapezium' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001430 xref FMA:23721
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:trapezoid
+  kind: structure
+  subtype: bone
+  name: Trapezoid
+  xrefs:
+    fma: FMA:23724
+    uberon: UBERON:0001431
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23724 'Trapezoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001431 xref FMA:23724
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:capitate
+  kind: structure
+  subtype: bone
+  name: Capitate
+  xrefs:
+    fma: FMA:23727
+    uberon: UBERON:0001432
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23727 'Capitate' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001432 xref FMA:23727
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:hamate
+  kind: structure
+  subtype: bone
+  name: Hamate
+  xrefs:
+    fma: FMA:23730
+    uberon: UBERON:0001433
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23730 'Hamate' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001433 xref FMA:23730
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:metacarpal_bones
+  kind: structure
+  subtype: bone
+  name: Metacarpal bones
+  synonyms:
+  - Metacarpal bone
+  - Metacarpals
+  xrefs:
+    fma: FMA:9612
+    uberon: UBERON:0002374
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9612 'Metacarpal bone' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002374 xref FMA:9612
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:phalanges_of_hand
+  kind: structure
+  subtype: bone
+  name: Phalanges of hand
+  synonyms:
+  - Phalanx of finger
+  - Phalanges of fingers
+  xrefs:
+    fma: FMA:23914
+    uberon: UBERON:0001436
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23914 'Phalanx of finger' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001436 xref FMA:23914
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: number
+    value: '14: two in the thumb, three in each other finger'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.2 Bones of the Upper Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:head_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Head of humerus
+  xrefs:
+    fma: FMA:13304
+    uberon: UBERON:0006801
+    ta98: A02.4.04.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13304 'Head of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006801 xref FMA:13304
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:anatomical_neck_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Anatomical neck of humerus
+  xrefs:
+    fma: FMA:23356
+    uberon: UBERON:4200172
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23356 'Anatomical neck of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:4200172 xref FMA:23356
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:surgical_neck_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Surgical neck of humerus
+  xrefs:
+    fma: FMA:23359
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23359 'Surgical neck of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: Common fracture site
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 8.2 Bones of the Upper Limb
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: Fractures here can injure the axillary nerve
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:greater_tubercle_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Greater tubercle of humerus
+  xrefs:
+    fma: FMA:23390
+    uberon: UBERON:0011187
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23390 'Greater tubercle of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011187 xref FMA:23390
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lesser_tubercle_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Lesser tubercle of humerus
+  xrefs:
+    fma: FMA:23393
+    uberon: UBERON:0011188
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23393 'Lesser tubercle of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011188 xref FMA:23393
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:deltoid_tuberosity
+  kind: structure
+  subtype: bone_feature
+  name: Deltoid tuberosity
+  synonyms:
+  - Deltoid tuberosity of humerus
+  xrefs:
+    fma: FMA:23418
+    uberon: UBERON:0002498
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23418 'Deltoid tuberosity of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002498 xref FMA:23418
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:radial_groove
+  kind: structure
+  subtype: bone_feature
+  name: Radial groove
+  synonyms:
+  - Spiral groove
+  - Radial nerve sulcus of humerus
+  xrefs:
+    fma: FMA:23417
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23417 'Radial nerve sulcus of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: spiral groove
+- id: ag:medial_epicondyle_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Medial epicondyle of humerus
+  xrefs:
+    fma: FMA:23441
+    uberon: UBERON:0006806
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23441 'Medial epicondyle of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006806 xref FMA:23441
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:lateral_epicondyle_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Lateral epicondyle of humerus
+  xrefs:
+    fma: FMA:23442
+    uberon: UBERON:0006807
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23442 'Lateral epicondyle of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006807 xref FMA:23442
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:trochlea_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Trochlea of humerus
+  xrefs:
+    fma: FMA:23370
+    uberon: UBERON:0000144
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23370 'Trochlea of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000144 xref FMA:23370
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:capitulum_of_humerus
+  kind: structure
+  subtype: bone_feature
+  name: Capitulum of humerus
+  xrefs:
+    fma: FMA:23373
+    uberon: UBERON:0010853
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23373 'Capitulum of humerus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010853 xref FMA:23373
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:olecranon_fossa
+  kind: structure
+  subtype: bone_feature
+  name: Olecranon fossa
+  xrefs:
+    fma: FMA:23450
+    uberon: UBERON:0012130
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23450 'Olecranon fossa' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0012130 xref FMA:23450
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:olecranon
+  kind: structure
+  subtype: bone_feature
+  name: Olecranon
+  xrefs:
+    fma: FMA:39795
+    uberon: UBERON:0006810
+    ta98: A02.4.06.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:39795 'Olecranon' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006810 xref FMA:39795
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:coronoid_process_of_ulna
+  kind: structure
+  subtype: bone_feature
+  name: Coronoid process of ulna
+  xrefs:
+    fma: FMA:23616
+    uberon: UBERON:0010994
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23616 'Coronoid process of ulna' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010994 xref FMA:23616
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:styloid_process_of_ulna
+  kind: structure
+  subtype: bone_feature
+  name: Styloid process of ulna
+  xrefs:
+    fma: FMA:23628
+    uberon: UBERON:0011575
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23628 'Styloid process of ulna' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011575 xref FMA:23628
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:head_of_radius
+  kind: structure
+  subtype: bone_feature
+  name: Head of radius
+  xrefs:
+    fma: FMA:33773
+    uberon: UBERON:0001012
+    ta98: A02.4.05.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:33773 'Head of radius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001012 xref FMA:33773
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:styloid_process_of_radius
+  kind: structure
+  subtype: bone_feature
+  name: Styloid process of radius
+  xrefs:
+    fma: FMA:23524
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23524 'Styloid process of radius' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:glenoid_cavity
+  kind: structure
+  subtype: bone_feature
+  name: Glenoid cavity
+  synonyms:
+  - Glenoid fossa
+  xrefs:
+    fma: FMA:23275
+    uberon: UBERON:0006657
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23275 'Glenoid fossa' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006657 xref FMA:23275
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:coracoid_process
+  kind: structure
+  subtype: bone_feature
+  name: Coracoid process
+  xrefs:
+    fma: FMA:13455
+    uberon: UBERON:0006633
+    ta98: A02.4.01.023
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13455 'Coracoid process' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006633 xref FMA:13455
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:acromion
+  kind: structure
+  subtype: bone_feature
+  name: Acromion
+  xrefs:
+    fma: FMA:23260
+    uberon: UBERON:0002497
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:23260 'Acromion' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002497 xref FMA:23260
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:shoulder_joint
+  kind: structure
+  subtype: joint
+  name: Shoulder joint
+  synonyms:
+  - Glenohumeral joint
+  xrefs:
+    fma: FMA:25912
+    uberon: UBERON:0001470
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:25912 'Glenohumeral joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001470 xref FMA:25912
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:elbow_joint
+  kind: structure
+  subtype: joint
+  name: Elbow joint
+  xrefs:
+    fma: FMA:35289
+    uberon: UBERON:0001490
+    ta98: A03.5.09.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35289 'Elbow joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001490 xref FMA:35289
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:wrist_joint
+  kind: structure
+  subtype: joint
+  name: Wrist joint
+  synonyms:
+  - Radiocarpal joint
+  xrefs:
+    fma: FMA:35291
+    uberon: UBERON:0011968
+    ta98: A03.5.11.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:35291 'Radiocarpal joint' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011968 xref FMA:35291
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:brachial_plexus
+  kind: structure
+  subtype: plexus
+  name: Brachial plexus
+  synonyms:
+  - Brachial nerve plexus
+  xrefs:
+    fma: FMA:5906
+    uberon: UBERON:0001814
+    ta98: A14.2.03.001
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:5906 'Brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001814 xref FMA:5906
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C5-T1 anterior rami
+    status: disputed
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 13.4 The Peripheral Nervous System
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: C4 to T1
+    confidence_note: Radiopaedia gives C5-T1; OpenStax says C4 through T1. Small contributions from C4 or T2 are
+      commonly described as variants.
+  - key: note_for_learners
+    value: Roots between the anterior and middle scalenes; trunks; divisions behind the clavicle; cords named by
+      their position around the second part of the axillary artery.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:upper_trunk_of_brachial_plexus
+  kind: structure
+  subtype: nerve
+  name: Upper trunk of brachial plexus
+  synonyms:
+  - Superior trunk of brachial plexus
+  - Superior trunk of brachial nerve plexus
+  xrefs:
+    fma: FMA:65216
+    ta98: A14.2.03.004
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65216 'Superior trunk of brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C5-C6
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:middle_trunk_of_brachial_plexus
+  kind: structure
+  subtype: nerve
+  name: Middle trunk of brachial plexus
+  xrefs:
+    fma: FMA:65218
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65218 'Middle trunk of brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C7
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  synonyms:
+  - Middle trunk of brachial nerve plexus
+- id: ag:lower_trunk_of_brachial_plexus
+  kind: structure
+  subtype: nerve
+  name: Lower trunk of brachial plexus
+  synonyms:
+  - Inferior trunk of brachial plexus
+  - Inferior trunk of brachial nerve plexus
+  xrefs:
+    fma: FMA:65217
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65217 'Inferior trunk of brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C8-T1
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lateral_cord_of_brachial_plexus
+  kind: structure
+  subtype: nerve
+  name: Lateral cord of brachial plexus
+  xrefs:
+    fma: FMA:45235
+    ta98: A14.2.03.021
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45235 'Lateral cord of brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  synonyms:
+  - Lateral cord of brachial nerve plexus
+- id: ag:medial_cord_of_brachial_plexus
+  kind: structure
+  subtype: nerve
+  name: Medial cord of brachial plexus
+  xrefs:
+    fma: FMA:45236
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45236 'Medial cord of brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  synonyms:
+  - Medial cord of brachial nerve plexus
+- id: ag:posterior_cord_of_brachial_plexus
+  kind: structure
+  subtype: nerve
+  name: Posterior cord of brachial plexus
+  xrefs:
+    fma: FMA:45237
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45237 'Posterior cord of brachial nerve plexus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  synonyms:
+  - Posterior cord of brachial nerve plexus
+- id: ag:musculocutaneous_nerve
+  kind: structure
+  subtype: nerve
+  name: Musculocutaneous nerve
+  xrefs:
+    fma: FMA:37064
+    uberon: UBERON:0003724
+    ta98: A14.2.03.024
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37064 'Musculocutaneous nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003724 xref FMA:37064
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C5-C7
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Weak elbow flexion and supination; numb lateral forearm
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:axillary_nerve
+  kind: structure
+  subtype: nerve
+  name: Axillary nerve
+  xrefs:
+    fma: FMA:37072
+    uberon: UBERON:0001493
+    ta98: A14.2.03.059
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37072 'Axillary nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001493 xref FMA:37072
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C5-C6
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Axillary nerve'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Weak abduction after surgical neck fracture of the humerus
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: course
+    value: Leaves the axilla through the quadrangular space with the posterior circumflex humeral artery
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Axillary nerve'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:radial_nerve
+  kind: structure
+  subtype: nerve
+  name: Radial nerve
+  xrefs:
+    fma: FMA:37069
+    uberon: UBERON:0001492
+    ta98: A14.2.03.049
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37069 'Radial nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001492 xref FMA:37069
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C5-T1
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Wrist drop; at risk in midshaft humerus fractures and crutch palsy
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:median_nerve
+  kind: structure
+  subtype: nerve
+  name: Median nerve
+  xrefs:
+    fma: FMA:14385
+    uberon: UBERON:0001148
+    ta98: A14.2.03.031
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:14385 'Median nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001148 xref FMA:14385
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C5-T1
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Median nerve'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Carpal tunnel syndrome; ape hand; 'hand of benediction' with proximal lesions
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: The only nerve that passes through the carpal tunnel.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Median nerve'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: function
+    value: Sensation to the palmar thumb, index, middle and radial half of the ring finger; motor to most forearm
+      flexors and the thenar muscles
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Median nerve'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ulnar_nerve
+  kind: structure
+  subtype: nerve
+  name: Ulnar nerve
+  xrefs:
+    fma: FMA:37319
+    uberon: UBERON:0001494
+    ta98: A14.2.03.040
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37319 'Ulnar nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001494 xref FMA:37319
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: spinal_roots
+    value: C8-T1
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Claw hand; positive Froment sign; cubital tunnel and Guyon canal entrapment
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: function
+    value: Motor to flexor carpi ulnaris, the ulnar half of flexor digitorum profundus, and most intrinsic hand
+      muscles
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:long_thoracic_nerve
+  kind: structure
+  subtype: nerve
+  name: Long thoracic nerve
+  synonyms:
+  - Nerve of Bell
+  xrefs:
+    fma: FMA:65275
+    ta98: A14.2.03.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65275 'Long thoracic nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C5-C7
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Winged scapula (serratus anterior weakness)
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:suprascapular_nerve
+  kind: structure
+  subtype: nerve
+  name: Suprascapular nerve
+  xrefs:
+    fma: FMA:37025
+    ta98: A14.2.03.014
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37025 'Suprascapular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:dorsal_scapular_nerve
+  kind: structure
+  subtype: nerve
+  name: Dorsal scapular nerve
+  xrefs:
+    fma: FMA:65279
+    ta98: A14.2.03.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65279 'Dorsal scapular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C5
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:thoracodorsal_nerve
+  kind: structure
+  subtype: nerve
+  name: Thoracodorsal nerve
+  xrefs:
+    fma: FMA:65290
+    ta98: A14.2.03.016
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65290 'Thoracodorsal nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C6-C8
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lateral_pectoral_nerve
+  kind: structure
+  subtype: nerve
+  name: Lateral pectoral nerve
+  xrefs:
+    fma: FMA:65296
+    ta98: A14.2.03.018
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65296 'Lateral pectoral nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C5-C7
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:medial_pectoral_nerve
+  kind: structure
+  subtype: nerve
+  name: Medial pectoral nerve
+  xrefs:
+    fma: FMA:65293
+    ta98: A14.2.03.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65293 'Medial pectoral nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C8-T1
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:upper_subscapular_nerve
+  kind: structure
+  subtype: nerve
+  name: Upper subscapular nerve
+  synonyms:
+  - Superior subscapular nerve
+  xrefs:
+    fma: FMA:65304
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65304 'Superior subscapular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C5-C6
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:lower_subscapular_nerve
+  kind: structure
+  subtype: nerve
+  name: Lower subscapular nerve
+  synonyms:
+  - Inferior subscapular nerve
+  xrefs:
+    fma: FMA:65307
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:65307 'Inferior subscapular nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: spinal_roots
+    value: C5-C6
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:anterior_interosseous_nerve
+  kind: structure
+  subtype: nerve
+  name: Anterior interosseous nerve
+  xrefs:
+    fma: FMA:44822
+    ta98: A14.2.03.034
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44822 'Anterior interosseous nerve' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:deltoid
+  kind: structure
+  subtype: muscle
+  name: Deltoid
+  xrefs:
+    fma: FMA:32521
+    uberon: UBERON:0001476
+    ta98: A04.6.02.002
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32521 'Deltoid' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001476 xref FMA:32521
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Main abductor of the arm; anterior fibers flex and medially rotate, posterior fibers extend and laterally
+      rotate
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:supraspinatus
+  kind: structure
+  subtype: muscle
+  name: Supraspinatus
+  xrefs:
+    fma: FMA:9629
+    uberon: UBERON:0002383
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9629 'Supraspinatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002383 xref FMA:9629
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Abducts the arm
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:infraspinatus
+  kind: structure
+  subtype: muscle
+  name: Infraspinatus
+  xrefs:
+    fma: FMA:32546
+    uberon: UBERON:0001477
+    ta98: A04.6.02.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32546 'Infraspinatus' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001477 xref FMA:32546
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Laterally rotates the arm
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:teres_minor
+  kind: structure
+  subtype: muscle
+  name: Teres minor
+  xrefs:
+    fma: FMA:32550
+    uberon: UBERON:0010496
+    ta98: A04.6.02.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32550 'Teres minor' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0010496 xref FMA:32550
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Laterally rotates the arm
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:subscapularis
+  kind: structure
+  subtype: muscle
+  name: Subscapularis
+  xrefs:
+    fma: FMA:13413
+    uberon: UBERON:0001129
+    ta98: A04.6.02.012
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13413 'Subscapularis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001129 xref FMA:13413
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Medially rotates the arm
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:teres_major
+  kind: structure
+  subtype: muscle
+  name: Teres major
+  xrefs:
+    fma: FMA:32549
+    uberon: UBERON:0001478
+    ta98: A04.6.02.011
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32549 'Teres major' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001478 xref FMA:32549
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Extends, adducts and medially rotates the arm
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:pectoralis_major
+  kind: structure
+  subtype: muscle
+  name: Pectoralis major
+  xrefs:
+    fma: FMA:9627
+    uberon: UBERON:0002381
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9627 'Pectoralis major' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0002381 xref FMA:9627
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:pectoralis_minor
+  kind: structure
+  subtype: muscle
+  name: Pectoralis minor
+  xrefs:
+    fma: FMA:13109
+    uberon: UBERON:0001100
+    ta98: A04.4.01.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13109 'Pectoralis minor' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001100 xref FMA:13109
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Depresses the scapula and draws it forward
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:latissimus_dorsi
+  kind: structure
+  subtype: muscle
+  name: Latissimus dorsi
+  xrefs:
+    fma: FMA:13357
+    uberon: UBERON:0001112
+    ta98: A04.3.01.006
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13357 'Latissimus dorsi' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001112 xref FMA:13357
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:serratus_anterior
+  kind: structure
+  subtype: muscle
+  name: Serratus anterior
+  xrefs:
+    fma: FMA:13397
+    uberon: UBERON:0001125
+    ta98: A04.4.01.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13397 'Serratus anterior' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001125 xref FMA:13397
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Protracts the scapula and holds it against the chest wall
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rhomboid_major
+  kind: structure
+  subtype: muscle
+  name: Rhomboid major
+  xrefs:
+    fma: FMA:13379
+    ta98: A04.3.01.007
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13379 'Rhomboid major' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: action
+    value: Retracts the scapula
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rhomboid_minor
+  kind: structure
+  subtype: muscle
+  name: Rhomboid minor
+  xrefs:
+    fma: FMA:13380
+    ta98: A04.3.01.008
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13380 'Rhomboid minor' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: action
+    value: Retracts the scapula
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:levator_scapulae
+  kind: structure
+  subtype: muscle
+  name: Levator scapulae
+  xrefs:
+    fma: FMA:32519
+    uberon: UBERON:0005461
+    ta98: A04.3.01.009
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32519 'Levator scapulae' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0005461 xref FMA:32519
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:biceps_brachii
+  kind: structure
+  subtype: muscle
+  name: Biceps brachii
+  xrefs:
+    fma: FMA:37670
+    uberon: UBERON:0001507
+    ta98: A04.6.02.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37670 'Biceps brachii' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001507 xref FMA:37670
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Supinates the forearm and flexes the elbow
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:brachialis
+  kind: structure
+  subtype: muscle
+  name: Brachialis
+  xrefs:
+    fma: FMA:37667
+    uberon: UBERON:0001506
+    ta98: A04.6.02.018
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37667 'Brachialis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001506 xref FMA:37667
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the elbow
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:coracobrachialis
+  kind: structure
+  subtype: muscle
+  name: Coracobrachialis
+  xrefs:
+    fma: FMA:37664
+    uberon: UBERON:0001505
+    ta98: A04.6.02.017
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37664 'Coracobrachialis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001505 xref FMA:37664
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes and adducts the arm
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:triceps_brachii
+  kind: structure
+  subtype: muscle
+  name: Triceps brachii
+  xrefs:
+    fma: FMA:37688
+    uberon: UBERON:0001509
+    ta98: A04.6.02.019
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37688 'Triceps brachii' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001509 xref FMA:37688
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Extends the elbow
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:brachioradialis
+  kind: structure
+  subtype: muscle
+  name: Brachioradialis
+  xrefs:
+    fma: FMA:38485
+    uberon: UBERON:0011011
+    ta98: A04.6.02.039
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:38485 'Brachioradialis' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0011011 xref FMA:38485
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: action
+    value: Flexes the elbow
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:rotator_cuff
+  kind: structure
+  subtype: tendon
+  name: Rotator cuff
+  synonyms:
+  - Tendinous cuff
+  xrefs:
+    fma: FMA:37018
+    uberon: UBERON:0003683
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37018 'Tendinous cuff' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0003683 xref FMA:37018
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Four muscles (SITS): supraspinatus, infraspinatus, teres minor, subscapularis.'
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:axillary_artery
+  kind: structure
+  subtype: artery
+  name: Axillary artery
+  xrefs:
+    fma: FMA:22654
+    uberon: UBERON:0001394
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22654 'Axillary artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001394 xref FMA:22654
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: 'Three parts defined by pectoralis minor: first part 1 branch (superior thoracic), second part 2 (thoracoacromial,
+      lateral thoracic), third part 3 (subscapular, anterior and posterior circumflex humeral).'
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Axillary artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:brachial_artery
+  kind: structure
+  subtype: artery
+  name: Brachial artery
+  xrefs:
+    fma: FMA:22689
+    uberon: UBERON:0001398
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22689 'Brachial artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001398 xref FMA:22689
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: course
+    value: Medial to the humerus with the median nerve, then anterior at the elbow, dividing in the cubital fossa
+      into radial and ulnar arteries
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia: Brachial artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:deep_artery_of_arm
+  kind: structure
+  subtype: artery
+  name: Deep artery of arm
+  synonyms:
+  - Profunda brachii artery
+  - Deep brachial artery
+  xrefs:
+    fma: FMA:76999
+    ta98: A12.2.09.020
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:76999 'Deep artery of arm' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:radial_artery
+  kind: structure
+  subtype: artery
+  name: Radial artery
+  xrefs:
+    fma: FMA:22730
+    uberon: UBERON:0001404
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22730 'Radial artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001404 xref FMA:22730
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:ulnar_artery
+  kind: structure
+  subtype: artery
+  name: Ulnar artery
+  xrefs:
+    fma: FMA:22796
+    uberon: UBERON:0001406
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22796 'Ulnar artery' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001406 xref FMA:22796
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:superficial_palmar_arch
+  kind: structure
+  subtype: artery
+  name: Superficial palmar arch
+  synonyms:
+  - Superficial palmar arterial arch
+  xrefs:
+    fma: FMA:22834
+    uberon: UBERON:0006564
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22834 'Superficial palmar arterial arch' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0006564 xref FMA:22834
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Formed by the radial and ulnar arteries joining in the hand; gives digital arteries.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:deep_palmar_arch
+  kind: structure
+  subtype: artery
+  name: Deep palmar arch
+  synonyms:
+  - Deep palmar arterial arch
+  xrefs:
+    fma: FMA:22838
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22838 'Deep palmar arterial arch' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: note_for_learners
+    value: Formed by the radial and ulnar arteries joining in the hand; gives digital arteries.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cephalic_vein
+  kind: structure
+  subtype: vein
+  name: Cephalic vein
+  xrefs:
+    fma: FMA:13324
+    uberon: UBERON:0001106
+    ta98: A12.3.08.015
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13324 'Cephalic vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001106 xref FMA:13324
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:basilic_vein
+  kind: structure
+  subtype: vein
+  name: Basilic vein
+  xrefs:
+    fma: FMA:22908
+    uberon: UBERON:0001411
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22908 'Basilic vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001411 xref FMA:22908
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:median_cubital_vein
+  kind: structure
+  subtype: vein
+  name: Median cubital vein
+  xrefs:
+    fma: FMA:22963
+    uberon: UBERON:0001414
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22963 'Median cubital vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001414 xref FMA:22963
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  attributes:
+  - key: clinical_pearl
+    value: Most common site for venipuncture
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 20.5 Circulatory Pathways
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:axillary_vein
+  kind: structure
+  subtype: vein
+  name: Axillary vein
+  xrefs:
+    fma: FMA:13329
+    uberon: UBERON:0000985
+    ta98: A12.3.08.005
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13329 'Axillary vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0000985 xref FMA:13329
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:brachial_vein
+  kind: structure
+  subtype: vein
+  name: Brachial vein
+  synonyms:
+  - Brachial veins
+  xrefs:
+    fma: FMA:22934
+    uberon: UBERON:0001413
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22934 'Brachial vein' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0001413 xref FMA:22934
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:carpal_tunnel
+  kind: structure
+  subtype: canal
+  name: Carpal tunnel
+  xrefs:
+    fma: FMA:42352
+    uberon: UBERON:0035038
+    ta98: A03.5.11.201
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:42352 'Carpal tunnel' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0035038 xref FMA:42352
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- id: ag:flexor_retinaculum_of_wrist
+  kind: structure
+  subtype: ligament
+  name: Flexor retinaculum of wrist
+  synonyms:
+  - Transverse carpal ligament
+  xrefs:
+    fma: FMA:39988
+    ta98: A04.6.03.013
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:39988 'Flexor retinaculum of wrist' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:cubital_fossa
+  kind: structure
+  subtype: space
+  name: Cubital fossa
+  xrefs:
+    fma: FMA:39848
+    ta98: A01.2.07.010
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:39848 'Cubital fossa' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:quadrangular_space
+  kind: structure
+  subtype: space
+  name: Quadrangular space
+  synonyms:
+  - Quadrilateral space
+  xrefs:
+    fma: FMA:297163
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:297163 'Quadrilateral space' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- id: ag:axilla
+  kind: structure
+  subtype: space
+  name: Axilla
+  synonyms:
+  - Armpit
+  xrefs:
+    fma: FMA:24864
+    uberon: UBERON:0009472
+  depth: boards
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:24864 'Axilla' (name/synonym match)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: UBERON:0009472 xref FMA:24864
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+edges:
+- type: part_of
+  from: ag:scaphoid
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:lunate
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:triquetrum
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:pisiform
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:trapezium
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:trapezoid
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:capitate
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:hamate
+  to: ag:carpal_bones
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:head_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13304 -> FMA:13303: regional_part_of Proximal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006801 -> UBERON:0000976: part_of proximal epiphysis of humerus > is_a epiphysis of humerus
+      > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:anatomical_neck_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23356 -> FMA:13303: regional_part_of Proximal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:4200172 -> UBERON:0000976: part_of proximal epiphysis of humerus > is_a epiphysis of humerus
+      > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:surgical_neck_of_humerus
+  to: ag:humerus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:greater_tubercle_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23390 -> FMA:13303: regional_part_of Proximal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0011187 -> UBERON:0000976: part_of proximal epiphysis of humerus > is_a epiphysis of humerus
+      > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lesser_tubercle_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23393 -> FMA:13303: regional_part_of Proximal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0011188 -> UBERON:0000976: part_of proximal epiphysis of humerus > is_a epiphysis of humerus
+      > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:deltoid_tuberosity
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: uberon
+    locator: 'UBERON:0002498 -> UBERON:0000976: part_of humerus diaphysis > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:radial_groove
+  to: ag:humerus
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:medial_epicondyle_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23441 -> FMA:13303: regional_part_of Distal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006806 -> UBERON:0000976: is_a epicondyle of humerus > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lateral_epicondyle_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23442 -> FMA:13303: regional_part_of Distal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006807 -> UBERON:0000976: is_a epicondyle of humerus > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:trochlea_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23370 -> FMA:13303: regional_part_of Articular cartilage of distal epiphysis of humerus > constitutional_part_of
+      Distal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0000144 -> UBERON:0000976: part_of distal epiphysis of humerus > is_a epiphysis of humerus
+      > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:capitulum_of_humerus
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23373 -> FMA:13303: regional_part_of Articular cartilage of distal epiphysis of humerus > constitutional_part_of
+      Distal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0010853 -> UBERON:0000976: part_of condyle of humerus > part_of distal epiphysis of humerus
+      > is_a epiphysis of humerus > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:olecranon_fossa
+  to: ag:humerus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23450 -> FMA:13303: regional_part_of Articular cartilage of distal epiphysis of humerus > constitutional_part_of
+      Distal epiphysis of humerus > regional_part_of Humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0012130 -> UBERON:0000976: part_of distal epiphysis of humerus > is_a epiphysis of humerus
+      > part_of humerus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:olecranon
+  to: ag:ulna
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:39795 -> FMA:23466: regional_part_of Proximal epiphysis of ulna > regional_part_of Ulna'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006810 -> UBERON:0001424: part_of proximal epiphysis of ulna > is_a epiphysis of ulna > part_of
+      ulna'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:coronoid_process_of_ulna
+  to: ag:ulna
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23616 -> FMA:23466: regional_part_of Proximal epiphysis of ulna > regional_part_of Ulna'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0010994 -> UBERON:0001424: part_of proximal epiphysis of ulna > is_a epiphysis of ulna > part_of
+      ulna'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:styloid_process_of_ulna
+  to: ag:ulna
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23628 -> FMA:23466: regional_part_of Distal epiphysis of ulna > regional_part_of Ulna'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0011575 -> UBERON:0001424: part_of distal epiphysis of ulna > is_a epiphysis of ulna > part_of
+      ulna'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:head_of_radius
+  to: ag:radius
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:33773 -> FMA:23463: regional_part_of Proximal epiphysis of radius > regional_part_of Radius'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0001012 -> UBERON:0001423: part_of proximal epiphysis of radius > is_a epiphysis of radius
+      > part_of radius bone'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:styloid_process_of_radius
+  to: ag:radius
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23524 -> FMA:23463: regional_part_of Distal epiphysis of radius > regional_part_of Radius'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:glenoid_cavity
+  to: ag:scapula
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One source so far.
+- type: part_of
+  from: ag:coracoid_process
+  to: ag:scapula
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:13455 -> FMA:13394: regional_part_of Scapula'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0006633 -> UBERON:0006849: part_of scapula'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:acromion
+  to: ag:scapula
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:23260 -> FMA:13394: regional_part_of Scapula'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: uberon
+    locator: 'UBERON:0002497 -> UBERON:0006849: part_of scapula'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: part_of
+  from: ag:upper_trunk_of_brachial_plexus
+  to: ag:brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:65216 -> FMA:5906: regional_part_of Supraclavicular part of brachial nerve plexus > regional_part_of
+      Brachial nerve plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:middle_trunk_of_brachial_plexus
+  to: ag:brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:65218 -> FMA:5906: regional_part_of Supraclavicular part of brachial nerve plexus > regional_part_of
+      Brachial nerve plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lower_trunk_of_brachial_plexus
+  to: ag:brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:65217 -> FMA:5906: regional_part_of Supraclavicular part of brachial nerve plexus > regional_part_of
+      Brachial nerve plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:lateral_cord_of_brachial_plexus
+  to: ag:brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:45235 -> FMA:5906: regional_part_of Brachial nerve plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:medial_cord_of_brachial_plexus
+  to: ag:brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:45236 -> FMA:5906: regional_part_of Brachial nerve plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:posterior_cord_of_brachial_plexus
+  to: ag:brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: 'FMA:45237 -> FMA:5906: regional_part_of Brachial nerve plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: part_of
+  from: ag:supraspinatus
+  to: ag:rotator_cuff
+  qualifiers:
+    component: tendon
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the tendons of subscapularis, supraspinatus, infraspinatus and teres minor form the rotator cuff
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:infraspinatus
+  to: ag:rotator_cuff
+  qualifiers:
+    component: tendon
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the tendons of subscapularis, supraspinatus, infraspinatus and teres minor form the rotator cuff
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:teres_minor
+  to: ag:rotator_cuff
+  qualifiers:
+    component: tendon
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the tendons of subscapularis, supraspinatus, infraspinatus and teres minor form the rotator cuff
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:subscapularis
+  to: ag:rotator_cuff
+  qualifiers:
+    component: tendon
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the tendons of subscapularis, supraspinatus, infraspinatus and teres minor form the rotator cuff
+  review_note: One independent checked source so far.
+- type: part_of
+  from: ag:flexor_retinaculum_of_wrist
+  to: ag:carpal_tunnel
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the median nerve passes deep to the flexor retinaculum through the carpal tunnel
+  review_note: One source; the retinaculum forms the roof of the tunnel.
+- type: continuous_with
+  from: ag:upper_trunk_of_brachial_plexus
+  to: ag:lateral_cord_of_brachial_plexus
+  qualifiers:
+    relation: contributes to
+    via: anterior division
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:middle_trunk_of_brachial_plexus
+  to: ag:lateral_cord_of_brachial_plexus
+  qualifiers:
+    relation: contributes to
+    via: anterior division
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:lower_trunk_of_brachial_plexus
+  to: ag:medial_cord_of_brachial_plexus
+  qualifiers:
+    relation: contributes to
+    via: anterior division
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:upper_trunk_of_brachial_plexus
+  to: ag:posterior_cord_of_brachial_plexus
+  qualifiers:
+    relation: contributes to
+    via: posterior division
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:middle_trunk_of_brachial_plexus
+  to: ag:posterior_cord_of_brachial_plexus
+  qualifiers:
+    relation: contributes to
+    via: posterior division
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:lower_trunk_of_brachial_plexus
+  to: ag:posterior_cord_of_brachial_plexus
+  qualifiers:
+    relation: contributes to
+    via: posterior division
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: branch_of
+  from: ag:musculocutaneous_nerve
+  to: ag:lateral_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45235 continuous_with FMA:65241 'Trunk of musculocutaneous nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:median_nerve
+  to: ag:lateral_cord_of_brachial_plexus
+  qualifiers:
+    part: lateral root
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:median_nerve
+  to: ag:medial_cord_of_brachial_plexus
+  qualifiers:
+    part: medial root
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:ulnar_nerve
+  to: ag:medial_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45236 continuous_with FMA:65245 'Trunk of ulnar nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:radial_nerve
+  to: ag:posterior_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45237 continuous_with FMA:65261 'Trunk of radial nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:axillary_nerve
+  to: ag:posterior_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45237 continuous_with FMA:65264 'Trunk of axillary nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:lateral_pectoral_nerve
+  to: ag:lateral_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45235 continuous_with FMA:65482 'Trunk of lateral pectoral nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:medial_pectoral_nerve
+  to: ag:medial_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45236 continuous_with FMA:65466 'Trunk of medial pectoral nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:thoracodorsal_nerve
+  to: ag:posterior_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45237 continuous_with FMA:65479 'Trunk of thoracodorsal nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:upper_subscapular_nerve
+  to: ag:posterior_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45237 continuous_with FMA:65473 'Trunk of superior subscapular nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:lower_subscapular_nerve
+  to: ag:posterior_cord_of_brachial_plexus
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:45237 continuous_with FMA:65474 'Trunk of inferior subscapular nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:suprascapular_nerve
+  to: ag:upper_trunk_of_brachial_plexus
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: fma
+    locator: FMA:65216 continuous_with Trunk of suprascapular nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+- type: branch_of
+  from: ag:long_thoracic_nerve
+  to: ag:brachial_plexus
+  qualifiers:
+    part: roots C5-C7
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:dorsal_scapular_nerve
+  to: ag:brachial_plexus
+  qualifiers:
+    part: C5 root
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:anterior_interosseous_nerve
+  to: ag:median_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:44822 branch_of Peripheral segment of median nerve
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:deltoid
+  to: ag:axillary_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32521 nerve_supply FMA:65300 'Deltoid branch of posterior branch of axillary nerve' (a branch of
+      FMA:37072 Axillary nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:teres_minor
+  to: ag:axillary_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32550 nerve_supply FMA:65301 'Nerve to teres minor' (a branch of FMA:37072 Axillary nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:supraspinatus
+  to: ag:suprascapular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9629 nerve_supply FMA:81304 'Nerve to supraspinatus' (a branch of FMA:37025 Suprascapular nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:infraspinatus
+  to: ag:suprascapular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32546 nerve_supply FMA:81316 'Nerve to infraspinatus muscle (2)' (a branch of FMA:37025 Suprascapular
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:subscapularis
+  to: ag:upper_subscapular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13413 nerve_supply FMA:81278 'Subscapularis branch of superior subscapular nerve (1)' (a branch
+      of FMA:65304 Superior subscapular nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:subscapularis
+  to: ag:lower_subscapular_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: lower subscapular supplies the rest of subscapularis
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:teres_major
+  to: ag:lower_subscapular_nerve
+  status: provisional
+  citations:
+  - source: fma
+    locator: FMA:32549 nerve_supply FMA:81300 'Nerve to teres major' (a branch of FMA:65307 Inferior subscapular
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  confidence_note: StatPearls 22525 says the lower subscapular nerve supplies teres minor; FMA and the usual teaching
+    give teres major (teres minor is axillary). Logged as a likely StatPearls slip.
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:pectoralis_major
+  to: ag:medial_pectoral_nerve
+  qualifiers:
+    part: sternocostal head
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:9627 nerve_supply FMA:81333 'Branch of medial pectoral nerve to sternocostal part of pectoralis
+      major' (a branch of FMA:65293 Medial pectoral nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:pectoralis_major
+  to: ag:lateral_pectoral_nerve
+  qualifiers:
+    part: clavicular head
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: FMA lists only the medial pectoral nerve for pectoralis major.
+  review_note: One independent checked source so far.
+- type: innervated_by
+  from: ag:pectoralis_minor
+  to: ag:medial_pectoral_nerve
+  status: disputed
+  citations:
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  confidence_note: StatPearls gives the medial pectoral nerve; FMA gives a branch of the lateral pectoral nerve.
+    Check against Gray's.
+  review_note: Sources disagree; see the confidence note.
+- type: innervated_by
+  from: ag:pectoralis_minor
+  to: ag:lateral_pectoral_nerve
+  status: disputed
+  citations:
+  - source: fma
+    locator: FMA:13109 nerve_supply FMA:81250 'Pectoralis minor branch of lateral pectoral nerve' (a branch of FMA:65296
+      Lateral pectoral nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  confidence_note: FMA gives a branch of the lateral pectoral nerve; StatPearls gives the medial pectoral nerve.
+    Check against Gray's.
+  review_note: Sources disagree; see the confidence note.
+- type: innervated_by
+  from: ag:latissimus_dorsi
+  to: ag:thoracodorsal_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13357 nerve_supply FMA:81355 'Nerve to latissimus dorsi (1)' (a branch of FMA:65290 Thoracodorsal
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:serratus_anterior
+  to: ag:long_thoracic_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13397 nerve_supply FMA:65275 'Long thoracic nerve' (a branch of FMA:65275 Long thoracic nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:rhomboid_major
+  to: ag:dorsal_scapular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13379 nerve_supply FMA:81337 'Nerve to rhomboid major' (a branch of FMA:65279 Dorsal scapular nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:rhomboid_minor
+  to: ag:dorsal_scapular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13380 nerve_supply FMA:81338 'Nerve to rhomboid minor' (a branch of FMA:65279 Dorsal scapular nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial plexus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:levator_scapulae
+  to: ag:dorsal_scapular_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:32519 nerve_supply FMA:81343 'Levator scapulae branch of dorsal scapular nerve' (a branch of FMA:65279
+      Dorsal scapular nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: contributes to levator scapulae
+- type: innervated_by
+  from: ag:biceps_brachii
+  to: ag:musculocutaneous_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37683 nerve_supply FMA:81239 'Branch of musculocutaneous nerve to long head of biceps brachii'
+      (a branch of FMA:37064 Musculocutaneous nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:brachialis
+  to: ag:musculocutaneous_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37667 nerve_supply FMA:67952 'Branch of musculocutaneous nerve to brachialis' (a branch of FMA:37064
+      Musculocutaneous nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:brachialis
+  to: ag:radial_nerve
+  qualifiers:
+    part: small lateral part
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37667 nerve_supply FMA:65333 'Lateral muscular branch of radial nerve to brachialis' (a branch
+      of FMA:37069 Radial nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: a small part supplied by the radial nerve
+- type: innervated_by
+  from: ag:coracobrachialis
+  to: ag:musculocutaneous_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37664 nerve_supply FMA:62467 'Branch of musculocutaneous nerve to coracobrachialis' (a branch of
+      FMA:37064 Musculocutaneous nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:triceps_brachii
+  to: ag:radial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:37692 nerve_supply FMA:81198 'Nerve to long head of triceps brachii' (a branch of FMA:37069 Radial
+      nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Arm Muscles, StatPearls article 32383
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: innervated_by
+  from: ag:brachioradialis
+  to: ag:radial_nerve
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:38485 nerve_supply FMA:65334 'Nerve to brachioradialis' (a branch of FMA:37069 Radial nerve)
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: statpearls
+    locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: passes_through
+  from: ag:axillary_nerve
+  to: ag:quadrangular_space
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:median_nerve
+  to: ag:carpal_tunnel
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Median nerve'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:humerus
+  to: ag:scapula
+  qualifiers:
+    via: shoulder joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:humerus
+  to: ag:ulna
+  qualifiers:
+    via: elbow joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:humerus
+  to: ag:radius
+  qualifiers:
+    via: elbow joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: articulates_with
+  from: ag:radius
+  to: ag:carpal_bones
+  qualifiers:
+    via: wrist joint
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 8.2 Bones of the Upper Limb
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: continuous_with
+  from: ag:subclavian_artery
+  to: ag:axillary_artery
+  qualifiers:
+    relation: continues as
+    site: lateral border of the first rib
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: continuous_with
+  from: ag:axillary_artery
+  to: ag:brachial_artery
+  qualifiers:
+    relation: continues as
+    site: inferior border of teres major
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Axillary artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:deep_artery_of_arm
+  to: ag:brachial_artery
+  status: verified
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:radial_artery
+  to: ag:brachial_artery
+  qualifiers:
+    site: cubital fossa
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22730 branch_of FMA:22689
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: branch_of
+  from: ag:ulnar_artery
+  to: ag:brachial_artery
+  qualifiers:
+    site: cubital fossa
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22796 branch_of FMA:22689
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:cephalic_vein
+  to: ag:axillary_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13324 tributary_of FMA:13329
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:basilic_vein
+  to: ag:axillary_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22908 tributary_of FMA:13329
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: tributary_of
+  from: ag:median_cubital_vein
+  to: ag:basilic_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:22963 tributary_of FMA:22908
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: links the cephalic and basilic veins
+- type: tributary_of
+  from: ag:axillary_vein
+  to: ag:subclavian_vein
+  status: verified
+  citations:
+  - source: fma
+    locator: FMA:13329 tributary_of FMA:4725
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: becomes the subclavian vein
+- type: tributary_of
+  from: ag:brachial_vein
+  to: ag:axillary_vein
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 20.5 Circulatory Pathways
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One independent checked source so far.
+- type: passes_through
+  from: ag:median_nerve
+  to: ag:cubital_fossa
+  status: provisional
+  citations:
+  - source: radiopaedia
+    locator: 'Radiopaedia: Brachial artery'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: the median nerve lies medial to the brachial artery in the cubital fossa
+  review_note: One independent checked source so far.
+- type: member_of_system
+  from: ag:musculocutaneous_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0003724 -> UBERON:0000010: is_a nerve > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:axillary_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001493 -> UBERON:0000010: is_a arm nerve > is_a forelimb nerve > is_a limb nerve > is_a nerve
+      > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:radial_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001492 -> UBERON:0000010: is_a arm nerve > is_a forelimb nerve > is_a limb nerve > is_a nerve
+      > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:median_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001148 -> UBERON:0000010: is_a arm nerve > is_a forelimb nerve > is_a limb nerve > is_a nerve
+      > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:ulnar_nerve
+  to: ag:peripheral_nervous_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001494 -> UBERON:0000010: is_a arm nerve > is_a forelimb nerve > is_a limb nerve > is_a nerve
+      > part_of peripheral nervous system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:axillary_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001394 -> UBERON:0004535: is_a artery > is_a arterial blood vessel > part_of arterial system
+      > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:brachial_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001398 -> UBERON:0004535: is_a artery > is_a arterial blood vessel > part_of arterial system
+      > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:radial_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001404 -> UBERON:0004535: is_a artery > is_a arterial blood vessel > part_of arterial system
+      > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:ulnar_artery
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001406 -> UBERON:0004535: is_a artery > is_a arterial blood vessel > part_of arterial system
+      > is_a vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:cephalic_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001106 -> UBERON:0004535: is_a superficial vein > part_of vasculature of integument > is_a
+      vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:basilic_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0001411 -> UBERON:0004535: is_a superficial vein > part_of vasculature of integument > is_a
+      vasculature > part_of vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
+- type: member_of_system
+  from: ag:axillary_vein
+  to: ag:cardiovascular_system
+  status: provisional
+  citations:
+  - source: uberon
+    locator: 'UBERON:0000985 -> UBERON:0004535: is_a vein > is_a venous blood vessel > part_of venous system > is_a
+      vascular system > part_of cardiovascular system'
+    checked_on: '2026-12-18'
+    checked_by: claude-machine
+  review_note: Ontology path only; add a text source.
