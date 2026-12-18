@@ -365,6 +365,15 @@ nodes:
     locator: UBERON:8600102 xref FMA:3862
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: supply_territory
+    value: Anterolateral left ventricle, the apex and the anterior two-thirds of the interventricular septum.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: left anterior descending artery'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:circumflex_artery
   kind: structure
   subtype: artery
@@ -759,12 +768,17 @@ nodes:
   - key: note_for_learners
     value: Remnant of the fetal ductus arteriosus, running from the underside of the aortic arch to the pulmonary
       trunk.
-    status: provisional
+    status: verified
     citations:
     - source: radiopaedia
       locator: 'Radiopaedia: Aortic arch'
       checked_on: '2026-12-18'
       checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: remnant of the fetal shunt called the ductus arteriosus
 - id: ag:right_lung
   kind: structure
   subtype: organ

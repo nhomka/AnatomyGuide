@@ -1,0 +1,391 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: 'Thorax clinical batch: pericardial, pleural, aortic and congenital heart conditions.'
+nodes:
+- id: ag:cardiac_tamponade
+  kind: pathology
+  name: Cardiac tamponade
+  depth: boards
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Fluid in the pericardial space presses on the heart so it cannot fill fully, and less blood is ejected
+      with each beat.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Causes include trauma, myocardial rupture, pericarditis, cancer and cardiac surgery; treated by draining
+      the fluid.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:tension_pneumothorax
+  kind: pathology
+  name: Tension pneumothorax
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Tension Pneumothorax, StatPearls article 27373
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: tension pneumothorax'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Breathlessness, low blood pressure and distended neck veins, with the trachea and mediastinum pushed
+      away from the affected side.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Tension Pneumothorax, StatPearls article 27373
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: tension pneumothorax'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Emergency needle decompression in the second intercostal space at the midclavicular line, followed by
+      a chest drain.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Tension Pneumothorax, StatPearls article 27373
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: tension pneumothorax'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:coarctation_of_the_aorta
+  kind: pathology
+  name: Coarctation of the aorta
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Coarctation of the Aorta, StatPearls article 37463
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: coarctation of the aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: location
+    value: Usually just distal to the left subclavian artery, at the ligamentum arteriosum (ductus).
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Coarctation of the Aorta, StatPearls article 37463
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: coarctation of the aorta'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: classic_presentation
+    value: High blood pressure in the arms with weak or delayed femoral pulses.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Coarctation of the Aorta, StatPearls article 37463
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Enlarged intercostal collaterals notch the lower margins of the ribs (rib notching) in older children
+      and adults.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Coarctation of the Aorta, StatPearls article 37463
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: coarctation of the aorta'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Associated with Turner syndrome and bicuspid aortic valve.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Coarctation of the Aorta, StatPearls article 37463
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:patent_ductus_arteriosus
+  kind: pathology
+  name: Patent ductus arteriosus
+  synonyms:
+  - PDA
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Patent Ductus Arteriosus, StatPearls article 26735
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: patent ductus arteriosus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Continuous "machinery" murmur.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Patent Ductus Arteriosus, StatPearls article 26735
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: patent ductus arteriosus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Blood shunts left to right, from the higher-pressure aorta into the pulmonary trunk.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Patent Ductus Arteriosus, StatPearls article 26735
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: NSAIDs such as indomethacin close the ductus; prostaglandin keeps it open.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Patent Ductus Arteriosus, StatPearls article 26735
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: patent ductus arteriosus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: note_for_learners
+    value: The ductus normally closes after birth and becomes the ligamentum arteriosum.
+    status: verified
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 19.1 Heart Anatomy
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: patent ductus arteriosus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: normal fetal connection that closes about 48 hours after birth
+- id: ag:aortic_dissection
+  kind: pathology
+  name: Aortic dissection
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Aortic Dissection, StatPearls article 20603
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: aortic dissection'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Sudden, severe tearing chest or back pain; a blood pressure difference between the arms is a red flag.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Aortic Dissection, StatPearls article 20603
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: aortic dissection'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: An intimal tear lets blood track into the media, creating a false lumen. Stanford type A involves the
+      ascending aorta; type B does not.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Aortic Dissection, StatPearls article 20603
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: aortic dissection'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Hypertension is the main risk factor; inherited connective tissue disorders such as Marfan syndrome cause
+      it in younger patients.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Aortic Dissection, StatPearls article 20603
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: aortic dissection'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:superior_vena_cava_syndrome
+  kind: pathology
+  name: Superior vena cava syndrome
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Superior Vena Cava Syndrome, StatPearls article 29718
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Swelling of the face, neck and arms with distended neck and chest wall veins, cough and breathlessness.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Superior Vena Cava Syndrome, StatPearls article 29718
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Most often caused by a mediastinal malignancy, chiefly small-cell lung cancer, then non-Hodgkin lymphoma.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Superior Vena Cava Syndrome, StatPearls article 29718
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: affects
+  from: ag:cardiac_tamponade
+  to: ag:pericardium
+  status: provisional
+  citations:
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:tension_pneumothorax
+  to: ag:pleural_cavity
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Tension Pneumothorax, StatPearls article 27373
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: tension pneumothorax'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:coarctation_of_the_aorta
+  to: ag:aorta
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Coarctation of the Aorta, StatPearls article 37463
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: coarctation of the aorta'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:patent_ductus_arteriosus
+  to: ag:aorta
+  qualifiers:
+    relation: abnormal open connection
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Patent Ductus Arteriosus, StatPearls article 26735
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: patent ductus arteriosus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:patent_ductus_arteriosus
+  to: ag:pulmonary_trunk
+  qualifiers:
+    relation: abnormal open connection
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Patent Ductus Arteriosus, StatPearls article 26735
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: patent ductus arteriosus'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 19.1 Heart Anatomy
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:aortic_dissection
+  to: ag:aorta
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Aortic Dissection, StatPearls article 20603
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: aortic dissection'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:superior_vena_cava_syndrome
+  to: ag:superior_vena_cava
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Superior Vena Cava Syndrome, StatPearls article 29718
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
