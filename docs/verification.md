@@ -90,6 +90,19 @@ These are the reason a single source is never shown as high confidence:
 - The StatPearls eye article (21498) gives the lateral rectus to the trochlear
   nerve and the superior oblique to the abducens nerve, reversed. It is not
   cited for innervation.
+- The StatPearls mandible article (24714) calls the lateral ramus the
+  masseter's origin and also puts the masseter on the coronoid process. We
+  follow its masseter article (origin zygomatic arch; insertion ramus and
+  angle) and record the difference as a confidence note.
+- OpenStax Table 11.4 lists the temporomandibular joint as an insertion of the
+  medial pterygoid. Not encoded.
+
+## Attachment rule
+
+Origins and insertions point at the most specific landmark the sources name.
+A source that names only the bone (e.g. OpenStax "mandible") does not count
+toward the status of a landmark-level edge; it is mentioned in the
+review_note instead.
 
 ## Decisions log
 
