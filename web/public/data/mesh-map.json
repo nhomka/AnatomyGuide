@@ -183,6 +183,22 @@
    "mapping_status": "candidate",
    "file": "bones"
   },
+  "Thyrohyoid muscle.l": {
+   "node": "ag:thyrohyoid",
+   "fma": "FMA:13344",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Thyrohyoid muscle.r": {
+   "node": "ag:thyrohyoid",
+   "fma": "FMA:13344",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
   "Lateral crico-arytenoid muscle.l": {
    "node": "ag:lateral_cricoarytenoid",
    "fma": "FMA:46579",
@@ -324,6 +340,22 @@
    "fma": "FMA:46303",
    "side": "right",
    "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Geniohyoid muscle.l": {
+   "node": "ag:geniohyoid",
+   "fma": "FMA:46325",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Geniohyoid muscle.r": {
+   "node": "ag:geniohyoid",
+   "fma": "FMA:46325",
+   "side": "right",
+   "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "muscles"
   },
@@ -2593,10 +2625,162 @@
    "mapping_status": "candidate",
    "file": "vessels"
   },
+  "Inferior petrosal sinus.l": {
+   "node": "ag:inferior_petrosal_sinus",
+   "fma": "FMA:50770",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Cavernous sinus.l": {
+   "node": "ag:cavernous_sinus",
+   "fma": "FMA:50772",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Cavernous sinus.r": {
+   "node": "ag:cavernous_sinus",
+   "fma": "FMA:50772",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Inferior petrosal sinus.r": {
+   "node": "ag:inferior_petrosal_sinus",
+   "fma": "FMA:50770",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superior petrosal sinus.l": {
+   "node": "ag:superior_petrosal_sinus",
+   "fma": "FMA:50771",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Transverse sinus.l": {
+   "node": "ag:transverse_sinus",
+   "fma": "FMA:50763",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Sigmoid sinus.l": {
+   "node": "ag:sigmoid_sinus",
+   "fma": "FMA:50782",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superior petrosal sinus.r": {
+   "node": "ag:superior_petrosal_sinus",
+   "fma": "FMA:50771",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Inferior sagittal sinus": {
+   "node": "ag:inferior_sagittal_sinus",
+   "fma": "FMA:50768",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Straight sinus": {
+   "node": "ag:straight_sinus",
+   "fma": "FMA:50769",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superior sagittal sinus": {
+   "node": "ag:superior_sagittal_sinus",
+   "fma": "FMA:50767",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Transverse sinus.r": {
+   "node": "ag:transverse_sinus",
+   "fma": "FMA:50763",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Sigmoid sinus.r": {
+   "node": "ag:sigmoid_sinus",
+   "fma": "FMA:50782",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superior ophthalmic vein.l": {
+   "node": "ag:superior_ophthalmic_vein",
+   "fma": "FMA:51246",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Superior ophthalmic vein.r": {
+   "node": "ag:superior_ophthalmic_vein",
+   "fma": "FMA:51246",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Retromandibular vein.l": {
+   "node": "ag:retromandibular_vein",
+   "fma": "FMA:50928",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Facial vein.l": {
+   "node": "ag:facial_vein",
+   "fma": "FMA:50874",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
   "Internal jugular vein.l": {
    "node": "ag:internal_jugular_vein",
    "fma": "FMA:4724",
    "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Retromandibular vein.r": {
+   "node": "ag:retromandibular_vein",
+   "fma": "FMA:50928",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Facial vein.r": {
+   "node": "ag:facial_vein",
+   "fma": "FMA:50874",
+   "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "vessels"
@@ -2607,6 +2791,58 @@
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "External jugular vein.l": {
+   "node": "ag:external_jugular_vein",
+   "fma": "FMA:13110",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Left subclavian vein": {
+   "node": "ag:subclavian_vein",
+   "fma": "FMA:4725",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately; the FMA classes both as Subclavian vein.",
+   "file": "vessels"
+  },
+  "External jugular vein.r": {
+   "node": "ag:external_jugular_vein",
+   "fma": "FMA:13110",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "vessels"
+  },
+  "Right subclavian vein": {
+   "node": "ag:subclavian_vein",
+   "fma": "FMA:4725",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately; the FMA classes both as Subclavian vein.",
+   "file": "vessels"
+  },
+  "Left brachiocephalic vein": {
+   "node": "ag:brachiocephalic_vein",
+   "fma": "FMA:4723",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
+   "file": "vessels"
+  },
+  "Right brachiocephalic vein": {
+   "node": "ag:brachiocephalic_vein",
+   "fma": "FMA:4723",
+   "side": "midline",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy names each side separately.",
    "file": "vessels"
   },
   "Parotid gland.l": {
@@ -2696,6 +2932,166 @@
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "organs"
+  },
+  "Intraglandular parotid nodes.l": {
+   "node": "ag:parotid_lymph_nodes",
+   "fma": "FMA:61216",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Drawn as the superficial and intraglandular (deep) parotid node meshes, the two TA groups of parotid nodes.",
+   "file": "lymphatics"
+  },
+  "Intraglandular parotid nodes.r": {
+   "node": "ag:parotid_lymph_nodes",
+   "fma": "FMA:61216",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Drawn as the superficial and intraglandular (deep) parotid node meshes, the two TA groups of parotid nodes.",
+   "file": "lymphatics"
+  },
+  "Mastoid nodes.l": {
+   "node": "ag:mastoid_lymph_nodes",
+   "fma": "FMA:61215",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Mastoid nodes.r": {
+   "node": "ag:mastoid_lymph_nodes",
+   "fma": "FMA:61215",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Occipital nodes.l": {
+   "node": "ag:occipital_lymph_nodes",
+   "fma": "FMA:61214",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Occipital nodes.r": {
+   "node": "ag:occipital_lymph_nodes",
+   "fma": "FMA:61214",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Superficial parotid nodes.l": {
+   "node": "ag:parotid_lymph_nodes",
+   "fma": "FMA:61216",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Drawn as the superficial and intraglandular (deep) parotid node meshes, the two TA groups of parotid nodes.",
+   "file": "lymphatics"
+  },
+  "Superficial parotid nodes.r": {
+   "node": "ag:parotid_lymph_nodes",
+   "fma": "FMA:61216",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Drawn as the superficial and intraglandular (deep) parotid node meshes, the two TA groups of parotid nodes.",
+   "file": "lymphatics"
+  },
+  "Jugulodigastric node.l": {
+   "node": "ag:jugulodigastric_lymph_node",
+   "fma": "FMA:61240",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The mesh's FMA match (FMA:61240) is the dataset node's own FMA id.",
+   "file": "lymphatics"
+  },
+  "Jugulodigastric node.r": {
+   "node": "ag:jugulodigastric_lymph_node",
+   "fma": "FMA:61240",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "The mesh's FMA match (FMA:61240) is the dataset node's own FMA id.",
+   "file": "lymphatics"
+  },
+  "Retropharyngeal nodes.l": {
+   "node": "ag:retropharyngeal_lymph_nodes",
+   "fma": "FMA:61237",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Retropharyngeal nodes.r": {
+   "node": "ag:retropharyngeal_lymph_nodes",
+   "fma": "FMA:61237",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Submandibular nodes.l": {
+   "node": "ag:submandibular_lymph_nodes",
+   "fma": "FMA:61224",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Submandibular nodes.r": {
+   "node": "ag:submandibular_lymph_nodes",
+   "fma": "FMA:61224",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Submental nodes.l": {
+   "node": "ag:submental_lymph_nodes",
+   "fma": "FMA:61229",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Submental nodes.r": {
+   "node": "ag:submental_lymph_nodes",
+   "fma": "FMA:61229",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name.",
+   "file": "lymphatics"
+  },
+  "Palatine tonsil.l": {
+   "node": "ag:palatine_tonsil",
+   "fma": "FMA:9610",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "lymphatics"
+  },
+  "Palatine tonsil.r": {
+   "node": "ag:palatine_tonsil",
+   "fma": "FMA:9610",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "lymphatics"
   }
  }
 }

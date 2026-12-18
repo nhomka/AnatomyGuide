@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useProgress } from '@react-three/drei';
 import { search } from './search';
-import { LAYERS, sourceBase, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
+import { LAYERS, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera } from './Viewer';
@@ -110,6 +110,8 @@ function HoverName({ ds }: { ds: Dataset }) {
   const latin = ds.meshNames.get(sourceBase(hover))?.latin;
   return <div className="hovername">{link && !piece ? ds.nodes.get(link.node)!.name : meshName(ds, hover, mine)}{link ? '' : ' (not in dataset yet)'}{latin && <span className="latin"> · {latin}</span>}</div>;
 }
+
+export const layersOf = (ds: Dataset, meshes: string[]) => [...new Set(meshes.map((m) => ds.meshes.get(m)?.layer).filter((l): l is Layer => !!l))];
 
 export const prettyMesh = (id: string) => id.replace(/\.l$/, ' (left)').replace(/\.r$/, ' (right)');
 
@@ -264,10 +266,10 @@ function Explore({ ds }: { ds: Dataset }) {
       {results.length > 0 && (
         <ul className="results">
           {results.map((r) => r.kind === 'node' ? (
-            <li key={r.node.id}><button onClick={() => { useStore.getState().select(r.node.id, null, true); setQ(''); }}>
+            <li key={r.node.id}><button onClick={() => { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(r.node.id) ?? [])); useStore.getState().select(r.node.id, null, true); setQ(''); }}>
               {r.node.name}{r.latin && <span className="latin"> {r.latin}</span>}</button></li>
           ) : (
-            <li key={r.base}><button onClick={() => { useStore.getState().select(null, r.mesh, true); setQ(''); }}>
+            <li key={r.base}><button onClick={() => { useStore.getState().revealLayers(layersOf(ds, [r.mesh])); useStore.getState().select(null, r.mesh, true); setQ(''); }}>
               {r.base}{r.official?.latin && <span className="latin"> {r.official.latin}</span>} <span className="badge none">not in dataset</span></button></li>
           ))}
         </ul>
@@ -321,7 +323,7 @@ export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
   const groups = new Map<string, { e: GraphEdge; outgoing: boolean }[]>();
   for (const e of ds.out.get(node.id) ?? []) { const k = edgePhrase(e.type, true); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: true }]); }
   for (const e of ds.in.get(node.id) ?? []) { const k = edgePhrase(e.type, false); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: false }]); }
-  const go = (id: string) => useStore.getState().select(id, null, true);
+  const go = (id: string) => { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(id) ?? [])); useStore.getState().select(id, null, true); };
   return (
     <div className="info">
       <h3>{node.name}</h3>

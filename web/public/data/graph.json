@@ -363,6 +363,35 @@
    "attributes": []
   },
   {
+   "id": "ag:ansa_cervicalis",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Ansa cervicalis",
+   "xrefs": {
+    "fma": "FMA:55142",
+    "uberon": "UBERON:0005430",
+    "ta98": "A14.2.02.013"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:55142 'Ansa cervicalis' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005430 xref FMA:55142",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:ascending_pharyngeal_artery",
    "kind": "structure",
    "subtype": "artery",
@@ -442,6 +471,34 @@
     }
    ],
    "confidence": "moderate",
+   "attributes": []
+  },
+  {
+   "id": "ag:brachiocephalic_vein",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "Brachiocephalic vein",
+   "xrefs": {
+    "fma": "FMA:4723",
+    "uberon": "UBERON:0003711"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:4723 'Brachiocephalic vein' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003711 xref FMA:4723",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
    "attributes": []
   },
   {
@@ -681,6 +738,49 @@
    "attributes": []
   },
   {
+   "id": "ag:cavernous_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Cavernous sinus",
+   "xrefs": {
+    "fma": "FMA:50772",
+    "uberon": "UBERON:0003712"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50772 'Cavernous sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003712 xref FMA:50772",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "CN VI runs inside the sinus next to the internal carotid artery, while III, IV, V1 and V2 sit in its lateral wall.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 20768 (dural venous sinuses)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:central_nervous_system",
    "kind": "system",
    "name": "Central nervous system",
@@ -743,6 +843,66 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:cervical_plexus",
+   "kind": "structure",
+   "subtype": "plexus",
+   "name": "Cervical plexus",
+   "synonyms": [
+    "Cervical nerve plexus"
+   ],
+   "xrefs": {
+    "fma": "FMA:5904"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:5904 'Cervical nerve plexus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 13.4 The Peripheral Nervous System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "spinal_roots",
+     "value": "C1-C4 anterior rami",
+     "status": "disputed",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 32313 (cervical plexus)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "C1 to C4"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 13.4 The Peripheral Nervous System",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "C1 to C5"
+      }
+     ],
+     "confidence_note": "StatPearls gives the roots as C1-C4; OpenStax says the cervical plexus comes from C1-C5.",
+     "confidence": "contested"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:chorda_tympani",
@@ -879,6 +1039,87 @@
      "locator": "UBERON:0001566 xref FMA:46417",
      "checked_on": "2026-12-17",
      "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:deep_cervical_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Deep cervical lymph nodes",
+   "synonyms": [
+    "Deep lateral cervical lymph nodes",
+    "Deep lateral cervical lymph node"
+   ],
+   "xrefs": {
+    "fma": "FMA:12770"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:12770 'Deep lateral cervical lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "Final common path for head and neck lymph: on the left it reaches the thoracic duct or the jugulo-subclavian junction, on the right the right lymphatic duct.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:diaphragm",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Diaphragm",
+   "xrefs": {
+    "fma": "FMA:13295",
+    "uberon": "UBERON:0001103",
+    "ta98": "A04.4.02.001"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:13295 'Diaphragm' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001103 xref FMA:13295",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 13.4 The Peripheral Nervous System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
    "confidence": "high",
@@ -1042,6 +1283,34 @@
      "source": "uberon",
      "locator": "UBERON:0001070 xref FMA:10635",
      "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:external_jugular_vein",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "External jugular vein",
+   "xrefs": {
+    "fma": "FMA:13110",
+    "uberon": "UBERON:0001101"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:13110 'External jugular vein' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001101 xref FMA:13110",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -1235,6 +1504,34 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:facial_vein",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "Facial vein",
+   "xrefs": {
+    "fma": "FMA:50874",
+    "uberon": "UBERON:0001653"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50874 'Facial vein' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001653 xref FMA:50874",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:foramen_lacerum",
@@ -1569,6 +1866,52 @@
    "confidence": "high"
   },
   {
+   "id": "ag:geniohyoid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Geniohyoid",
+   "synonyms": [
+    "Geniohyoid muscle"
+   ],
+   "xrefs": {
+    "fma": "FMA:46325",
+    "uberon": "UBERON:0001565"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46325 'Geniohyoid' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001565 xref FMA:46325",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "Supplied by C1 fibers that travel with the hypoglossal nerve, not by hypoglossal fibers proper.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 32313 (cervical plexus)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:glossopharyngeal_nerve",
    "kind": "structure",
    "subtype": "cranial_nerve",
@@ -1702,6 +2045,50 @@
     }
    ],
    "confidence": "moderate"
+  },
+  {
+   "id": "ag:great_auricular_nerve",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Great auricular nerve",
+   "xrefs": {
+    "fma": "FMA:6872",
+    "uberon": "UBERON:0008833",
+    "ta98": "A14.2.02.018"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6872 'Great auricular nerve' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008833 xref FMA:6872",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "spinal_roots",
+     "value": "C2-C3",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 32313 (cervical plexus)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:greater_petrosal_nerve",
@@ -2083,6 +2470,35 @@
    "confidence": "high"
   },
   {
+   "id": "ag:inferior_petrosal_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Inferior petrosal sinus",
+   "xrefs": {
+    "fma": "FMA:50770",
+    "uberon": "UBERON:0007160",
+    "ta98": "A12.3.05.113"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50770 'Inferior petrosal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007160 xref FMA:50770",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:inferior_pharyngeal_constrictor",
    "kind": "structure",
    "subtype": "muscle",
@@ -2162,6 +2578,34 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:inferior_sagittal_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Inferior sagittal sinus",
+   "xrefs": {
+    "fma": "FMA:50768",
+    "uberon": "UBERON:0007152"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50768 'Inferior sagittal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007152 xref FMA:50768",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
   },
   {
    "id": "ag:infraorbital_foramen",
@@ -2433,6 +2877,34 @@
    "attributes": []
   },
   {
+   "id": "ag:jugulodigastric_lymph_node",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Jugulodigastric lymph node",
+   "xrefs": {
+    "fma": "FMA:61240",
+    "uberon": "UBERON:0038936"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61240 'Jugulodigastric lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0038936 xref FMA:61240",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:kidney",
    "kind": "structure",
    "subtype": "organ",
@@ -2694,6 +3166,49 @@
    "confidence": "high"
   },
   {
+   "id": "ag:lesser_occipital_nerve",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Lesser occipital nerve",
+   "xrefs": {
+    "fma": "FMA:6871",
+    "ta98": "A14.2.02.017"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6871 'Lesser occipital nerve' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "spinal_roots",
+     "value": "C2",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 32313 (cervical plexus)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:lesser_petrosal_nerve",
    "kind": "structure",
    "subtype": "nerve_branch",
@@ -2883,6 +3398,34 @@
      "source": "uberon",
      "locator": "UBERON:0010709 xref FMA:7184",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:lower_lip",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Lower lip",
+   "xrefs": {
+    "fma": "FMA:59818",
+    "uberon": "UBERON:0001835"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:59818 'Lower lip' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001835 xref FMA:59818",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -3183,6 +3726,52 @@
      ],
      "confidence": "high"
     }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:mastoid_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Mastoid lymph nodes",
+   "xrefs": {
+    "fma": "FMA:61215",
+    "uberon": "UBERON:0016392"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61215 'Mastoid lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0016392 xref FMA:61215",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "drainage_territory",
+     "value": "back of the auricle and the external auditory canal",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Mastoid lymph node"
    ],
    "confidence": "high"
   },
@@ -3756,6 +4345,52 @@
      ],
      "confidence": "moderate"
     }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:occipital_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Occipital lymph nodes",
+   "xrefs": {
+    "fma": "FMA:61214",
+    "uberon": "UBERON:0035204"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61214 'Occipital lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0035204 xref FMA:61214",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "drainage_territory",
+     "value": "posterior scalp",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Occipital lymph node"
    ],
    "confidence": "high"
   },
@@ -4361,6 +4996,37 @@
    "confidence": "high"
   },
   {
+   "id": "ag:palatine_tonsil",
+   "kind": "structure",
+   "subtype": "organ",
+   "name": "Palatine tonsil",
+   "synonyms": [
+    "Tonsil"
+   ],
+   "xrefs": {
+    "fma": "FMA:9610",
+    "uberon": "UBERON:0002373"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9610 'Palatine tonsil' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002373 xref FMA:9610",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:palatoglossus",
    "kind": "structure",
    "subtype": "muscle",
@@ -4537,6 +5203,52 @@
    "attributes": []
   },
   {
+   "id": "ag:parotid_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Parotid lymph nodes",
+   "xrefs": {
+    "fma": "FMA:61216",
+    "uberon": "UBERON:0015857"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61216 'Parotid lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0015857 xref FMA:61216",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "drainage_territory",
+     "value": "skin of the frontal and temporal scalp, eyelids, conjunctivae and auricle",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Parotid lymph node"
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:pelvis",
    "kind": "region",
    "name": "Pelvis",
@@ -4684,6 +5396,35 @@
      "source": "uberon",
      "locator": "UBERON:0010033 xref FMA:54645",
      "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:phrenic_nerve",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Phrenic nerve",
+   "xrefs": {
+    "fma": "FMA:6191",
+    "uberon": "UBERON:0001884",
+    "ta98": "A14.2.02.028"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6191 'Phrenic nerve' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001884 xref FMA:6191",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -4888,6 +5629,36 @@
    "confidence": "high"
   },
   {
+   "id": "ag:pterygoid_plexus",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "Pterygoid venous plexus",
+   "synonyms": [
+    "Pterygoid plexus"
+   ],
+   "xrefs": {
+    "fma": "FMA:50944"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50944 'Pterygoid plexus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:recurrent_laryngeal_nerve",
    "kind": "structure",
    "subtype": "nerve_branch",
@@ -5074,6 +5845,73 @@
    "attributes": []
   },
   {
+   "id": "ag:retromandibular_vein",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "Retromandibular vein",
+   "xrefs": {
+    "fma": "FMA:50928"
+   },
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50928 'Retromandibular vein' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate",
+   "attributes": []
+  },
+  {
+   "id": "ag:retropharyngeal_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Retropharyngeal lymph nodes",
+   "xrefs": {
+    "fma": "FMA:61237",
+    "uberon": "UBERON:0015869"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61237 'Retropharyngeal lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0015869 xref FMA:61237",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "drainage_territory",
+     "value": "nasopharynx, auditory (eustachian) tube and soft palate",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Retropharyngeal lymph node"
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:salpingopharyngeus",
    "kind": "structure",
    "subtype": "muscle",
@@ -5096,6 +5934,34 @@
      "source": "uberon",
      "locator": "UBERON:0010937 xref FMA:46665",
      "checked_on": "2026-12-17",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:sigmoid_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Sigmoid sinus",
+   "xrefs": {
+    "fma": "FMA:50782",
+    "uberon": "UBERON:0005475"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50782 'Sigmoid sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005475 xref FMA:50782",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -5426,6 +6292,34 @@
    "attributes": []
   },
   {
+   "id": "ag:straight_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Straight sinus",
+   "xrefs": {
+    "fma": "FMA:50769",
+    "uberon": "UBERON:0005481"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50769 'Straight sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005481 xref FMA:50769",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:styloglossus",
    "kind": "structure",
    "subtype": "muscle",
@@ -5557,6 +6451,34 @@
    "attributes": []
   },
   {
+   "id": "ag:subclavian_vein",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "Subclavian vein",
+   "xrefs": {
+    "fma": "FMA:4725",
+    "uberon": "UBERON:0001587"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:4725 'Subclavian vein' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001587 xref FMA:4725",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:sublingual_gland",
    "kind": "structure",
    "subtype": "gland",
@@ -5613,6 +6535,98 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:submandibular_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Submandibular lymph nodes",
+   "xrefs": {
+    "fma": "FMA:61224",
+    "uberon": "UBERON:0002520"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61224 'Submandibular lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0002520 xref FMA:61224",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "drainage_territory",
+     "value": "lower nasal cavity and the palate (level Ia/Ib per the StatPearls level scheme)",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Submandibular lymph node"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:submental_lymph_nodes",
+   "kind": "structure",
+   "subtype": "lymph_node_group",
+   "name": "Submental lymph nodes",
+   "xrefs": {
+    "fma": "FMA:61229",
+    "uberon": "UBERON:0016397"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:61229 'Submental lymph node' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0016397 xref FMA:61229",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "drainage_territory",
+     "value": "chin, middle of the lower lip, anterior oral tongue and floor of the mouth",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Submental lymph node"
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:superficial_temporal_artery",
@@ -5748,6 +6762,34 @@
    "confidence": "high"
   },
   {
+   "id": "ag:superior_ophthalmic_vein",
+   "kind": "structure",
+   "subtype": "vein",
+   "name": "Superior ophthalmic vein",
+   "xrefs": {
+    "fma": "FMA:51246"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:51246 'Superior ophthalmic vein' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "ophthalmic veins drain to the cavernous sinus"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:superior_orbital_fissure",
    "kind": "structure",
    "subtype": "fissure",
@@ -5771,6 +6813,33 @@
      "locator": "UBERON:0005480 xref FMA:54799",
      "checked_on": "2026-12-15",
      "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:superior_petrosal_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Superior petrosal sinus",
+   "xrefs": {
+    "fma": "FMA:50771"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50771 'Superior petrosal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
    "confidence": "high",
@@ -5851,6 +6920,34 @@
    "confidence": "high"
   },
   {
+   "id": "ag:superior_sagittal_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Superior sagittal sinus",
+   "xrefs": {
+    "fma": "FMA:50767",
+    "uberon": "UBERON:0001642"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50767 'Superior sagittal sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001642 xref FMA:50767",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:superior_thyroid_artery",
    "kind": "structure",
    "subtype": "artery",
@@ -5878,6 +6975,51 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:supraclavicular_nerves",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Supraclavicular nerves",
+   "xrefs": {
+    "fma": "FMA:65414"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:65414 'Supraclavicular nerve' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "spinal_roots",
+     "value": "C3-C4",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 32313 (cervical plexus)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "synonyms": [
+    "Supraclavicular nerve"
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:supraorbital_foramen",
@@ -6211,6 +7353,38 @@
    "attributes": []
   },
   {
+   "id": "ag:thyrohyoid",
+   "kind": "structure",
+   "subtype": "muscle",
+   "name": "Thyrohyoid",
+   "synonyms": [
+    "Thyrohyoid muscle"
+   ],
+   "xrefs": {
+    "fma": "FMA:13344",
+    "uberon": "UBERON:0001110",
+    "ta98": "A04.2.04.007"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:13344 'Thyrohyoid' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001110 xref FMA:13344",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
    "id": "ag:thyroid_gland",
    "kind": "structure",
    "subtype": "gland",
@@ -6293,6 +7467,77 @@
      "source": "uberon",
      "locator": "UBERON:0003126 xref FMA:7394",
      "checked_on": "2026-12-15",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high",
+   "attributes": []
+  },
+  {
+   "id": "ag:transverse_cervical_nerve",
+   "kind": "structure",
+   "subtype": "nerve",
+   "name": "Transverse cervical nerve",
+   "xrefs": {
+    "fma": "FMA:6873",
+    "ta98": "A14.2.02.021"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6873 'Transverse cervical nerve' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "spinal_roots",
+     "value": "C2-C3",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "StatPearls article 32313 (cervical plexus)",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:transverse_sinus",
+   "kind": "structure",
+   "subtype": "venous_sinus",
+   "name": "Transverse sinus",
+   "xrefs": {
+    "fma": "FMA:50763",
+    "uberon": "UBERON:0001641"
+   },
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50763 'Transverse sinus' (name/synonym match)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001641 xref FMA:50763",
+     "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
     }
    ],
@@ -8150,6 +9395,284 @@
      "checked_on": "2026-12-17",
      "checked_by": "claude",
      "note": "facial artery also supplies the submandibular glands"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:phrenic_nerve",
+   "to": "ag:cervical_plexus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "phrenic nerve described as a branch of the plexus"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 13.4 The Peripheral Nervous System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "phrenic nerve arises from the cervical plexus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:ansa_cervicalis",
+   "to": "ag:cervical_plexus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "ansa cervicalis named as a motor component"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:lesser_occipital_nerve",
+   "to": "ag:cervical_plexus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:6871 branch_of FMA:5904",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branch"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:great_auricular_nerve",
+   "to": "ag:cervical_plexus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branch"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:transverse_cervical_nerve",
+   "to": "ag:cervical_plexus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branch"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "branch_of",
+   "from": "ag:supraclavicular_nerves",
+   "to": "ag:cervical_plexus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cutaneous branch"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:phrenic_nerve",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001884 -> UBERON:0000010: is_a thoracic cavity nerve > is_a nerve > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:ansa_cervicalis",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005430 -> UBERON:0000010: is_a nerve > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:great_auricular_nerve",
+   "to": "ag:peripheral_nervous_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0008833 -> UBERON:0000010: is_a nerve innervating pinna > is_a nerve of head region > is_a nerve > part_of peripheral nervous system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:diaphragm",
+   "to": "ag:phrenic_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:13295 nerve_supply FMA:6192 Right / FMA:6193 Left phrenic nerve",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "motor, sensory and sympathetic supply to the diaphragm"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 13.4 The Peripheral Nervous System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "phrenic nerve supplies the diaphragm"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:geniohyoid",
+   "to": "ag:hypoglossal_nerve",
+   "qualifiers": {
+    "fiber": "C1 (carried by the hypoglossal nerve)"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:46325 nerve_supply FMA:54404 Nerve to geniohyoid, which is branch_of FMA:50871 Hypoglossal nerve",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "C1 fibers travel with the hypoglossal nerve to geniohyoid"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "innervated_by",
+   "from": "ag:thyrohyoid",
+   "to": "ag:hypoglossal_nerve",
+   "qualifiers": {
+    "fiber": "C1 (carried by the hypoglossal nerve)"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 32313 (cervical plexus)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "C1 fibers travel with the hypoglossal nerve to thyrohyoid"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:diaphragm",
+   "to": "ag:muscular_system",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:13295 -> FMA:72954: member_of Musculature of thorax > member_of Musculature of trunk proper > member_of Musculature of trunk > member_of Musculature of body proper > member_of Entire musculature",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001103 -> UBERON:0000383: is_a respiratory system muscle > is_a muscle organ > part_of musculature > part_of musculature of body",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:geniohyoid",
+   "to": "ag:muscular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001565 -> UBERON:0000383: is_a suprahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal muscle > is_a muscle organ > part_of musculature > part_of musculature of body",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:thyrohyoid",
+   "to": "ag:muscular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001110 -> UBERON:0000383: is_a infrahyoid muscle > is_a hyoid muscle > is_a chordate pharyngeal muscle > is_a muscle organ > part_of musculature > part_of musculature of body",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
     }
    ],
    "confidence": "moderate"
@@ -10345,6 +11868,107 @@
    "confidence": "high"
   },
   {
+   "type": "lymphatic_drainage",
+   "from": "ag:lower_lip",
+   "to": "ag:submental_lymph_nodes",
+   "qualifiers": {
+    "part": "middle of the lip"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "mid-lower lip"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "lymphatic_drainage",
+   "from": "ag:oral_part_of_tongue",
+   "to": "ag:submental_lymph_nodes",
+   "qualifiers": {
+    "part": "anterior (tip)"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "anterior oral tongue"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "lymphatic_drainage",
+   "from": "ag:palatine_tonsil",
+   "to": "ag:deep_cervical_lymph_nodes",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:9610 lymphatic_drainage FMA:223860 Superior lateral deep cervical lymphatic chain",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "level III (deep cervical) drains the tonsils"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "lymphatic_drainage",
+   "from": "ag:tongue",
+   "to": "ag:deep_cervical_lymph_nodes",
+   "qualifiers": {
+    "part": "base (posterior tongue)"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:54640 lymphatic_drainage to the jugulodigastric lymphatic chain (a deep cervical chain)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "level III (deep cervical) drains the base of the tongue"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "lymphatic_drainage",
+   "from": "ag:thyroid_gland",
+   "to": "ag:deep_cervical_lymph_nodes",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 25607 (head and neck lymph nodes)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "level III drains the thyroid"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "type": "part_of",
    "from": "ag:frontal_bone",
    "to": "ag:skull",
@@ -11331,6 +12955,678 @@
      "checked_on": "2026-12-17",
      "checked_by": "claude",
      "note": "chorda tympani -> submandibular ganglion -> submandibular and sublingual glands"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:superior_sagittal_sinus",
+   "to": "ag:transverse_sinus",
+   "qualifiers": {
+    "via": "confluence of sinuses"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50767 tributary_of FMA:50764 Right transverse sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "drains to the confluence of sinuses, then the transverse sinuses"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:inferior_sagittal_sinus",
+   "to": "ag:straight_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50768 tributary_of FMA:50769",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "joins the great cerebral vein to form the straight sinus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:straight_sinus",
+   "to": "ag:transverse_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50769 tributary_of FMA:50765 Left transverse sinus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "straight sinus drains into the transverse sinus"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:transverse_sinus",
+   "to": "ag:sigmoid_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50763 tributary_of FMA:50782",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:sigmoid_sinus",
+   "to": "ag:internal_jugular_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50782 tributary_of FMA:4724",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "sigmoid sinus flows into the internal jugular vein at the jugular foramen"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:cavernous_sinus",
+   "to": "ag:inferior_petrosal_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50772 tributary_of FMA:50770",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "drains to the superior and inferior petrosal sinuses"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cavernous sinus drains to the petrosal sinus (side not named)"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:cavernous_sinus",
+   "to": "ag:superior_petrosal_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "drains to the superior and inferior petrosal sinuses"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "cavernous sinus drains to the petrosal sinus (side not named)"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:superior_petrosal_sinus",
+   "to": "ag:transverse_sinus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50771 tributary_of FMA:50763",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:inferior_petrosal_sinus",
+   "to": "ag:internal_jugular_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50770 tributary_of FMA:4724",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "petrosal sinus flows into the internal jugular vein"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:superior_ophthalmic_vein",
+   "to": "ag:cavernous_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:51246 tributary_of FMA:50772",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "receives the ophthalmic veins"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:pterygoid_plexus",
+   "to": "ag:cavernous_sinus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "receives the pterygoid plexus"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:facial_vein",
+   "to": "ag:internal_jugular_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50874 tributary_of FMA:4724",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "internal jugular receives the facial vein"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:retromandibular_vein",
+   "to": "ag:external_jugular_vein",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:50928 tributary_of FMA:13110",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:external_jugular_vein",
+   "to": "ag:subclavian_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:13110 tributary_of FMA:4725",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "external jugular flows into the subclavian vein"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:internal_jugular_vein",
+   "to": "ag:brachiocephalic_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:4724 tributary_of FMA:4723",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "text says it joins the brachiocephalic vein; the venous table in the same section says subclavian, which we read as an inconsistency in the source"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "tributary_of",
+   "from": "ag:subclavian_vein",
+   "to": "ag:brachiocephalic_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "fma",
+     "locator": "FMA:4725 tributary_of FMA:4723",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 20.5 Circulatory Pathways, veins of the head and neck",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "subclavian joins the internal jugular to form the brachiocephalic vein"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:oculomotor_nerve",
+   "to": "ag:cavernous_sinus",
+   "qualifiers": {
+    "position": "lateral wall"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:trochlear_nerve",
+   "to": "ag:cavernous_sinus",
+   "qualifiers": {
+    "position": "lateral wall"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:ophthalmic_nerve",
+   "to": "ag:cavernous_sinus",
+   "qualifiers": {
+    "position": "lateral wall"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:maxillary_nerve",
+   "to": "ag:cavernous_sinus",
+   "qualifiers": {
+    "position": "lateral wall"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:abducens_nerve",
+   "to": "ag:cavernous_sinus",
+   "qualifiers": {
+    "position": "within the sinus, below the internal carotid artery"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "passes_through",
+   "from": "ag:internal_carotid_artery",
+   "to": "ag:cavernous_sinus",
+   "qualifiers": {
+    "position": "within the sinus"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "StatPearls article 20768 (dural venous sinuses)",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:superior_sagittal_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001642 -> UBERON:0004535: is_a sagittal sinus > is_a unpaired venous dural sinus > is_a venous dural sinus > is_a venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:inferior_sagittal_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007152 -> UBERON:0004535: is_a sagittal sinus > is_a unpaired venous dural sinus > is_a venous dural sinus > is_a venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:straight_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005481 -> UBERON:0004535: is_a unpaired venous dural sinus > is_a venous dural sinus > is_a venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:transverse_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001641 -> UBERON:0004535: is_a paired venous dural sinus > is_a head blood vessel > is_a blood vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:sigmoid_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0005475 -> UBERON:0004535: is_a paired venous dural sinus > is_a head blood vessel > is_a blood vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:cavernous_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003712 -> UBERON:0004535: is_a venous dural sinus > is_a venous sinus > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:inferior_petrosal_sinus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0007160 -> UBERON:0004535: is_a paired venous dural sinus > is_a head blood vessel > is_a blood vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:superior_ophthalmic_vein",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0011192 -> UBERON:0004535: is_a ophthalmic vein > is_a craniocervical region vein > is_a systemic vein > part_of systemic venous system > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:pterygoid_plexus",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0014685 -> UBERON:0004535: is_a venous plexus > is_a blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:facial_vein",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001653 -> UBERON:0004535: is_a head blood vessel > is_a blood vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:retromandibular_vein",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001656 -> UBERON:0004535: is_a facial vein > is_a head blood vessel > is_a blood vessel > part_of blood vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:external_jugular_vein",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001101 -> UBERON:0004535: is_a jugular vein > is_a vein > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:subclavian_vein",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0001587 -> UBERON:0004535: is_a vein > is_a venous blood vessel > part_of venous system > is_a vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "member_of_system",
+   "from": "ag:brachiocephalic_vein",
+   "to": "ag:cardiovascular_system",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "uberon",
+     "locator": "UBERON:0003711 -> UBERON:0004535: part_of brachiocephalic vasculature > is_a vasculature > part_of vascular system > part_of cardiovascular system",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude-machine"
     }
    ],
    "confidence": "moderate"

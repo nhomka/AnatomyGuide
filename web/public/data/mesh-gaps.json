@@ -1,6 +1,11 @@
 {
  "unmapped": [
   {
+   "node": "ag:ansa_cervicalis",
+   "name": "Ansa cervicalis",
+   "subtype": "nerve"
+  },
+  {
    "node": "ag:buccal_branch_of_facial_nerve",
    "name": "Buccal branch of facial nerve",
    "subtype": "nerve_branch"
@@ -36,6 +41,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:cervical_plexus",
+   "name": "Cervical plexus",
+   "subtype": "plexus"
+  },
+  {
    "node": "ag:common_carotid_artery",
    "name": "Common carotid artery",
    "subtype": "artery"
@@ -48,6 +58,16 @@
   {
    "node": "ag:cricothyroid",
    "name": "Cricothyroid",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:deep_cervical_lymph_nodes",
+   "name": "Deep cervical lymph nodes",
+   "subtype": "lymph_node_group"
+  },
+  {
+   "node": "ag:diaphragm",
+   "name": "Diaphragm",
    "subtype": "muscle"
   },
   {
@@ -81,6 +101,11 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:great_auricular_nerve",
+   "name": "Great auricular nerve",
+   "subtype": "nerve"
+  },
+  {
    "node": "ag:greater_petrosal_nerve",
    "name": "Greater petrosal nerve",
    "subtype": "nerve_branch"
@@ -111,6 +136,11 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:lesser_occipital_nerve",
+   "name": "Lesser occipital nerve",
+   "subtype": "nerve"
+  },
+  {
    "node": "ag:lesser_petrosal_nerve",
    "name": "Lesser petrosal nerve",
    "subtype": "nerve_branch"
@@ -124,6 +154,11 @@
    "node": "ag:lingual_artery",
    "name": "Lingual artery",
    "subtype": "artery"
+  },
+  {
+   "node": "ag:lower_lip",
+   "name": "Lower lip",
+   "subtype": "organ"
   },
   {
    "node": "ag:marginal_mandibular_branch_of_facial_nerve",
@@ -176,6 +211,11 @@
    "subtype": "organ"
   },
   {
+   "node": "ag:phrenic_nerve",
+   "name": "Phrenic nerve",
+   "subtype": "nerve"
+  },
+  {
    "node": "ag:posterior_auricular_artery",
    "name": "Posterior auricular artery",
    "subtype": "artery"
@@ -184,6 +224,11 @@
    "node": "ag:posterior_auricular_nerve",
    "name": "Posterior auricular nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:pterygoid_plexus",
+   "name": "Pterygoid venous plexus",
+   "subtype": "vein"
   },
   {
    "node": "ag:recurrent_laryngeal_nerve",
@@ -231,6 +276,11 @@
    "subtype": "artery"
   },
   {
+   "node": "ag:supraclavicular_nerves",
+   "name": "Supraclavicular nerves",
+   "subtype": "nerve"
+  },
+  {
    "node": "ag:supraorbital_foramen",
    "name": "Supraorbital foramen",
    "subtype": "foramen"
@@ -249,6 +299,11 @@
    "node": "ag:thyroarytenoid",
    "name": "Thyroarytenoid",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:transverse_cervical_nerve",
+   "name": "Transverse cervical nerve",
+   "subtype": "nerve"
   },
   {
    "node": "ag:zygomatic_branch_of_facial_nerve",

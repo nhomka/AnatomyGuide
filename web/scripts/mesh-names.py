@@ -71,11 +71,15 @@ def main(src: str) -> None:
     fma_index.main(src, str(tmp))
     index = json.loads(tmp.read_text())
     latin = latin_names(src)
-    by_name: dict[str, set[str]] = {}
+    # Preferred names win over synonyms: the FMA sometimes files a generic synonym on a
+    # sided class (e.g. "Thyrohyoid muscle" on "Left thyrohyoid").
+    by_pref: dict[str, set[str]] = {}
+    by_syn: dict[str, set[str]] = {}
     for fid, rec in index.items():
-        for n in [rec.get("name"), *rec.get("synonyms", [])]:
-            if n:
-                by_name.setdefault(key(n), set()).add(fid)
+        if rec.get("name"):
+            by_pref.setdefault(key(rec["name"]), set()).add(fid)
+        for n in rec.get("synonyms", []):
+            by_syn.setdefault(key(n), set()).add(fid)
 
     meshes = json.loads((ROOT / "web/public/models/head-neck/meshes.json").read_text())
     names: dict[str, dict] = {}
@@ -87,8 +91,11 @@ def main(src: str) -> None:
         k2 = re.sub(r"(es|s)$", "", k) if k.endswith(" muscles") else k
         tries = [k, f"{k} muscle", re.sub(r" muscles?$", "", k), k2, re.sub(r" bone$", "", k)]
         hit: set[str] = set()
-        for t in tries:
-            hit = by_name.get(t, set())
+        for table in (by_pref, by_syn):
+            for t in tries:
+                hit = table.get(t, set())
+                if hit:
+                    break
             if hit:
                 break
         if len(hit) != 1:
