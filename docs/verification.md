@@ -103,6 +103,8 @@ These are the reason a single source is never shown as high confidence:
   supplies teres minor. FMA gives teres major; teres minor is supplied by the
   axillary nerve in the same article. The teres major edge ships provisional
   on FMA with a confidence note.
+- OpenStax Table 11.6 gives gluteus minimus the action "brings the thighs back
+  together" (adduction); it abducts the thigh. Not encoded.
 - OpenStax 25.3 gives the renal hilum order, anterior to posterior, as artery,
   vein, pelvis; the usual teaching is vein, artery, pelvis. Neither is encoded
   until Nathan checks.
