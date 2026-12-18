@@ -1,0 +1,727 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: 'Head and neck clinical batch: cranial nerve palsies, foramen and sinus syndromes, and common head and
+  neck pathologies.'
+nodes:
+- id: ag:abducens_nerve_palsy
+  kind: pathology
+  name: Abducens nerve palsy
+  synonyms:
+  - CN VI palsy
+  - Sixth nerve palsy
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Abducens Nerve Palsy, StatPearls article 17031
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 6 (Abducens), StatPearls article 17030
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Horizontal double vision that is worst looking toward the affected side, with the eye unable to abduct
+      and turned inward (esotropia).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Abducens Nerve Palsy, StatPearls article 17031
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Its long intracranial course along the clivus lets raised (or low) intracranial pressure stretch the
+      nerve, so a sixth nerve palsy can be a false localizing sign.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Abducens Nerve Palsy, StatPearls article 17031
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: statpearls
+      locator: Neuroanatomy, Cranial Nerve 6 (Abducens), StatPearls article 17030
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cavernous_sinus_syndrome
+  kind: pathology
+  name: Cavernous sinus syndrome
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: 'Several cranial neuropathies on one side: ophthalmoplegia with double vision (III, IV, VI), facial numbness
+      (V1, V2) and Horner syndrome (sympathetic fibres); chemosis and proptosis can occur.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cavernous Sinus Syndromes, StatPearls article 19034
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: cavernous sinus syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:superior_orbital_fissure_syndrome
+  kind: pathology
+  name: Superior orbital fissure syndrome
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: clinical_pearl
+    value: Involves III, IV, V1 and VI but spares the optic nerve; adding optic nerve involvement (vision loss)
+      makes it orbital apex syndrome.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Orbital Apex Syndrome, StatPearls article 151529
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: superior orbital fissure syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:orbital_apex_syndrome
+  kind: pathology
+  name: Orbital apex syndrome
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: describes orbital apex syndrome as superior orbital fissure syndrome plus optic nerve compression
+  attributes:
+  - key: classic_presentation
+    value: Painful ophthalmoplegia with vision loss.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Orbital Apex Syndrome, StatPearls article 151529
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The optic nerve is what separates it from superior orbital fissure syndrome; it can threaten sight.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Orbital Apex Syndrome, StatPearls article 151529
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: superior orbital fissure syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:vestibular_schwannoma
+  kind: pathology
+  name: Vestibular schwannoma
+  synonyms:
+  - Acoustic neuroma
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Acoustic Neuroma, StatPearls article 17104
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Slowly progressive one-sided sensorineural hearing loss, often with tinnitus and unsteadiness.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Acoustic Neuroma, StatPearls article 17104
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Arises in the cerebellopontine angle and internal acoustic meatus; large tumours can compress the facial
+      and trigeminal nerves (reduced corneal reflex). Bilateral tumours are the hallmark of neurofibromatosis type
+      2.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Acoustic Neuroma, StatPearls article 17104
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:ramsay_hunt_syndrome
+  kind: pathology
+  name: Ramsay Hunt syndrome
+  synonyms:
+  - Herpes zoster oticus
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ramsay Hunt Syndrome, StatPearls article 22843
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Ramsay Hunt syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Facial paralysis on one side with ear pain and a vesicular rash in the ear canal or auricle; hearing
+      loss, tinnitus and vertigo if CN VIII is involved.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Ramsay Hunt Syndrome, StatPearls article 22843
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: Ramsay Hunt syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: 'Shingles of the facial nerve: varicella-zoster virus reactivates from the geniculate ganglion.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Ramsay Hunt Syndrome, StatPearls article 22843
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: Ramsay Hunt syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: says latent infection in the geniculate ganglion; does not name the virus
+- id: ag:frey_syndrome
+  kind: pathology
+  name: Frey syndrome
+  synonyms:
+  - Gustatory sweating
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Frey Syndrome, StatPearls article 21967
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Frey syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Sweating and flushing of the skin over the parotid gland when eating.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Frey Syndrome, StatPearls article 21967
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: Frey syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: 'Usually follows parotid surgery: cut parasympathetic fibres of the auriculotemporal nerve regrow into
+      the sweat glands of the skin.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Frey Syndrome, StatPearls article 21967
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: Frey syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Minor starch-iodine test shows the sweating area.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Frey Syndrome, StatPearls article 21967
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:epidural_hematoma
+  kind: pathology
+  name: Epidural hematoma
+  synonyms:
+  - Extradural haemorrhage
+  - Extradural hematoma
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Epidural Hematoma, StatPearls article 21228
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: extradural haemorrhage'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: 'Lucid interval: brief loss of consciousness, recovery, then rapid deterioration.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Epidural Hematoma, StatPearls article 21228
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: extradural haemorrhage'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: location
+    value: Between the inner table of the skull and the dura, most often beneath the squamous temporal bone.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Epidural Hematoma, StatPearls article 21228
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: extradural haemorrhage'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Biconvex (lens-shaped) on CT and usually limited by the cranial sutures.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Epidural Hematoma, StatPearls article 21228
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: extradural haemorrhage'
+      checked_on: '2026-12-18'
+      checked_by: claude
+    confidence_note: Radiopaedia notes a minority, especially in children, cross sutures.
+- id: ag:thyroglossal_duct_cyst
+  kind: pathology
+  name: Thyroglossal duct cyst
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Thyroglossal Duct Cyst, StatPearls article 30134
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: thyroglossal duct cyst'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Midline neck mass near the hyoid bone that moves up when the tongue is protruded or on swallowing.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Thyroglossal Duct Cyst, StatPearls article 30134
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: thyroglossal duct cyst'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: embryology
+    value: A remnant of the thyroglossal duct, the path of the thyroid from the foramen cecum of the tongue to the
+      neck.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Thyroglossal Duct Cyst, StatPearls article 30134
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: thyroglossal duct cyst'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: 'Sistrunk operation: the cyst and duct are removed together with the central part of the hyoid bone to
+      prevent recurrence.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Thyroglossal Duct Cyst, StatPearls article 30134
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: thyroglossal duct cyst'
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: affects
+  from: ag:abducens_nerve_palsy
+  to: ag:abducens_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Abducens Nerve Palsy, StatPearls article 17031
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:abducens_nerve_palsy
+  to: ag:lateral_rectus
+  qualifiers:
+    relation: paralyzes
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Neuroanatomy, Cranial Nerve 6 (Abducens), StatPearls article 17030
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:cavernous_sinus_syndrome
+  to: ag:cavernous_sinus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cavernous_sinus_syndrome
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cavernous_sinus_syndrome
+  to: ag:trochlear_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cavernous_sinus_syndrome
+  to: ag:abducens_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cavernous_sinus_syndrome
+  to: ag:ophthalmic_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cavernous_sinus_syndrome
+  to: ag:maxillary_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Cavernous Sinus Syndromes, StatPearls article 19034
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cavernous sinus syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:superior_orbital_fissure_syndrome
+  to: ag:superior_orbital_fissure
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:superior_orbital_fissure_syndrome
+  to: ag:oculomotor_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:superior_orbital_fissure_syndrome
+  to: ag:trochlear_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:superior_orbital_fissure_syndrome
+  to: ag:abducens_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:superior_orbital_fissure_syndrome
+  to: ag:ophthalmic_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:orbital_apex_syndrome
+  to: ag:optic_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: superior orbital fissure syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:orbital_apex_syndrome
+  to: ag:optic_canal
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:orbital_apex_syndrome
+  to: ag:oculomotor_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only StatPearls lists these nerves for orbital apex syndrome explicitly; Radiopaedia implies them.
+- type: affects
+  from: ag:orbital_apex_syndrome
+  to: ag:trochlear_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only StatPearls lists these nerves for orbital apex syndrome explicitly; Radiopaedia implies them.
+- type: affects
+  from: ag:orbital_apex_syndrome
+  to: ag:abducens_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only StatPearls lists these nerves for orbital apex syndrome explicitly; Radiopaedia implies them.
+- type: affects
+  from: ag:orbital_apex_syndrome
+  to: ag:ophthalmic_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Orbital Apex Syndrome, StatPearls article 151529
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only StatPearls lists these nerves for orbital apex syndrome explicitly; Radiopaedia implies them.
+- type: affects
+  from: ag:vestibular_schwannoma
+  to: ag:vestibulocochlear_nerve
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Acoustic Neuroma, StatPearls article 17104
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:vestibular_schwannoma
+  to: ag:internal_acoustic_meatus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Acoustic Neuroma, StatPearls article 17104
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:vestibular_schwannoma
+  to: ag:facial_nerve
+  qualifiers:
+    relation: compresses when large
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Acoustic Neuroma, StatPearls article 17104
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:vestibular_schwannoma
+  to: ag:trigeminal_nerve
+  qualifiers:
+    relation: compresses when large
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Acoustic Neuroma, StatPearls article 17104
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:ramsay_hunt_syndrome
+  to: ag:facial_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ramsay Hunt Syndrome, StatPearls article 22843
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Ramsay Hunt syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:ramsay_hunt_syndrome
+  to: ag:vestibulocochlear_nerve
+  qualifiers:
+    relation: sometimes involves
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ramsay Hunt Syndrome, StatPearls article 22843
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Ramsay Hunt syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:frey_syndrome
+  to: ag:auriculotemporal_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Frey Syndrome, StatPearls article 21967
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Frey syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:epidural_hematoma
+  to: ag:middle_meningeal_artery
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Epidural Hematoma, StatPearls article 21228
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: extradural haemorrhage'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:thyroglossal_duct_cyst
+  to: ag:hyoid_bone
+  qualifiers:
+    relation: closely associated with
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Thyroglossal Duct Cyst, StatPearls article 30134
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: thyroglossal duct cyst'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:thyroglossal_duct_cyst
+  to: ag:thyroid_gland
+  qualifiers:
+    relation: developmental remnant of
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Thyroglossal Duct Cyst, StatPearls article 30134
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: thyroglossal duct cyst'
+    checked_on: '2026-12-18'
+    checked_by: claude

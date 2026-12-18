@@ -108,6 +108,13 @@ These are the reason a single source is never shown as high confidence:
 - OpenStax 25.3 gives the renal hilum order, anterior to posterior, as artery,
   vein, pelvis; the usual teaching is vein, artery, pelvis. Neither is encoded
   until Nathan checks.
+- StatPearls "Cranial Nerve Testing" (143433) says the uvula lifts away from
+  the paretic side, and a few lines later that the palate deviates toward the
+  affected side. The vagus lesion sign keeps "away" with a confidence note.
+- StatPearls "Abducens Nerve Palsy" (17031) lists the Gradenigo triad as
+  abducens palsy, facial nerve involvement and trigeminal pain, which does not
+  match the usual teaching (petrous apex otitis, retro-orbital pain, VI palsy).
+  Gradenigo syndrome is not encoded until a primary text is checked.
 
 ## Attachment rule
 

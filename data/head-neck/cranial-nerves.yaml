@@ -55,6 +55,38 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (S)
+  - key: lesion_sign
+    value: Anosmia (loss of smell).
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Anosmia can follow blunt head trauma.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Ask the patient to identify familiar odours, one nostril at a time.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:optic_nerve
   kind: structure
   subtype: cranial_nerve
@@ -108,6 +140,39 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (S)
+  - key: lesion_sign
+    value: A lesion in front of the optic chiasm blinds that eye.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: 'Afferent pupillary defect: shining light in the affected eye constricts both pupils poorly, while light
+      in the other eye constricts both normally (Marcus Gunn pupil).'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Visual acuity with a Snellen chart and visual fields by confrontation.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
   confidence_note: Counted as cranial nerve II by convention, but classed in this dataset as part of the central
     nervous system (a brain tract that develops from the diencephalon). Texts differ on this classification.
 - id: ag:oculomotor_nerve
@@ -163,6 +228,18 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (M)
+  - key: lesion_sign
+    value: The eye rests down and out with ptosis; a complete palsy also leaves a dilated pupil that does not react.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: oculomotor nerve palsy'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:trochlear_nerve
   kind: structure
   subtype: cranial_nerve
@@ -216,6 +293,14 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (M)
+  - key: lesion_sign
+    value: Vertical double vision; the head tilts away from the affected side.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:trigeminal_nerve
   kind: structure
   subtype: cranial_nerve
@@ -269,6 +354,43 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (B)
+  - key: lesion_sign
+    value: On opening, the jaw deviates toward the side of the weak pterygoid muscles.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Facial numbness in the affected division; sparing of the angle of the jaw (C2) points to a trigeminal
+      cause.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Test sharp and dull touch in each division with the eyes closed.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: 'Corneal reflex: the afferent limb is V1 and the efferent limb is the facial nerve to orbicularis oculi.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:abducens_nerve
   kind: structure
   subtype: cranial_nerve
@@ -323,6 +445,18 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (M)
+  - key: lesion_sign
+    value: The eye cannot abduct, causing horizontal double vision.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:facial_nerve
   kind: structure
   subtype: cranial_nerve
@@ -407,6 +541,18 @@ nodes:
       checked_by: claude
       note: '''Motor – face, Taste''; superior salivatory nucleus and pterygopalatine ganglion (autonomic)'
     note: OpenStax supports motor, taste and autonomic components in general terms; gland targets are from StatPearls.
+  - key: clinical_test
+    value: Ask the patient to raise the eyebrows, close the eyes tightly and smile, and compare the two sides.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:vestibulocochlear_nerve
   kind: structure
   subtype: cranial_nerve
@@ -461,6 +607,31 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
       note: function code (S)
+  - key: lesion_sign
+    value: Hearing loss and vertigo.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Weber test lateralizes to the affected ear in conductive loss and to the opposite ear in sensorineural
+      loss; Rinne compares air and bone conduction.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:glossopharyngeal_nerve
   kind: structure
   subtype: cranial_nerve
@@ -516,13 +687,30 @@ nodes:
       note: function code (B)
   - key: lesion_sign
     value: Absent gag reflex.
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal), StatPearls article 22295
       checked_on: '2026-12-17'
       checked_by: claude
       note: 'palsy sign: ''Absent gag reflex'''
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: damage gives loss of the gag reflex
+  - key: clinical_test
+    value: Touch the back of the throat on each side and compare the gag reflexes.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:vagus_nerve
   kind: structure
   subtype: cranial_nerve
@@ -583,6 +771,26 @@ nodes:
     - source: statpearls
       locator: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952
       checked_on: '2026-12-17'
+      checked_by: claude
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: says the uvula lifts away from the paretic side, but elsewhere that the palate deviates toward the affected
+        side
+    confidence_note: One StatPearls article states both directions; the away-from-the-weak-side reading is the one
+      two StatPearls articles agree on. Needs Gray's or First Aid.
+  - key: clinical_test
+    value: Ask the patient to say "ah" and watch the soft palate and uvula rise.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
       checked_by: claude
 - id: ag:accessory_nerve
   kind: structure
@@ -646,6 +854,35 @@ nodes:
       checked_on: '2026-12-15'
       checked_by: claude
     note: One source so far.
+  - key: lesion_sign
+    value: Weak shoulder shrug on the side of the lesion (trapezius).
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: Ch. 16.3 The Cranial Nerve Exam
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Weakness turning the head to the opposite side (sternocleidomastoid).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Drooping shoulder and scapular winging; most often iatrogenic, for example after lymph node biopsy in
+      the posterior triangle.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Accessory Nerve Injury, StatPearls article 17060
+      checked_on: '2026-12-18'
+      checked_by: claude
   review_note: 'TA98 code not set: FMA attaches two codes (A14.2.01.184, A14.2.01.186) to this class; pick one from
     TA itself.'
 - id: ag:hypoglossal_nerve
@@ -726,6 +963,14 @@ nodes:
     - source: statpearls
       locator: Neuroanatomy, Cranial Nerve 12 (Hypoglossal), StatPearls article 23265
       checked_on: '2026-12-15'
+      checked_by: claude
+  - key: lesion_sign
+    value: With an upper motor neuron lesion the tongue deviates away from the lesion, without atrophy or fasciculations.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
       checked_by: claude
 - id: ag:ophthalmic_nerve
   kind: structure
