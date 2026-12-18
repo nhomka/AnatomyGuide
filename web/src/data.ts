@@ -1,3 +1,5 @@
+import { setAltNames } from './answers';
+
 // Loads the dataset (graph.json, format_version 2) and the app-owned mesh map,
 // and builds the indexes the viewer, info panel and quiz use.
 
@@ -82,6 +84,10 @@ export type ModelFile = (typeof FILES)[number];
 
 export const SUPPORTED_FORMAT = 2;
 
+/** Official names for a source mesh, matched to the FMA by name (scripts/mesh-names.py). Display and search only. */
+export interface MeshName { fma: string; name: string; latin?: string; ta98?: string; latin_alt?: string[]; method: string; status: 'candidate' | 'verified' }
+export interface MeshNames { source?: unknown; names: Record<string, MeshName> }
+
 export interface PartLabel { label: string; status: 'candidate' | 'verified'; by: string; note?: string }
 export interface PartLabels { labels: Record<string, PartLabel>; suggestions: Record<string, string[]> }
 
@@ -102,6 +108,8 @@ export interface Dataset {
   groups: Map<Layer, string[]>; // groups per layer, in rule order
   pieces: Map<string, string[]>; // source mesh -> its pieces, largest first
   partLabels: PartLabels;
+  meshNames: Map<string, MeshName>; // by source mesh name (no side or piece suffix)
+  latinByNode: Map<string, MeshName>; // dataset node -> FMA names, where a mesh name matched the node's own FMA id
   unmapped: { node: string; name: string; subtype: string | null }[];
   meshSource: { repo: string; commit: string };
 }
@@ -118,11 +126,15 @@ export function buildDataset(
   meshes: MeshInfo[],
   gaps: { unmapped: Dataset['unmapped'] },
   partLabels: PartLabels = { labels: {}, suggestions: {} },
+  meshNames: MeshNames = { names: {} },
 ): Dataset {
   if (graph.format_version !== SUPPORTED_FORMAT) {
     throw new Error(`graph.json format_version ${graph.format_version} is not supported (expected ${SUPPORTED_FORMAT}).`);
   }
   const nodes = new Map(graph.nodes.map((n) => [n.id, n]));
+  const latin = latinByNode(nodes, meshNames);
+  // Latin names are accepted as typed answers.
+  setAltNames(new Map([...latin].map(([id, m]) => [id, [m.latin, ...(m.latin_alt ?? [])].filter((x): x is string => !!x)])));
   const out = new Map<string, GraphEdge[]>();
   const inc = new Map<string, GraphEdge[]>();
   for (const e of graph.edges) {
@@ -148,9 +160,21 @@ export function buildDataset(
     groups: groupsByLayer(meshes),
     pieces: piecesBySource(meshes),
     partLabels,
+    meshNames: new Map(Object.entries(meshNames.names)),
+    latinByNode: latin,
     unmapped: gaps.unmapped,
     meshSource: meshMap.source,
   };
+}
+
+function latinByNode(nodes: Map<string, GraphNode>, meshNames: MeshNames) {
+  const byFma = new Map(Object.values(meshNames.names).map((n) => [n.fma, n]));
+  const out = new Map<string, MeshName>();
+  for (const n of nodes.values()) {
+    const m = n.xrefs?.fma ? byFma.get(n.xrefs.fma) : undefined;
+    if (m) out.set(n.id, m);
+  }
+  return out;
 }
 
 function piecesBySource(meshes: MeshInfo[]) {
@@ -171,14 +195,15 @@ function groupsByLayer(meshes: MeshInfo[]) {
 
 export async function loadDataset(): Promise<Dataset> {
   const base = import.meta.env.BASE_URL;
-  const [graph, meshMap, meshes, gaps, labels] = await Promise.all([
+  const [graph, meshMap, meshes, gaps, labels, names] = await Promise.all([
     getJSON<Parameters<typeof buildDataset>[0]>(`${base}data/graph.json`),
     getJSON<Parameters<typeof buildDataset>[1]>(`${base}data/mesh-map.json`),
     getJSON<MeshInfo[]>(`${base}models/head-neck/meshes.json`),
     getJSON<Parameters<typeof buildDataset>[3]>(`${base}data/mesh-gaps.json`),
     getJSON<PartLabels>(`${base}data/part-labels.json`),
+    getJSON<MeshNames>(`${base}data/mesh-names.json`).catch(() => ({ names: {} })),
   ]);
-  return buildDataset(graph, meshMap, meshes, gaps, labels);
+  return buildDataset(graph, meshMap, meshes, gaps, labels, names);
 }
 
 /** Is `node` the target, or a branch or part of it (directly or further down)? */
