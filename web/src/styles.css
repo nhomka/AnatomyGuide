@@ -89,3 +89,6 @@ textarea { resize: vertical; }
 .more { color: #8fc1ff; }
 .feedback { padding-left: 0; margin: 6px 0; }
 .feedback li { list-style: none; margin: 3px 0; }
+.latin { font-style: italic; color: #b9c3d0; }
+.results .latin { font-size: 12px; }
+.official { margin: 6px 0; }

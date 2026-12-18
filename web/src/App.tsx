@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useProgress } from '@react-three/drei';
-import { LAYERS, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
+import { search } from './search';
+import { LAYERS, sourceBase, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera } from './Viewer';
@@ -63,6 +64,7 @@ export function App({ ds }: { ds: Dataset }) {
         <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noreferrer">BodyParts3D</a> (DBCLS, CC BY-SA 2.1 JP), cranial nerves from the
         University of Dundee CAHID (CC BY 4.0); GLB export by{' '}
         <a href={`https://github.com/${ds.meshSource.repo}`} target="_blank" rel="noreferrer">{ds.meshSource.repo}</a>. Head and neck subset, recompressed.
+        Latin and official names: <a href="https://bioportal.bioontology.org/ontologies/FMA" target="_blank" rel="noreferrer">Foundational Model of Anatomy</a> (University of Washington, CC BY 3.0), matched by name.
         Study aid only, not for clinical use.
       </footer>
     </div>
@@ -82,7 +84,8 @@ function HoverName({ ds }: { ds: Dataset }) {
   const link = ds.meshLinks.get(hover);
   const piece = ds.meshes.get(hover)?.parent;
   const mine = useStore.getState().myLabels;
-  return <div className="hovername">{link && !piece ? ds.nodes.get(link.node)!.name : meshName(ds, hover, mine)}{link ? '' : ' (not in dataset yet)'}</div>;
+  const latin = ds.meshNames.get(sourceBase(hover))?.latin;
+  return <div className="hovername">{link && !piece ? ds.nodes.get(link.node)!.name : meshName(ds, hover, mine)}{link ? '' : ' (not in dataset yet)'}{latin && <span className="latin"> · {latin}</span>}</div>;
 }
 
 export const prettyMesh = (id: string) => id.replace(/\.l$/, ' (left)').replace(/\.r$/, ' (right)');
@@ -203,23 +206,37 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   );
 }
 
+/** FMA and Latin names for a mesh outside the dataset. Matched by name only, so marked as unreviewed. */
+function OfficialNames({ n }: { n?: MeshName }) {
+  if (!n) return <p className="muted">No matching name in the FMA, so no official or Latin name yet.</p>;
+  return (
+    <div className="official">
+      {n.latin ? <p className="latin">{n.latin}</p> : <p className="muted">The FMA lists no Latin name for this.</p>}
+      <p className="muted">FMA: {n.name} ({n.fma}){n.ta98 ? ` · TA98 ${n.ta98}` : ''}</p>
+      <span className="badge unreviewed">Name matched to the FMA by name, not yet reviewed</span>
+    </div>
+  );
+}
+
 function Explore({ ds }: { ds: Dataset }) {
   const selectedNode = useStore((s) => s.selectedNode);
   const selectedMesh = useStore((s) => s.selectedMesh);
   const [q, setQ] = useState('');
   const mapped = useMemo(() => [...ds.meshesByNode.keys()].map((id) => ds.nodes.get(id)!).sort((a, b) => a.name.localeCompare(b.name)), [ds]);
-  const results = q.trim()
-    ? mapped.filter((n) => [n.name, ...(n.synonyms ?? [])].some((s) => s.toLowerCase().includes(q.trim().toLowerCase())))
-    : [];
+  const results = useMemo(() => search(ds, q), [ds, q]);
   const node = selectedNode ? ds.nodes.get(selectedNode) : null;
   return (
     <div className="panel">
       <h2>Explore</h2>
-      <input type="search" placeholder="Find a structure, e.g. hypoglossal or CN XII" value={q} onChange={(e) => setQ(e.target.value)} />
+      <input type="search" placeholder="Search in English or Latin, e.g. hypoglossal, CN XII, buccinator" value={q} onChange={(e) => setQ(e.target.value)} />
       {results.length > 0 && (
         <ul className="results">
-          {results.slice(0, 12).map((n) => (
-            <li key={n.id}><button onClick={() => { useStore.getState().select(n.id, null, true); setQ(''); }}>{n.name}</button></li>
+          {results.map((r) => r.kind === 'node' ? (
+            <li key={r.node.id}><button onClick={() => { useStore.getState().select(r.node.id, null, true); setQ(''); }}>
+              {r.node.name}{r.latin && <span className="latin"> {r.latin}</span>}</button></li>
+          ) : (
+            <li key={r.base}><button onClick={() => { useStore.getState().select(null, r.mesh, true); setQ(''); }}>
+              {r.base}{r.official?.latin && <span className="latin"> {r.official.latin}</span>} <span className="badge none">not in dataset</span></button></li>
           ))}
         </ul>
       )}
@@ -228,7 +245,8 @@ function Explore({ ds }: { ds: Dataset }) {
       {node ? <NodeInfo ds={ds} node={node} /> : selectedMesh ? (
         <div className="info">
           <h3>{meshName(ds, selectedMesh, useStore.getState().myLabels)}</h3>
-          <p className="muted">This mesh isn't linked to anything in the dataset yet, so there's nothing verified to show about it.</p>
+          <OfficialNames n={ds.meshNames.get(sourceBase(selectedMesh))} />
+          <p className="muted">This mesh isn't linked to anything in the dataset yet, so there are no study facts for it.</p>
         </div>
       ) : (
         <p className="hint">Click a structure on the model, or search. Drag to rotate, scroll to zoom, right-drag to pan. Alt- or Shift-click peels away whatever is in the way. {mapped.length} dataset structures are on the model so far.</p>
@@ -276,6 +294,7 @@ export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
     <div className="info">
       <h3>{node.name}</h3>
       {node.synonyms?.length ? <p className="muted">Also: {node.synonyms.join(', ')}</p> : null}
+      {ds.latinByNode.get(node.id)?.latin && <p className="latin">{ds.latinByNode.get(node.id)!.latin} <span className="muted">(TA98 {ds.latinByNode.get(node.id)!.ta98}, via the FMA)</span></p>}
       <p><Badge c={node.confidence} /> <span className="muted">{node.subtype?.replace(/_/g, ' ')}</span></p>
       {node.confidence_note && <p className="note">{node.confidence_note}</p>}
       <MappingBadge ds={ds} node={node.id} />

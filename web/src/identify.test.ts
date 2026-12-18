@@ -3,10 +3,11 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import { buildDataset } from './data';
 import { editDistance, gradeItems, matchAnswer, normalize } from './answers';
+import { search } from './search';
 import { buildQuestions, checkName, gradeAttempt, parseCnNumber } from './identify';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
-const ds = buildDataset(read('data/graph.json'), read('data/mesh-map.json'), read('models/head-neck/meshes.json'), read('data/mesh-gaps.json'));
+const ds = buildDataset(read('data/graph.json'), read('data/mesh-map.json'), read('models/head-neck/meshes.json'), read('data/mesh-gaps.json'), undefined, read('data/mesh-names.json'));
 const N = (id: string) => ds.nodes.get(id)!;
 
 describe('normalize and matching', () => {
@@ -91,5 +92,22 @@ describe('identify questions', () => {
     expect(parseCnNumber('XII')).toBe(12);
     expect(parseCnNumber('CN 7')).toBe(7);
     expect(parseCnNumber('seven')).toBe(null);
+  });
+});
+
+describe('Latin names and search', () => {
+  it('accepts the Latin TA98 name as an answer', () => {
+    for (const s of ['Nervus hypoglossus', 'nervus hypoglossus [XII]']) expect(checkName(ds, N('ag:hypoglossal_nerve'), s).kind, s).toBe('exact');
+  });
+  it('finds dataset structures by Latin and meshes outside the dataset', () => {
+    expect(search(ds, 'hypoglossus')[0]).toMatchObject({ kind: 'node', node: { id: 'ag:hypoglossal_nerve' } });
+    const unlinked = search(ds, 'scalenus anterior');
+    expect(unlinked[0]).toMatchObject({ kind: 'mesh', official: { latin: 'Musculus scalenus anterior' } });
+  });
+  it('mesh names agree with the dataset FMA ids, except for named parts', () => {
+    for (const [mesh, link] of ds.meshLinks) {
+      const n = ds.meshNames.get(mesh.replace(/#\d+$/, '').replace(/\.(l|r)$/, ''));
+      if (n && link.fma && link.mapping_method !== 'name-parts') expect(n.fma, mesh).toBe(link.fma);
+    }
   });
 });

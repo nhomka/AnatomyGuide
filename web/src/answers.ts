@@ -8,6 +8,8 @@ const ROMAN = ['', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 
 /** Lower case, no punctuation, "cn 12" -> "cn xii", "Bell's" -> "bell", "n." -> "nerve", no "the" or "muscle". */
 export function normalize(s: string): string {
   let t = ` ${s.toLowerCase()} `
+    .replace(/\[[^\]]*\]/g, ' ')
+    .replace(/\b(nervus|nervi)\b/g, ' nerve ')
     .replace(/[’']s\b/g, '')
     .replace(/[’']/g, '')
     .replace(/\bn\.?(?=\s|$)/g, ' nerve ')
@@ -34,8 +36,15 @@ const ABBREVIATIONS: Record<string, string> = {
 const GENERIC_TAIL = / (nerve|system|gland|division)$/;
 const GENERIC_WORDS = new Set(['nerve', 'system', 'gland', 'division', 'of', 'cn']);
 
+// Extra accepted names by node id, such as the Latin TA98 name from the FMA. Not dataset synonyms.
+const altNames = new Map<string, string[]>();
+export function setAltNames(m: Map<string, string[]>) {
+  altNames.clear();
+  for (const [k, v] of m) altNames.set(k, v);
+}
+
 export function names(n: GraphNode): string[] {
-  return [n.name, ...(n.synonyms ?? [])];
+  return [n.name, ...(n.synonyms ?? []), ...(altNames.get(n.id) ?? [])];
 }
 
 /** Every accepted spelling of a node: full names, plus the names without a generic last word. */

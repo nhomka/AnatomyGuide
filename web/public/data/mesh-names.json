@@ -1,0 +1,3280 @@
+{
+ "source": {
+  "repo": "nicholsn/fma",
+  "path": "fma.owl",
+  "note": "FMA OWL (Turtle); Latin names are its Terminologia Anatomica 1998 equivalents"
+ },
+ "note": "Matched by name only; candidate labels for display and search, never graded.",
+ "names": {
+  "(Accessory parotid gland)": {
+   "fma": "FMA:59823",
+   "name": "Accessory parotid gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula parotidea accessoria",
+   "ta98": "A05.1.02.006"
+  },
+  "Abducens nerve (VI)": {
+   "fma": "FMA:50867",
+   "name": "Abducens nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus abducens [VI]",
+   "ta98": "A14.2.01.098",
+   "latin_alt": [
+    "Nerve VI"
+   ]
+  },
+  "Accessory branch of middle meningeal artery": {
+   "fma": "FMA:49715",
+   "name": "Accessory branch of middle meningeal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ramus accessorius (Areria meningea media)",
+   "ta98": "A12.2.05.062"
+  },
+  "Accessory nerve (XI)": {
+   "fma": "FMA:6720",
+   "name": "Spinal accessory nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars spinalis nervus accessorius",
+   "ta98": "A14.2.01.186",
+   "latin_alt": [
+    "Nervus accessorius [XI]",
+    "Radix spinalis nervus accessorius"
+   ]
+  },
+  "Adenohypophysis": {
+   "fma": "FMA:74627",
+   "name": "Adenohypophysis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobus anterior (Glandula pituitaria)",
+   "ta98": "A11.1.00.002",
+   "latin_alt": [
+    "Lobus anterior hypophysis"
+   ]
+  },
+  "Ampulla of lacrimal canaliculus": {
+   "fma": "FMA:59585",
+   "name": "Ampulla of lacrimal canaliculus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ampulla canaliculi lacrimalis",
+   "ta98": "A15.2.07.067"
+  },
+  "Amygdaloid body": {
+   "fma": "FMA:61841",
+   "name": "Amygdala",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Corpus amygdaloideum",
+   "ta98": "A14.1.09.402",
+   "latin_alt": [
+    "Corpus amygdalae"
+   ]
+  },
+  "Angular artery": {
+   "fma": "FMA:49583",
+   "name": "Angular artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria angularis",
+   "ta98": "A12.2.05.029"
+  },
+  "Angular vein": {
+   "fma": "FMA:50893",
+   "name": "Angular vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena angularis",
+   "ta98": "A12.3.05.019"
+  },
+  "Anterior belly of digastric muscle": {
+   "fma": "FMA:46302",
+   "name": "Anterior belly of digastric",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venter posterior musculus digastrici anterior",
+   "ta98": "A04.2.03.003"
+  },
+  "Anterior cerebral artery": {
+   "fma": "FMA:50028",
+   "name": "Anterior cerebral artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria cerebri anterior",
+   "ta98": "A12.2.07.022"
+  },
+  "Anterior chamber of eyeball": {
+   "fma": "FMA:58078",
+   "name": "Anterior chamber of eyeball",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Camera anterior bulbi oculi",
+   "ta98": "A15.2.06.003"
+  },
+  "Anterior cochlear nucleus": {
+   "fma": "FMA:54621",
+   "name": "Anterior cochlear nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus cochlearis anterior",
+   "ta98": "A14.1.04.249"
+  },
+  "Anterior commissure": {
+   "fma": "FMA:61961",
+   "name": "Anterior commissure",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Commissura anterior",
+   "ta98": "A14.1.08.421",
+   "latin_alt": [
+    "Commissura anterior cerebri"
+   ]
+  },
+  "Anterior communicating artery": {
+   "fma": "FMA:50169",
+   "name": "Anterior communicating artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria communicans anterior",
+   "ta98": "A12.2.07.029"
+  },
+  "Anterior deep temporal artery": {
+   "fma": "FMA:49745",
+   "name": "Anterior deep temporal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria temporalis profunda anterior",
+   "ta98": "A12.2.05.071"
+  },
+  "Anterior ethmoidal artery": {
+   "fma": "FMA:49986",
+   "name": "Anterior ethmoidal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria ethmoidalis anterior",
+   "ta98": "A12.2.06.039"
+  },
+  "Anterior inferior cerebellar artery": {
+   "fma": "FMA:50544",
+   "name": "Anterior inferior cerebellar artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria inferior anterior cerebelli",
+   "ta98": "A12.2.08.019"
+  },
+  "Anterior intercavernous sinus": {
+   "fma": "FMA:50774",
+   "name": "Anterior intercavernous sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus intercavernosus anterior",
+   "ta98": "A12.3.05.117"
+  },
+  "Anterior jugular vein": {
+   "fma": "FMA:13318",
+   "name": "Anterior jugular vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena jugularis anterior",
+   "ta98": "A12.3.05.047"
+  },
+  "Anterior quadrangular lobule": {
+   "fma": "FMA:72516",
+   "name": "Anterior quadrangular lobule",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobulus quadrangularis anterior cerebelli [H IV et V]",
+   "ta98": "A14.1.07.116",
+   "latin_alt": [
+    "Lobulus quadrangularis (pars rostralis)",
+    "Lobulus quadrangularis anterior"
+   ]
+  },
+  "Anterior segment of eyeball": {
+   "fma": "FMA:58865",
+   "name": "Anterior segment of eyeball",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Segmentum anterius bulbi oculi",
+   "ta98": "A15.2.01.009"
+  },
+  "Anterior septal branches of anterior ethmoidal artery": {
+   "fma": "FMA:71696",
+   "name": "Set of anterior septal branches of anterior ethmoidal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Rami septales anteriores (Arteria ethmoidalis anterior)",
+   "ta98": "A12.2.06.041"
+  },
+  "Anterior spinal artery": {
+   "fma": "FMA:50531",
+   "name": "Anterior spinal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria spinalis anterior",
+   "ta98": "A12.2.08.016"
+  },
+  "Anterior sternoclavicular ligament": {
+   "fma": "FMA:26011",
+   "name": "Anterior sternoclavicular ligament",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Aqueduct of midbrain": {
+   "fma": "FMA:78467",
+   "name": "Cerebral aqueduct",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Aqueductus mesencephali",
+   "ta98": "A14.1.06.501",
+   "latin_alt": [
+    "Aquaductus mesencephali",
+    "Aquaeductus Sylvii",
+    "Aquaeductus cerebri",
+    "Aqueductus cerebri",
+    "Iter",
+    "Sylvian aqueduct"
+   ]
+  },
+  "Artery of pterygoid canal": {
+   "fma": "FMA:85528",
+   "name": "Artery of pterygoid canal",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Articular capsule of sternoclavicular joint": {
+   "fma": "FMA:26009",
+   "name": "Articular capsule of sternoclavicular joint",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Articular capsule of temporomandibular joint": {
+   "fma": "FMA:57050",
+   "name": "Articular capsule of temporomandibular joint",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Articular disc of sternoclavicular joint": {
+   "fma": "FMA:26010",
+   "name": "Articular disk of sternoclavicular joint",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Articular disc of temporomandibular joint": {
+   "fma": "FMA:57059",
+   "name": "Articular disk of temporomandibular joint",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Discus articularis articulationis temporomandibularis",
+   "ta98": "A03.1.07.002"
+  },
+  "Ary-epiglottic part of oblique arytenoid muscle": {
+   "fma": "FMA:46602",
+   "name": "Aryepiglotticus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars aryepiglottica musculus arytenoidei obliqui",
+   "ta98": "A06.2.08.011"
+  },
+  "Arytenoid cartilage": {
+   "fma": "FMA:55109",
+   "name": "Arytenoid cartilage",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Cartilago arytenoidea",
+   "ta98": "A06.2.04.001"
+  },
+  "Ascending part of trapezius muscle": {
+   "fma": "FMA:32555",
+   "name": "Ascending part of trapezius",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars dorsalis musculus trapezii ascendens",
+   "ta98": "A04.3.01.004"
+  },
+  "Ascending pharyngeal artery": {
+   "fma": "FMA:49497",
+   "name": "Ascending pharyngeal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria pharyngea ascendens",
+   "ta98": "A12.2.05.010"
+  },
+  "Atlas (C1)": {
+   "fma": "FMA:12519",
+   "name": "Atlas",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Auditory tube": {
+   "fma": "FMA:9705",
+   "name": "Pharyngotympanic tube",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Axis (C2)": {
+   "fma": "FMA:12520",
+   "name": "Axis",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Basilar artery": {
+   "fma": "FMA:50542",
+   "name": "Basilar artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria basilaris",
+   "ta98": "A12.2.07.081"
+  },
+  "Basilar venous plexus": {
+   "fma": "FMA:50783",
+   "name": "Basilar venous plexus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Plexus venosus basilaris",
+   "ta98": "A12.3.05.106",
+   "latin_alt": [
+    "Plexus basilaris"
+   ]
+  },
+  "Biventral lobule": {
+   "fma": "FMA:72526",
+   "name": "Biventer lobule",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobulus parafloccularis dorsalis [H VIII B]",
+   "ta98": "A14.1.07.219",
+   "latin_alt": [
+    "Lobulus biventer",
+    "Lobulus biventer [H VIII]",
+    "Lobulus biventralis"
+   ]
+  },
+  "Buccal artery": {
+   "fma": "FMA:49754",
+   "name": "Buccal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria buccalis",
+   "ta98": "A12.2.05.074"
+  },
+  "Buccal nerve": {
+   "fma": "FMA:53066",
+   "name": "Buccal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus buccalis",
+   "ta98": "A14.2.01.073"
+  },
+  "Callosomarginal artery": {
+   "fma": "FMA:50330",
+   "name": "Callosomarginal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria callosomarginalis",
+   "ta98": "A12.2.07.037"
+  },
+  "Caudate nucleus": {
+   "fma": "FMA:61833",
+   "name": "Caudate nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus caudatus",
+   "ta98": "A14.1.09.502"
+  },
+  "Cavernous sinus": {
+   "fma": "FMA:50772",
+   "name": "Cavernous sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus cavernosus",
+   "ta98": "A12.3.05.116"
+  },
+  "Central canal'": {
+   "fma": "FMA:78497",
+   "name": "Central canal of spinal cord",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Canalis centralis",
+   "ta98": "A14.1.02.307",
+   "latin_alt": [
+    "Canalis centralis medullae spinalis"
+   ]
+  },
+  "Central lobule": {
+   "fma": "FMA:72519",
+   "name": "Central lobule of vermis of cerebellum",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobulus centralis cerebelli [II et III]",
+   "ta98": "A14.1.07.105",
+   "latin_alt": [
+    "Lobulus centralis"
+   ]
+  },
+  "Central retinal artery": {
+   "fma": "FMA:49879",
+   "name": "Central retinal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria centralis retinae",
+   "ta98": "A12.2.06.024"
+  },
+  "Chorda tympani": {
+   "fma": "FMA:53228",
+   "name": "Chorda tympani",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Radix parasympathica ganglii submandibularis",
+   "ta98": "A14.2.01.118"
+  },
+  "Choroid plexus": {
+   "fma": "FMA:61934",
+   "name": "Choroid plexus of cerebral hemisphere",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Plexus choroideus",
+   "ta98": "A14.1.05.715",
+   "latin_alt": [
+    "Plexus choroidae"
+   ]
+  },
+  "Clavicle": {
+   "fma": "FMA:13321",
+   "name": "Clavicle",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Clavicula",
+   "ta98": "A02.4.02.001"
+  },
+  "Cochlear nerve": {
+   "fma": "FMA:53431",
+   "name": "Cochlear nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus cochlearis",
+   "ta98": "A14.2.01.133"
+  },
+  "Common tendinous ring": {
+   "fma": "FMA:49071",
+   "name": "Common tendinous ring",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Anulus tendineus communis",
+   "ta98": "A15.2.07.015"
+  },
+  "Conoid ligament": {
+   "fma": "FMA:26031",
+   "name": "Conoid part of coracoclavicular ligament",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Cornea": {
+   "fma": "FMA:58238",
+   "name": "Cornea",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Corniculate cartilage": {
+   "fma": "FMA:55110",
+   "name": "Corniculate cartilage",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Cartilago corniculata",
+   "ta98": "A06.2.05.001"
+  },
+  "Corpus callosum": {
+   "fma": "FMA:86464",
+   "name": "Corpus callosum",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Corrugator supercilii": {
+   "fma": "FMA:46794",
+   "name": "Corrugator supercilii",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus corrugator supercilii",
+   "ta98": "A04.1.03.018"
+  },
+  "Costocervical trunk": {
+   "fma": "FMA:10636",
+   "name": "Costocervical trunk",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Truncus costocervicalis",
+   "ta98": "A12.2.08.059"
+  },
+  "Cricoid cartilage": {
+   "fma": "FMA:9615",
+   "name": "Cricoid cartilage",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Cricopharyngeal ligament": {
+   "fma": "FMA:55260",
+   "name": "Cricopharyngeal ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum cricopharyngeum",
+   "ta98": "A06.2.04.017"
+  },
+  "Cuneate fasciculus": {
+   "fma": "FMA:73941",
+   "name": "Cuneate fasciculus of spinal cord",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Fasciculus cuneatus",
+   "ta98": "A14.1.02.244"
+  },
+  "Deep cervical artery": {
+   "fma": "FMA:10659",
+   "name": "Deep cervical artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria cervicalis profunda",
+   "ta98": "A12.2.08.060"
+  },
+  "Deep part of masseter": {
+   "fma": "FMA:49003",
+   "name": "Deep part of masseter",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars profunda musculus masseterica",
+   "ta98": "A04.1.04.004"
+  },
+  "Depressor anguli oris": {
+   "fma": "FMA:46828",
+   "name": "Depressor anguli oris",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus depressor anguli oris",
+   "ta98": "A04.1.03.026"
+  },
+  "Depressor labii inferioris": {
+   "fma": "FMA:46816",
+   "name": "Depressor labii inferioris",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus Depressor labii inferioris",
+   "ta98": "A04.1.03.033"
+  },
+  "Depressor septi nasi": {
+   "fma": "FMA:46777",
+   "name": "Depressor septi nasi",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus depressor septi nasi",
+   "ta98": "A04.1.03.012"
+  },
+  "Descending palatine artery": {
+   "fma": "FMA:49791",
+   "name": "Descending palatine artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria palatina descendens",
+   "ta98": "A12.2.05.084"
+  },
+  "Descending part of trapezius muscle": {
+   "fma": "FMA:32557",
+   "name": "Descending part of trapezius",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Epicranial aponeurosis": {
+   "fma": "FMA:46768",
+   "name": "Aponeurosis of epicranius",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Aponeurosis epicranialis",
+   "ta98": "A04.1.03.007"
+  },
+  "Epiglottis": {
+   "fma": "FMA:55130",
+   "name": "Epiglottis",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Ethmoid bone": {
+   "fma": "FMA:52740",
+   "name": "Ethmoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os ethmoidale",
+   "ta98": "A02.1.07.001"
+  },
+  "External carotid artery": {
+   "fma": "FMA:10635",
+   "name": "External carotid artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria carotis externa",
+   "ta98": "A12.2.05.001"
+  },
+  "External jugular vein": {
+   "fma": "FMA:13110",
+   "name": "External jugular vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena jugularis externa",
+   "ta98": "A12.3.05.045"
+  },
+  "Facial artery": {
+   "fma": "FMA:49549",
+   "name": "Facial artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria facialis",
+   "ta98": "A12.2.05.020"
+  },
+  "Facial nerve (VII)": {
+   "fma": "FMA:50868",
+   "name": "Facial nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus facialis [VII]",
+   "ta98": "A14.2.01.099",
+   "latin_alt": [
+    "Nerve VII",
+    "Nervus facialis"
+   ]
+  },
+  "Facial vein": {
+   "fma": "FMA:50874",
+   "name": "Facial vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena facialis",
+   "ta98": "A12.3.05.018"
+  },
+  "Falx cerebri": {
+   "fma": "FMA:83967",
+   "name": "Falx cerebri",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "First rib": {
+   "fma": "FMA:7597",
+   "name": "First rib",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Costa prima [I]",
+   "ta98": "A02.3.02.014"
+  },
+  "Fourth ventricle": {
+   "fma": "FMA:78469",
+   "name": "Fourth ventricle",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ventriculus quartus",
+   "ta98": "A14.1.05.701",
+   "latin_alt": [
+    "Ventriculus quartuus"
+   ]
+  },
+  "Frontal bone": {
+   "fma": "FMA:52734",
+   "name": "Frontal bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os frontale",
+   "ta98": "A02.1.03.001"
+  },
+  "Frontal branch of superficial temporal artery": {
+   "fma": "FMA:49669",
+   "name": "Frontal branch of superficial temporal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ramus frontalis (Arteria temporalis superficialis)",
+   "ta98": "A12.2.05.051"
+  },
+  "Frontalis muscle": {
+   "fma": "FMA:46757",
+   "name": "Frontalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venter frontalis musculi occipitofrontalis",
+   "ta98": "A04.1.03.004"
+  },
+  "Genioglossus muscle": {
+   "fma": "FMA:46690",
+   "name": "Genioglossus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus genioglossus",
+   "ta98": "A05.1.04.101"
+  },
+  "Geniohyoid muscle": {
+   "fma": "FMA:46325",
+   "name": "Geniohyoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus geniohyoideus",
+   "ta98": "A04.2.03.007"
+  },
+  "Gingiva": {
+   "fma": "FMA:59762",
+   "name": "Gingiva",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Periodontium protectionis",
+   "ta98": "A03.1.03.004"
+  },
+  "Globus pallidus": {
+   "fma": "FMA:61835",
+   "name": "Globus pallidus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pallidum",
+   "ta98": "A14.1.09.518",
+   "latin_alt": [
+    "Nucleus pallidus"
+   ]
+  },
+  "Glossopharyngeal nerve (IX)": {
+   "fma": "FMA:50870",
+   "name": "Glossopharyngeal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus glossopharyngeus [IX]",
+   "ta98": "A14.2.01.135",
+   "latin_alt": [
+    "Nerve IX",
+    "Nervus glossopharyngeus"
+   ]
+  },
+  "Gracile lobule": {
+   "fma": "FMA:72523",
+   "name": "Gracile lobule",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobulus gracilis",
+   "ta98": "A14.1.07.213",
+   "latin_alt": [
+    "Lobulus paramedianus [H VII B]",
+    "Lobulus paramedianus cerebelli",
+    "Lobus paramedianus",
+    "Lobus paramedianus cerebelli"
+   ]
+  },
+  "Greater palatine artery": {
+   "fma": "FMA:49795",
+   "name": "Greater palatine artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria palatina major",
+   "ta98": "A12.2.05.085"
+  },
+  "Habenula": {
+   "fma": "FMA:62032",
+   "name": "Habenula",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Habenula complex",
+   "latin_alt": [
+    "Nuclei habenulares"
+   ]
+  },
+  "Hippocampal commissure": {
+   "fma": "FMA:61970",
+   "name": "Commissure of fornix of forebrain",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Commissura fornicis",
+   "ta98": "A14.1.09.260",
+   "latin_alt": [
+    "Commissura hippocampalis dorsalis",
+    "Commissura hippocampi",
+    "Commissura hippocampi dorsalis",
+    "Lyra Davidis"
+   ]
+  },
+  "Hippocampus": {
+   "fma": "FMA:275020",
+   "name": "Hippocampus",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Hyoglossus muscle": {
+   "fma": "FMA:46691",
+   "name": "Hyoglossus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus hyoglossus",
+   "ta98": "A05.1.04.102"
+  },
+  "Hyoid bone": {
+   "fma": "FMA:52749",
+   "name": "Hyoid bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os hyoideum",
+   "ta98": "A02.1.16.001"
+  },
+  "Hypoglossal nerve (XII)": {
+   "fma": "FMA:50871",
+   "name": "Hypoglossal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus hypoglossus [XII]",
+   "ta98": "A14.2.01.191",
+   "latin_alt": [
+    "Nerve XII",
+    "Nervi hypoglossalis",
+    "Nervus hypoglossus"
+   ]
+  },
+  "Hypothalamus": {
+   "fma": "FMA:62008",
+   "name": "Hypothalamus",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Incus": {
+   "fma": "FMA:52752",
+   "name": "Incus",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Inferior alveolar artery": {
+   "fma": "FMA:49695",
+   "name": "Inferior alveolar artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria alveolaris inferior",
+   "ta98": "A12.2.05.056"
+  },
+  "Inferior alveolar nerve": {
+   "fma": "FMA:53243",
+   "name": "Inferior alveolar nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus alveolaris inferior",
+   "ta98": "A14.2.01.089"
+  },
+  "Inferior colliculus": {
+   "fma": "FMA:62404",
+   "name": "Inferior colliculus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Colliculus inferior",
+   "ta98": "A14.1.06.014",
+   "latin_alt": [
+    "Colliculus caudalis",
+    "Corpus bigeminalis caudalis",
+    "Corpus bigeminum posterioris",
+    "Corpus quadrigeminum inferius",
+    "Testes"
+   ]
+  },
+  "Inferior deep lateral cervical nodes": {
+   "fma": "FMA:71735",
+   "name": "Set of inferior deep lateral cervical lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi cervicales laterales profundi inferiores",
+   "ta98": "A13.3.00.032",
+   "latin_alt": [
+    "Nodi lymphoidei cervicales laterales profundi inferiores"
+   ]
+  },
+  "Inferior head of lateral pterygoid muscle": {
+   "fma": "FMA:49021",
+   "name": "Lower head of lateral pterygoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Caput inferius musculus pterygoidei lateralis",
+   "ta98": "A04.1.04.008"
+  },
+  "Inferior labial artery": {
+   "fma": "FMA:49567",
+   "name": "Inferior labial artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ramus labialis inferior (Arteria facialis)",
+   "ta98": "A12.2.05.025"
+  },
+  "Inferior labial veins": {
+   "fma": "FMA:70848",
+   "name": "Set of inferior labial veins",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venae labiales inferiores",
+   "ta98": "A12.3.05.026"
+  },
+  "Inferior nasal concha bone": {
+   "fma": "FMA:54736",
+   "name": "Inferior nasal concha",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Concha nasalis inferior",
+   "ta98": "A02.1.08.001",
+   "latin_alt": [
+    "Concha nasi inferior"
+   ]
+  },
+  "Inferior oblique muscle": {
+   "fma": "FMA:49040",
+   "name": "Inferior oblique",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus obliquus inferior bulbi",
+   "ta98": "A15.2.07.019",
+   "latin_alt": [
+    "Musculus obliquus inferior"
+   ]
+  },
+  "Inferior ophthalmic vein": {
+   "fma": "FMA:51247",
+   "name": "Inferior ophthalmic vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena ophthalmica inferior",
+   "ta98": "A12.3.06.117"
+  },
+  "Inferior parathyroid gland": {
+   "fma": "FMA:55559",
+   "name": "Inferior parathyroid gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula parathyroidea inferior",
+   "ta98": "A11.4.00.003"
+  },
+  "Inferior petrosal sinus": {
+   "fma": "FMA:50770",
+   "name": "Inferior petrosal sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus petrosus inferior",
+   "ta98": "A12.3.05.113"
+  },
+  "Inferior pharyngeal constrictor": {
+   "fma": "FMA:46623",
+   "name": "Inferior pharyngeal constrictor",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus constrictor pharyngis inferior",
+   "ta98": "A05.3.01.111"
+  },
+  "Inferior rectus muscle": {
+   "fma": "FMA:49036",
+   "name": "Inferior rectus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus rectus inferior",
+   "ta98": "A15.2.07.011"
+  },
+  "Inferior sagittal sinus": {
+   "fma": "FMA:50768",
+   "name": "Inferior sagittal sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus sagittalis inferior",
+   "ta98": "A12.3.05.111"
+  },
+  "Inferior salivatory nucleus": {
+   "fma": "FMA:72601",
+   "name": "Inferior salivatory nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus salivatorius inferior",
+   "ta98": "A14.1.04.255",
+   "latin_alt": [
+    "Nucleus salivarius inferior",
+    "Nucleus salivatorius caudalis",
+    "Nucleus salivatorius inferior nervi glossopharyngei"
+   ]
+  },
+  "Inferior semilunar lobule": {
+   "fma": "FMA:72525",
+   "name": "Inferior semilunar lobule",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobulus semilunaris inferior cerebelli",
+   "ta98": "A14.1.07.210",
+   "latin_alt": [
+    "Crus 2",
+    "Crus II",
+    "Crus II of cerebellum",
+    "Crus secundum lobuli ansiformis cerebelli [H VII A",
+    "Lobulus posterior inferior",
+    "Lobulus semilunaris caudalis",
+    "Lobulus semilunaris inferior"
+   ]
+  },
+  "Inferior tarsus": {
+   "fma": "FMA:59088",
+   "name": "Tarsal plate of lower eyelid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Tarsus inferior",
+   "ta98": "A15.2.07.039"
+  },
+  "Inferior thyroid artery": {
+   "fma": "FMA:10662",
+   "name": "Inferior thyroid artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria thyroidea inferior",
+   "ta98": "A12.2.08.043"
+  },
+  "Inferior trunk of brachial plexus": {
+   "fma": "FMA:65217",
+   "name": "Inferior trunk of brachial nerve plexus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Truncus inferior (plexus brachialis)",
+   "ta98": "A14.2.03.006",
+   "latin_alt": [
+    "Truncus inferior plexus brachialis"
+   ]
+  },
+  "Infra-auricular nodes": {
+   "fma": "FMA:71716",
+   "name": "Set of infra-auricular lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi lymphoidei infraauriculares",
+   "ta98": "A13.3.00.007",
+   "latin_alt": [
+    "Nodi infraauriculares"
+   ]
+  },
+  "Infra-orbital artery": {
+   "fma": "FMA:49767",
+   "name": "Infra-orbital artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteriae infraorbitalis",
+   "ta98": "A12.2.05.078"
+  },
+  "Infraclavicular nodes": {
+   "fma": "FMA:71752",
+   "name": "Set of infraclavicular lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi lymphoidei infraclaviculares",
+   "ta98": "A13.3.01.009",
+   "latin_alt": [
+    "Nodi infraclaviculares"
+   ]
+  },
+  "Interclavicular ligament": {
+   "fma": "FMA:26013",
+   "name": "Interclavicular ligament",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Internal carotid artery": {
+   "fma": "FMA:3947",
+   "name": "Internal carotid artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria carotis interna",
+   "ta98": "A12.2.06.001"
+  },
+  "Internal jugular vein": {
+   "fma": "FMA:4724",
+   "name": "Internal jugular vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena jugularis interna",
+   "ta98": "A12.3.05.001"
+  },
+  "Interpeduncular fossa": {
+   "fma": "FMA:83740",
+   "name": "Interpeduncular fossa",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Fossa interpeduncularis",
+   "ta98": "A14.1.06.001",
+   "latin_alt": [
+    "Fossa intercruralis",
+    "Recessus posterior prepontinus trigoni interpeduncularis",
+    "Recessus prepontinus fossae intercruralis"
+   ]
+  },
+  "Interspinales thoracis muscles": {
+   "fma": "FMA:71308",
+   "name": "Set of interspinales thoracis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculi interspinales thoracis",
+   "ta98": "A04.3.02.303"
+  },
+  "Iris": {
+   "fma": "FMA:58235",
+   "name": "Iris",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Jugulodigastric node": {
+   "fma": "FMA:61240",
+   "name": "Jugulodigastric lymph node",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodus jugulodigastricus",
+   "ta98": "A13.3.00.029",
+   "latin_alt": [
+    "Nodus lymphoideus jugulodigastricus"
+   ]
+  },
+  "Lacrimal artery": {
+   "fma": "FMA:49927",
+   "name": "Lacrimal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria lacrimalis",
+   "ta98": "A12.2.06.027"
+  },
+  "Lacrimal bone": {
+   "fma": "FMA:52741",
+   "name": "Lacrimal bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os lacrimale",
+   "ta98": "A02.1.09.001"
+  },
+  "Lacrimal canaliculus": {
+   "fma": "FMA:58245",
+   "name": "Lacrimal canaliculus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Canaliculus lacrimalis",
+   "ta98": "A15.2.07.066"
+  },
+  "Lacrimal gland": {
+   "fma": "FMA:59101",
+   "name": "Lacrimal gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula lacrimalis",
+   "ta98": "A15.2.07.057"
+  },
+  "Lacrimal sac": {
+   "fma": "FMA:20289",
+   "name": "Lacrimal sac",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Laryngopharynx": {
+   "fma": "FMA:54880",
+   "name": "Laryngopharynx",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars laryngea pharyngis",
+   "ta98": "A05.3.01.023"
+  },
+  "Lateral crico-arytenoid muscle": {
+   "fma": "FMA:46579",
+   "name": "Lateral crico-arytenoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus cricoarytenoideus lateralis",
+   "ta98": "A06.2.08.006"
+  },
+  "Lateral frontobasal artery": {
+   "fma": "FMA:50442",
+   "name": "Lateral frontobasal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria orbitofrontalis lateralis",
+   "ta98": "A12.2.07.062",
+   "latin_alt": [
+    "Arteria frontobasalis lateralis"
+   ]
+  },
+  "Lateral geniculate body": {
+   "fma": "FMA:62209",
+   "name": "Lateral geniculate body",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Corpus geniculatum laterale",
+   "ta98": "A14.1.08.302",
+   "latin_alt": [
+    "Corpus geniculatus lateralis",
+    "Nucleus corporis geniculati lateralis",
+    "Nucleus geniculatus lateralis"
+   ]
+  },
+  "Lateral occipital artery": {
+   "fma": "FMA:50633",
+   "name": "Lateral occipital artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Segmentum P3 (Arteria cerebri posterior)",
+   "ta98": "A12.2.07.094",
+   "latin_alt": [
+    "Arteria occipitalis lateralis"
+   ]
+  },
+  "Lateral rectus muscle": {
+   "fma": "FMA:49038",
+   "name": "Lateral rectus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus rectus lateralis",
+   "ta98": "A15.2.07.013"
+  },
+  "Lateral temporomandibular ligament": {
+   "fma": "FMA:57071",
+   "name": "Lateral ligament of temporomandibular joint",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum laterale articulationis temporomandibularis",
+   "ta98": "A03.1.07.003"
+  },
+  "Lateral thyrohyoid ligament": {
+   "fma": "FMA:55139",
+   "name": "Lateral thyrohyoid ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum thyrohyoideum laterale",
+   "ta98": "A06.2.02.017"
+  },
+  "Lateral ventricle": {
+   "fma": "FMA:78448",
+   "name": "Lateral ventricle",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Left common carotid artery": {
+   "fma": "FMA:4058",
+   "name": "Left common carotid artery",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Left subclavian artery": {
+   "fma": "FMA:4694",
+   "name": "Left subclavian artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria subclavia (sinistra)"
+  },
+  "Left subclavian vein": {
+   "fma": "FMA:4763",
+   "name": "Left subclavian vein",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Lens": {
+   "fma": "FMA:58241",
+   "name": "Lens",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Lentiform nucleus": {
+   "fma": "FMA:77615",
+   "name": "Lentiform nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus lentiformis",
+   "ta98": "A14.1.09.506"
+  },
+  "Levator anguli oris": {
+   "fma": "FMA:46822",
+   "name": "Levator anguli oris",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus levator anguli oris",
+   "ta98": "A04.1.03.034"
+  },
+  "Levator labii superioris": {
+   "fma": "FMA:46805",
+   "name": "Levator labii superioris",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus levator labii superioris",
+   "ta98": "A04.1.03.031"
+  },
+  "Levator palpebrae superioris": {
+   "fma": "FMA:49041",
+   "name": "Levator palpebrae superioris",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus levator palpebrae superioris",
+   "ta98": "A15.2.07.020"
+  },
+  "Levator scapulae": {
+   "fma": "FMA:32519",
+   "name": "Levator scapulae",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus levator scapulae",
+   "ta98": "A04.3.01.009"
+  },
+  "Lingual nerve": {
+   "fma": "FMA:53218",
+   "name": "Lingual nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus lingualis",
+   "ta98": "A14.2.01.081"
+  },
+  "Lingual vein": {
+   "fma": "FMA:14326",
+   "name": "Lingual vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena lingualis",
+   "ta98": "A12.3.05.009"
+  },
+  "Long posterior ciliary arteries": {
+   "fma": "FMA:70778",
+   "name": "Set of long posterior ciliary arteries",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteriae ciliares posteriores longae",
+   "ta98": "A12.2.06.032"
+  },
+  "Longissimus capitis muscle": {
+   "fma": "FMA:22714",
+   "name": "Longissimus capitis",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Longus capitis muscle": {
+   "fma": "FMA:46308",
+   "name": "Longus capitis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus longus capitis",
+   "ta98": "A04.2.01.003"
+  },
+  "Longus colli muscle": {
+   "fma": "FMA:13370",
+   "name": "Longus colli",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus longus colli",
+   "ta98": "A04.2.01.002",
+   "latin_alt": [
+    "Musculus longus cervicis"
+   ]
+  },
+  "Major alar cartilage": {
+   "fma": "FMA:59504",
+   "name": "Major alar cartilage",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Malleus": {
+   "fma": "FMA:52753",
+   "name": "Malleus",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Mamillary body": {
+   "fma": "FMA:74877",
+   "name": "Mammillary body",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Corpus mammillare",
+   "ta98": "A14.1.08.402",
+   "latin_alt": [
+    "Corpus mamillare",
+    "Corpus mamillaris"
+   ]
+  },
+  "Mandible": {
+   "fma": "FMA:52748",
+   "name": "Mandible",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Mandibula",
+   "ta98": "A02.1.15.001"
+  },
+  "Mandibular node": {
+   "fma": "FMA:61227",
+   "name": "Mandibular lymph node",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodus mandibularis",
+   "ta98": "A13.3.00.013",
+   "latin_alt": [
+    "Nodus lymphoideus mandibularis"
+   ]
+  },
+  "Masseteric fascia": {
+   "fma": "FMA:76861",
+   "name": "Masseteric fascia",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Fascia masseterica",
+   "ta98": "A04.1.04.011"
+  },
+  "Mastoid nodes": {
+   "fma": "FMA:71712",
+   "name": "Set of mastoid lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi mastoidei",
+   "ta98": "A13.3.00.003",
+   "latin_alt": [
+    "Nodi lymphoidei mastoidei"
+   ]
+  },
+  "Maxilla": {
+   "fma": "FMA:9711",
+   "name": "Maxilla",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Maxillary artery": {
+   "fma": "FMA:49675",
+   "name": "Maxillary artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria maxillaris",
+   "ta98": "A12.2.05.053"
+  },
+  "Maxillary nerve": {
+   "fma": "FMA:52724",
+   "name": "Maxillary nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus maxillaris [V2]",
+   "ta98": "A14.2.01.037",
+   "latin_alt": [
+    "Nervus maxillaris [Vb]"
+   ]
+  },
+  "Maxillary veins": {
+   "fma": "FMA:70850",
+   "name": "Set of maxillary veins",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venae maxillares",
+   "ta98": "A12.3.05.035"
+  },
+  "Medial geniculate body": {
+   "fma": "FMA:62211",
+   "name": "Medial geniculate body",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nuclei corporis geniculati medialis",
+   "ta98": "A14.1.08.808",
+   "latin_alt": [
+    "Corpus geniculatum mediale",
+    "Corpus geniculatus medialis",
+    "Nucleus corporis geniculati medialis",
+    "Nucleus geniculatus medialis"
+   ]
+  },
+  "Medial occipital artery": {
+   "fma": "FMA:50638",
+   "name": "Medial occipital artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Segmentum P4 (Arteria cerebri posterioris)",
+   "ta98": "A12.2.07.098",
+   "latin_alt": [
+    "Arteria occipitalis medialis"
+   ]
+  },
+  "Medial pterygoid muscle": {
+   "fma": "FMA:49011",
+   "name": "Medial pterygoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus pterygoideus medialis",
+   "ta98": "A04.1.04.009"
+  },
+  "Medial rectus muscle": {
+   "fma": "FMA:49037",
+   "name": "Medial rectus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus rectus medialis",
+   "ta98": "A15.2.07.012"
+  },
+  "Median cricothyroid ligament": {
+   "fma": "FMA:55237",
+   "name": "Median cricothyroid ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum cricothyroideum medianum",
+   "ta98": "A06.2.03.009"
+  },
+  "Median thyrohyoid ligament": {
+   "fma": "FMA:55138",
+   "name": "Median thyrohyoid ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum thyrohyoideum medianum",
+   "ta98": "A06.2.02.014"
+  },
+  "Medulla oblongata": {
+   "fma": "FMA:62004",
+   "name": "Medulla oblongata",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Bulbus",
+   "ta98": "A14.1.03.003",
+   "latin_alt": [
+    "Myelencephalon"
+   ]
+  },
+  "Meningeal branch of maxillary nerve": {
+   "fma": "FMA:52728",
+   "name": "Middle meningeal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ramus meningeus nervus maxillaris",
+   "ta98": "A14.2.01.038"
+  },
+  "Mental branch of inferior alveolar artery": {
+   "fma": "FMA:49701",
+   "name": "Mental artery",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Mental nerve": {
+   "fma": "FMA:53250",
+   "name": "Mental nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus mentalis",
+   "ta98": "A14.2.01.094"
+  },
+  "Mentalis muscle": {
+   "fma": "FMA:46825",
+   "name": "Mentalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus mentalis",
+   "ta98": "A04.1.03.037"
+  },
+  "Midbrain": {
+   "fma": "FMA:61993",
+   "name": "Midbrain",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Mesencephalon",
+   "ta98": "A14.1.03.005"
+  },
+  "Middle cerebral artery (M1-segment)": {
+   "fma": "FMA:50079",
+   "name": "Middle cerebral artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria cerebri media",
+   "ta98": "A12.2.07.046"
+  },
+  "Middle cerebral artery (M3 segment)": {
+   "fma": "FMA:50079",
+   "name": "Middle cerebral artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria cerebri media",
+   "ta98": "A12.2.07.046"
+  },
+  "Middle cerebral artery (M3-segment)": {
+   "fma": "FMA:50079",
+   "name": "Middle cerebral artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria cerebri media",
+   "ta98": "A12.2.07.046"
+  },
+  "Middle meningeal artery": {
+   "fma": "FMA:49711",
+   "name": "Middle meningeal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria meningea media",
+   "ta98": "A12.2.05.061"
+  },
+  "Middle pharyngeal constrictor": {
+   "fma": "FMA:46622",
+   "name": "Middle pharyngeal constrictor",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus constrictor pharyngis medius",
+   "ta98": "A05.3.01.108"
+  },
+  "Middle trunk of brachial plexus": {
+   "fma": "FMA:65218",
+   "name": "Middle trunk of brachial nerve plexus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Tuncus medius (Plexus brachialis)",
+   "ta98": "A14.2.03.005",
+   "latin_alt": [
+    "Truncus medius plexus brachialis"
+   ]
+  },
+  "Motor nucleus of facial nerve": {
+   "fma": "FMA:54582",
+   "name": "Motor nucleus of facial nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus nervi facialis",
+   "ta98": "A14.1.05.412",
+   "latin_alt": [
+    "Nucleus facialis"
+   ]
+  },
+  "Motor root of trigeminal nerve": {
+   "fma": "FMA:52612",
+   "name": "Motor root of trigeminal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Radix motoria nervus trigemini",
+   "ta98": "A14.2.01.015",
+   "latin_alt": [
+    "Nervus trigemini radix motoria",
+    "Nervus trigeminus, radix motoria",
+    "Nervus trigeminus, radix motorius",
+    "Portio minor nervi trigemini",
+    "Portio minor of trigeminal nerve"
+   ]
+  },
+  "Mylohyoid branch of inferior alveolar artery": {
+   "fma": "FMA:49702",
+   "name": "Mylohyoid artery",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Mylohyoid muscle": {
+   "fma": "FMA:46320",
+   "name": "Mylohyoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus mylohyoideus",
+   "ta98": "A04.2.03.006"
+  },
+  "Nasal bone": {
+   "fma": "FMA:52745",
+   "name": "Nasal bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os nasale",
+   "ta98": "A02.1.10.001"
+  },
+  "Nasalis muscle": {
+   "fma": "FMA:46770",
+   "name": "Nasalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus nasalis",
+   "ta98": "A04.1.03.009"
+  },
+  "Nasolabial node": {
+   "fma": "FMA:61225",
+   "name": "Nasolabial lymph node",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodus nasolabialis",
+   "ta98": "A13.3.00.011",
+   "latin_alt": [
+    "Nodus lymphoideus nasolabialis"
+   ]
+  },
+  "Nasolacrimal duct": {
+   "fma": "FMA:9703",
+   "name": "Nasolacrimal duct",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Nasopharynx": {
+   "fma": "FMA:54878",
+   "name": "Nasopharynx",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars nasalis pharyngis",
+   "ta98": "A05.3.01.003"
+  },
+  "Nerve to mylohyoid muscle": {
+   "fma": "FMA:53247",
+   "name": "Mylohyoid nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus mylohyoideus",
+   "ta98": "A14.2.01.090"
+  },
+  "Neurohypophysis": {
+   "fma": "FMA:74628",
+   "name": "Neurohypophysis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lobus nervosus neurohypophysis",
+   "ta98": "A11.1.00.008",
+   "latin_alt": [
+    "Lobus posterior (Glandula pituitaria)",
+    "Lobus posterior hypophysis"
+   ]
+  },
+  "Nuchal ligament": {
+   "fma": "FMA:13427",
+   "name": "Ligamentum nuchae",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Nucleus ambiguus": {
+   "fma": "FMA:54588",
+   "name": "Nucleus ambiguus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus innominatus"
+  },
+  "Nucleus of abducens nerve": {
+   "fma": "FMA:54504",
+   "name": "Abducens nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus nervi abducentis",
+   "ta98": "A14.1.05.411",
+   "latin_alt": [
+    "Nucleus abducens"
+   ]
+  },
+  "Nucleus of accessory nerve": {
+   "fma": "FMA:83965",
+   "name": "Nucleus of accessory nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus nervi accessorii",
+   "ta98": "A14.1.02.112"
+  },
+  "Nucleus of hypoglossal nerve": {
+   "fma": "FMA:54505",
+   "name": "Hypoglossal nerve nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus nervi hypoglossi",
+   "ta98": "A14.1.04.227"
+  },
+  "Nucleus of oculomotor nerve": {
+   "fma": "FMA:54510",
+   "name": "Oculomotor nuclear complex",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus nervi oculomotorii",
+   "ta98": "A14.1.06.302",
+   "latin_alt": [
+    "Nucleus oculomotorius"
+   ]
+  },
+  "Nucleus of trochlear nerve": {
+   "fma": "FMA:54518",
+   "name": "Trochlear nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus nervi trochlearis",
+   "ta98": "A14.1.06.319"
+  },
+  "Oblique part of cricothyroid muscle": {
+   "fma": "FMA:46610",
+   "name": "Oblique part of cricothyroid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars obliqua musculus cricothyroidei",
+   "ta98": "A06.2.08.003"
+  },
+  "Occipital artery": {
+   "fma": "FMA:49586",
+   "name": "Occipital artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria occipitalis",
+   "ta98": "A12.2.05.030"
+  },
+  "Occipital bone": {
+   "fma": "FMA:52735",
+   "name": "Occipital bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os occipitale",
+   "ta98": "A02.1.04.001"
+  },
+  "Occipital nodes": {
+   "fma": "FMA:71711",
+   "name": "Set of occipital lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi lymphoidei occipitales",
+   "ta98": "A13.3.00.002",
+   "latin_alt": [
+    "Nodi occipitales"
+   ]
+  },
+  "Occipital sinus": {
+   "fma": "FMA:50781",
+   "name": "Occipital sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus occipitalis",
+   "ta98": "A12.3.05.105"
+  },
+  "Occipital vein": {
+   "fma": "FMA:50802",
+   "name": "Occipital vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena occipitalis",
+   "ta98": "A12.3.04.013"
+  },
+  "Occipitalis muscle": {
+   "fma": "FMA:46758",
+   "name": "Occipitalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venter transversa musculi occipitofrontalis occipitalis",
+   "ta98": "A04.1.03.005"
+  },
+  "Oculomotor nerve (III)": {
+   "fma": "FMA:50864",
+   "name": "Oculomotor nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus oculomotorius [III]",
+   "ta98": "A14.2.01.007",
+   "latin_alt": [
+    "Nerve III",
+    "Nervus oculomotorius"
+   ]
+  },
+  "Olfactory nerve (I)": {
+   "fma": "FMA:46787",
+   "name": "Olfactory nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus olfactorius [I]",
+   "ta98": "A14.2.01.004",
+   "latin_alt": [
+    "Nerve I",
+    "Nervus olfactorius"
+   ]
+  },
+  "Omohyoid muscle": {
+   "fma": "FMA:13342",
+   "name": "Omohyoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus omohyoideus",
+   "ta98": "A04.2.04.003"
+  },
+  "Ophthalmic artery": {
+   "fma": "FMA:49868",
+   "name": "Ophthalmic artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria ophthalmica",
+   "ta98": "A12.2.06.016"
+  },
+  "Ophthalmic nerve": {
+   "fma": "FMA:52621",
+   "name": "Ophthalmic nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus ophthalmicus [V1]",
+   "ta98": "A14.2.01.016",
+   "latin_alt": [
+    "Nervus ophthalmicus [Va]"
+   ]
+  },
+  "Optic chiasm": {
+   "fma": "FMA:62045",
+   "name": "Optic chiasm",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Chiasma opticum",
+   "ta98": "A14.1.08.403",
+   "latin_alt": [
+    "Chiasma",
+    "Chiasma nervorum opticorum"
+   ]
+  },
+  "Optic nerve (II)": {
+   "fma": "FMA:50863",
+   "name": "Optic nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus opticus [II]",
+   "ta98": "A14.2.01.006",
+   "latin_alt": [
+    "Nerve II",
+    "Nervus opticus"
+   ]
+  },
+  "Optic tract": {
+   "fma": "FMA:62046",
+   "name": "Optic tract",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Tractus opticus",
+   "ta98": "A14.1.08.404"
+  },
+  "Orbicularis oris muscle": {
+   "fma": "FMA:46841",
+   "name": "Orbicularis oris",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus orbicularis oris",
+   "ta98": "A04.1.03.023"
+  },
+  "Orbital part of orbicularis oculi": {
+   "fma": "FMA:46781",
+   "name": "Orbital part of orbicularis oculi",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars orbitalis musculus orbicularis oculi",
+   "ta98": "A04.1.03.017"
+  },
+  "Oropharynx": {
+   "fma": "FMA:54879",
+   "name": "Oropharynx",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars oralis pharyngis",
+   "ta98": "A05.3.01.019"
+  },
+  "Palatine bone": {
+   "fma": "FMA:52746",
+   "name": "Palatine bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os palatinum",
+   "ta98": "A02.1.13.001"
+  },
+  "Palatine tonsil": {
+   "fma": "FMA:9610",
+   "name": "Palatine tonsil",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Palatopharyngeus muscle": {
+   "fma": "FMA:46666",
+   "name": "Palatopharyngeus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus palatopharyngeus",
+   "ta98": "A05.2.01.105"
+  },
+  "Palpebral part of orbicularis oculi": {
+   "fma": "FMA:46784",
+   "name": "Palpebral part of orbicularis oculi",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars palpebralis musculus orbicularis oculi",
+   "ta98": "A04.1.03.014"
+  },
+  "Parietal bone": {
+   "fma": "FMA:9613",
+   "name": "Parietal bone",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Parotid duct": {
+   "fma": "FMA:10420",
+   "name": "Parotid duct",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ductus parotideus",
+   "ta98": "A05.1.02.007"
+  },
+  "Parotid gland": {
+   "fma": "FMA:59790",
+   "name": "Parotid gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula parotidea",
+   "ta98": "A05.1.02.003"
+  },
+  "Peduncle of flocculus": {
+   "fma": "FMA:72543",
+   "name": "Peduncle of flocculus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pedunculus flocculi",
+   "ta98": "A14.1.07.303",
+   "latin_alt": [
+    "Pedunculus floccularis"
+   ]
+  },
+  "Pericallosal artery": {
+   "fma": "FMA:50337",
+   "name": "Pericallosal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria pericallosa",
+   "ta98": "A12.2.07.043"
+  },
+  "Pineal gland": {
+   "fma": "FMA:62033",
+   "name": "Pineal body",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Corpus pineale",
+   "ta98": "A11.2.00.001",
+   "latin_alt": [
+    "Conarium",
+    "Epiphysis cerebri",
+    "Glandula pinealis"
+   ]
+  },
+  "Platysma": {
+   "fma": "FMA:45738",
+   "name": "Platysma",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Pons": {
+   "fma": "FMA:67943",
+   "name": "Pons",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pons Varolii"
+  },
+  "Posterior auricular vein": {
+   "fma": "FMA:50851",
+   "name": "Posterior auricular vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena auricularis posterior",
+   "ta98": "A12.3.05.046"
+  },
+  "Posterior belly of digastric muscle": {
+   "fma": "FMA:46303",
+   "name": "Posterior belly of digastric",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venter posterior musculus digastrici",
+   "ta98": "A04.2.03.004"
+  },
+  "Posterior cerebral artery": {
+   "fma": "FMA:50583",
+   "name": "Posterior cerebral artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria cerebri posterior",
+   "ta98": "A12.2.07.082"
+  },
+  "Posterior cochlear nucleus": {
+   "fma": "FMA:54624",
+   "name": "Posterior cochlear nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus cochlearis posterior",
+   "ta98": "A14.1.04.248",
+   "latin_alt": [
+    "Nucleus cochlearis dorsalis"
+   ]
+  },
+  "Posterior commissure": {
+   "fma": "FMA:62072",
+   "name": "Posterior commissure",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Commissura epithalamica",
+   "ta98": "A14.1.08.416",
+   "latin_alt": [
+    "Commissura epithalami",
+    "Commissura posterior"
+   ]
+  },
+  "Posterior communicating artery": {
+   "fma": "FMA:50084",
+   "name": "Posterior communicating artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria communicans posterior",
+   "ta98": "A12.2.06.018"
+  },
+  "Posterior crico-arytenoid muscle": {
+   "fma": "FMA:46576",
+   "name": "Posterior crico-arytenoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus cricoarytenoideus posterior",
+   "ta98": "A06.2.08.004"
+  },
+  "Posterior deep temporal artery": {
+   "fma": "FMA:49746",
+   "name": "Posterior deep temporal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria temporalis profunda posterior",
+   "ta98": "A12.2.05.072"
+  },
+  "Posterior ethmoidal artery": {
+   "fma": "FMA:49989",
+   "name": "Posterior ethmoidal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria ethmoidalis posterior",
+   "ta98": "A12.2.06.043"
+  },
+  "Posterior inferior cerebellar artery": {
+   "fma": "FMA:50518",
+   "name": "Posterior inferior cerebellar artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria inferior posterior cerebelli",
+   "ta98": "A12.2.08.012"
+  },
+  "Posterior intercavernous sinus": {
+   "fma": "FMA:50775",
+   "name": "Posterior intercavernous sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus intercavernosus posterior",
+   "ta98": "A12.3.05.118"
+  },
+  "Posterior nucleus of vagus nerve": {
+   "fma": "FMA:54585",
+   "name": "Dorsal nucleus of vagus nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus dorsalis nervi vagi",
+   "ta98": "A14.1.04.229",
+   "latin_alt": [
+    "Nucleus posterior nervi vagi"
+   ]
+  },
+  "Posterior parietal artery": {
+   "fma": "FMA:50488",
+   "name": "Posterior parietal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria parietalis posterior",
+   "ta98": "A12.2.07.068"
+  },
+  "Posterior quadrangular lobule": {
+   "fma": "FMA:256399",
+   "name": "Posterior quadrangular lobule",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Posterior segment of eyeball": {
+   "fma": "FMA:58868",
+   "name": "Posterior segment of eyeball",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Segmentum posterius bulbi oculi",
+   "ta98": "A15.2.01.010"
+  },
+  "Posterior septal branches of sphenopalatine artery": {
+   "fma": "FMA:71690",
+   "name": "Set of posterior septal branches of sphenopalatine artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Rami septales posteriores (Arteria sphenopalatina)",
+   "ta98": "A12.2.05.090"
+  },
+  "Posterior superior alveolar artery": {
+   "fma": "FMA:49757",
+   "name": "Posterior superior alveolar artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria alveolaris superior posterior",
+   "ta98": "A12.2.05.075"
+  },
+  "Pre-auricular nodes": {
+   "fma": "FMA:228925",
+   "name": "Set of anterior auricular lymph nodes",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Prefrontal artery": {
+   "fma": "FMA:50437",
+   "name": "Prefrontal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria prefrontalis",
+   "ta98": "A12.2.07.063"
+  },
+  "Pretracheal nodes": {
+   "fma": "FMA:71729",
+   "name": "Set of pretracheal lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi pretracheales",
+   "ta98": "A13.3.00.023",
+   "latin_alt": [
+    "Nodi lymphoidei pretracheales"
+   ]
+  },
+  "Procerus muscle": {
+   "fma": "FMA:46769",
+   "name": "Procerus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus procerus",
+   "ta98": "A04.1.03.008"
+  },
+  "Putamen": {
+   "fma": "FMA:61834",
+   "name": "Putamen",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Quadrangular membrane": {
+   "fma": "FMA:55247",
+   "name": "Quadrangular membrane",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Membrana quadrangularis",
+   "ta98": "A06.2.09.022"
+  },
+  "Red nucleus": {
+   "fma": "FMA:62407",
+   "name": "Red nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus ruber",
+   "ta98": "A14.1.06.323",
+   "latin_alt": [
+    "Nucleus rotundus subthalamo-peduncularis",
+    "Nucleus ruber tegmenti (Stilling)"
+   ]
+  },
+  "Retina": {
+   "fma": "FMA:58301",
+   "name": "Retina",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Retromandibular vein": {
+   "fma": "FMA:50928",
+   "name": "Retromandibular vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena retromandibularis",
+   "ta98": "A12.3.05.031"
+  },
+  "Retropharyngeal nodes": {
+   "fma": "FMA:71731",
+   "name": "Set of retropharyngeal lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi lymphoidei retropharyngei",
+   "ta98": "A13.3.00.025",
+   "latin_alt": [
+    "Nodi lymphoidei retropharyngeales",
+    "Nodi retropharyngeales"
+   ]
+  },
+  "Rhomboid minor muscle": {
+   "fma": "FMA:13380",
+   "name": "Rhomboid minor",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus rhomboideus minor",
+   "ta98": "A04.3.01.008"
+  },
+  "Right common carotid artery": {
+   "fma": "FMA:3941",
+   "name": "Right common carotid artery",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Right subclavian artery": {
+   "fma": "FMA:3953",
+   "name": "Right subclavian artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria subclavia dextra"
+  },
+  "Right subclavian vein": {
+   "fma": "FMA:4755",
+   "name": "Right subclavian vein",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Risorius muscle": {
+   "fma": "FMA:46838",
+   "name": "Risorius",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus risorius",
+   "ta98": "A04.1.03.028"
+  },
+  "Scalenus anterior muscle": {
+   "fma": "FMA:13385",
+   "name": "Scalenus anterior",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus scalenus anterior",
+   "ta98": "A04.2.01.004"
+  },
+  "Scalenus medius muscle": {
+   "fma": "FMA:13386",
+   "name": "Scalenus medius",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus scalenus medius",
+   "ta98": "A04.2.01.005"
+  },
+  "Scalenus posterior muscle": {
+   "fma": "FMA:13387",
+   "name": "Scalenus posterior",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus scalenus posterior",
+   "ta98": "A04.2.01.006"
+  },
+  "Sclera": {
+   "fma": "FMA:58269",
+   "name": "Sclera",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Sensory root of trigeminal nerve": {
+   "fma": "FMA:52611",
+   "name": "Sensory root of trigeminal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Radix sensoria nervus trigemini",
+   "ta98": "A14.2.01.013"
+  },
+  "Septal nuclei": {
+   "fma": "FMA:61845",
+   "name": "Septal nuclear complex",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nuclei septaeis"
+  },
+  "Septum pellucidum": {
+   "fma": "FMA:61844",
+   "name": "Septum pellucidum",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Septum gliosum",
+   "latin_alt": [
+    "Septum lucidum"
+   ]
+  },
+  "Serratus posterior superior muscle": {
+   "fma": "FMA:13401",
+   "name": "Serratus posterior superior",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus serratus posterior superior",
+   "ta98": "A04.3.01.011"
+  },
+  "Short posterior ciliary arteries": {
+   "fma": "FMA:70777",
+   "name": "Set of short posterior ciliary arteries",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteriae ciliares posteriores breves",
+   "ta98": "A12.2.06.031"
+  },
+  "Sigmoid sinus": {
+   "fma": "FMA:50782",
+   "name": "Sigmoid sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus sigmoideus",
+   "ta98": "A12.3.05.108"
+  },
+  "Soft palate": {
+   "fma": "FMA:55021",
+   "name": "Soft palate",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Velum palatinum",
+   "ta98": "A05.1.01.104",
+   "latin_alt": [
+    "Palatum molle"
+   ]
+  },
+  "Sphenoid bone": {
+   "fma": "FMA:52736",
+   "name": "Sphenoid bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os sphenoidale",
+   "ta98": "A02.1.05.001"
+  },
+  "Sphenomandibular ligament": {
+   "fma": "FMA:57077",
+   "name": "Sphenomandibular ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum sphenomandibulare",
+   "ta98": "A03.1.07.007"
+  },
+  "Spinalis capitis muscle": {
+   "fma": "FMA:22775",
+   "name": "Spinalis capitis",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Splenius capitis muscle": {
+   "fma": "FMA:22653",
+   "name": "Splenius capitis",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Stapes": {
+   "fma": "FMA:52751",
+   "name": "Stapes",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Sternocleidomastoid muscle": {
+   "fma": "FMA:13407",
+   "name": "Sternocleidomastoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus sternocleidomastoideus",
+   "ta98": "A04.2.01.008"
+  },
+  "Sternohyoid muscle": {
+   "fma": "FMA:13341",
+   "name": "Sternohyoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus sternohyoideus",
+   "ta98": "A04.2.04.002"
+  },
+  "Sternothyroid muscle": {
+   "fma": "FMA:13343",
+   "name": "Sternothyroid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus sternothyroideus",
+   "ta98": "A04.2.04.006"
+  },
+  "Straight part of cricothyroid muscle": {
+   "fma": "FMA:46609",
+   "name": "Straight part of cricothyroid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars recta musculus cricothyroidei",
+   "ta98": "A06.2.08.002"
+  },
+  "Straight sinus": {
+   "fma": "FMA:50769",
+   "name": "Straight sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus rectus",
+   "ta98": "A12.3.05.112"
+  },
+  "Stria terminalis": {
+   "fma": "FMA:61974",
+   "name": "Stria terminalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Fibrae striae terminalis",
+   "ta98": "A14.1.08.948",
+   "latin_alt": [
+    "Stria semicircularis"
+   ]
+  },
+  "Stylohyoid ligament": {
+   "fma": "FMA:72308",
+   "name": "Stylohyoid ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum stylohyoideum",
+   "ta98": "A03.1.01.003"
+  },
+  "Stylohyoid muscle": {
+   "fma": "FMA:9625",
+   "name": "Stylohyoid",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Stylomandibular ligament": {
+   "fma": "FMA:57083",
+   "name": "Stylomandibular ligament",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ligamentum stylomandibulare",
+   "ta98": "A03.1.07.008"
+  },
+  "Stylopharyngeus muscle": {
+   "fma": "FMA:46664",
+   "name": "Stylopharyngeus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus stylopharyngeus",
+   "ta98": "A05.3.01.114"
+  },
+  "Subclavian nerve": {
+   "fma": "FMA:65280",
+   "name": "Subclavian nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus subclavius",
+   "ta98": "A14.2.03.013"
+  },
+  "Sublingual gland": {
+   "fma": "FMA:59791",
+   "name": "Sublingual gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula sublingualis",
+   "ta98": "A05.1.02.008"
+  },
+  "Submandibular duct": {
+   "fma": "FMA:86266",
+   "name": "Submandibular duct",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Submandibular gland": {
+   "fma": "FMA:55093",
+   "name": "Submandibular gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula submandibularis",
+   "ta98": "A05.1.02.011"
+  },
+  "Submandibular nodes": {
+   "fma": "FMA:71721",
+   "name": "Set of submandibular lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi submandibulares",
+   "ta98": "A13.3.00.016",
+   "latin_alt": [
+    "Nodi lymphoidei submandibulares"
+   ]
+  },
+  "Submental artery": {
+   "fma": "FMA:49561",
+   "name": "Submental artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria submentalis",
+   "ta98": "A12.2.05.023"
+  },
+  "Submental nodes": {
+   "fma": "FMA:71720",
+   "name": "Set of submental lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi submentales",
+   "ta98": "A13.3.00.015",
+   "latin_alt": [
+    "Nodi lymphoidei submentales"
+   ]
+  },
+  "Submental vein": {
+   "fma": "FMA:50925",
+   "name": "Submental vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena submentalis",
+   "ta98": "A12.3.05.030"
+  },
+  "Superficial anterior cervical nodes": {
+   "fma": "FMA:71724",
+   "name": "Set of superficial anterior cervical lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi jugulares anteriores",
+   "ta98": "A13.3.00.018",
+   "latin_alt": [
+    "Nodi cervicales anteriores superficiales",
+    "Nodi lymphoidei cervicales anteriores superficiales",
+    "Nodi lymphoidei jugulares anteriores"
+   ]
+  },
+  "Superficial lateral cervical nodes": {
+   "fma": "FMA:71733",
+   "name": "Set of superficial lateral cervical lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi cervicales laterales superficiales",
+   "ta98": "A13.3.00.027",
+   "latin_alt": [
+    "Nodi lymphoidei cervicales laterales superficiales"
+   ]
+  },
+  "Superficial layer of temporal fascia": {
+   "fma": "FMA:76864",
+   "name": "Superficial layer of temporal fascia",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lamina posterior fasciae temporalis superficialis",
+   "ta98": "A04.1.04.014"
+  },
+  "Superficial parotid nodes": {
+   "fma": "FMA:71713",
+   "name": "Set of superficial parotid lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi lymphoidei parotidei superficiales",
+   "ta98": "A13.3.00.004",
+   "latin_alt": [
+    "Nodi parotidei superficiales"
+   ]
+  },
+  "Superficial part of masseter": {
+   "fma": "FMA:49000",
+   "name": "Superficial part of masseter",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars profunda musculus masseterica superficialis",
+   "ta98": "A04.1.04.003"
+  },
+  "Superficial temporal artery": {
+   "fma": "FMA:49650",
+   "name": "Superficial temporal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria temporalis superficialis",
+   "ta98": "A12.2.05.045"
+  },
+  "Superficial temporal veins": {
+   "fma": "FMA:70849",
+   "name": "Set of superficial temporal veins",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Venae temporales superficiales",
+   "ta98": "A12.3.05.032"
+  },
+  "Superior cerebellar artery": {
+   "fma": "FMA:50573",
+   "name": "Superior cerebellar artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria superior cerebelli",
+   "ta98": "A12.2.08.025"
+  },
+  "Superior cerebellar peduncle": {
+   "fma": "FMA:72495",
+   "name": "Superior cerebellar peduncle",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pedunculus cerebellaris superior",
+   "ta98": "A14.1.05.006",
+   "latin_alt": [
+    "Brachium conjunctivum",
+    "Crus cerebello-cerebrale",
+    "Pedunculus cerebellaris rostralis",
+    "Tractus cerebello-rubralis",
+    "Tractus cerebello-tegmentalis mesencephali"
+   ]
+  },
+  "Superior colliculus": {
+   "fma": "FMA:62403",
+   "name": "Superior colliculus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nates",
+   "ta98": "A01.1.00.033",
+   "latin_alt": [
+    "Colliculus bigeminalis oralis",
+    "Colliculus rostralis",
+    "Colliculus superior",
+    "Corpus quadrigeminum superius"
+   ]
+  },
+  "Superior head of lateral pterygoid muscle": {
+   "fma": "FMA:49020",
+   "name": "Upper head of lateral pterygoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Caput superius musculus pterygoidei lateralis",
+   "ta98": "A04.1.04.007"
+  },
+  "Superior labial artery": {
+   "fma": "FMA:49570",
+   "name": "Superior labial artery",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Superior labial vein": {
+   "fma": "FMA:52538",
+   "name": "Superior labial vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena labialis superior",
+   "ta98": "A12.3.05.025"
+  },
+  "Superior oblique muscle": {
+   "fma": "FMA:49039",
+   "name": "Superior oblique",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus obliquus superior bulbi",
+   "ta98": "A15.2.07.016",
+   "latin_alt": [
+    "Musculus obliquus superior"
+   ]
+  },
+  "Superior ophthalmic vein": {
+   "fma": "FMA:51246",
+   "name": "Superior ophthalmic vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena ophthalmica superior",
+   "ta98": "A12.3.06.102"
+  },
+  "Superior parathyroid gland": {
+   "fma": "FMA:55558",
+   "name": "Superior parathyroid gland",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Glandula parathyroidea superior",
+   "ta98": "A11.4.00.002"
+  },
+  "Superior petrosal sinus": {
+   "fma": "FMA:50771",
+   "name": "Superior petrosal sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus petrosus superior",
+   "ta98": "A12.3.05.115"
+  },
+  "Superior pharyngeal constrictor": {
+   "fma": "FMA:46621",
+   "name": "Superior pharyngeal constrictor",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus constrictor pharyngis superior",
+   "ta98": "A05.3.01.103"
+  },
+  "Superior rectus muscle": {
+   "fma": "FMA:49035",
+   "name": "Superior rectus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus rectus superior",
+   "ta98": "A15.2.07.010"
+  },
+  "Superior sagittal sinus": {
+   "fma": "FMA:50767",
+   "name": "Superior sagittal sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus sagittalis superior",
+   "ta98": "A12.3.05.109"
+  },
+  "Superior salivatory nucleus": {
+   "fma": "FMA:72482",
+   "name": "Superior salivatory nucleus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nucleus salivatorius superior",
+   "ta98": "A14.1.05.413",
+   "latin_alt": [
+    "Nucleus salivarius superior",
+    "Nucleus salivatorius rostralis"
+   ]
+  },
+  "Superior semilunar lobule": {
+   "fma": "FMA:72524",
+   "name": "Superior semilunar lobule",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Crus primum lobuli ansiformis cerebelli [H VII A]",
+   "ta98": "A14.1.07.208",
+   "latin_alt": [
+    "Crus I",
+    "Crus I (cerebelli)",
+    "Crus I of cerebellum",
+    "Lobulus posterior superior",
+    "Lobulus semilunaris rostralis",
+    "Lobulus semilunaris superior",
+    "Lobulus semilunaris superior cerebelli"
+   ]
+  },
+  "Superior tarsus": {
+   "fma": "FMA:59087",
+   "name": "Tarsal plate of upper eyelid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Tarsus superior",
+   "ta98": "A15.2.07.038"
+  },
+  "Superior thyroid vein": {
+   "fma": "FMA:14323",
+   "name": "Superior thyroid vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena thyroidea superior",
+   "ta98": "A12.3.05.014"
+  },
+  "Superior trunk of brachial plexus": {
+   "fma": "FMA:65216",
+   "name": "Superior trunk of brachial nerve plexus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Truncus superior plexus brachialis",
+   "ta98": "A14.2.03.004",
+   "latin_alt": [
+    "Truncus superior (Plexus brachialis)"
+   ]
+  },
+  "Supra-orbital artery": {
+   "fma": "FMA:49973",
+   "name": "Supra-orbital artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria supraorbitalis",
+   "ta98": "A12.2.06.037"
+  },
+  "Supratrochlear artery": {
+   "fma": "FMA:50025",
+   "name": "Supratrochlear artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria supratrochlearis",
+   "ta98": "A12.2.06.048"
+  },
+  "Supreme intercostal artery": {
+   "fma": "FMA:76998",
+   "name": "Superior intercostal artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria intercostalis suprema",
+   "ta98": "A12.2.08.061"
+  },
+  "Temporal bone": {
+   "fma": "FMA:52737",
+   "name": "Temporal bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os temporale",
+   "ta98": "A02.1.06.001"
+  },
+  "Temporalis muscle": {
+   "fma": "FMA:49006",
+   "name": "Temporalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus temporalis",
+   "ta98": "A04.1.04.005"
+  },
+  "Temporoparietalis muscle": {
+   "fma": "FMA:46753",
+   "name": "Temporoparietalis",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus temporoparietalis",
+   "ta98": "A04.1.03.006"
+  },
+  "Tentorium cerebelli": {
+   "fma": "FMA:83966",
+   "name": "Tentorium cerebelli",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Thalamus": {
+   "fma": "FMA:62007",
+   "name": "Thalamus",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Third ventricle": {
+   "fma": "FMA:78454",
+   "name": "Third ventricle",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ventriculus tertius"
+  },
+  "Thoraco-acromial artery": {
+   "fma": "FMA:22671",
+   "name": "Thoraco-acromial artery",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Thyro-epiglottic part of thyro-arytenoid muscle": {
+   "fma": "FMA:46594",
+   "name": "Thyroepiglotticus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars thyroepiglottica musculus thyroarytenoidei",
+   "ta98": "A06.2.08.009"
+  },
+  "Thyrocervical trunk": {
+   "fma": "FMA:3990",
+   "name": "Thyrocervical trunk",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Truncus thyrocervicalis",
+   "ta98": "A12.2.08.042"
+  },
+  "Thyrohyoid muscle": {
+   "fma": "FMA:13353",
+   "name": "Left thyrohyoid",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Thyroid cartilage": {
+   "fma": "FMA:55099",
+   "name": "Thyroid cartilage",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Cartilago thyroidea",
+   "ta98": "A06.2.02.002"
+  },
+  "Thyroid gland": {
+   "fma": "FMA:9603",
+   "name": "Thyroid gland",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Thyroid nodes": {
+   "fma": "FMA:71728",
+   "name": "Set of thyroid lymph nodes",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nodi lymphoidei thyroidei",
+   "ta98": "A13.3.00.022",
+   "latin_alt": [
+    "Nodi thyroidei"
+   ]
+  },
+  "Tongue": {
+   "fma": "FMA:54640",
+   "name": "Tongue",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Lingua",
+   "ta98": "A05.1.04.001"
+  },
+  "Tonsil of cerebellum": {
+   "fma": "FMA:83464",
+   "name": "Tonsil of cerebellum",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Trachea": {
+   "fma": "FMA:7394",
+   "name": "Trachea",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Transverse arytenoid muscle": {
+   "fma": "FMA:46582",
+   "name": "Transverse arytenoid",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus arytenoideus transversus",
+   "ta98": "A06.2.08.008"
+  },
+  "Transverse cervical artery": {
+   "fma": "FMA:10664",
+   "name": "Transverse cervical artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria transversa cervicis",
+   "ta98": "A12.2.08.053",
+   "latin_alt": [
+    "Arteria transversa colli"
+   ]
+  },
+  "Transverse facial artery": {
+   "fma": "FMA:49657",
+   "name": "Transverse facial artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria transversa faciei",
+   "ta98": "A12.2.05.047"
+  },
+  "Transverse part of trapezius muscle": {
+   "fma": "FMA:32556",
+   "name": "Transverse part of trapezius",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Pars transversa musculus trapezii descendens",
+   "ta98": "A04.3.01.002",
+   "latin_alt": [
+    "Pars transversa musculus trapezii"
+   ]
+  },
+  "Transverse sinus": {
+   "fma": "FMA:50763",
+   "name": "Transverse sinus",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Sinus transversus",
+   "ta98": "A12.3.05.102"
+  },
+  "Trigeminal nerve (V)": {
+   "fma": "FMA:50866",
+   "name": "Trigeminal nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus trigeminus [V]",
+   "ta98": "A14.2.01.012",
+   "latin_alt": [
+    "Nerve V",
+    "Nervus trigeminus"
+   ]
+  },
+  "Trochlea of superior oblique muscle": {
+   "fma": "FMA:49065",
+   "name": "Trochlea of superior oblique",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Trochlea musculi obliqui superioris bulbi",
+   "ta98": "A15.2.07.017"
+  },
+  "Trochlear nerve (IV)": {
+   "fma": "FMA:50865",
+   "name": "Trochlear nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus trochlearis [IV]",
+   "ta98": "A14.2.01.011",
+   "latin_alt": [
+    "Nerve IV",
+    "Nervus trochlearis"
+   ]
+  },
+  "Tympanic membrane": {
+   "fma": "FMA:9595",
+   "name": "Tympanic membrane",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Upper lateral incisor": {
+   "fma": "FMA:290194",
+   "name": "Upper lateral incisor tooth",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Uvula of palate": {
+   "fma": "FMA:55022",
+   "name": "Uvula",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Uvula palatina",
+   "ta98": "A05.2.01.004"
+  },
+  "Vagus nerve (X)": {
+   "fma": "FMA:5731",
+   "name": "Vagus nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus vagus [X]",
+   "ta98": "A14.2.01.153",
+   "latin_alt": [
+    "Nerve X",
+    "Nervus vagus"
+   ]
+  },
+  "Vertebral artery": {
+   "fma": "FMA:3956",
+   "name": "Vertebral artery",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Arteria vertebralis",
+   "ta98": "A12.2.08.002"
+  },
+  "Vertebral vein": {
+   "fma": "FMA:4727",
+   "name": "Vertebral vein",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Vena vertebralis",
+   "ta98": "A12.3.04.012"
+  },
+  "Vestibular nerve": {
+   "fma": "FMA:53401",
+   "name": "Vestibular nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus vestibularis",
+   "ta98": "A14.2.01.122"
+  },
+  "Vestibular nuclei": {
+   "fma": "FMA:72239",
+   "name": "Vestibular nuclear complex",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nuclei vestibulares in medulla oblongata",
+   "ta98": "A14.1.04.242",
+   "latin_alt": [
+    "Nuclei vestibulares"
+   ]
+  },
+  "Vestibulocochlear nerve (VIII)": {
+   "fma": "FMA:50869",
+   "name": "Vestibulocochlear nerve",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Nervus vestibulocochlearis [VIII]",
+   "ta98": "A14.2.01.121",
+   "latin_alt": [
+    "Cranial Nerve VIII",
+    "Nervus octavus",
+    "Nervus statoacusticus",
+    "Nervus vestibulocochlearis"
+   ]
+  },
+  "Vitreous body": {
+   "fma": "FMA:58827",
+   "name": "Vitreous body",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Corpus vitreum",
+   "ta98": "A15.2.06.008"
+  },
+  "Vomer": {
+   "fma": "FMA:9710",
+   "name": "Vomer",
+   "method": "name-exact",
+   "status": "candidate"
+  },
+  "Wing of central lobule": {
+   "fma": "FMA:76941",
+   "name": "Wing of central lobule",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Ala lobuli centralis cerebelli",
+   "ta98": "A14.1.07.108"
+  },
+  "Zonular fibres": {
+   "fma": "FMA:76829",
+   "name": "Set of zonular fibers",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Fibrae zonulares",
+   "ta98": "A15.2.05.016"
+  },
+  "Zygomatic bone": {
+   "fma": "FMA:52747",
+   "name": "Zygomatic bone",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Os zygomaticum",
+   "ta98": "A02.1.14.001"
+  },
+  "Zygomaticus major muscle": {
+   "fma": "FMA:46810",
+   "name": "Zygomaticus major",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus zygomaticus major",
+   "ta98": "A04.1.03.029"
+  },
+  "Zygomaticus minor muscle": {
+   "fma": "FMA:46811",
+   "name": "Zygomaticus minor",
+   "method": "name-exact",
+   "status": "candidate",
+   "latin": "Musculus zygomaticus minor",
+   "ta98": "A04.1.03.030"
+  }
+ },
+ "unmatched": {
+  "?x": "no FMA name match",
+  "Accessory nucleus of oculomotor nerve": "no FMA name match",
+  "Anterior cells of ethmoid bone": "no FMA name match",
+  "Anterior division of inferior trunk of brachial plexus": "no FMA name match",
+  "Anterior division of mandibular nerve": "no FMA name match",
+  "Anterior division of middle trunk of brachial plexus": "no FMA name match",
+  "Anterior division of retromandibular vein": "no FMA name match",
+  "Anterior division of superior trunk of brachial plexus": "no FMA name match",
+  "Anterior inferior jugular nodes": "no FMA name match",
+  "Anterior temporal branch": "no FMA name match",
+  "Base of peduncle": "no FMA name match",
+  "Bucinator": "no FMA name match",
+  "Bucinator node": "no FMA name match",
+  "Common facial vein": "no FMA name match",
+  "Culmen": "no FMA name match",
+  "Declive": "no FMA name match",
+  "Distal lateral striate branches": "no FMA name match",
+  "External part of thyro-arytenoid muscle": "no FMA name match",
+  "Flocculus": "no FMA name match",
+  "Folium of vermis": "no FMA name match",
+  "Fornix": "no FMA name match",
+  "Frontal branches of callosomarginal artery": "no FMA name match",
+  "Iliocostalis colli muscle": "no FMA name match",
+  "Intermediate tendon of digastric muscle": "no FMA name match",
+  "Interspinales colli muscles": "no FMA name match",
+  "Intervertebral disc C2-C3": "no FMA name match",
+  "Intervertebral disc C3-C4": "no FMA name match",
+  "Intervertebral disc C4-C5": "no FMA name match",
+  "Intervertebral disc C5-C6": "no FMA name match",
+  "Intervertebral disc C6-C7": "no FMA name match",
+  "Intervertebral disc C7-T1": "no FMA name match",
+  "Intervertebral disc T1-T2": "no FMA name match",
+  "Intervertebral disc T2-T3": "no FMA name match",
+  "Intraglandular parotid nodes": "no FMA name match",
+  "Lateral pontine branches of basilar artery": "no FMA name match",
+  "Lateral process of nasal septal cartilage": "no FMA name match",
+  "Lateral superior jugular node": "no FMA name match",
+  "Levator nasolabialis": "no FMA name match",
+  "Lingula of cerebellum": "no FMA name match",
+  "Longissimus colli muscle": "no FMA name match",
+  "Lower canine": "no FMA name match",
+  "Lower first molar tooth": "no FMA name match",
+  "Lower first premolar": "no FMA name match",
+  "Lower lateral incisor": "no FMA name match",
+  "Lower medial incisor": "no FMA name match",
+  "Lower second molar tooth": "no FMA name match",
+  "Lower second premolar": "no FMA name match",
+  "Medial pontine branches of basilar artery": "no FMA name match",
+  "Middle cells of ethmoid bone": "no FMA name match",
+  "Mucosa of nasal cavity": "no FMA name match",
+  "Multifidus colli muscle": "no FMA name match",
+  "Nasal septal cartilage": "no FMA name match",
+  "Nodule of vermis": "no FMA name match",
+  "Nucleus pulposus C2-C3": "no FMA name match",
+  "Nucleus pulposus C3-C4": "no FMA name match",
+  "Nucleus pulposus C4-C5": "no FMA name match",
+  "Nucleus pulposus C5-C6": "no FMA name match",
+  "Nucleus pulposus C6-C7": "no FMA name match",
+  "Nucleus pulposus C7-T1": "no FMA name match",
+  "Nucleus pulposus T1-T2": "no FMA name match",
+  "Nucleus pulposus T2-T3": "no FMA name match",
+  "Obliquus inferior capitis muscle": "no FMA name match",
+  "Obliquus superior capitis muscle": "no FMA name match",
+  "Olive": "no FMA name match",
+  "Orbitofrontal branches of anterior cerebral artery": "no FMA name match",
+  "Paratracheal cervical nodes": "no FMA name match",
+  "Parietal branches of middle cerebral artery": "no FMA name match",
+  "Parieto-occipital artery": "no FMA name match",
+  "Postcentral arterial branch": "no FMA name match",
+  "Posterior cells of ethmoid bone": "no FMA name match",
+  "Posterior division of inferior trunk of brachial plexus": "no FMA name match",
+  "Posterior division of mandibular nerve": "no FMA name match",
+  "Posterior division of middle trunk of brachial plexus": "no FMA name match",
+  "Posterior division of retromandibular vein": "no FMA name match",
+  "Posterior division of superior trunk of brachial plexus": "no FMA name match",
+  "Posterior lateral nasal branches of sphenopalatine artery.": "no FMA name match",
+  "Posterior temporal branch": "no FMA name match",
+  "Proximal lateral striate branches": "no FMA name match",
+  "Pyramid of medulla oblongata": "no FMA name match",
+  "Pyramis of vermis": "no FMA name match",
+  "Rectus anterior capitis muscle": "no FMA name match",
+  "Rectus lateralis capitis muscle": "no FMA name match",
+  "Rectus posterior major capitis muscle": "no FMA name match",
+  "Rectus posterior minor capitis muscle": "no FMA name match",
+  "Roots of brachial plexus": "no FMA name match",
+  "Semispinalis colli muscle": "no FMA name match",
+  "Septal branches of posterior ethmoidal artery": "no FMA name match",
+  "Sinus of frontal bone": "no FMA name match",
+  "Sinus of sphenoid bone": "no FMA name match",
+  "Spinalis colli muscle": "no FMA name match",
+  "Splenius colli muscle": "no FMA name match",
+  "Stria medullaris thalami": "no FMA name match",
+  "Superficial investing cervical fascia": "no FMA name match",
+  "Supraclavicular nodes": "no FMA name match",
+  "Suspensory ligament of eyeball": "no FMA name match",
+  "Temporal branches of middle cerebral artery": "no FMA name match",
+  "Temporo-occipital branch": "no FMA name match",
+  "Tuber of vermis": "no FMA name match",
+  "Upper canine": "no FMA name match",
+  "Upper first molar tooth": "no FMA name match",
+  "Upper first premolar": "no FMA name match",
+  "Upper medial incisor": "no FMA name match",
+  "Upper second molar tooth": "no FMA name match",
+  "Upper second premolar": "no FMA name match",
+  "Uvula of vermis": "no FMA name match",
+  "Vertebra C3": "no FMA name match",
+  "Vertebra C4": "no FMA name match",
+  "Vertebra C5": "no FMA name match",
+  "Vertebra C6": "no FMA name match",
+  "Vertebra C7": "no FMA name match",
+  "Vertebra T1": "no FMA name match",
+  "Vertebra T2": "no FMA name match"
+ }
+}

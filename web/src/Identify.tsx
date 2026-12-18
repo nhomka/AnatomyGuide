@@ -182,14 +182,16 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
   };
   const total = Object.values(credit).reduce((a, b) => a + b, 0);
   const many = q.expected.length > 1;
+  const shownFeedback = finished ? last.filter((f) => f.kind !== 'hit' && !(f.kind === 'close' && credit[f.node.id] != null)) : last;
   // Long lists the dataset doesn't hold in full: full credit for any three.
   const goal = q.openEnded ? Math.min(3, q.expected.length) : q.expected.length;
   return (
     <>
       <p className="prompt">{q.prompt}</p>
       {(many || q.openEnded) && <p className="muted">The dataset lists {q.expected.length}{q.openEnded ? ' so far' : ''}.{goal < q.expected.length ? ` Name at least ${goal} for full credit.` : many ? ' Name as many as you can.' : ''}</p>}
-      {last.length > 0 && (
-        <ul className="feedback">{last.map((f, i) => <FeedbackLine key={i} f={f} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
+      {/* Once the answer list is shown it carries the ticks, so only the remarks stay here. */}
+      {shownFeedback.length > 0 && (
+        <ul className="feedback">{shownFeedback.map((f, i) => <FeedbackLine key={i} f={f} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
       )}
       {last.some((f) => f.kind === 'unlisted') && q.openEnded && (
         <p className="hint">The dataset's list here isn't complete yet, so an answer it doesn't list isn't necessarily wrong. It just can't be graded.</p>

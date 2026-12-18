@@ -54,3 +54,13 @@ position or guesswork; unmatched structures go to the gap list.
 npm run check   # type check + unit and contract tests
 npm run build   # static site in dist/ (works from any folder or static host)
 ```
+
+## Latin and official names
+
+`public/data/mesh-names.json` gives each mesh its FMA name, FMA id and Latin
+Terminologia Anatomica 1998 name, read from the FMA OWL file
+(github.com/nicholsn/fma). Matching is by name only, so every entry is a
+candidate, used for display and search and never graded. Rebuild with:
+
+    curl -L -o /tmp/fma.owl https://raw.githubusercontent.com/nicholsn/fma/master/fma.owl
+    python scripts/mesh-names.py /tmp/fma.owl
