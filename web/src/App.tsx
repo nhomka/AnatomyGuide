@@ -391,7 +391,7 @@ function Quiz({ ds }: { ds: Dataset }) {
       hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
       isolated: null,
     });
-    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-10) });
+    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length) });
   };
   useEffect(() => { if (!useStore.getState().quiz.target) next(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 

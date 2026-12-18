@@ -34,9 +34,17 @@ export function grade(ds: Dataset, target: string, meshId: string): Verdict {
 }
 
 /** Next target: avoids repeating the last few, otherwise uniform. */
-export function pickNext(pool: GraphNode[], recent: string[], rand = Math.random): GraphNode | null {
+/** A random number in [0, 1) from the browser's crypto source, so the order can't repeat between visits even where Math.random is seeded. */
+export function cryptoRandom(): number {
+  const c = globalThis.crypto;
+  if (!c?.getRandomValues) return Math.random();
+  return c.getRandomValues(new Uint32Array(1))[0] / 2 ** 32;
+}
+
+/** Deals the pool like a shuffled deck: nothing comes back until everything else has been seen. */
+export function pickNext(pool: GraphNode[], recent: string[], rand = cryptoRandom): GraphNode | null {
   if (!pool.length) return null;
-  const avoid = new Set(recent.slice(-Math.min(5, pool.length - 1)));
+  const avoid = new Set(recent.slice(-(pool.length - 1)));
   const options = pool.filter((n) => !avoid.has(n.id));
   return options[Math.floor(rand() * options.length)];
 }

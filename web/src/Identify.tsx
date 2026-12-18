@@ -20,7 +20,7 @@ export function Identify({ ds }: { ds: Dataset }) {
     const ids = ds.meshesByNode.get(n.id)!;
     st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null });
     st.revealLayers(layersOf(ds, ids));
-    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-10) });
+    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length) });
     useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   };
   useEffect(() => {
