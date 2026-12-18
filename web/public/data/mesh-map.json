@@ -175,6 +175,14 @@
    "mapping_status": "candidate",
    "file": "bones"
   },
+  "Hyoid bone": {
+   "node": "ag:hyoid_bone",
+   "fma": "FMA:52749",
+   "side": "midline",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "bones"
+  },
   "Mandible": {
    "node": "ag:mandible",
    "fma": "FMA:52748",
@@ -182,6 +190,54 @@
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
    "file": "bones"
+  },
+  "Omohyoid muscle.l": {
+   "node": "ag:omohyoid",
+   "fma": "FMA:13342",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Omohyoid muscle.r": {
+   "node": "ag:omohyoid",
+   "fma": "FMA:13342",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Sternohyoid muscle.l": {
+   "node": "ag:sternohyoid",
+   "fma": "FMA:13341",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Sternohyoid muscle.r": {
+   "node": "ag:sternohyoid",
+   "fma": "FMA:13341",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Sternothyroid muscle.l": {
+   "node": "ag:sternothyroid",
+   "fma": "FMA:13343",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Sternothyroid muscle.r": {
+   "node": "ag:sternothyroid",
+   "fma": "FMA:13343",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
   },
   "Thyrohyoid muscle.l": {
    "node": "ag:thyrohyoid",
@@ -327,6 +383,22 @@
    "mapping_status": "candidate",
    "file": "muscles"
   },
+  "Anterior belly of digastric muscle.l": {
+   "node": "ag:anterior_belly_of_digastric",
+   "fma": "FMA:46302",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Anterior belly of digastric muscle.r": {
+   "node": "ag:anterior_belly_of_digastric",
+   "fma": "FMA:46302",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
   "Posterior belly of digastric muscle.l": {
    "node": "ag:posterior_belly_of_digastric",
    "fma": "FMA:46303",
@@ -354,6 +426,22 @@
   "Geniohyoid muscle.r": {
    "node": "ag:geniohyoid",
    "fma": "FMA:46325",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Mylohyoid muscle.l": {
+   "node": "ag:mylohyoid",
+   "fma": "FMA:46320",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "muscles"
+  },
+  "Mylohyoid muscle.r": {
+   "node": "ag:mylohyoid",
+   "fma": "FMA:46320",
    "side": "right",
    "mapping_method": "name-exact",
    "mapping_status": "candidate",
@@ -2001,6 +2089,24 @@
    "file": "nerves",
    "piece_of": "Ophthalmic nerve.r"
   },
+  "Buccal nerve.l#1": {
+   "node": "ag:buccal_nerve",
+   "fma": "FMA:53066",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Buccal nerve.l"
+  },
+  "Buccal nerve.l#2": {
+   "node": "ag:buccal_nerve",
+   "fma": "FMA:53066",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Buccal nerve.l"
+  },
   "Anterior division of mandibular nerve.l": {
    "node": "ag:mandibular_nerve",
    "fma": "FMA:52996",
@@ -2009,6 +2115,24 @@
    "mapping_status": "candidate",
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
    "file": "nerves"
+  },
+  "Buccal nerve.r#1": {
+   "node": "ag:buccal_nerve",
+   "fma": "FMA:53066",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Buccal nerve.r"
+  },
+  "Buccal nerve.r#2": {
+   "node": "ag:buccal_nerve",
+   "fma": "FMA:53066",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Buccal nerve.r"
   },
   "Anterior division of mandibular nerve.r": {
    "node": "ag:mandibular_nerve",
@@ -2019,6 +2143,148 @@
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
    "file": "nerves"
   },
+  "Mental nerve.l": {
+   "node": "ag:mental_nerve",
+   "fma": "FMA:53250",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Nerve to mylohyoid muscle.l#1": {
+   "node": "ag:mylohyoid_nerve",
+   "fma": "FMA:53247",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Nerve to mylohyoid muscle.l"
+  },
+  "Nerve to mylohyoid muscle.l#2": {
+   "node": "ag:mylohyoid_nerve",
+   "fma": "FMA:53247",
+   "side": "left",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Nerve to mylohyoid muscle.l"
+  },
+  "Inferior alveolar nerve.l#1": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#2": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#3": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#4": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#5": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#6": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#7": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#8": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#9": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#10": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#11": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Inferior alveolar nerve.l#12": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.l"
+  },
+  "Lingual nerve.l": {
+   "node": "ag:lingual_nerve",
+   "fma": "FMA:53218",
+   "side": "left",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
   "Posterior division of mandibular nerve.l": {
    "node": "ag:mandibular_nerve",
    "fma": "FMA:52996",
@@ -2026,6 +2292,148 @@
    "mapping_method": "name-parts",
    "mapping_status": "candidate",
    "note": "The model has no separate mesh for the short trunk of V3, only its two divisions. Branches (lingual, inferior alveolar, buccal, mental) are separate meshes and are NOT counted as the mandibular nerve.",
+   "file": "nerves"
+  },
+  "Mental nerve.r": {
+   "node": "ag:mental_nerve",
+   "fma": "FMA:53250",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves"
+  },
+  "Nerve to mylohyoid muscle.r#1": {
+   "node": "ag:mylohyoid_nerve",
+   "fma": "FMA:53247",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Nerve to mylohyoid muscle.r"
+  },
+  "Nerve to mylohyoid muscle.r#2": {
+   "node": "ag:mylohyoid_nerve",
+   "fma": "FMA:53247",
+   "side": "right",
+   "mapping_method": "name-plus-muscle",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Nerve to mylohyoid muscle.r"
+  },
+  "Inferior alveolar nerve.r#1": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#2": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#3": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#4": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#5": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#6": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#7": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#8": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#9": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#10": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#11": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Inferior alveolar nerve.r#12": {
+   "node": "ag:inferior_alveolar_nerve",
+   "fma": "FMA:53243",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
+   "file": "nerves",
+   "piece_of": "Inferior alveolar nerve.r"
+  },
+  "Lingual nerve.r": {
+   "node": "ag:lingual_nerve",
+   "fma": "FMA:53218",
+   "side": "right",
+   "mapping_method": "name-exact",
+   "mapping_status": "candidate",
    "file": "nerves"
   },
   "Posterior division of mandibular nerve.r": {

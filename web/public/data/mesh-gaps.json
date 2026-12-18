@@ -6,6 +6,11 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:auriculotemporal_nerve",
+   "name": "Auriculotemporal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
    "node": "ag:buccal_branch_of_facial_nerve",
    "name": "Buccal branch of facial nerve",
    "subtype": "nerve_branch"
@@ -71,6 +76,11 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:digastric",
+   "name": "Digastric",
+   "subtype": "muscle"
+  },
+  {
    "node": "ag:external_laryngeal_nerve",
    "name": "External laryngeal nerve",
    "subtype": "nerve_branch"
@@ -101,9 +111,19 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:frontal_nerve",
+   "name": "Frontal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
    "node": "ag:great_auricular_nerve",
    "name": "Great auricular nerve",
    "subtype": "nerve"
+  },
+  {
+   "node": "ag:greater_palatine_nerve",
+   "name": "Greater palatine nerve",
+   "subtype": "nerve_branch"
   },
   {
    "node": "ag:greater_petrosal_nerve",
@@ -121,6 +141,11 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:infraorbital_nerve",
+   "name": "Infraorbital nerve",
+   "subtype": "nerve_branch"
+  },
+  {
    "node": "ag:internal_acoustic_meatus",
    "name": "Internal acoustic meatus",
    "subtype": "canal"
@@ -136,9 +161,19 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:lacrimal_nerve",
+   "name": "Lacrimal nerve",
+   "subtype": "nerve_branch"
+  },
+  {
    "node": "ag:lesser_occipital_nerve",
    "name": "Lesser occipital nerve",
    "subtype": "nerve"
+  },
+  {
+   "node": "ag:lesser_palatine_nerve",
+   "name": "Lesser palatine nerve",
+   "subtype": "nerve_branch"
   },
   {
    "node": "ag:lesser_petrosal_nerve",
@@ -174,6 +209,16 @@
    "node": "ag:musculus_uvulae",
    "name": "Musculus uvulae",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:nasociliary_nerve",
+   "name": "Nasociliary nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:nasopalatine_nerve",
+   "name": "Nasopalatine nerve",
+   "subtype": "nerve_branch"
   },
   {
    "node": "ag:nerve_to_stapedius",
@@ -226,9 +271,19 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:posterior_superior_alveolar_nerve",
+   "name": "Posterior superior alveolar nerve",
+   "subtype": "nerve_branch"
+  },
+  {
    "node": "ag:pterygoid_plexus",
    "name": "Pterygoid venous plexus",
    "subtype": "vein"
+  },
+  {
+   "node": "ag:pterygopalatine_ganglion",
+   "name": "Pterygopalatine ganglion",
+   "subtype": "ganglion"
   },
   {
    "node": "ag:recurrent_laryngeal_nerve",
@@ -291,6 +346,11 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:tensor_tympani",
+   "name": "Tensor tympani",
+   "subtype": "muscle"
+  },
+  {
    "node": "ag:tensor_veli_palatini",
    "name": "Tensor veli palatini",
    "subtype": "muscle"
@@ -306,8 +366,18 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:trigeminal_ganglion",
+   "name": "Trigeminal ganglion",
+   "subtype": "ganglion"
+  },
+  {
    "node": "ag:zygomatic_branch_of_facial_nerve",
    "name": "Zygomatic branch of facial nerve",
+   "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:zygomatic_nerve",
+   "name": "Zygomatic nerve",
    "subtype": "nerve_branch"
   }
  ]
