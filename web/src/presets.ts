@@ -2,6 +2,7 @@
 // and where the camera looks from. These only set up the viewer; they are not data.
 import type { Dataset, Layer } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
+import { TOPICS, topicMeshes, topicNodes } from './topics';
 
 export interface Preset {
   id: string;
@@ -14,6 +15,7 @@ export interface Preset {
   focus?: RegExp; // meshes the camera frames; a topic's view frames the topic's own structures when this is left out
   zoom?: number; // distance multiplier, default 1
   isolate?: RegExp; // these meshes stay solid; everything else shown is see-through
+  only?: Layer[]; // in these layers, show only the structures of the topic that uses this view
 }
 
 const CN = ['Cranial nerves', 'Trigeminal divisions and branches'];
@@ -28,9 +30,10 @@ export const PRESETS: Preset[] = [
   },
   {
     id: 'orbit', name: 'Orbit, from the side',
-    note: 'Extraocular muscles and the nerves of the orbit, with the bony walls see-through.',
+    note: 'Extraocular muscles and the nerves of the orbit (II, III, IV, VI and V1), with the bony walls see-through.',
     layers: { bones: 'ghost', muscles: 'solid', nerves: 'solid', senses: 'solid' },
     groups: { muscles: ['Extraocular'], nerves: CN, senses: ['Eye', 'Lacrimal apparatus'] },
+    only: ['nerves'],
     dir: [1, 0.15, 0.55], focus: /^(Lateral rectus muscle|Medial rectus muscle|Superior rectus muscle|Inferior rectus muscle)\.l$/, zoom: 1.6,
   },
   {
@@ -129,16 +132,33 @@ export const PRESETS: Preset[] = [
 
 /** Sets up a view. `frame` is what the camera looks at when the preset names no focus of its own. */
 export function applyPreset(ds: Dataset, p: Preset, frame: string[] = []) {
+  // Layers limited to the topic's own structures (the orbit's nerves, not every cranial nerve).
+  const topic = TOPICS.find((t) => t.view === p.id);
+  const scope = p.only && topic ? new Set(topicNodes(ds, topic)) : null;
+  const hiddenMeshes = scope ? [...ds.meshes.values()].filter((m) => p.only!.includes(m.layer) && !scope.has(ds.meshLinks.get(m.id)?.node ?? '')).map((m) => m.id) : [];
   const layers = Object.fromEntries(Object.keys(DEFAULT_LAYERS).map((l) => [l, p.layers[l as Layer] ?? (l === 'landmarks' ? 'solid' : 'hidden')])) as Record<Layer, LayerMode>;
   const hiddenGroups: string[] = [];
   for (const [layer, keep] of Object.entries(p.groups ?? {}) as [Layer, string[]][]) {
     for (const g of ds.groups.get(layer) ?? []) if (!keep.includes(g)) hiddenGroups.push(`${layer}/${g}`);
   }
   useStore.getState().set({
-    layers, hiddenGroups, hiddenMeshes: [], slice: p.clipY != null ? { axis: 'axial', pos: p.clipY, remove: 1 } : null,
-    selectedNode: null, selectedMesh: null, preset: p.id,
+    layers, hiddenGroups, hiddenMeshes, slice: p.clipY != null ? { axis: 'axial', pos: p.clipY, remove: 1 } : null,
+    selectedNode: null, selectedMesh: null, preset: p.id, quizDelta: null,
     isolated: p.isolate ? [...ds.meshes.keys()].filter((id) => p.isolate!.test(id)) : null,
   });
   const ids = p.focus ? [...ds.meshes.keys()].filter((id) => p.focus!.test(id)) : frame;
-  window.dispatchEvent(new CustomEvent('ag-view', { detail: { ids, dir: p.dir, zoom: p.zoom ?? 1 } }));
+  if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('ag-view', { detail: { ids, dir: p.dir, zoom: p.zoom ?? 1 } }));
+}
+
+/**
+ * Back to the view in use: the study topic's view (framed on the topic) or the chosen preset,
+ * undoing hides, groups and layer changes made since. Returns false when no view is in use.
+ */
+export function restoreView(ds: Dataset): boolean {
+  const st = useStore.getState();
+  const topic = st.studySet?.kind === 'topic' ? TOPICS.find((t) => t.id === (st.studySet as { id: string }).id) : null;
+  const p = PRESETS.find((x) => x.id === (topic?.view ?? st.preset));
+  if (!p) return false;
+  applyPreset(ds, p, topic ? topicMeshes(ds, topicNodes(ds, topic)).filter((m) => !m.endsWith('.r')) : []);
+  return true;
 }
