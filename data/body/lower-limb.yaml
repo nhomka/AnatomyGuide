@@ -993,6 +993,15 @@ nodes:
       locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
       checked_on: '2026-12-18'
       checked_by: claude
+  - key: lesion_sign
+    value: Weak dorsiflexion and eversion with a high steppage gait; numbness of the lateral leg and dorsum of the
+      foot. Knee dislocation, proximal fibula fracture and habitual leg crossing are causes.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Peroneal Nerve Injury, StatPearls article 27038
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:deep_fibular_nerve
   kind: structure
   subtype: nerve
@@ -1021,6 +1030,14 @@ nodes:
     citations:
     - source: statpearls
       locator: 'Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Weak dorsiflexion and great toe extension with numbness in the first dorsal web space.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Peroneal Nerve Injury, StatPearls article 27038
       checked_on: '2026-12-18'
       checked_by: claude
 - id: ag:superficial_fibular_nerve

@@ -115,6 +115,9 @@ These are the reason a single source is never shown as high confidence:
   abducens palsy, facial nerve involvement and trigeminal pain, which does not
   match the usual teaching (petrous apex otitis, retro-orbital pain, VI palsy).
   Gradenigo syndrome is not encoded until a primary text is checked.
+- Radiopaedia "Klumpke palsy" says the rare Horner syndrome is contralateral;
+  StatPearls 23909 says ipsilateral, which fits the T1 sympathetic pathway.
+  Encoded as ipsilateral (provisional) with a confidence note.
 
 ## Attachment rule
 

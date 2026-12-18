@@ -883,6 +883,14 @@ nodes:
       locator: Accessory Nerve Injury, StatPearls article 17060
       checked_on: '2026-12-18'
       checked_by: claude
+  - key: lesion_sign
+    value: 'Lateral scapular winging (trapezius weakness): the scapula drops and its inferior angle rotates laterally.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Winging of the Scapula, StatPearls article 31373
+      checked_on: '2026-12-18'
+      checked_by: claude
   review_note: 'TA98 code not set: FMA attaches two codes (A14.2.01.184, A14.2.01.186) to this class; pick one from
     TA itself.'
 - id: ag:hypoglossal_nerve
