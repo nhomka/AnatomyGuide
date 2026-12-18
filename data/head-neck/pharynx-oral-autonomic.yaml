@@ -162,6 +162,15 @@ nodes:
     locator: UBERON:0002393 xref FMA:9705
     checked_on: '2026-12-18'
     checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Equalizes pressure across the tympanic membrane; opens during swallowing or yawning
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Hearing
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:pharyngeal_tonsil
   kind: structure
   subtype: organ
