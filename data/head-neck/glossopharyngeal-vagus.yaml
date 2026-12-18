@@ -183,6 +183,15 @@ nodes:
     checked_on: '2026-12-17'
     checked_by: claude
     note: external branch of the superior laryngeal nerve
+  attributes:
+  - key: lesion_sign
+    value: Difficulty raising vocal pitch (cricothyroid weakness); at risk in thyroidectomy.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: 'Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:recurrent_laryngeal_nerve
   kind: structure
   subtype: nerve_branch
@@ -241,6 +250,15 @@ nodes:
       note: Supports the bilateral finding; differs on unilateral hoarseness (see confidence_note).
     confidence_note: StatPearls (Laryngeal Nerves) says unilateral injury does not usually cause hoarseness. First
       Aid says unilateral compression causes hoarseness; this dataset follows First Aid (Nathan's review, 2026-12-18).
+  - key: clinical_pearl
+    value: Hoarseness with a normal gag reflex and symmetric palate suggests compression of the recurrent laryngeal
+      nerve rather than the vagus higher up.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Cranial Nerve Testing, StatPearls article 143433
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:levator_veli_palatini
   kind: structure
   subtype: muscle

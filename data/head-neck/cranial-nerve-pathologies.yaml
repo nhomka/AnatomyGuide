@@ -21,7 +21,7 @@ nodes:
   kind: pathology
   name: Trigeminal neuralgia
   depth: boards
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
@@ -29,8 +29,29 @@ nodes:
     checked_by: claude
   - source: first-aid-step1-2026
     locator: Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)
-  review_note: Pathology identity and its links need a second independent source (First Aid pointer awaiting a human
-    check).
+  - source: radiopaedia
+    locator: 'Radiopaedia article: trigeminal neuralgia'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Brief attacks of sudden, shock-like facial pain, most often in the maxillary division, triggered by talking,
+      chewing or touching the face.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: trigeminal neuralgia'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Most often caused by a vessel compressing the nerve root, usually the superior cerebellar artery; multiple
+      sclerosis is another cause.
+    status: provisional
+    citations:
+    - source: radiopaedia
+      locator: 'Radiopaedia article: trigeminal neuralgia'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:jugular_foramen_syndrome
   kind: pathology
   name: Jugular foramen syndrome
@@ -53,7 +74,7 @@ nodes:
   - CN III palsy
   - Third nerve palsy
   depth: boards
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Oculomotor (CN III) palsy article, StatPearls article 32867
@@ -61,25 +82,38 @@ nodes:
     checked_by: claude
   - source: first-aid-step1-2026
     locator: Neurology and Special Senses (section-level pointer; Nathan owns a copy)
-  review_note: Pathology has one checked source (StatPearls); First Aid pointer awaits Nathan's check.
+  - source: radiopaedia
+    locator: 'Radiopaedia article: oculomotor nerve palsy'
+    checked_on: '2026-12-18'
+    checked_by: claude
   attributes:
   - key: classic_presentation
     value: Eye 'down and out', ptosis (levator palpebrae paralysis), dilated pupil (loss of parasympathetic supply),
       diplopia.
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: Oculomotor (CN III) palsy article, StatPearls article 32867
       checked_on: '2026-12-17'
       checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: oculomotor nerve palsy'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: down and out, complete ptosis, +/- enlarged unreactive pupil
   - key: clinical_pearl
     value: If the pupil is involved, suspect external compression (e.g. aneurysm) and image urgently.
-    status: provisional
+    status: verified
     citations:
     - source: statpearls
       locator: Oculomotor (CN III) palsy article, StatPearls article 32867
       checked_on: '2026-12-17'
       checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: oculomotor nerve palsy'
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: enlarged unreactive pupil suggests compression; pupillary fibres lie on the outside of the nerve
 - id: ag:trochlear_nerve_palsy
   kind: pathology
   name: Trochlear nerve palsy
@@ -175,13 +209,16 @@ edges:
 - type: affects
   from: ag:trigeminal_neuralgia
   to: ag:trigeminal_nerve
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602
     checked_on: '2026-12-15'
     checked_by: claude
-  review_note: Only one checked source.
+  - source: radiopaedia
+    locator: 'Radiopaedia article: trigeminal neuralgia'
+    checked_on: '2026-12-18'
+    checked_by: claude
 - type: affects
   from: ag:jugular_foramen_syndrome
   to: ag:jugular_foramen
@@ -196,13 +233,16 @@ edges:
 - type: affects
   from: ag:oculomotor_nerve_palsy
   to: ag:oculomotor_nerve
-  status: provisional
+  status: verified
   citations:
   - source: statpearls
     locator: Oculomotor (CN III) palsy article, StatPearls article 32867
     checked_on: '2026-12-17'
     checked_by: claude
-  review_note: Only one independent checked source so far.
+  - source: radiopaedia
+    locator: 'Radiopaedia article: oculomotor nerve palsy'
+    checked_on: '2026-12-18'
+    checked_by: claude
 - type: affects
   from: ag:trochlear_nerve_palsy
   to: ag:trochlear_nerve
