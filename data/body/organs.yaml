@@ -344,6 +344,23 @@ nodes:
     locator: UBERON:0002046 xref FMA:9603
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Anterior to the trachea, just below the larynx
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.4 The Thyroid Gland
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: function
+    value: Follicular cells make T3 and T4; parafollicular (C) cells make calcitonin
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 17.4 The Thyroid Gland
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:pituitary_gland
   kind: structure
   subtype: gland

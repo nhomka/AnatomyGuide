@@ -127,6 +127,11 @@ nodes:
       checked_on: '2026-12-17'
       checked_by: claude
       note: Table 11.3
+    - source: openstax-ap2e
+      locator: Ch. 14.1 Sensory Perception, Vision
+      checked_on: '2026-12-18'
+      checked_by: claude
+      note: causes abduction of the eye
 - id: ag:superior_oblique
   kind: structure
   subtype: muscle

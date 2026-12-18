@@ -59,6 +59,11 @@ Structure subtypes: `bone`, `bone_feature`, `foramen`, `canal`, `fissure`,
 | `bifurcation_level` | free text (arteries) | about C4 |
 | `spinal_roots` | free text (plexuses, spinal nerves) | C2-C3 |
 | `drainage_territory` | free text (lymph node groups) | posterior scalp |
+| `vertebral_level` | free text | C6 |
+| `paired` | `paired` or `unpaired` | unpaired |
+| `number`, `location`, `embryology` | free text | superior glands from the 4th pharyngeal pouch |
+| `layer` | free text (eyeball parts) | vascular tunic (uvea) |
+| `wall_roof`, `wall_floor`, `wall_medial`, `wall_lateral`, `wall_posterior` | free text (cavities) | frontal bone |
 | `note_for_learners` | free text: a high-yield contrast or exception | tensor veli palatini is the one palate muscle not supplied by the vagus |
 
 ## Edges
