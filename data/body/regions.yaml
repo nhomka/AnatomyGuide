@@ -159,6 +159,16 @@ nodes:
     locator: UBERON:0001137 xref FMA:14181
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: The intrinsic (true) back muscles are supplied by posterior rami; trapezius, latissimus, levator scapulae
+      and the rhomboids are extrinsic, supplied by anterior rami.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Anatomy, Back, Muscles, StatPearls article 34466
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:upper_limb
   kind: region
   name: Upper limb
