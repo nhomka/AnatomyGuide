@@ -92,3 +92,5 @@ textarea { resize: vertical; }
 .latin { font-style: italic; color: #b9c3d0; }
 .results .latin { font-size: 12px; }
 .official { margin: 6px 0; }
+.landmarks { list-style: none; padding: 0; margin: 6px 0; font-size: 13px; max-height: 260px; overflow: auto; }
+.landmarks li { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; margin: 2px 0; }

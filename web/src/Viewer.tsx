@@ -1,6 +1,7 @@
 import { Canvas, type ThreeEvent } from '@react-three/fiber';
 import { CameraControls, useGLTF } from '@react-three/drei';
-import { Suspense, useEffect, useMemo, useRef } from 'react';
+import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
+import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
 import { FILES, type Dataset, type Layer, type ModelFile } from './data';
 import { useStore, type LayerMode } from './store';
@@ -132,7 +133,26 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
   return null;
 }
 
-export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string, alt: boolean) => void }) {
+/** A landmark pin: a small marker on the bone, registered like a mesh so it can be styled and picked. */
+function PinMarker({ id, center, registry }: { id: string; center: Vec3; registry: Registry }) {
+  const ref = useRef<THREE.Mesh>(null);
+  const mat = useMemo(() => new THREE.MeshStandardMaterial({ color: '#ffb020', roughness: 0.4 }), []);
+  useLayoutEffect(() => {
+    const m = ref.current!;
+    m.userData.meshId = id;
+    registry.set(id, { meshes: [m], layer: 'landmarks', materials: [mat] });
+    return () => { registry.delete(id); };
+  }, [id, registry, mat]);
+  return (
+    <mesh ref={ref} position={center} material={mat}>
+      <sphereGeometry args={[PIN_RADIUS, 16, 12]} />
+    </mesh>
+  );
+}
+
+export type PlaceHandler = (meshId: string, point: Vec3, normal: Vec3 | undefined) => void;
+
+export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: string, alt: boolean) => void; onPlace: PlaceHandler }) {
   const registry = useMemo<Registry>(() => new Map(), []);
   const controls = useRef<CameraControls | null>(null);
   const layers = useStore((s) => s.layers);
@@ -173,9 +193,27 @@ export function Viewer({ ds, onPick }: { ds: Dataset; onPick: (meshId: string, a
         onClick={(e) => {
           e.stopPropagation();
           if (e.delta > 4) return; // it was a drag to rotate, not a click
+          if (useStore.getState().placing) {
+            // Placing a landmark pin: the first visible bone under the cursor, even a ghosted one.
+            const clipY = useStore.getState().clipY;
+            for (const hit of e.intersections) {
+              if (clipY != null && hit.point.y > clipY) continue;
+              const id = hit.object.userData.meshId as string | undefined;
+              if (!id || !hit.object.visible || registry.get(id)?.layer !== 'bones') continue;
+              const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : null;
+              const r = (v: number) => Math.round(v * 10000) / 10000;
+              onPlace(id, [r(hit.point.x), r(hit.point.y), r(hit.point.z)], n ? [r(n.x), r(n.y), r(n.z)] : undefined);
+              return;
+            }
+            return;
+          }
           const id = firstPick(e);
           if (id) onPick(id, e.altKey || e.shiftKey);
         }}>
+        {[...ds.meshes.values()].filter((m) => isPin(m.id)).map((m) => (
+          <PinMarker key={m.id} id={m.id} registry={registry}
+            center={[(m.min[0] + m.max[0]) / 2, (m.min[1] + m.max[1]) / 2, (m.min[2] + m.max[2]) / 2]} />
+        ))}
         {FILES.map((f) => (ALWAYS_LOAD.includes(f) || layers[f as Layer] !== 'hidden') && (
           <Suspense key={f} fallback={null}><FileModel file={f} ds={ds} registry={registry} /></Suspense>
         ))}
