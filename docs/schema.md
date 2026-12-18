@@ -39,7 +39,8 @@ Structure subtypes: `bone`, `bone_feature`, `foramen`, `canal`, `fissure`,
 `cranial_nerve`, `nerve_branch`, `ganglion`, `plexus`, `nucleus`, `tract`,
 `brain_region`, `artery`, `vein`, `venous_sinus`, `lymph_node_group`,
 `lymphatic_vessel`, `organ`, `gland`, `mucosa`, `space`, `cavity`,
-`membrane`, `tissue`, `cell`.
+`membrane`, `tissue`, `cell`, `duct`, `region` (a named zone of an organ,
+such as the fundus of the stomach or a colic flexure).
 
 ### Attribute keys (initial vocabulary)
 
@@ -54,7 +55,7 @@ Structure subtypes: `bone`, `bone_feature`, `foramen`, `canal`, `fissure`,
 | `classic_presentation` | free text (pathologies) | |
 | `clinical_pearl` | free text (pathologies) | pupil involvement suggests compression |
 | `action`, `secondary_action` | free text (muscles) | elevates the mandible |
-| `function` | free text (nerves) | sensation from the larynx above the vocal folds |
+| `function` | free text (nerves, organs, cells) | sensation from the larynx above the vocal folds |
 | `course` | free text | right RLN hooks under the subclavian artery |
 | `bifurcation_level` | free text (arteries) | about C4 |
 | `spinal_roots` | free text (plexuses, spinal nerves) | C2-C3 |
@@ -64,6 +65,9 @@ Structure subtypes: `bone`, `bone_feature`, `foramen`, `canal`, `fissure`,
 | `number`, `location`, `embryology` | free text | superior glands from the 4th pharyngeal pouch |
 | `layer` | free text (eyeball parts) | vascular tunic (uvea) |
 | `wall_roof`, `wall_floor`, `wall_medial`, `wall_lateral`, `wall_posterior` | free text (cavities) | frontal bone |
+| `supply_territory` | free text (arteries) | midgut: second part of duodenum to splenic flexure |
+| `peritoneal_relation` | free text | retroperitoneal |
+| `innervation_note` | free text, when no nerve node fits | somatic intercostal and lumbar nerves |
 | `note_for_learners` | free text: a high-yield contrast or exception | tensor veli palatini is the one palate muscle not supplied by the vagus |
 
 ## Edges

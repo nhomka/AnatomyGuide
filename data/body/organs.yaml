@@ -135,6 +135,16 @@ nodes:
     locator: UBERON:0000945 xref FMA:7148
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Parietal cells secrete HCl and intrinsic factor (needed to absorb vitamin B12). Chief cells secrete pepsinogen.
+      G cells, mainly in the antrum, release gastrin.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.4 The Stomach
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:liver
   kind: structure
   subtype: organ
@@ -173,6 +183,23 @@ nodes:
     locator: UBERON:0002110 xref FMA:7202
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: function
+    value: Stores bile and concentrates it by absorbing water and ions
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: location
+    value: On the posterior (visceral) surface of the right lobe of the liver
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:small_intestine
   kind: structure
   subtype: organ
@@ -211,6 +238,16 @@ nodes:
     locator: UBERON:0000059 xref FMA:7201
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: note_for_learners
+    value: Teniae coli (three longitudinal smooth-muscle bands), haustra (pouches) and epiploic appendages distinguish
+      it from the small intestine.
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: Ch. 23.5 The Small and Large Intestines
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:pancreas
   kind: structure
   subtype: gland
@@ -230,6 +267,16 @@ nodes:
     locator: UBERON:0001264 xref FMA:7198
     checked_on: '2026-12-15'
     checked_by: claude-machine
+  attributes:
+  - key: location
+    value: Retroperitoneal, behind the stomach; the head sits in the C-curve of the duodenum and the tail reaches
+      the splenic hilum
+    status: provisional
+    citations:
+    - source: openstax-ap2e
+      locator: 'Ch. 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder'
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:kidney
   kind: structure
   subtype: organ
