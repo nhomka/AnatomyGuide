@@ -1,0 +1,345 @@
+# Generated 2026-12-18 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: 'Limb clinical batch: brachial plexus palsies, entrapment neuropathies and nerve lesion signs.'
+nodes:
+- id: ag:erb_palsy
+  kind: pathology
+  name: Erb palsy
+  synonyms:
+  - Erb-Duchenne palsy
+  - Upper brachial plexus palsy
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Erb Palsy, StatPearls article 21278
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: '''Waiter''s tip'' posture: arm adducted and internally rotated, elbow extended, forearm pronated, wrist
+      flexed.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Erb Palsy, StatPearls article 21278
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: C5-C6 roots (upper trunk) are stretched when the angle between neck and shoulder is forced wider, classically
+      in shoulder dystocia at birth.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Erb Palsy, StatPearls article 21278
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:klumpke_palsy
+  kind: pathology
+  name: Klumpke palsy
+  synonyms:
+  - Lower brachial plexus palsy
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Klumpke Palsy, StatPearls article 23909
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Klumpke palsy'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Claw hand with weak hand muscles and numbness of the medial forearm and hand.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Klumpke Palsy, StatPearls article 23909
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: Klumpke palsy'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: C8-T1 injury from traction on a hyperabducted arm (birth injury, grabbing a branch to break a fall) or
+      from an apical lung (Pancoast) tumour.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Klumpke Palsy, StatPearls article 23909
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: Klumpke palsy'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Involvement of the T1 sympathetic fibres can add Horner syndrome on the same side.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Klumpke Palsy, StatPearls article 23909
+      checked_on: '2026-12-18'
+      checked_by: claude
+    confidence_note: Radiopaedia says contralateral; StatPearls says ipsilateral, which matches the sympathetic
+      pathway. Treated as a Radiopaedia error until a primary text is checked.
+- id: ag:carpal_tunnel_syndrome
+  kind: pathology
+  name: Carpal tunnel syndrome
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Median Nerve Injury, StatPearls article 24838
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Numbness and tingling in the thumb, index, middle and radial half of the ring finger, often worse at
+      night; thenar wasting when chronic.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Median Nerve Injury, StatPearls article 24838
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: Phalen manoeuvre (sustained wrist flexion) and Tinel sign at the wrist.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Median Nerve Injury, StatPearls article 24838
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Treated surgically by releasing the transverse carpal ligament (flexor retinaculum).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Median Nerve Injury, StatPearls article 24838
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:cubital_tunnel_syndrome
+  kind: pathology
+  name: Cubital tunnel syndrome
+  synonyms:
+  - Ulnar neuropathy at the elbow
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ulnar Neuropathy, StatPearls article 30739
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cubital tunnel syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Numbness and tingling of the little finger and ulnar half of the ring finger, worse with the elbow flexed;
+      later clumsiness and wasting of the hand muscles.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Ulnar Neuropathy, StatPearls article 30739
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: cubital tunnel syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The elbow is the most common site of ulnar nerve compression.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Ulnar Neuropathy, StatPearls article 30739
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: cubital tunnel syndrome'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_test
+    value: 'Froment sign: weak pinch, compensated by flexing the thumb tip.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Ulnar Neuropathy, StatPearls article 30739
+      checked_on: '2026-12-18'
+      checked_by: claude
+- id: ag:meralgia_paresthetica
+  kind: pathology
+  name: Meralgia paresthetica
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Meralgia Paresthetica, StatPearls article 76580
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: meralgia paraesthetica'
+    checked_on: '2026-12-18'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Burning pain, tingling and numbness over the front and outer thigh, with no weakness.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Meralgia Paresthetica, StatPearls article 76580
+      checked_on: '2026-12-18'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: meralgia paraesthetica'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The lateral femoral cutaneous nerve is compressed at the inguinal ligament near the anterior superior
+      iliac spine; tight belts, obesity and pregnancy are risk factors.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Meralgia Paresthetica, StatPearls article 76580
+      checked_on: '2026-12-18'
+      checked_by: claude
+edges:
+- type: affects
+  from: ag:erb_palsy
+  to: ag:upper_trunk_of_brachial_plexus
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Erb Palsy, StatPearls article 21278
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:erb_palsy
+  to: ag:deltoid
+  qualifiers:
+    relation: weakens
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Erb Palsy, StatPearls article 21278
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:erb_palsy
+  to: ag:biceps_brachii
+  qualifiers:
+    relation: weakens
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Erb Palsy, StatPearls article 21278
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:klumpke_palsy
+  to: ag:lower_trunk_of_brachial_plexus
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Klumpke Palsy, StatPearls article 23909
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: C8-T1 roots
+  - source: radiopaedia
+    locator: 'Radiopaedia article: Klumpke palsy'
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: C8 and T1, the lower trunk
+- type: affects
+  from: ag:carpal_tunnel_syndrome
+  to: ag:median_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Median Nerve Injury, StatPearls article 24838
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+    note: tendons irritated at the wrist can pinch the median nerve
+- type: affects
+  from: ag:carpal_tunnel_syndrome
+  to: ag:carpal_tunnel
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Median Nerve Injury, StatPearls article 24838
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cubital_tunnel_syndrome
+  to: ag:ulnar_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Ulnar Neuropathy, StatPearls article 30739
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: cubital tunnel syndrome'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:cubital_tunnel_syndrome
+  to: ag:medial_epicondyle_of_humerus
+  qualifiers:
+    relation: compression behind
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Ulnar Neuropathy, StatPearls article 30739
+    checked_on: '2026-12-18'
+    checked_by: claude
+  review_note: StatPearls places the cubital tunnel at the elbow; the epicondyle link is positional. Needs a primary
+    text.
+- type: affects
+  from: ag:meralgia_paresthetica
+  to: ag:lateral_femoral_cutaneous_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Meralgia Paresthetica, StatPearls article 76580
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: meralgia paraesthetica'
+    checked_on: '2026-12-18'
+    checked_by: claude
+- type: affects
+  from: ag:meralgia_paresthetica
+  to: ag:inguinal_ligament
+  qualifiers:
+    relation: compression at
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Meralgia Paresthetica, StatPearls article 76580
+    checked_on: '2026-12-18'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: meralgia paraesthetica'
+    checked_on: '2026-12-18'
+    checked_by: claude

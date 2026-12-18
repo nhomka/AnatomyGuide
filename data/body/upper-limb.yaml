@@ -1052,6 +1052,16 @@ nodes:
       locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
       checked_on: '2026-12-18'
       checked_by: claude
+  - key: lesion_sign
+    value: Injury at the radial groove (midshaft humerus fracture, "Saturday night palsy") gives wrist drop with
+      numbness of the back of the hand but spares the triceps; triceps weakness means a more proximal lesion, e.g.
+      from crutches in the axilla.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Wrist Drop, StatPearls article 31414
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:median_nerve
   kind: structure
   subtype: nerve
@@ -1109,6 +1119,14 @@ nodes:
       locator: 'Radiopaedia: Median nerve'
       checked_on: '2026-12-18'
       checked_by: claude
+  - key: clinical_test
+    value: Phalen manoeuvre and Tinel sign for compression in the carpal tunnel.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Median Nerve Injury, StatPearls article 24838
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:ulnar_nerve
   kind: structure
   subtype: nerve
@@ -1154,6 +1172,14 @@ nodes:
       locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
       checked_on: '2026-12-18'
       checked_by: claude
+  - key: clinical_test
+    value: Froment sign tests the pinch (adductor pollicis).
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Ulnar Neuropathy, StatPearls article 30739
+      checked_on: '2026-12-18'
+      checked_by: claude
 - id: ag:long_thoracic_nerve
   kind: structure
   subtype: nerve
@@ -1193,6 +1219,14 @@ nodes:
     citations:
     - source: statpearls
       locator: Anatomy, Shoulder and Upper Limb, Nerves, StatPearls article 22525
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: 'Medial winging: the scapula moves up and its inferior angle rotates medially.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Winging of the Scapula, StatPearls article 31373
       checked_on: '2026-12-18'
       checked_by: claude
 - id: ag:suprascapular_nerve
@@ -1242,6 +1276,14 @@ nodes:
       checked_by: claude
     - source: radiopaedia
       locator: 'Radiopaedia: Brachial plexus'
+      checked_on: '2026-12-18'
+      checked_by: claude
+  - key: lesion_sign
+    value: Rhomboid paralysis, which can cause scapular winging.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Winging of the Scapula, StatPearls article 31373
       checked_on: '2026-12-18'
       checked_by: claude
 - id: ag:thoracodorsal_nerve
