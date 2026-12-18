@@ -29,6 +29,8 @@ function defaultLevel(axis: Axis, b: { min: number[]; max: number[] }) {
 
 export function SlicePanel({ ds }: { ds: Dataset }) {
   const slice = useStore((s) => s.slice);
+  const behind = useStore((s) => s.sliceBehind);
+  const fade = useStore((s) => s.sliceFade);
   const wholeBody = useStore((s) => s.wholeBody);
   const quizOn = useStore((s) => s.sliceQuiz.on && (s.mode === 'quiz' || s.mode === 'identify'));
   const bounds = useMemo(() => sliceBounds(ds, wholeBody), [ds, wholeBody]);
@@ -57,6 +59,20 @@ export function SlicePanel({ ds }: { ds: Dataset }) {
             <button onClick={() => set({ remove: slice.remove === 1 ? -1 : 1 })}>Flip side</button>
             <button onClick={faceTheCut}>Face the cut</button>
           </div>
+          <label className="clip">Behind the cut
+            <select value={behind} aria-label="Behind the cut" onChange={(e) => useStore.getState().set({ sliceBehind: e.target.value as typeof behind })}>
+              <option value="full">Full colour</option>
+              <option value="fade">Fade with depth</option>
+              <option value="gray">Gray</option>
+              <option value="hidden">Hidden (cut face only)</option>
+            </select>
+          </label>
+          {behind === 'fade' && (
+            <label className="clip">Fade over {Math.round(fade * 100)} cm
+              <input type="range" min={0.005} max={0.3} step={0.005} value={fade} aria-label="Fade depth"
+                onChange={(e) => useStore.getState().set({ sliceFade: Number(e.target.value) })} />
+            </label>
+          )}
           <ul className="legend">
             {CAP_LEGEND.map(([name, c]) => <li key={name}><span style={{ background: c }} />{name}</li>)}
           </ul>

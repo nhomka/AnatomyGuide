@@ -1,4 +1,4 @@
-import { Canvas, type ThreeEvent } from '@react-three/fiber';
+import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
 import { CameraControls, useGLTF } from '@react-three/drei';
 import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { PIN_RADIUS, isPin, type Vec3 } from './pins';
@@ -68,7 +68,7 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps: Caps }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, capsVersion, masteryMap, modelsLoaded, related } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, masteryMap, modelsLoaded, related } = useStore();
   const log = useStudy((s) => s.log);
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   // Mastery map: each structure in its mastery colour, meshes outside the dataset dimmed. Never while being quizzed.
@@ -108,10 +108,13 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
       const ghost = lm === 'ghost' && !forceShow;
       // Highlighted structures are drawn "x-ray" style, on top of whatever covers them.
       const xray = !!forceShow && !onCut;
-      e.meshes.forEach((m) => { m.visible = visible; m.renderOrder = xray ? 10 : ghost ? 5 : 0; });
+      // Behind the cut: the model can be grayed or hidden, so the cut face stands out (except a structure drawn through the cut).
+      const behind = slice && !xray ? sliceBehind : 'full';
+      e.meshes.forEach((m) => { m.visible = visible && (behind !== 'hidden' || xray); m.renderOrder = xray ? 10 : ghost ? 5 : 0; });
       const t = tint ? tint(id) : null;
       for (const [i, mat] of e.materials.entries()) {
         if (t) mat.color.copy(t); else if (e.base?.[i]) mat.color.copy(e.base[i]);
+        if (behind === 'gray') { const l = 0.25 + 0.35 * (mat.color.r * 0.3 + mat.color.g * 0.59 + mat.color.b * 0.11); mat.color.setRGB(l, l, l); }
         mat.transparent = ghost || xray;
         mat.opacity = ghost ? 0.13 : xray ? 0.92 : 1;
         mat.depthWrite = !ghost && !xray;
@@ -135,7 +138,7 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
         cap.mat.color.copy(c);
       }
     }
-  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, capsVersion, plane, tint, modelsLoaded, related]);
+  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, plane, tint, modelsLoaded, related]);
   return null;
 }
 
@@ -252,6 +255,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
     <Canvas camera={{ position: [0.32, 1.6, 0.55], fov: 35, near: 0.005, far: 20 }} dpr={[1, 2]} gl={{ localClippingEnabled: true }}
       onPointerMissed={() => { if (useStore.getState().mode === 'explore') useStore.getState().select(null); }}>
       <color attach="background" args={['#14171c']} />
+      <DepthFade />
       <hemisphereLight args={['#ffffff', '#3a3a44', 1.4]} />
       <directionalLight position={[1, 3, 2]} intensity={1.6} />
       <directionalLight position={[-2, 1, -1]} intensity={0.6} />
@@ -388,4 +392,26 @@ function SliceAim({ ds, registry, caps, controls }: { ds: Dataset; registry: Reg
 /** Turns the camera to look straight at the cut face. */
 export function faceTheCut() {
   window.dispatchEvent(new Event('ag-face-cut'));
+}
+
+const BG = '#14171c';
+/**
+ * "Fade with depth": fog that starts at the cut face and reaches the background colour sliceFade behind it,
+ * measured from the camera along its view, so it is exact when facing the cut. The fog is always there,
+ * pushed out of reach when not fading, so materials never need rebuilding.
+ */
+function DepthFade() {
+  const scene = useThree((s) => s.scene);
+  useEffect(() => { scene.fog = new THREE.Fog(BG, 1e6, 1e6 + 1); return () => { scene.fog = null; }; }, [scene]);
+  useFrame(({ camera }) => {
+    const fog = scene.fog as THREE.Fog | null;
+    if (!fog) return;
+    const { slice, sliceBehind, sliceFade } = useStore.getState();
+    if (!slice || sliceBehind !== 'fade') { fog.near = 1e6; fog.far = 1e6 + 1; return; }
+    const p = planeOf(slice);
+    const d = Math.abs(p.normal[0] * camera.position.x + p.normal[1] * camera.position.y + p.normal[2] * camera.position.z + p.constant);
+    fog.near = d;
+    fog.far = d + sliceFade;
+  });
+  return null;
 }
