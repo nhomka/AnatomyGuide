@@ -11,6 +11,7 @@
     "data": "node scripts/sync-data.mjs",
     "assets": "node scripts/extract-head-neck.mjs",
     "groups": "node scripts/group-meshes.mjs",
+    "female": "node scripts/build-female.mjs",
     "check": "tsc --noEmit && vitest run"
   },
   "dependencies": {

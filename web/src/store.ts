@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { LAYERS, type Layer } from './data';
+import { LAYERS, type Layer, type Sex } from './data';
 import type { Pin, Pins } from './pins';
 import type { ConfidenceFilter, Verdict } from './quiz';
 import type { StudySet } from './topics';
@@ -28,6 +28,7 @@ interface State {
   mode: Mode;
   layers: Record<Layer, LayerMode>;
   wholeBody: boolean; // load the rest of the body (body-* model files)
+  sex: Sex; // which pelvis the body shows: Z-Anatomy's male one, or the fitted HRA female one
   selectedNode: string | null;
   selectedMesh: string | null;
   hoverMesh: string | null;
@@ -81,6 +82,7 @@ export const useStore = create<State>((set, get) => ({
   mode: 'explore',
   layers: { ...DEFAULT_LAYERS },
   wholeBody: false,
+  sex: 'male',
   selectedNode: null,
   selectedMesh: null,
   hoverMesh: null,

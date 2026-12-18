@@ -3,7 +3,7 @@ import { CameraControls, useGLTF } from '@react-three/drei';
 import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
-import { FILES, baseFile, isBodyFile, type BaseFile, type Dataset, type Layer, type ModelFile } from './data';
+import { FILES, baseFile, isBodyFile, isFemaleFile, type BaseFile, type Dataset, type Layer, type ModelFile } from './data';
 import { useStore, type LayerMode } from './store';
 import { useStudy } from './study';
 import { MASTERY_COLOR, masteryByNode, type Level } from './progress';
@@ -18,7 +18,8 @@ export async function loadModelUrls() {
     if (res.ok) Object.assign(modelUrls, await res.json());
   } catch { /* optional file */ }
 }
-const url = (l: ModelFile) => modelUrls[l] ?? (isBodyFile(l) ? `${BASE}models/body/${baseFile(l)}.glb` : `${BASE}models/head-neck/${l}.glb`);
+const url = (l: ModelFile) => modelUrls[l] ?? (isFemaleFile(l) ? `${BASE}models/female/${baseFile(l)}.glb`
+  : isBodyFile(l) ? `${BASE}models/body/${baseFile(l)}.glb` : `${BASE}models/head-neck/${l}.glb`);
 
 const LAYER_COLOR: Record<BaseFile, string> = {
   bones: '#e9e1cf', muscles: '#b8524a', nerves: '#f2cf3a', vessels: '#c0392b',
@@ -39,6 +40,9 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
     root.traverse((o) => {
       const id = o.userData?.za_name as string | undefined;
       if (!id) return;
+      // A mesh of the other body (the male organs, when the female pelvis is shown) stays out of sight and out of picking.
+      if (ds.hiddenBySex.has(id)) { o.visible = false; registry.delete(id); return; }
+      o.visible = true;
       const meshes: THREE.Mesh[] = [];
       o.traverse((m) => { if ((m as THREE.Mesh).isMesh) meshes.push(m as THREE.Mesh); });
       const materials = meshes.map((m) => {
@@ -141,6 +145,8 @@ function BodyLoader({ ds }: { ds: Dataset }) {
   const related = useStore((s) => s.related);
   useEffect(() => {
     const node = mode === 'quiz' ? quizTarget : mode === 'identify' ? identifyTarget : selectedNode;
+    // A structure only the other body has (the uterus, while the male pelvis is shown): switch bodies.
+    if (node && ds.otherSexNodes.has(node)) { useStore.getState().set({ sex: ds.sex === 'male' ? 'female' : 'male', wholeBody: true }); return; }
     if (useStore.getState().wholeBody) return;
     const ids = [...(node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : []),
       ...(mode === 'identify' ? related.flatMap((n) => ds.meshesByNode.get(n) ?? []) : [])];
@@ -210,6 +216,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
   const controls = useRef<CameraControls | null>(null);
   const layers = useStore((s) => s.layers);
   const wholeBody = useStore((s) => s.wholeBody);
+  const sex = useStore((s) => s.sex);
   const set = useStore((s) => s.set);
   const hoverRef = useRef<string | null>(null);
 
@@ -268,7 +275,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
           <PinMarker key={m.id} id={m.id} registry={registry}
             center={[(m.min[0] + m.max[0]) / 2, (m.min[1] + m.max[1]) / 2, (m.min[2] + m.max[2]) / 2]} />
         ))}
-        {FILES.map((f) => (!isBodyFile(f) || wholeBody) && (ALWAYS_LOAD.includes(baseFile(f)) || layers[baseFile(f) as Layer] !== 'hidden') && (
+        {FILES.map((f) => (!isBodyFile(f) || wholeBody) && (!isFemaleFile(f) || sex === 'female') && (ALWAYS_LOAD.includes(baseFile(f)) || layers[baseFile(f) as Layer] !== 'hidden') && (
           <Suspense key={f} fallback={null}><FileModel file={f} ds={ds} registry={registry} /></Suspense>
         ))}
       </group>
