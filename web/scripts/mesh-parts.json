@@ -134,5 +134,37 @@
       "Articular disc of temporomandibular joint"
     ],
     "note": "Z-Anatomy models the joint as its capsule and articular disc; the lateral temporomandibular ligament is a separate mesh and is not included."
+  },
+  "ag:uvula": {
+    "parts": [
+      "Uvula of palate"
+    ],
+    "note": "Z-Anatomy names it 'Uvula of palate', an FMA synonym of Uvula (FMA:55022)."
+  },
+  "ag:septal_nasal_cartilage": {
+    "parts": [
+      "Nasal septal cartilage"
+    ],
+    "note": "Main septal cartilage mesh only. Z-Anatomy also has 'Lateral process of nasal septal cartilage' meshes (the upper lateral cartilages), which the FMA does not class as parts of the septal cartilage, so they are left out."
+  },
+  "ag:ethmoidal_sinus": {
+    "parts": [
+      "Anterior cells of ethmoid bone",
+      "Middle cells of ethmoid bone",
+      "Posterior cells of ethmoid bone"
+    ],
+    "note": "The anterior, middle and posterior ethmoidal cells; the FMA classes each as a kind of Ethmoidal sinus (FMA:57452-57454)."
+  },
+  "ag:nasal_cavity": {
+    "parts": [
+      "Mucosa of nasal cavity"
+    ],
+    "note": "Z-Anatomy has no mesh for the cavity itself; it is shown by its mucosal lining. Check that this reads well on the model."
+  },
+  "ag:investing_layer_of_cervical_fascia": {
+    "parts": [
+      "Superficial investing cervical fascia"
+    ],
+    "note": "Z-Anatomy's 'Superficial investing cervical fascia'. The FMA has two overlapping classes for this layer (FMA:57805 Superficial layer of cervical fascia, used by the dataset, and FMA:21791 Investing cervical fascia)."
   }
 }

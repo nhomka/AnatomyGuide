@@ -87,6 +87,8 @@ const EDGE_QUESTIONS: [string, boolean, string, string][] = [
   ['insertion', true, 'Where does it insert?', 'Name its insertions.'],
   ['origin', false, 'Which muscle originates here?', 'Which muscles originate here?'],
   ['insertion', false, 'Which muscle inserts here?', 'Which muscles insert here?'],
+  ['continuous_with', true, 'What is it continuous with?', 'What is it continuous with?'],
+  ['articulates_with', true, 'What does it articulate with?', 'What does it articulate with?'],
   ['venous_drainage', true, 'Which vein drains it?', 'Which veins drain it?'],
   ['has_function', true, 'What physiological function does it serve?', 'What physiological functions does it serve?'],
   ['has_function', false, 'Which structure carries out this function?', 'Which structures carry out this function?'],
@@ -136,6 +138,7 @@ export function buildQuestions(ds: Dataset, node: GraphNode, filter: ConfidenceF
     if (id === 'innervated_by:in' && expected.every((f) => f.node.subtype === 'muscle')) prompt = expected.length > 1 ? 'Which muscles does it innervate?' : 'Which muscle does it innervate?';
     const OPENINGS = ['foramen', 'canal', 'fissure', 'meatus'];
     if (id === 'part_of:in' && expected.every((f) => OPENINGS.includes(f.node.subtype ?? ''))) prompt = expected.length > 1 ? 'Which foramina and openings are in it?' : 'Which opening is in it?';
+    if (id === 'continuous_with:out' && expected.every((f) => f.edge.qualifiers?.relation === 'drains into')) prompt = 'Where does it drain?';
     qs.push({ id, kind: 'list', prompt, expected, extra: facts.filter((f) => !ok(f.confidence)), openEnded: OPEN_ENDED.has(id) });
   }
   for (const a of node.attributes ?? []) {

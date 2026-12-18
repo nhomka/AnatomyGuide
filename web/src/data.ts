@@ -266,6 +266,8 @@ const PHRASES: Record<string, [string, string]> = {
   venous_drainage: ['Venous drainage', 'Drains'],
   has_function: ['Function', 'Carried out by'],
   origin: ['Origin', 'Origin of'],
+  continuous_with: ['Continuous with', 'Continuous with'],
+  articulates_with: ['Articulates with', 'Articulates with'],
   insertion: ['Insertion', 'Insertion of'],
 };
 export function edgePhrase(type: string, outgoing: boolean): string {
