@@ -1,9 +1,54 @@
 {
  "unmapped": [
   {
+   "node": "ag:acromion",
+   "name": "Acromion",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:adductor_hiatus",
+   "name": "Adductor hiatus",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:adductor_tubercle",
+   "name": "Adductor tubercle",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:adrenal_cortex",
+   "name": "Adrenal cortex",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:adrenal_medulla",
+   "name": "Adrenal medulla",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:ampulla_of_uterine_tube",
+   "name": "Ampulla of uterine tube",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:anal_canal",
+   "name": "Anal canal",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:anatomical_neck_of_humerus",
+   "name": "Anatomical neck of humerus",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:angle_of_mandible",
    "name": "Angle of mandible",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:ankle_joint",
+   "name": "Ankle joint",
+   "subtype": "joint"
   },
   {
    "node": "ag:ansa_cervicalis",
@@ -11,9 +56,49 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:anterior_interosseous_nerve",
+   "name": "Anterior interosseous nerve",
+   "subtype": "nerve"
+  },
+  {
+   "node": "ag:anterior_ramus_of_spinal_nerve",
+   "name": "Anterior ramus of spinal nerve",
+   "subtype": "nerve"
+  },
+  {
+   "node": "ag:anterior_superior_iliac_spine",
+   "name": "Anterior superior iliac spine",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:anterior_triangle_of_neck",
    "name": "Anterior triangle of neck",
    "subtype": "space"
+  },
+  {
+   "node": "ag:anulus_fibrosus",
+   "name": "Anulus fibrosus",
+   "subtype": "cartilage"
+  },
+  {
+   "node": "ag:aorta",
+   "name": "Aorta",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:aortic_hiatus",
+   "name": "Aortic hiatus",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:atlanto_axial_joint",
+   "name": "Atlanto-axial joint",
+   "subtype": "joint"
+  },
+  {
+   "node": "ag:atlanto_occipital_joint",
+   "name": "Atlanto-occipital joint",
+   "subtype": "joint"
   },
   {
    "node": "ag:auriculotemporal_nerve",
@@ -21,9 +106,49 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:axilla",
+   "name": "Axilla",
+   "subtype": "space"
+  },
+  {
    "node": "ag:body_of_hyoid",
    "name": "Body of hyoid bone",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:body_of_pancreas",
+   "name": "Body of pancreas",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:body_of_stomach",
+   "name": "Body of stomach",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:body_of_uterus",
+   "name": "Body of uterus",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:body_of_vertebra",
+   "name": "Body of vertebra",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:brachial_plexus",
+   "name": "Brachial plexus",
+   "subtype": "plexus"
+  },
+  {
+   "node": "ag:brain",
+   "name": "Brain",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:broad_ligament",
+   "name": "Broad ligament of uterus",
+   "subtype": "ligament"
   },
   {
    "node": "ag:buccal_branch_of_facial_nerve",
@@ -34,6 +159,21 @@
    "node": "ag:buccinator",
    "name": "Buccinator",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:bulbourethral_gland",
+   "name": "Bulbo-urethral gland",
+   "subtype": "gland"
+  },
+  {
+   "node": "ag:capitulum_of_humerus",
+   "name": "Capitulum of humerus",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:cardia_of_stomach",
+   "name": "Cardia of stomach",
+   "subtype": "region"
   },
   {
    "node": "ag:carotid_body",
@@ -66,6 +206,31 @@
    "subtype": "space"
   },
   {
+   "node": "ag:carpal_bones",
+   "name": "Carpal bones",
+   "subtype": "bone"
+  },
+  {
+   "node": "ag:carpal_tunnel",
+   "name": "Carpal tunnel",
+   "subtype": "canal"
+  },
+  {
+   "node": "ag:caudate_lobe_of_liver",
+   "name": "Caudate lobe of liver",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:caval_opening",
+   "name": "Caval opening",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:cecum",
+   "name": "Cecum",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:cervical_branch_of_facial_nerve",
    "name": "Cervical branch of facial nerve",
    "subtype": "nerve_branch"
@@ -74,6 +239,11 @@
    "node": "ag:cervical_plexus",
    "name": "Cervical plexus",
    "subtype": "plexus"
+  },
+  {
+   "node": "ag:cervix",
+   "name": "Cervix of uterus",
+   "subtype": "region"
   },
   {
    "node": "ag:choroid",
@@ -96,8 +266,18 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:cisterna_chyli",
+   "name": "Cisterna chyli",
+   "subtype": "lymphatic_vessel"
+  },
+  {
    "node": "ag:cochlea",
    "name": "Cochlea",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:colon",
+   "name": "Colon",
    "subtype": "organ"
   },
   {
@@ -106,8 +286,23 @@
    "subtype": "artery"
   },
   {
+   "node": "ag:common_hepatic_duct",
+   "name": "Common hepatic duct",
+   "subtype": "duct"
+  },
+  {
    "node": "ag:condylar_process_of_mandible",
    "name": "Condylar process of mandible",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:conus_medullaris",
+   "name": "Conus medullaris",
+   "subtype": "brain_region"
+  },
+  {
+   "node": "ag:coracoid_process",
+   "name": "Coracoid process",
    "subtype": "bone_feature"
   },
   {
@@ -116,9 +311,19 @@
    "subtype": "bone_feature"
   },
   {
+   "node": "ag:coronoid_process_of_ulna",
+   "name": "Coronoid process of ulna",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:cribriform_plate",
    "name": "Cribriform plate",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:cubital_fossa",
+   "name": "Cubital fossa",
+   "subtype": "space"
   },
   {
    "node": "ag:cuneiform_cartilage",
@@ -126,13 +331,33 @@
    "subtype": "cartilage"
   },
   {
+   "node": "ag:cystic_artery",
+   "name": "Cystic artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:cystic_duct",
+   "name": "Cystic duct",
+   "subtype": "duct"
+  },
+  {
    "node": "ag:deep_cervical_lymph_nodes",
    "name": "Deep cervical lymph nodes",
    "subtype": "lymph_node_group"
   },
   {
-   "node": "ag:diaphragm",
-   "name": "Diaphragm",
+   "node": "ag:deltoid_tuberosity",
+   "name": "Deltoid tuberosity",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:dens",
+   "name": "Dens of axis",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:detrusor",
+   "name": "Detrusor",
    "subtype": "muscle"
   },
   {
@@ -144,6 +369,36 @@
    "node": "ag:digastric_fossa",
    "name": "Digastric fossa",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:distal_convoluted_tubule",
+   "name": "Distal convoluted tubule",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:elbow_joint",
+   "name": "Elbow joint",
+   "subtype": "joint"
+  },
+  {
+   "node": "ag:endometrium",
+   "name": "Endometrium",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:epiploic_foramen",
+   "name": "Epiploic foramen",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:erector_spinae",
+   "name": "Erector spinae",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:esophageal_hiatus",
+   "name": "Esophageal hiatus",
+   "subtype": "foramen"
   },
   {
    "node": "ag:ethmoidal_bulla",
@@ -161,9 +416,39 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:external_urethral_sphincter",
+   "name": "External urethral sphincter",
+   "subtype": "muscle"
+  },
+  {
    "node": "ag:eyeball",
    "name": "Eyeball",
    "subtype": "organ"
+  },
+  {
+   "node": "ag:falciform_ligament",
+   "name": "Falciform ligament",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:femoral_triangle",
+   "name": "Femoral triangle",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:fibrous_pericardium",
+   "name": "Fibrous pericardium",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:filum_terminale",
+   "name": "Filum terminale",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:fimbriae_of_uterine_tube",
+   "name": "Fimbria of uterine tube",
+   "subtype": "region"
   },
   {
    "node": "ag:foramen_lacerum",
@@ -201,6 +486,31 @@
    "subtype": "cavity"
   },
   {
+   "node": "ag:fundus_of_stomach",
+   "name": "Fundus of stomach",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:fundus_of_uterus",
+   "name": "Fundus of uterus",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:glenoid_cavity",
+   "name": "Glenoid cavity",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:glomerular_capsule",
+   "name": "Glomerular capsule",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:glomerulus",
+   "name": "Glomerulus",
+   "subtype": "tissue"
+  },
+  {
    "node": "ag:glottis",
    "name": "Glottis",
    "subtype": "space"
@@ -209,6 +519,11 @@
    "node": "ag:great_auricular_nerve",
    "name": "Great auricular nerve",
    "subtype": "nerve"
+  },
+  {
+   "node": "ag:greater_curvature_of_stomach",
+   "name": "Greater curvature of stomach",
+   "subtype": "region"
   },
   {
    "node": "ag:greater_horn_of_hyoid",
@@ -226,6 +541,31 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:greater_sac",
+   "name": "Greater sac",
+   "subtype": "cavity"
+  },
+  {
+   "node": "ag:greater_sciatic_foramen",
+   "name": "Greater sciatic foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:greater_sciatic_notch",
+   "name": "Greater sciatic notch",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:greater_trochanter",
+   "name": "Greater trochanter",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:greater_tubercle_of_humerus",
+   "name": "Greater tubercle of humerus",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:greater_wing_of_sphenoid",
    "name": "Greater wing of sphenoid",
    "subtype": "bone_feature"
@@ -236,9 +576,89 @@
    "subtype": "organ"
   },
   {
+   "node": "ag:head_of_femur",
+   "name": "Head of femur",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:head_of_fibula",
+   "name": "Head of fibula",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:head_of_humerus",
+   "name": "Head of humerus",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:head_of_pancreas",
+   "name": "Head of pancreas",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:head_of_radius",
+   "name": "Head of radius",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:heart",
+   "name": "Heart",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:hepatic_artery_proper",
+   "name": "Hepatic artery proper",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:hepatoduodenal_ligament",
+   "name": "Hepatoduodenal ligament",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:hepatogastric_ligament",
+   "name": "Hepatogastric ligament",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:hepatopancreatic_ampulla",
+   "name": "Hepatopancreatic ampulla",
+   "subtype": "duct"
+  },
+  {
+   "node": "ag:hip_joint",
+   "name": "Hip joint",
+   "subtype": "joint"
+  },
+  {
    "node": "ag:hypoglossal_canal",
    "name": "Hypoglossal canal",
    "subtype": "canal"
+  },
+  {
+   "node": "ag:ileocecal_valve",
+   "name": "Ileocecal valve",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:ileum",
+   "name": "Ileum",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:iliac_crest",
+   "name": "Iliac crest",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:ilium",
+   "name": "Ilium",
+   "subtype": "bone"
+  },
+  {
+   "node": "ag:inferior_gluteal_nerve",
+   "name": "Inferior gluteal nerve",
+   "subtype": "nerve"
   },
   {
    "node": "ag:inferior_laryngeal_artery",
@@ -276,9 +696,24 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:infundibulum_of_uterine_tube",
+   "name": "Infundibulum of uterine tube",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:inguinal_canal",
+   "name": "Inguinal canal",
+   "subtype": "canal"
+  },
+  {
    "node": "ag:internal_acoustic_meatus",
    "name": "Internal acoustic meatus",
    "subtype": "canal"
+  },
+  {
+   "node": "ag:internal_anal_sphincter",
+   "name": "Internal anal sphincter",
+   "subtype": "muscle"
   },
   {
    "node": "ag:internal_ear",
@@ -291,9 +726,34 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:interventricular_septum",
+   "name": "Interventricular septum",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:ischial_spine",
+   "name": "Ischial spine",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:ischial_tuberosity",
+   "name": "Ischial tuberosity",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:ischium",
+   "name": "Ischium",
+   "subtype": "bone"
+  },
+  {
    "node": "ag:isthmus_of_thyroid_gland",
    "name": "Isthmus of thyroid gland",
    "subtype": "organ"
+  },
+  {
+   "node": "ag:isthmus_of_uterine_tube",
+   "name": "Isthmus of uterine tube",
+   "subtype": "region"
   },
   {
    "node": "ag:jugular_foramen",
@@ -301,9 +761,24 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:knee_joint",
+   "name": "Knee joint",
+   "subtype": "joint"
+  },
+  {
    "node": "ag:lacrimal_nerve",
    "name": "Lacrimal nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:lamina_of_vertebra",
+   "name": "Lamina of vertebra",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:large_intestine",
+   "name": "Large intestine",
+   "subtype": "organ"
   },
   {
    "node": "ag:larynx",
@@ -311,9 +786,69 @@
    "subtype": "organ"
   },
   {
+   "node": "ag:lateral_condyle_of_femur",
+   "name": "Lateral condyle of femur",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:lateral_cord_of_brachial_plexus",
+   "name": "Lateral cord of brachial plexus",
+   "subtype": "nerve"
+  },
+  {
+   "node": "ag:lateral_epicondyle_of_humerus",
+   "name": "Lateral epicondyle of humerus",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:lateral_malleolus",
+   "name": "Lateral malleolus",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:lateral_pterygoid_plate",
    "name": "Lateral plate of pterygoid process",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:left_colic_flexure",
+   "name": "Left colic flexure",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:left_gastric_vein",
+   "name": "Left gastric vein",
+   "subtype": "vein"
+  },
+  {
+   "node": "ag:left_hepatic_artery",
+   "name": "Left hepatic artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:left_hepatic_duct",
+   "name": "Left hepatic duct",
+   "subtype": "duct"
+  },
+  {
+   "node": "ag:left_lobe_of_liver",
+   "name": "Left lobe of liver",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:left_lung",
+   "name": "Left lung",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:left_suprarenal_vein",
+   "name": "Left suprarenal vein",
+   "subtype": "vein"
+  },
+  {
+   "node": "ag:lesser_curvature_of_stomach",
+   "name": "Lesser curvature of stomach",
+   "subtype": "region"
   },
   {
    "node": "ag:lesser_occipital_nerve",
@@ -331,9 +866,49 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:lesser_sac",
+   "name": "Lesser sac",
+   "subtype": "cavity"
+  },
+  {
+   "node": "ag:lesser_sciatic_foramen",
+   "name": "Lesser sciatic foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:lesser_trochanter",
+   "name": "Lesser trochanter",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:lesser_tubercle_of_humerus",
+   "name": "Lesser tubercle of humerus",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:levator_veli_palatini",
    "name": "Levator veli palatini",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:leydig_cell",
+   "name": "Leydig cell",
+   "subtype": "cell"
+  },
+  {
+   "node": "ag:ligamentum_arteriosum",
+   "name": "Ligamentum arteriosum",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:ligamentum_flavum",
+   "name": "Ligamentum flavum",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:linea_aspera",
+   "name": "Linea aspera",
+   "subtype": "bone_feature"
   },
   {
    "node": "ag:lingual_artery",
@@ -351,9 +926,44 @@
    "subtype": "organ"
   },
   {
+   "node": "ag:loop_of_henle",
+   "name": "Loop of Henle",
+   "subtype": "tissue"
+  },
+  {
    "node": "ag:lower_lip",
    "name": "Lower lip",
    "subtype": "organ"
+  },
+  {
+   "node": "ag:lumbar_plexus",
+   "name": "Lumbar plexus",
+   "subtype": "plexus"
+  },
+  {
+   "node": "ag:lung",
+   "name": "Lung",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:lymph_node",
+   "name": "Lymph node",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:major_calyx",
+   "name": "Major calyx",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:major_duodenal_papilla",
+   "name": "Major duodenal papilla",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:mammary_gland",
+   "name": "Mammary gland",
+   "subtype": "gland"
   },
   {
    "node": "ag:marginal_mandibular_branch_of_facial_nerve",
@@ -386,9 +996,44 @@
    "subtype": "bone_feature"
   },
   {
+   "node": "ag:medial_condyle_of_femur",
+   "name": "Medial condyle of femur",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:medial_cord_of_brachial_plexus",
+   "name": "Medial cord of brachial plexus",
+   "subtype": "nerve"
+  },
+  {
+   "node": "ag:medial_epicondyle_of_humerus",
+   "name": "Medial epicondyle of humerus",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:medial_malleolus",
+   "name": "Medial malleolus",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:mediastinum",
+   "name": "Mediastinum",
+   "subtype": "space"
+  },
+  {
    "node": "ag:mental_foramen",
    "name": "Mental foramen",
    "subtype": "foramen"
+  },
+  {
+   "node": "ag:mesentery_of_small_intestine",
+   "name": "Mesentery of small intestine",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:mesoappendix",
+   "name": "Mesoappendix",
+   "subtype": "membrane"
   },
   {
    "node": "ag:middle_ear",
@@ -406,9 +1051,19 @@
    "subtype": "space"
   },
   {
+   "node": "ag:middle_suprarenal_artery",
+   "name": "Middle suprarenal artery",
+   "subtype": "artery"
+  },
+  {
    "node": "ag:middle_thyroid_vein",
    "name": "Middle thyroid vein",
    "subtype": "vein"
+  },
+  {
+   "node": "ag:minor_calyx",
+   "name": "Minor calyx",
+   "subtype": "region"
   },
   {
    "node": "ag:muscular_triangle",
@@ -426,6 +1081,11 @@
    "subtype": "bone_feature"
   },
   {
+   "node": "ag:myometrium",
+   "name": "Myometrium",
+   "subtype": "tissue"
+  },
+  {
    "node": "ag:nasal_septum",
    "name": "Nasal septum",
    "subtype": "organ"
@@ -441,6 +1101,16 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:neck_of_femur",
+   "name": "Neck of femur",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:nephron",
+   "name": "Nephron",
+   "subtype": "tissue"
+  },
+  {
    "node": "ag:nerve_to_stapedius",
    "name": "Nerve to stapedius",
    "subtype": "nerve_branch"
@@ -448,6 +1118,21 @@
   {
    "node": "ag:oblique_line_of_thyroid_cartilage",
    "name": "Oblique line of thyroid cartilage",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:obturator_foramen",
+   "name": "Obturator foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:olecranon",
+   "name": "Olecranon",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:olecranon_fossa",
+   "name": "Olecranon fossa",
    "subtype": "bone_feature"
   },
   {
@@ -466,11 +1151,6 @@
    "subtype": "organ"
   },
   {
-   "node": "ag:orbicularis_oculi",
-   "name": "Orbicularis oculi",
-   "subtype": "muscle"
-  },
-  {
    "node": "ag:orbit",
    "name": "Orbit",
    "subtype": "cavity"
@@ -486,6 +1166,21 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:ovarian_artery",
+   "name": "Ovarian artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:ovarian_ligament",
+   "name": "Ovarian ligament",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:ovary",
+   "name": "Ovary",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:palate",
    "name": "Palate",
    "subtype": "organ"
@@ -494,6 +1189,71 @@
    "node": "ag:palatoglossus",
    "name": "Palatoglossus",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:pancreatic_islet",
+   "name": "Pancreatic islet",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:parietal_peritoneum",
+   "name": "Parietal peritoneum",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:parietal_pleura",
+   "name": "Parietal pleura",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:patellar_ligament",
+   "name": "Patellar ligament",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:pedicle_of_vertebra",
+   "name": "Pedicle of vertebra",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:pelvic_inlet",
+   "name": "Pelvic inlet",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:pelvic_outlet",
+   "name": "Pelvic outlet",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:pelvic_splanchnic_nerve",
+   "name": "Pelvic splanchnic nerve",
+   "subtype": "nerve"
+  },
+  {
+   "node": "ag:penis",
+   "name": "Penis",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:pericardium",
+   "name": "Pericardium",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:perimetrium",
+   "name": "Perimetrium",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:peritoneal_cavity",
+   "name": "Peritoneal cavity",
+   "subtype": "cavity"
+  },
+  {
+   "node": "ag:peritoneum",
+   "name": "Peritoneum",
+   "subtype": "membrane"
   },
   {
    "node": "ag:perpendicular_plate_of_ethmoid",
@@ -531,6 +1291,21 @@
    "subtype": "nerve"
   },
   {
+   "node": "ag:pleural_cavity",
+   "name": "Pleural cavity",
+   "subtype": "cavity"
+  },
+  {
+   "node": "ag:popliteal_fossa",
+   "name": "Popliteal fossa",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:porta_hepatis",
+   "name": "Porta hepatis",
+   "subtype": "region"
+  },
+  {
    "node": "ag:posterior_auricular_artery",
    "name": "Posterior auricular artery",
    "subtype": "artery"
@@ -539,6 +1314,16 @@
    "node": "ag:posterior_auricular_nerve",
    "name": "Posterior auricular nerve",
    "subtype": "nerve_branch"
+  },
+  {
+   "node": "ag:posterior_interventricular_artery",
+   "name": "Posterior interventricular branch of right coronary artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:posterior_ramus_of_spinal_nerve",
+   "name": "Posterior ramus of spinal nerve",
+   "subtype": "nerve"
   },
   {
    "node": "ag:posterior_superior_alveolar_nerve",
@@ -561,6 +1346,11 @@
    "subtype": "fascia"
   },
   {
+   "node": "ag:proximal_convoluted_tubule",
+   "name": "Proximal convoluted tubule",
+   "subtype": "tissue"
+  },
+  {
    "node": "ag:pterygoid_fovea",
    "name": "Pterygoid fovea",
    "subtype": "bone_feature"
@@ -576,9 +1366,64 @@
    "subtype": "ganglion"
   },
   {
+   "node": "ag:pubis",
+   "name": "Pubis",
+   "subtype": "bone"
+  },
+  {
+   "node": "ag:pyloric_antrum",
+   "name": "Pyloric antrum",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:pyloric_canal",
+   "name": "Pyloric canal",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:pyloric_sphincter",
+   "name": "Pyloric sphincter",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:pylorus",
+   "name": "Pylorus",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:quadrangular_space",
+   "name": "Quadrangular space",
+   "subtype": "space"
+  },
+  {
+   "node": "ag:quadrate_lobe_of_liver",
+   "name": "Quadrate lobe of liver",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:quadriceps_femoris",
+   "name": "Quadriceps femoris",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:radial_groove",
+   "name": "Radial groove",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:ramus_of_mandible",
    "name": "Ramus of mandible",
    "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:rectum",
+   "name": "Rectum",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:rectus_sheath",
+   "name": "Rectus sheath",
+   "subtype": "fascia"
   },
   {
    "node": "ag:recurrent_laryngeal_nerve",
@@ -586,9 +1431,104 @@
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:renal_capsule",
+   "name": "Fibrous capsule of kidney",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:renal_column",
+   "name": "Renal column",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:renal_cortex",
+   "name": "Renal cortex",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:renal_fascia",
+   "name": "Renal fascia",
+   "subtype": "fascia"
+  },
+  {
+   "node": "ag:renal_hilum",
+   "name": "Hilum of kidney",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:renal_medulla",
+   "name": "Renal medulla",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:renal_papilla",
+   "name": "Renal papilla",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:renal_pyramid",
+   "name": "Renal pyramid",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:renal_vein",
+   "name": "Renal vein",
+   "subtype": "vein"
+  },
+  {
    "node": "ag:retropharyngeal_space",
    "name": "Retropharyngeal space",
    "subtype": "space"
+  },
+  {
+   "node": "ag:rib",
+   "name": "Rib",
+   "subtype": "bone"
+  },
+  {
+   "node": "ag:right_colic_flexure",
+   "name": "Right colic flexure",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:right_gastric_artery",
+   "name": "Right gastric artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:right_hepatic_artery",
+   "name": "Right hepatic artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:right_hepatic_duct",
+   "name": "Right hepatic duct",
+   "subtype": "duct"
+  },
+  {
+   "node": "ag:right_lobe_of_liver",
+   "name": "Right lobe of liver",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:right_lung",
+   "name": "Right lung",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:right_suprarenal_vein",
+   "name": "Right suprarenal vein",
+   "subtype": "vein"
+  },
+  {
+   "node": "ag:rotator_cuff",
+   "name": "Rotator cuff",
+   "subtype": "tendon"
+  },
+  {
+   "node": "ag:round_ligament_of_uterus",
+   "name": "Round ligament of uterus",
+   "subtype": "ligament"
   },
   {
    "node": "ag:round_window",
@@ -596,9 +1536,24 @@
    "subtype": "foramen"
   },
   {
+   "node": "ag:sacral_plexus",
+   "name": "Sacral plexus",
+   "subtype": "plexus"
+  },
+  {
+   "node": "ag:sacroiliac_joint",
+   "name": "Sacro-iliac joint",
+   "subtype": "joint"
+  },
+  {
    "node": "ag:salpingopharyngeus",
    "name": "Salpingopharyngeus",
    "subtype": "muscle"
+  },
+  {
+   "node": "ag:scrotum",
+   "name": "Scrotum",
+   "subtype": "organ"
   },
   {
    "node": "ag:semicircular_canal",
@@ -611,14 +1566,59 @@
    "subtype": "space"
   },
   {
+   "node": "ag:seminiferous_tubule",
+   "name": "Seminiferous tubule",
+   "subtype": "tissue"
+  },
+  {
+   "node": "ag:serous_pericardium",
+   "name": "Serous pericardium",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:sertoli_cell",
+   "name": "Sertoli cell",
+   "subtype": "cell"
+  },
+  {
    "node": "ag:short_ciliary_nerves",
    "name": "Short ciliary nerves",
    "subtype": "nerve_branch"
   },
   {
+   "node": "ag:short_gastric_artery",
+   "name": "Short gastric artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:shoulder_joint",
+   "name": "Shoulder joint",
+   "subtype": "joint"
+  },
+  {
+   "node": "ag:sigmoid_mesocolon",
+   "name": "Sigmoid mesocolon",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:skin",
+   "name": "Skin",
+   "subtype": "organ"
+  },
+  {
    "node": "ag:skull",
    "name": "Skull",
    "subtype": "bone"
+  },
+  {
+   "node": "ag:small_intestine",
+   "name": "Small intestine",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:spermatic_cord",
+   "name": "Spermatic cord",
+   "subtype": "region"
   },
   {
    "node": "ag:sphenoidal_sinus",
@@ -628,6 +1628,26 @@
   {
    "node": "ag:sphincter_pupillae",
    "name": "Sphincter pupillae",
+   "subtype": "muscle"
+  },
+  {
+   "node": "ag:spinal_cord",
+   "name": "Spinal cord",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:spinal_nerve",
+   "name": "Spinal nerve",
+   "subtype": "nerve"
+  },
+  {
+   "node": "ag:spinous_process",
+   "name": "Spinous process of vertebra",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:splenius_cervicis",
+   "name": "Splenius cervicis",
    "subtype": "muscle"
   },
   {
@@ -648,6 +1668,16 @@
   {
    "node": "ag:styloid_process",
    "name": "Styloid process of temporal bone",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:styloid_process_of_radius",
+   "name": "Styloid process of radius",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:styloid_process_of_ulna",
+   "name": "Styloid process of ulna",
    "subtype": "bone_feature"
   },
   {
@@ -711,6 +1741,16 @@
    "subtype": "fissure"
   },
   {
+   "node": "ag:superior_rectal_artery",
+   "name": "Superior rectal artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:superior_suprarenal_artery",
+   "name": "Superior suprarenal artery",
+   "subtype": "artery"
+  },
+  {
    "node": "ag:superior_thyroid_artery",
    "name": "Superior thyroid artery",
    "subtype": "artery"
@@ -724,6 +1764,26 @@
    "node": "ag:supraorbital_foramen",
    "name": "Supraorbital foramen",
    "subtype": "foramen"
+  },
+  {
+   "node": "ag:surgical_neck_of_humerus",
+   "name": "Surgical neck of humerus",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:suspensory_ligament_of_ovary",
+   "name": "Suspensory ligament of ovary",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:tail_of_pancreas",
+   "name": "Tail of pancreas",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:tarsal_bones",
+   "name": "Tarsal bones",
+   "subtype": "bone"
   },
   {
    "node": "ag:tegmen_tympani",
@@ -751,9 +1811,39 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:testicular_artery",
+   "name": "Testicular artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:thoracic_duct",
+   "name": "Thoracic duct",
+   "subtype": "lymphatic_vessel"
+  },
+  {
+   "node": "ag:tibial_tuberosity",
+   "name": "Tibial tuberosity",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:transverse_cervical_nerve",
    "name": "Transverse cervical nerve",
    "subtype": "nerve"
+  },
+  {
+   "node": "ag:transverse_foramen",
+   "name": "Transverse foramen",
+   "subtype": "foramen"
+  },
+  {
+   "node": "ag:transverse_ligament_of_atlas",
+   "name": "Transverse ligament of atlas",
+   "subtype": "ligament"
+  },
+  {
+   "node": "ag:transverse_mesocolon",
+   "name": "Transverse mesocolon",
+   "subtype": "membrane"
   },
   {
    "node": "ag:transverse_muscle_of_tongue",
@@ -761,14 +1851,64 @@
    "subtype": "muscle"
   },
   {
+   "node": "ag:transverse_process",
+   "name": "Transverse process of vertebra",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:trigeminal_ganglion",
    "name": "Trigeminal ganglion",
    "subtype": "ganglion"
   },
   {
+   "node": "ag:trigone_of_urinary_bladder",
+   "name": "Trigone of urinary bladder",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:trochlea_of_humerus",
+   "name": "Trochlea of humerus",
+   "subtype": "bone_feature"
+  },
+  {
    "node": "ag:tympanic_cavity",
    "name": "Tympanic cavity",
    "subtype": "cavity"
+  },
+  {
+   "node": "ag:uterine_artery",
+   "name": "Uterine artery",
+   "subtype": "artery"
+  },
+  {
+   "node": "ag:uterine_tube",
+   "name": "Uterine tube",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:uterus",
+   "name": "Uterus",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:vagina",
+   "name": "Vagina",
+   "subtype": "organ"
+  },
+  {
+   "node": "ag:vertebral_arch",
+   "name": "Vertebral arch",
+   "subtype": "bone_feature"
+  },
+  {
+   "node": "ag:vertebral_column",
+   "name": "Vertebral column",
+   "subtype": "bone"
+  },
+  {
+   "node": "ag:vertebral_foramen",
+   "name": "Vertebral foramen",
+   "subtype": "foramen"
   },
   {
    "node": "ag:vertical_muscle_of_tongue",
@@ -781,9 +1921,39 @@
    "subtype": "mucosa"
   },
   {
+   "node": "ag:visceral_peritoneum",
+   "name": "Visceral peritoneum",
+   "subtype": "membrane"
+  },
+  {
+   "node": "ag:visceral_pleura",
+   "name": "Visceral pleura",
+   "subtype": "membrane"
+  },
+  {
    "node": "ag:vocal_fold",
    "name": "Vocal fold",
    "subtype": "mucosa"
+  },
+  {
+   "node": "ag:wrist_joint",
+   "name": "Wrist joint",
+   "subtype": "joint"
+  },
+  {
+   "node": "ag:zona_fasciculata",
+   "name": "Zona fasciculata",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:zona_glomerulosa",
+   "name": "Zona glomerulosa",
+   "subtype": "region"
+  },
+  {
+   "node": "ag:zona_reticularis",
+   "name": "Zona reticularis",
+   "subtype": "region"
   },
   {
    "node": "ag:zygomatic_arch",

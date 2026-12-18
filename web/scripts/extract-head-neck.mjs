@@ -29,12 +29,19 @@ const LAYERS = { skeletal: 'bones', muscular: 'muscles', nervous: 'nerves', card
   visceral: 'organs', joints: 'ligaments', lymphatic: 'lymphatics' };
 const cache = path.join(web, '.cache', 'za-src', SRC_COMMIT.slice(0, 7));
 const outModels = path.join(web, 'public', 'models', 'head-neck');
+const outBody = path.join(web, 'public', 'models', 'body'); // everything outside the head and neck, loaded on demand
 const outData = path.join(web, 'public', 'data');
 
 // Head and neck box (metres, Y up, model faces +Z, its left is +X).
 const MIN_Y = 1.40, MAX_ABS_X = 0.11;
 // A mapped mesh that reaches into the box is kept even if centred a little wider (the scapula, for omohyoid).
 const MAPPED_MAX_ABS_X = 0.13;
+// Structures from the whole-body batches never stretch the head and neck set: they live in the body files.
+const BODY_BATCHES = ['thorax', 'abdomen', 'kidney-pelvis', 'upper-limb', 'lower-limb', 'back-trunk'];
+const bodyNodeIds = new Set(BODY_BATCHES.flatMap((b) => {
+  const f = path.join(web, '..', 'data', 'body', `${b}.yaml`);
+  return fs.existsSync(f) ? [...fs.readFileSync(f, 'utf8').matchAll(/^- id: (ag:\S+)/gm)].map((m) => m[1]) : [];
+}));
 // Excluded on licence grounds (see public/models/head-neck/LICENSE-ASSETS.md).
 const EXCLUDE = [
   /^Cochlea(\.[lr])?$/, /^Vestibule(\.[lr])?$/,                // inner ear, Univ. of Dundee, CC BY-NC-SA 4.0
@@ -54,6 +61,16 @@ async function fetchSources() {
     if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
     fs.writeFileSync(dest, Buffer.from(await res.arrayBuffer()));
   }
+}
+
+// Navigation group for a whole-body mesh, from where it sits (metres, Y up). Approximate: for finding things only.
+function regionOf(b) {
+  const cx = (b.min[0] + b.max[0]) / 2, cy = (b.min[1] + b.max[1]) / 2;
+  if (Math.abs(cx) > 0.17 && cy > 0.75) return 'Upper limb';
+  if (cy < 0.82) return 'Lower limb';
+  if (cy >= 1.08) return 'Thorax and upper back';
+  if (cy >= 0.93) return 'Abdomen and lower back';
+  return 'Pelvis';
 }
 
 const base = (n) => n.replace(/\.(l|r)$/, '').replace(/\s*\([IVX]+\)\s*$/, '').replace(/\s+/g, ' ').trim();
@@ -165,6 +182,7 @@ for (const sys of Object.keys(LAYERS)) {
 const fullMap = matchNodes(graph, parts, allNames);
 
 const meshes = [];
+const bodyMeshes = [];
 fs.mkdirSync(outModels, { recursive: true });
 for (const [sys, layer] of Object.entries(LAYERS)) {
   const doc = docs[sys];
@@ -179,7 +197,7 @@ for (const [sys, layer] of Object.entries(LAYERS)) {
     if (keep) {
       b = getBounds(n);
       const cy = (b.min[1] + b.max[1]) / 2, cx = (b.min[0] + b.max[0]) / 2;
-      keep = (Math.abs(cx) < MAX_ABS_X && cy >= MIN_Y) || (!!fullMap[name] && Math.abs(cx) < MAPPED_MAX_ABS_X && b.max[1] >= MIN_Y);
+      keep = (Math.abs(cx) < MAX_ABS_X && cy >= MIN_Y) || (!!fullMap[name] && !bodyNodeIds.has(fullMap[name].node) && Math.abs(cx) < MAPPED_MAX_ABS_X && b.max[1] >= MIN_Y);
     }
     if (!keep) { n.dispose(); continue; }
     n.setName(name); // the exact Z-Anatomy object name is the mesh id
@@ -201,20 +219,45 @@ for (const [sys, layer] of Object.entries(LAYERS)) {
   await doc.transform(prune(), dedup(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
   await io.write(path.join(outModels, `${layer}.glb`), doc);
   console.log(`${layer}.glb`, (fs.statSync(path.join(outModels, `${layer}.glb`)).size / 1e6).toFixed(1), 'MB');
+
+  // The rest of the body: every other mesh of this source, in its own file.
+  const kept = new Set(meshes.filter((m) => m.layer === layer).map((m) => m.parent ?? m.id));
+  const body = await io.read(path.join(cache, `${sys}.glb`));
+  const bRoot = body.getRoot(), bScene = bRoot.listScenes()[0], bNodes = bRoot.listNodes();
+  for (const n of bNodes) if (n.getParentNode()) clearNodeParent(n);
+  for (const n of bNodes) {
+    const name = n.getExtras()?.za_name ?? n.getName();
+    if (!n.getMesh() || EXCLUDE.some((re) => re.test(name)) || kept.has(name)) { n.dispose(); continue; }
+    const bb = getBounds(n);
+    n.setName(name);
+    if (!bScene.listChildren().includes(n)) bScene.addChild(n);
+    // Body fasciae and sheaths wrap the muscles like a skin: file them with the ligaments (hidden by default).
+    const sheet = layer === 'muscles' && /fascia|aponeuros|sheath|retinacul|septum|tract/i.test(name);
+    bodyMeshes.push({ id: name, file: `body-${layer}`, layer: sheet ? 'ligaments' : ruleFor(layer, name)?.layer ?? layer, group: sheet ? 'Fasciae and sheaths' : regionOf(bb),
+      min: bb.min.map((v) => +v.toFixed(4)), max: bb.max.map((v) => +v.toFixed(4)) });
+  }
+  for (const e of bRoot.listExtensionsUsed()) if (e.extensionName === 'KHR_draco_mesh_compression') e.dispose();
+  await body.transform(prune(), dedup(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
+  fs.mkdirSync(outBody, { recursive: true });
+  await io.write(path.join(outBody, `${layer}.glb`), body);
+  console.log(`body/${layer}.glb`, (fs.statSync(path.join(outBody, `${layer}.glb`)).size / 1e6).toFixed(1), 'MB');
 }
 fs.copyFileSync(path.join(cache, 'License.txt'), path.join(outModels, 'UPSTREAM-License.txt'));
 
 const meshMap = {
   _about: 'Mesh id (exact Z-Anatomy object name) -> dataset node. Generated by scripts/extract-head-neck.mjs. mapping_status is "candidate" (name match, not yet checked on the model) until reviewed.',
   source: { repo: SRC_REPO, commit: SRC_COMMIT },
-  meshes: Object.fromEntries(meshes.filter((m) => fullMap[m.parent ?? m.id]).map((m) => [m.id, { ...fullMap[m.parent ?? m.id], file: m.layer, ...(m.parent ? { piece_of: m.parent } : {}) }])),
+  meshes: Object.fromEntries([
+    ...meshes.filter((m) => fullMap[m.parent ?? m.id]).map((m) => [m.id, { ...fullMap[m.parent ?? m.id], file: m.layer, ...(m.parent ? { piece_of: m.parent } : {}) }]),
+    ...bodyMeshes.filter((m) => fullMap[m.id]).map((m) => [m.id, { ...fullMap[m.id], file: m.file }]),
+  ]),
 };
 fs.writeFileSync(path.join(outData, 'mesh-map.json'), JSON.stringify(meshMap, null, 1));
-fs.writeFileSync(path.join(outModels, 'meshes.json'), JSON.stringify(groupMeshes(meshes.map((m) => ({ ...m, file: m.layer }))))); // file = GLB; layer/group = viewer navigation
+fs.writeFileSync(path.join(outModels, 'meshes.json'), JSON.stringify([...groupMeshes(meshes.map((m) => ({ ...m, file: m.layer }))), ...bodyMeshes])); // file = GLB; layer/group = viewer navigation
 
-// Gap report: head and neck dataset structures with no mesh in the scene.
+// Gap report: dataset structures with no mesh in the scene.
 const mappedNodes = new Set(Object.values(meshMap.meshes).map((v) => v.node));
-const hn = graph.nodes.filter((n) => n.kind === 'structure' && (n.depth === 'boards' || n.subtype === 'cranial_nerve'));
+const hn = graph.nodes.filter((n) => n.kind === 'structure');
 const gaps = hn.filter((n) => !mappedNodes.has(n.id)).map((n) => ({ node: n.id, name: n.name, subtype: n.subtype ?? null }));
 fs.writeFileSync(path.join(outData, 'mesh-gaps.json'), JSON.stringify({ unmapped: gaps }, null, 1));
 console.log('meshes kept', meshes.length, '| mapped meshes', Object.keys(meshMap.meshes).length, '| mapped nodes', mappedNodes.size, '| gaps', gaps.length);

@@ -13,7 +13,8 @@ export function Identify({ ds }: { ds: Dataset }) {
   const identify = useStore((s) => s.identify);
   const filter = useStore((s) => s.filter);
   const studySet = useStore((s) => s.studySet);
-  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet)), [ds, filter, studySet]);
+  const wholeBody = useStore((s) => s.wholeBody);
+  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet), wholeBody), [ds, filter, studySet, wholeBody]);
   const target = identify.target ? ds.nodes.get(identify.target) ?? null : null;
 
   const next = () => {

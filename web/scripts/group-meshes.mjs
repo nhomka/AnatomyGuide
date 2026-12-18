@@ -18,6 +18,7 @@ export function ruleFor(file, id) {
 
 export function groupMeshes(meshes) {
   return meshes.map((m) => {
+    if (String(m.file).startsWith('body-')) return m; // whole-body meshes are grouped by region at extraction
     const file = m.file ?? m.layer;
     const rule = ruleFor(file, m.parent ?? m.id);
     if (!rule) throw new Error(`no group rule for ${m.id} in ${file}.glb`);

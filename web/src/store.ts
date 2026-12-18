@@ -27,6 +27,7 @@ export type Mode = 'explore' | 'quiz' | 'identify' | 'progress';
 interface State {
   mode: Mode;
   layers: Record<Layer, LayerMode>;
+  wholeBody: boolean; // load the rest of the body (body-* model files)
   selectedNode: string | null;
   selectedMesh: string | null;
   hoverMesh: string | null;
@@ -77,6 +78,7 @@ export const DEFAULT_LAYERS: Record<Layer, LayerMode> = {
 export const useStore = create<State>((set, get) => ({
   mode: 'explore',
   layers: { ...DEFAULT_LAYERS },
+  wholeBody: false,
   selectedNode: null,
   selectedMesh: null,
   hoverMesh: null,

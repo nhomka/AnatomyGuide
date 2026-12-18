@@ -64,3 +64,7 @@ candidate, used for display and search and never graded. Rebuild with:
 
     curl -L -o /tmp/fma.owl https://raw.githubusercontent.com/nicholsn/fma/master/fma.owl
     python scripts/mesh-names.py /tmp/fma.owl
+
+## Whole body
+
+`npm run assets` also writes `public/models/body/*.glb`: every Z-Anatomy mesh outside the head and neck set, one file per source layer. They load only when "Whole body" is ticked, or when the structure on show has a mesh there (`BodyLoader` in `src/Viewer.tsx`). Body meshes are grouped by rough region (`regionOf` in the extractor; navigation only), and body fasciae and sheaths are filed under the ligaments layer so they don't cover the muscles. Nodes from the whole-body dataset batches (`data/body/{thorax,abdomen,kidney-pelvis,upper-limb,lower-limb,back-trunk}.yaml`) never pull their meshes into the head and neck set. Without "Whole body", Find and Identify ask only structures with a head and neck mesh, unless a study topic is chosen.
