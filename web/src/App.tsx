@@ -11,6 +11,9 @@ import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
+import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
+import { useStudy } from './study';
+import { studySetName, studySetNodes } from './topics';
 
 export function App({ ds: base }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
@@ -38,8 +41,9 @@ export function App({ ds: base }: { ds: Dataset }) {
   const onPick = (meshId: string, alt: boolean) => {
     const st = useStore.getState();
     if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
-    if (st.mode === 'explore') {
+    if (st.mode === 'explore' || st.mode === 'progress') {
       st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
+      if (st.mode === 'progress') st.set({ mode: 'explore' });
       return;
     }
     if (st.mode === 'identify') return; // nothing to click: the answer is typed
@@ -48,6 +52,10 @@ export function App({ ds: base }: { ds: Dataset }) {
     const v = grade(ds, target, meshId);
     const first = !verdict; // only the first click of a question counts toward the score
     st.setQuiz({ verdict: v, score: first ? { right: score.right + (v.kind === 'wrong' ? 0 : 1), tries: score.tries + 1 } : score });
+    if (first) useStudy.getState().record({
+      node: target, kind: 'find', score: v.kind === 'wrong' ? 0 : 1, ms: Date.now() - st.quiz.shownAt,
+      ...(v.kind === 'wrong' ? { wrong: v.clicked?.id ?? v.meshId } : {}),
+    });
   };
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -63,6 +71,7 @@ export function App({ ds: base }: { ds: Dataset }) {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [ds]);
+  const clock = useStudyClock();
   return (
     <div className="app">
       <header>
@@ -71,17 +80,20 @@ export function App({ ds: base }: { ds: Dataset }) {
           <button className={mode === 'explore' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'explore' })}>Explore</button>
           <button className={mode === 'quiz' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'quiz' })}>Find the structure</button>
           <button className={mode === 'identify' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'identify' })}>Identify</button>
+          <button className={mode === 'progress' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'progress' })}>Progress</button>
+          <TodayChip />
         </nav>
       </header>
       <main>
-        <aside className="left"><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
+        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} onPlace={onPlace} />
           <Loading />
           <HoverName ds={ds} />
+          {clock.breakDue && <BreakBanner onDismiss={clock.dismissBreak} />}
           <button className="reset" onClick={resetCamera}>Reset view</button>
         </section>
-        <aside className="right">{mode === 'explore' ? <Explore ds={ds} /> : mode === 'quiz' ? <Quiz ds={ds} /> : <Identify ds={ds} />}</aside>
+        <aside className="right">{mode === 'explore' ? <Explore ds={ds} /> : mode === 'quiz' ? <Quiz ds={ds} /> : mode === 'identify' ? <Identify ds={ds} /> : <ProgressPanel ds={ds} />}</aside>
       </main>
       <footer>
         3D meshes: <a href="https://www.z-anatomy.com/" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from{' '}
@@ -375,7 +387,8 @@ export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
 function Quiz({ ds }: { ds: Dataset }) {
   const quiz = useStore((s) => s.quiz);
   const filter = useStore((s) => s.filter);
-  const pool = useMemo(() => quizPool(ds, filter), [ds, filter]);
+  const studySet = useStore((s) => s.studySet);
+  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet)), [ds, filter, studySet]);
   const target = quiz.target ? ds.nodes.get(quiz.target)! : null;
 
   const next = () => {
@@ -391,15 +404,20 @@ function Quiz({ ds }: { ds: Dataset }) {
       hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)),
       isolated: null,
     });
-    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length) });
+    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length), shownAt: Date.now() });
   };
-  useEffect(() => { if (!useStore.getState().quiz.target) next(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  // A new question when there is none, or when the topic changes and the current one isn't in it.
+  useEffect(() => {
+    const t = useStore.getState().quiz.target;
+    if (!t || !pool.some((n) => n.id === t)) next();
+  }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const reveal = () => {
     const st = useStore.getState();
     const sc = st.quiz.score;
     // Giving up without clicking counts as a miss.
     st.setQuiz({ revealed: true, score: st.quiz.verdict ? sc : { right: sc.right, tries: sc.tries + 1 } });
+    if (!st.quiz.verdict && st.quiz.target) useStudy.getState().record({ node: st.quiz.target, kind: 'find', score: 0, ms: Date.now() - st.quiz.shownAt });
     useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   };
   const v = quiz.verdict;
@@ -428,6 +446,7 @@ function Quiz({ ds }: { ds: Dataset }) {
           {done && <NodeInfo ds={ds} node={target} />}
         </>
       ) : <p>No structures match this filter.</p>}
+      <StudySetLine />
       <label className="filter">Ask about facts with
         <select value={filter} onChange={(e) => useStore.getState().set({ filter: e.target.value as ConfidenceFilter })}>
           <option value="high">High confidence only</option>
@@ -437,5 +456,15 @@ function Quiz({ ds }: { ds: Dataset }) {
       </label>
       <p className="hint">{pool.length} structures in the pool. Every mesh label is a name match that hasn't been reviewed yet, so tell Claude if one is wrong.</p>
     </div>
+  );
+}
+
+/** Which topic or drill list the questions come from, with a way back to everything. */
+export function StudySetLine() {
+  const studySet = useStore((s) => s.studySet);
+  if (!studySet) return null;
+  return (
+    <p className="studyset">Studying: <b>{studySetName(studySet)}</b>{' '}
+      <button className="link" onClick={() => useStore.getState().set({ studySet: null })}>study everything</button></p>
   );
 }

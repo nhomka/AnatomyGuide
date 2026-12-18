@@ -10,9 +10,10 @@ const allowed: Record<ConfidenceFilter, Confidence[]> = {
   all: ['high', 'moderate', 'contested'],
 };
 
-/** Structures that can be asked: they have at least one mesh on the model and pass the confidence filter. */
-export function quizPool(ds: Dataset, filter: ConfidenceFilter): GraphNode[] {
+/** Structures that can be asked: they have at least one mesh on the model, pass the confidence filter and are in the study set, if one is chosen. */
+export function quizPool(ds: Dataset, filter: ConfidenceFilter, only: Set<string> | null = null): GraphNode[] {
   return [...ds.meshesByNode.keys()]
+    .filter((id) => !only || only.has(id))
     .map((id) => ds.nodes.get(id)!)
     .filter((n) => allowed[filter].includes(n.confidence))
     .sort((a, b) => a.name.localeCompare(b.name));

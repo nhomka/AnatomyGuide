@@ -5,12 +5,15 @@ import type { Dataset, GraphNode } from './data';
 import { useStore } from './store';
 import { pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { buildQuestions, checkName, gradeAttempt, parseCnNumber, relation, type Fact, type Feedback, type Question } from './identify';
-import { Badge, NodeInfo, layersOf } from './App';
+import { Badge, NodeInfo, StudySetLine, layersOf } from './App';
+import { useStudy } from './study';
+import { studySetNodes } from './topics';
 
 export function Identify({ ds }: { ds: Dataset }) {
   const identify = useStore((s) => s.identify);
   const filter = useStore((s) => s.filter);
-  const pool = useMemo(() => quizPool(ds, filter), [ds, filter]);
+  const studySet = useStore((s) => s.studySet);
+  const pool = useMemo(() => quizPool(ds, filter, studySetNodes(ds, studySet)), [ds, filter, studySet]);
   const target = identify.target ? ds.nodes.get(identify.target) ?? null : null;
 
   const next = () => {
@@ -20,17 +23,23 @@ export function Identify({ ds }: { ds: Dataset }) {
     const ids = ds.meshesByNode.get(n.id)!;
     st.set({ hiddenMeshes: st.hiddenMeshes.filter((m) => !ids.includes(m)), isolated: null, selectedNode: null, selectedMesh: null });
     st.revealLayers(layersOf(ds, ids));
-    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length) });
+    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length), shownAt: Date.now() });
     useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   };
   useEffect(() => {
-    if (!useStore.getState().identify.target) next();
+    const t = useStore.getState().identify.target;
+    if (!t || !pool.some((n) => n.id === t)) next();
     else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const score = (points: number) => {
-    const sc = useStore.getState().identify.score;
-    useStore.getState().setIdentify({ score: { points: sc.points + points, max: sc.max + 1 } });
+  /** Scores one step and saves it: the name step (q undefined) or a follow-up question. */
+  const score = (points: number, q?: string, wrong?: string) => {
+    const st = useStore.getState();
+    const sc = st.identify.score;
+    st.setIdentify({ score: { points: sc.points + points, max: sc.max + 1 } });
+    if (st.identify.target) useStudy.getState().record({
+      node: st.identify.target, kind: q ? 'fact' : 'name', score: points, ...(q ? { q } : { ms: Date.now() - st.identify.shownAt }), ...(wrong ? { wrong } : {}),
+    });
   };
   const { points, max } = identify.score;
   return (
@@ -41,6 +50,7 @@ export function Identify({ ds }: { ds: Dataset }) {
       </div>
       {target ? <Round key={identify.recent.join('|')} ds={ds} target={target} filter={filter} onScore={score} onNext={next} />
         : <p>No structures match this filter.</p>}
+      <StudySetLine />
       <label className="filter">Ask about facts with
         <select value={filter} onChange={(e) => useStore.getState().set({ filter: e.target.value as ConfidenceFilter })}>
           <option value="high">High confidence only</option>
@@ -53,19 +63,19 @@ export function Identify({ ds }: { ds: Dataset }) {
   );
 }
 
-function Round({ ds, target, filter, onScore, onNext }: { ds: Dataset; target: GraphNode; filter: ConfidenceFilter; onScore: (p: number) => void; onNext: () => void }) {
+function Round({ ds, target, filter, onScore, onNext }: { ds: Dataset; target: GraphNode; filter: ConfidenceFilter; onScore: (p: number, q?: string, wrong?: string) => void; onNext: () => void }) {
   const questions = useMemo(() => buildQuestions(ds, target, filter), [ds, target, filter]);
   const [named, setNamed] = useState(false);
   const [step, setStep] = useState(0); // index into questions once named
   const [finished, setFinished] = useState(false);
   const advance = (points: number) => {
-    onScore(points);
+    onScore(points, questions[step].id);
     if (step + 1 < questions.length) setStep(step + 1); else setFinished(true);
   };
   return (
     <>
       {!named ? (
-        <NameStep ds={ds} target={target} onDone={(p) => { onScore(p); setNamed(true); if (!questions.length) setFinished(true); }} />
+        <NameStep ds={ds} target={target} onDone={(p, wrong) => { onScore(p, undefined, wrong); setNamed(true); if (!questions.length) setFinished(true); }} />
       ) : (
         <p className="prompt">{target.name} <Badge c={target.confidence} /></p>
       )}
@@ -90,7 +100,9 @@ type NameFeedback =
   | { kind: 'more'; text: string }
   | { kind: 'wrong'; text: string };
 
-function NameStep({ ds, target, onDone }: { ds: Dataset; target: GraphNode; onDone: (points: number) => void }) {
+function NameStep({ ds, target, onDone: done }: { ds: Dataset; target: GraphNode; onDone: (points: number, wrong?: string) => void }) {
+  const [wrong, setWrong] = useState<string | undefined>(); // the first other structure named, for the progress log
+  const onDone = (p: number) => done(p, wrong);
   const [text, setText] = useState('');
   const [fb, setFb] = useState<NameFeedback | null>(null);
   const [tries, setTries] = useState(0);
@@ -106,6 +118,7 @@ function NameStep({ ds, target, onDone }: { ds: Dataset; target: GraphNode; onDo
       const rel = relation(ds, m.node, target);
       if (rel === 'broader') { setPrompted(true); setFb({ kind: 'more', text: `Yes, it's part of the ${m.node.name}. Which part exactly?` }); return; }
       if (rel === 'narrower') { setPrompted(true); setFb({ kind: 'more', text: `The ${m.node.name} is part of it, but the highlight is the whole structure. What is it?` }); return; }
+      if (!wrong) setWrong(m.node.id);
       setFb({ kind: 'wrong', text: `That's the ${m.node.name}, a different structure. Try again.` }); return;
     }
     setFb({ kind: 'wrong', text: "That doesn't match anything in the dataset. Try again, or show the answer." });
