@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import { buildDataset } from './data';
+import { pieceLabel, similarPieces } from './Pieces';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
 
@@ -37,7 +38,18 @@ describe('nerve pieces', () => {
   it('piece labels name pieces that exist', () => {
     for (const key of Object.keys(ds.partLabels.labels)) {
       const [base, n] = key.split('#');
-      expect([...ds.pieces.keys()].some((src) => src.replace(/\.[lr]$/, '') === base && ds.pieces.get(src)!.length >= Number(n)), key).toBe(true);
+      const last = Number(n.split('-').pop()); // "#2-22" names a run of pieces
+      expect([...ds.pieces.keys()].some((src) => src.replace(/\.[lr]$/, '') === base && ds.pieces.get(src)!.length >= last), key).toBe(true);
     }
+  });
+  it('a label for a run of pieces names each piece in it, on both sides', () => {
+    for (const side of ['l', 'r']) {
+      expect(pieceLabel(ds, `Olfactory nerve (I).${side}#7`, {})?.text).toMatch(/filaments/);
+      expect(pieceLabel(ds, `Olfactory nerve (I).${side}#23`, {})?.text).toBe('Olfactory stria');
+    }
+  });
+  it('look-alike pieces are offered for labelling together', () => {
+    expect(similarPieces(ds, 'Olfactory nerve (I).l#5')).toHaveLength(21);
+    expect(similarPieces(ds, 'Olfactory nerve (I).l#1')).toEqual(['Olfactory nerve (I).l#1']);
   });
 });
