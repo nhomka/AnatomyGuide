@@ -1242,6 +1242,12 @@
    "method": "name-exact",
    "status": "candidate"
   },
+  "Left brachiocephalic vein": {
+   "fma": "FMA:4761",
+   "name": "Left brachiocephalic vein",
+   "method": "name-exact",
+   "status": "candidate"
+  },
   "Left common carotid artery": {
    "fma": "FMA:4058",
    "name": "Left common carotid artery",
@@ -2268,6 +2274,12 @@
    "latin": "Musculus rhomboideus minor",
    "ta98": "A04.3.01.008"
   },
+  "Right brachiocephalic vein": {
+   "fma": "FMA:4751",
+   "name": "Right brachiocephalic vein",
+   "method": "name-exact",
+   "status": "candidate"
+  },
   "Right common carotid artery": {
    "fma": "FMA:3941",
    "name": "Right common carotid artery",
@@ -2899,10 +2911,12 @@
    "ta98": "A12.2.08.042"
   },
   "Thyrohyoid muscle": {
-   "fma": "FMA:13353",
-   "name": "Left thyrohyoid",
+   "fma": "FMA:13344",
+   "name": "Thyrohyoid",
    "method": "name-exact",
-   "status": "candidate"
+   "status": "candidate",
+   "latin": "Musculus thyrohyoideus",
+   "ta98": "A04.2.04.007"
   },
   "Thyroid cartilage": {
    "fma": "FMA:55099",

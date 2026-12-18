@@ -122,13 +122,24 @@ function Focus({ ds, registry, controls }: { ds: Dataset; registry: Registry; co
     const { mode, selectedNode, selectedMesh, quiz, identify } = useStore.getState();
     const node = mode === 'quiz' ? quiz.target : mode === 'identify' ? identify.target : selectedNode;
     const ids = node ? ds.meshesByNode.get(node) ?? [] : mode === 'explore' && selectedMesh ? [selectedMesh] : [];
-    const box = new THREE.Box3();
-    for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
-    if (box.isEmpty()) return;
+    // The structure's model file may still be loading (a layer just switched on): retry for a while.
+    let tries = 0;
+    let timer = 0;
+    const frame = () => {
+      const box = new THREE.Box3();
+      for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
+      if (box.isEmpty()) { if (tries++ < 40) timer = window.setTimeout(frame, 250); return; }
+      fit(box);
+    };
+    const fit = (box: THREE.Box3) => {
+    if (!controls.current) return;
     // Small structures: pad so there is some context around them.
     const size = box.getSize(new THREE.Vector3()).length();
     const pad = Math.max(0.03, size * 0.25);
     controls.current.fitToBox(box, true, { paddingTop: pad, paddingBottom: pad, paddingLeft: pad, paddingRight: pad });
+    };
+    frame();
+    return () => window.clearTimeout(timer);
   }, [focusToken, ds, registry, controls]);
   return null;
 }

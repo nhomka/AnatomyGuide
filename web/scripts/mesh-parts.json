@@ -37,5 +37,62 @@
       "Inferior nasal concha bone"
     ],
     "note": "Z-Anatomy names this mesh 'Inferior nasal concha bone'; the dataset node is the bone."
+  },
+  "ag:submental_lymph_nodes": {
+    "parts": [
+      "Submental nodes"
+    ],
+    "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name."
+  },
+  "ag:submandibular_lymph_nodes": {
+    "parts": [
+      "Submandibular nodes"
+    ],
+    "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name."
+  },
+  "ag:occipital_lymph_nodes": {
+    "parts": [
+      "Occipital nodes"
+    ],
+    "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name."
+  },
+  "ag:mastoid_lymph_nodes": {
+    "parts": [
+      "Mastoid nodes"
+    ],
+    "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name."
+  },
+  "ag:retropharyngeal_lymph_nodes": {
+    "parts": [
+      "Retropharyngeal nodes"
+    ],
+    "note": "Z-Anatomy uses the TA2 English form 'X nodes' for the dataset's 'X lymph nodes'; same lymph node group by name."
+  },
+  "ag:jugulodigastric_lymph_node": {
+    "parts": [
+      "Jugulodigastric node"
+    ],
+    "note": "The mesh's FMA match (FMA:61240) is the dataset node's own FMA id."
+  },
+  "ag:parotid_lymph_nodes": {
+    "parts": [
+      "Superficial parotid nodes",
+      "Intraglandular parotid nodes"
+    ],
+    "note": "Drawn as the superficial and intraglandular (deep) parotid node meshes, the two TA groups of parotid nodes."
+  },
+  "ag:subclavian_vein": {
+    "parts": [
+      "Left subclavian vein",
+      "Right subclavian vein"
+    ],
+    "note": "Z-Anatomy names each side separately; the FMA classes both as Subclavian vein."
+  },
+  "ag:brachiocephalic_vein": {
+    "parts": [
+      "Left brachiocephalic vein",
+      "Right brachiocephalic vein"
+    ],
+    "note": "Z-Anatomy names each side separately."
   }
 }

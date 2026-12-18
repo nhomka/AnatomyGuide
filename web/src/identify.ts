@@ -71,14 +71,20 @@ const EDGE_QUESTIONS: [string, boolean, string, string][] = [
   ['supplied_by', true, 'What is its arterial supply?', 'What is its arterial supply?'],
   ['arterial_supply', true, 'What artery supplies it?', 'Which arteries supply it?'],
   ['drained_by', true, 'What drains it?', 'What drains it?'],
+  ['tributary_of', true, 'What does it drain into?', 'What does it drain into?'],
+  ['tributary_of', false, 'Name a tributary.', 'Name its tributaries.'],
+  ['lymphatic_drainage', true, 'Which lymph nodes drain it?', 'Which lymph nodes drain it?'],
+  ['lymphatic_drainage', false, 'What drains to these nodes?', 'What drains to these nodes?'],
   ['affects', false, 'Name a condition that affects it.', 'Name the conditions that affect it.'],
 ];
 
 // Lists the dataset is known not to hold in full yet: answers outside them may still be right.
-const OPEN_ENDED = new Set(['innervated_by:in', 'affects:in', 'branch_of:in', 'part_of:in', 'passes_through:in']);
+const OPEN_ENDED = new Set(['tributary_of:in', 'lymphatic_drainage:in', 'innervated_by:in', 'affects:in', 'branch_of:in', 'part_of:in', 'passes_through:in']);
 
 const RECALL: Record<string, string> = {
   action: 'What is its main action?',
+  spinal_roots: 'Which spinal roots form it?',
+  drainage_territory: 'What area does it drain?',
   secondary_action: 'What else does it do?',
   function: 'What does it carry or do?',
   course: 'Describe its course.',

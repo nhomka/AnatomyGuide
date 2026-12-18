@@ -243,6 +243,8 @@ const PHRASES: Record<string, [string, string]> = {
   affects: ['Affects', 'Affected by'],
   supplied_by: ['Arterial supply', 'Supplies'],
   arterial_supply: ['Arterial supply', 'Supplies'],
+  tributary_of: ['Drains into', 'Tributaries'],
+  lymphatic_drainage: ['Lymph drains to', 'Receives lymph from'],
   drained_by: ['Drained by', 'Drains'],
   located_in: ['Located in', 'Contains'],
 };

@@ -42,6 +42,7 @@ interface State {
   identify: IdentifyState;
   set: (p: Partial<State>) => void;
   setLayer: (l: Layer, m: LayerMode) => void;
+  revealLayers: (layers: Layer[]) => void;
   setQuiz: (p: Partial<QuizState>) => void;
   setIdentify: (p: Partial<IdentifyState>) => void;
   select: (node: string | null, mesh?: string | null, focus?: boolean) => void;
@@ -92,6 +93,13 @@ export const useStore = create<State>((set, get) => ({
   setIdentify: (p) => set({ identify: { ...get().identify, ...p } }),
   select: (node, mesh = null, focus = false) =>
     set({ selectedNode: node, selectedMesh: mesh, focusToken: focus ? get().focusToken + 1 : get().focusToken }),
+  revealLayers: (layers) => {
+    // A hidden layer's model may not be loaded at all: ghost it so the highlighted structure can show.
+    const cur = { ...get().layers };
+    let changed = false;
+    for (const l of layers) if (cur[l] === 'hidden') { cur[l] = 'ghost'; changed = true; }
+    if (changed) set({ layers: cur });
+  },
   hideMeshes: (ids) => set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null }),
   showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, clipY: null }),
   unhide: (id) => set({ hiddenMeshes: get().hiddenMeshes.filter((m) => m !== id) }),
