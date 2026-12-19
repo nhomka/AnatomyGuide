@@ -7,12 +7,13 @@ import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera, viewWholeBody } from './Viewer';
 import { PRESETS, applyPreset, restoreView } from './presets';
 import { TOPICS } from './topics';
+import { LinkedText } from './Linked';
 import { CopyLabels, PieceInfo, meshName } from './Pieces';
 import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
-import { clearShown, goBack, goTo } from './related';
+import { affectedOnModel, canGo, clearShown, goBack, goTo } from './related';
 import { applyQuizView } from './quizView';
 import { onModel } from './identify';
 import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
@@ -114,6 +115,7 @@ export function App({ ds: base }: { ds: Dataset }) {
         University of Dundee CAHID (CC BY 4.0); GLB export by{' '}
         <a href={`https://github.com/${ds.meshSource.repo}`} target="_blank" rel="noreferrer">{ds.meshSource.repo}</a>. Head and neck subset, recompressed.
         Female pelvis: <a href="https://humanatlas.io/3d-reference-library" target="_blank" rel="noreferrer">HuBMAP Human Reference Atlas</a> Visible Human Female reference organs (K. Browne, H. Schlehlein et al., NIH OT2OD026671; CC BY 4.0), moved and scaled to fit this body.
+        Inner ear: bony labyrinth of specimen F01 from <a href="https://doi.org/10.5281/zenodo.3355272" target="_blank" rel="noreferrer">Wimmer et al. 2019</a> (micro-CT, CC BY 4.0), split into cochlea, vestibule and canals, placed and mirrored to fit this body.
         Latin and official names: <a href="https://bioportal.bioontology.org/ontologies/FMA" target="_blank" rel="noreferrer">Foundational Model of Anatomy</a> (University of Washington, CC BY 3.0), matched by name.
         Study aid only, not for clinical use.
       </footer>
@@ -261,6 +263,10 @@ export function Badge({ c }: { c: Confidence }) {
 
 export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   const meshes = ds.meshesByNode.get(node) ?? [];
+  if (ds.nodes.get(node)?.kind === 'pathology') {
+    const shown = affectedOnModel(ds, node);
+    return shown.length ? null : <p className="muted">A condition. None of the structures it affects is on the model yet.</p>;
+  }
   if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
   const reviewed = links.every((l) => l.mapping_status === 'verified');
@@ -319,8 +325,8 @@ function Explore({ ds }: { ds: Dataset }) {
       {results.length > 0 && (
         <ul className="results">
           {results.map((r) => r.kind === 'node' ? (
-            <li key={r.node.id}><button onClick={() => { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(r.node.id) ?? [])); useStore.getState().select(r.node.id, null, true); setQ(''); }}>
-              {r.node.name}{r.latin && <span className="latin"> {r.latin}</span>}</button></li>
+            <li key={r.node.id}><button onClick={() => { if (r.node.kind === 'pathology') goTo(ds, r.node.id); else { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(r.node.id) ?? [])); useStore.getState().select(r.node.id, null, true); } setQ(''); }}>
+              {r.node.name}{r.latin && <span className="latin"> {r.latin}</span>}{r.node.kind === 'pathology' && <span className="badge none">condition</span>}</button></li>
           ) : (
             <li key={r.base}><button onClick={() => { useStore.getState().revealLayers(layersOf(ds, [r.mesh])); useStore.getState().select(null, r.mesh, true); setQ(''); }}>
               {r.base}{r.official?.latin && <span className="latin"> {r.official.latin}</span>} <span className="badge none">not in dataset</span></button></li>
@@ -346,6 +352,7 @@ function Explore({ ds }: { ds: Dataset }) {
 export function selectionMeshes(ds: Dataset): string[] {
   const { selectedNode, selectedMesh } = useStore.getState();
   if (selectedMesh && ds.meshes.get(selectedMesh)?.parent) return [selectedMesh]; // a single nerve piece
+  if (selectedNode && ds.nodes.get(selectedNode)?.kind === 'pathology') return affectedOnModel(ds, selectedNode).flatMap((n) => ds.meshesByNode.get(n) ?? []);
   if (selectedNode) return ds.meshesByNode.get(selectedNode) ?? [];
   return selectedMesh ? [selectedMesh] : [];
 }
@@ -365,7 +372,7 @@ function EdgeRow({ ds, e, outgoing, onGo }: { ds: Dataset; e: GraphEdge; outgoin
   const q = e.qualifiers ? Object.entries(e.qualifiers).map(([k, v]) => `${k}: ${attrValue(v)}`).join(', ') : '';
   return (
     <li>
-      {other && onModel(ds, other.id) ? <button className="link" title={ds.meshesByNode.has(other.id) ? 'Show it on the model' : `Not on the model itself: shows the ${onModel(ds, other.id)!.via?.name}`} onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
+      {other && canGo(ds, other.id) ? <button className="link" title={other.kind === 'pathology' ? 'Open this condition and show what it affects' : ds.meshesByNode.has(other.id) ? 'Show it on the model' : `Not on the model itself: shows the ${onModel(ds, other.id)!.via?.name}`} onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
       {q && <span className="muted"> ({q})</span>} <Badge c={e.confidence} />
       {e.confidence_note && <p className="note">{e.confidence_note}</p>}
     </li>
@@ -391,7 +398,7 @@ export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
           {node.attributes.map((a, i) => (
             <div key={i}>
               <dt>{attrLabel(a.key)}</dt>
-              <dd>{attrValue(a.value)} <Badge c={a.confidence} />{a.confidence_note && <p className="note">{a.confidence_note}</p>}</dd>
+              <dd><LinkedText ds={ds} text={attrValue(a.value)} self={node.id} /> <Badge c={a.confidence} />{a.confidence_note && <p className="note">{a.confidence_note}</p>}</dd>
             </div>
           ))}
         </dl>
@@ -516,7 +523,9 @@ function LinkNav({ ds }: { ds: Dataset }) {
     return (
       <div className="linknav">
         {prev && <button className="link" onClick={() => goBack(ds)}>← Back to {ds.nodes.get(prev)?.name ?? prev}</button>}
-        {related.length > 0 && <span className="muted"> No model of its own yet: the {shownName}, which it is part of, is shown in green.</span>}
+        {related.length > 0 && (ds.nodes.get(useStore.getState().selectedNode ?? '')?.kind === 'pathology'
+          ? <span className="muted"> What it affects is shown in green: {shownName}.</span>
+          : <span className="muted"> No model of its own yet: the {shownName}, which it is part of, is shown in green.</span>)}
       </div>
     );
   }

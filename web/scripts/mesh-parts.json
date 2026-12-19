@@ -686,5 +686,17 @@
       "Intercostal nerves"
     ],
     "note": "Z-Anatomy models the intercostal nerves as one mesh per side (FMA: Set of intercostal nerves)."
+  },
+  "ag:cochlea": {
+    "parts": [
+      "Bony cochlea"
+    ],
+    "note": "Inner ear meshes from the Wimmer et al. micro-CT dataset (CC BY 4.0), added by scripts/inner-ear.py; the split into parts is Claude's, approximate."
+  },
+  "ag:semicircular_canal": {
+    "parts": [
+      "Bony semicircular canals"
+    ],
+    "note": "Inner ear meshes from the Wimmer et al. micro-CT dataset (CC BY 4.0), added by scripts/inner-ear.py; the split into parts is Claude's, approximate."
   }
 }

@@ -12,7 +12,7 @@ const has = (q: string, xs: (string | undefined)[]) => xs.some((x) => x && norma
 export function search(ds: Dataset, query: string, limit = 15): SearchHit[] {
   const q = normalize(query);
   if (!q) return [];
-  const nodes: SearchHit[] = [...ds.meshesByNode.keys()]
+  const nodes: SearchHit[] = [...ds.meshesByNode.keys(), ...[...ds.nodes.values()].filter((n) => n.kind === 'pathology').map((n) => n.id)]
     .map((id) => ds.nodes.get(id)!)
     .filter((n) => has(q, names(n)))
     .sort((a, b) => rank(q, a.name) - rank(q, b.name) || a.name.localeCompare(b.name))

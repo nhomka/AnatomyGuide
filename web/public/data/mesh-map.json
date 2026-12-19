@@ -3689,6 +3689,42 @@
    "mapping_status": "candidate",
    "file": "nerves"
   },
+  "Bony cochlea.l": {
+   "node": "ag:cochlea",
+   "fma": "FMA:60201",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Inner ear meshes from the Wimmer et al. micro-CT dataset (CC BY 4.0), added by scripts/inner-ear.py; the split into parts is Claude's, approximate.",
+   "file": "nerves"
+  },
+  "Bony cochlea.r": {
+   "node": "ag:cochlea",
+   "fma": "FMA:60201",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Inner ear meshes from the Wimmer et al. micro-CT dataset (CC BY 4.0), added by scripts/inner-ear.py; the split into parts is Claude's, approximate.",
+   "file": "nerves"
+  },
+  "Bony semicircular canals.l": {
+   "node": "ag:semicircular_canal",
+   "fma": "FMA:60186",
+   "side": "left",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Inner ear meshes from the Wimmer et al. micro-CT dataset (CC BY 4.0), added by scripts/inner-ear.py; the split into parts is Claude's, approximate.",
+   "file": "nerves"
+  },
+  "Bony semicircular canals.r": {
+   "node": "ag:semicircular_canal",
+   "fma": "FMA:60186",
+   "side": "right",
+   "mapping_method": "name-parts",
+   "mapping_status": "candidate",
+   "note": "Inner ear meshes from the Wimmer et al. micro-CT dataset (CC BY 4.0), added by scripts/inner-ear.py; the split into parts is Claude's, approximate.",
+   "file": "nerves"
+  },
   "Ascending pharyngeal artery.l": {
    "node": "ag:ascending_pharyngeal_artery",
    "fma": "FMA:49497",

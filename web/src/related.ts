@@ -23,6 +23,17 @@ export function clearShown() {
   useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
 }
 
+/** A condition has no model of its own: it is shown as the structures it affects that are on the model. */
+export function affectedOnModel(ds: Dataset, id: string): string[] {
+  if (ds.nodes.get(id)?.kind !== 'pathology') return [];
+  const out = new Set<string>();
+  for (const e of ds.out.get(id) ?? []) if (e.type === 'affects') { const w = onModel(ds, e.to); if (w) out.add(w.node); }
+  return [...out];
+}
+
+/** Can a link to this node do something: show a structure, or open a condition? */
+export const canGo = (ds: Dataset, id: string) => !!onModel(ds, id) || ds.nodes.get(id)?.kind === 'pathology';
+
 /**
  * Follows a link to another structure. In Explore it becomes the selection, with Back to return;
  * while being quizzed the question stays, and the linked structure is shown in green.
@@ -30,6 +41,17 @@ export function clearShown() {
  */
 export function goTo(ds: Dataset, id: string) {
   const st = useStore.getState();
+  const affected = affectedOnModel(ds, id);
+  if (ds.nodes.get(id)?.kind === 'pathology') {
+    // A condition opens in Explore (with Back) and shows what it affects in green.
+    if (st.mode === 'explore') {
+      const from = st.selectedNode;
+      st.select(id, null, false);
+      if (from && from !== id) st.set({ history: [...st.history, from].slice(-30) });
+    }
+    if (affected.length) showOnModel(ds, affected);
+    return;
+  }
   const where = onModel(ds, id);
   if (st.mode === 'explore') {
     const from = st.selectedNode;
@@ -47,8 +69,10 @@ export function goBack(ds: Dataset) {
   const st = useStore.getState();
   const prev = st.history[st.history.length - 1];
   if (!prev) return;
-  st.select(prev, null, true);
+  const affected = affectedOnModel(ds, prev);
+  st.select(prev, null, !affected.length);
   st.set({ history: st.history.slice(0, -1) });
+  if (affected.length) { showOnModel(ds, affected); return; }
   const where = onModel(ds, prev);
   if (where?.via) { showOnModel(ds, [where.node]); st.set({ relatedFrom: prev }); }
 }

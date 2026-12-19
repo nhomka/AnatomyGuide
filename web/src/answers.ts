@@ -55,6 +55,10 @@ function forms(n: GraphNode): { full: string[]; short: string[]; loose: string[]
   return { full, short, loose };
 }
 
+/** Each word without a plural or adjective ending: "ethmoidal cells" -> "ethmoid cell". Both sides are stemmed alike. */
+export const stem = (s: string) => s.split(' ').map((w) => (w.length > 6 && w.endsWith('al') ? w.slice(0, -2)
+  : w.length > 4 && w.endsWith('es') && !w.endsWith('ses') ? w.slice(0, -1) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w)).join(' ');
+
 /** The name without generic words anywhere: "oculomotor nerve palsy" -> "oculomotor palsy". */
 const dropGeneric = (s: string) => s.split(' ').filter((w) => !GENERIC_WORDS.has(w)).join(' ');
 
@@ -100,6 +104,13 @@ export function matchAnswer(typed: string, candidates: GraphNode[], all: GraphNo
     const looseCand = candidates.filter((c) => loose.includes(c));
     if (looseCand.length === 1) return { kind: 'exact', node: looseCand[0] };
   }
+
+  // Word endings: "ethmoid air cells" for "Ethmoidal air cells", "nerves" for "nerve".
+  const st = stem(t);
+  const stemmed = all.filter((n) => [...forms(n).full, ...forms(n).short, ...forms(n).loose].some((f) => stem(f) === st));
+  if (stemmed.length === 1) return candidates.includes(stemmed[0]) ? { kind: 'exact', node: stemmed[0] } : { kind: 'other', node: stemmed[0] };
+  const stemCand = candidates.filter((c) => stemmed.includes(c));
+  if (stemCand.length === 1) return { kind: 'exact', node: stemCand[0] };
 
   let best: { node: GraphNode; d: number } | null = null;
   for (const c of candidates) {
