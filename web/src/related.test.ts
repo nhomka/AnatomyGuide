@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import { buildDataset } from './data';
 import { useStore } from './store';
-import { goBack, goTo } from './related';
+import { clearShown, goBack, goTo } from './related';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
 const ds = buildDataset(read('data/graph.json'), read('data/mesh-map.json'), read('models/head-neck/meshes.json'), read('data/mesh-gaps.json'));
@@ -33,5 +33,13 @@ describe('links between structures', () => {
     expect(st.related).toEqual(expect.arrayContaining(['ag:stapes', 'ag:cochlea']));
     goBack(ds);
     expect(useStore.getState()).toMatchObject({ selectedNode: 'ag:stapes', related: [] });
+  });
+  it('while quizzed, a condition opens beside the question and closes with it', () => {
+    useStore.setState({ mode: 'quiz', selectedNode: null, peek: null });
+    goTo(ds, 'ag:otosclerosis');
+    expect(useStore.getState()).toMatchObject({ peek: 'ag:otosclerosis', selectedNode: null });
+    expect(useStore.getState().related).toContain('ag:stapes');
+    clearShown();
+    expect(useStore.getState()).toMatchObject({ peek: null, related: [] });
   });
 });

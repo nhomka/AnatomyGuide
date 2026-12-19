@@ -21,7 +21,7 @@ import { studySetName, studySetNodes } from './topics';
 import { SlicePanel, SliceQuizOptions, hasBody, nudgeSlice } from './SlicePanel';
 import { sliceQuizActive } from './meshMode';
 import { askFind, reviewNext } from './reviewSession';
-import { ReviewBar, ReviewButton } from './Review';
+import { Peek, ReviewBar, ReviewButton } from './Review';
 
 /** Leaving the daily review for a quiz mode asks a fresh question from the topic, not the review's card. */
 function leaveReview(mode: 'quiz' | 'identify') {
@@ -389,14 +389,14 @@ function EdgeRow({ ds, e, outgoing, onGo }: { ds: Dataset; e: GraphEdge; outgoin
   );
 }
 
-export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
+export function NodeInfo({ ds, node, nav = true }: { ds: Dataset; node: GraphNode; nav?: boolean }) {
   const groups = new Map<string, { e: GraphEdge; outgoing: boolean }[]>();
   for (const e of ds.out.get(node.id) ?? []) { const k = edgePhrase(e.type, true); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: true }]); }
   for (const e of ds.in.get(node.id) ?? []) { const k = edgePhrase(e.type, false); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: false }]); }
   const go = (id: string) => goTo(ds, id);
   return (
     <div className="info">
-      <LinkNav ds={ds} />
+      {nav && <LinkNav ds={ds} />}
       <h3>{node.name}</h3>
       {node.synonyms?.length ? <p className="muted">Also: {node.synonyms.join(', ')}</p> : null}
       {ds.latinByNode.get(node.id)?.latin && <p className="latin">{ds.latinByNode.get(node.id)!.latin} <span className="muted">(TA98 {ds.latinByNode.get(node.id)!.ta98}, via the FMA)</span></p>}
@@ -474,6 +474,7 @@ function Quiz({ ds }: { ds: Dataset }) {
     <div className="panel">
       <h2>Find the structure</h2>
       <ReviewBar ds={ds} />
+      <Peek ds={ds} />
       <div className="score">Score: {quiz.score.right} / {quiz.score.tries}
         <button className="link" onClick={() => useStore.getState().setQuiz({ score: { right: 0, tries: 0 } })}>reset</button>
       </div>

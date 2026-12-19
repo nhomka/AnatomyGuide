@@ -6,7 +6,9 @@ import { useStudy } from './study';
 import { endReview, startReview, useReviewPlan } from './reviewSession';
 import { buildCards, forecast } from './review';
 import { canAsk } from './reviewSession';
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
+import { NodeInfo } from './App';
+import { clearShown } from './related';
 import { studySetName } from './topics';
 
 export function ReviewButton({ ds }: { ds: Dataset }) {
@@ -66,5 +68,20 @@ export function ReviewSection({ ds }: { ds: Dataset }) {
         <button className="primary" onClick={() => startReview(ds)} disabled={!p.due.length && !p.newLeft}>Start review</button>
       </div>
     </section>
+  );
+}
+
+/** A condition opened from a quiz question (an "Affected by" link, a name in a note): shown above the question. */
+export function Peek({ ds }: { ds: Dataset }) {
+  const peek = useStore((s) => s.peek);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => { if (peek) ref.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, [peek]);
+  const node = peek ? ds.nodes.get(peek) : null;
+  if (!node) return null;
+  return (
+    <div className="peek" ref={ref}>
+      <div className="peekhead"><span className="muted">Condition · what it affects is in green</span> <button className="link" onClick={clearShown}>Back to the question</button></div>
+      <NodeInfo ds={ds} node={node} nav={false} />
+    </div>
   );
 }

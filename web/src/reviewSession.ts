@@ -17,7 +17,7 @@ export const canAsk = (ds: Dataset) => (node: string) => ds.nodes.has(node) && d
 export function askFind(ds: Dataset, id: string, scope: Set<string> | null, keep = 50) {
   const st = useStore.getState();
   applyQuizView(ds, id, scope, true);
-  st.set({ related: [], relatedFocus: [] });
+  st.set({ related: [], relatedFocus: [], peek: null });
   st.setQuiz({ target: id, verdict: null, revealed: false, recent: [...st.quiz.recent, id].slice(-Math.max(1, keep)), shownAt: Date.now() });
   if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
 }
@@ -25,7 +25,7 @@ export function askFind(ds: Dataset, id: string, scope: Set<string> | null, keep
 /** Identify: show `id` to be named. On a cut face its layer must be solid to be capped; otherwise a ghost layer is enough. */
 export function askIdentify(ds: Dataset, id: string, scope: Set<string> | null, keep = 50) {
   const st = useStore.getState();
-  st.set({ selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
+  st.set({ selectedNode: null, selectedMesh: null, related: [], relatedFocus: [], peek: null });
   applyQuizView(ds, id, scope, st.sliceQuiz.on);
   st.setIdentify({ target: id, recent: [...st.identify.recent, id].slice(-Math.max(1, keep)), shownAt: Date.now() });
   if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));

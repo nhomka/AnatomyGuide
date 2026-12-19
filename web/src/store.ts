@@ -63,6 +63,7 @@ interface State {
   modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
+  peek: string | null; // a condition opened from a quiz question, shown beside it
   review: ReviewSession | null; // the daily review, while it runs: it drives the Find and Identify modes
   set: (p: Partial<State>) => void;
   setLayer: (l: Layer, m: LayerMode) => void;
@@ -128,6 +129,7 @@ export const useStore = create<State>((set, get) => ({
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
   review: null,
+  peek: null,
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
   setQuiz: (p) => set({ quiz: { ...get().quiz, ...p } }),

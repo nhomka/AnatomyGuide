@@ -149,3 +149,5 @@ nav .count { display: inline-block; margin-left: 6px; min-width: 18px; padding: 
 .reviewbar .badge { margin-left: 6px; }
 .reviewbar.done { border-color: #18c96466; background: #18c96412; }
 .progress .forecast .day span { background: #ff9f1a; }
+.peek { margin: 4px 0 12px; padding: 8px 10px; border: 1px solid #5a84c8aa; border-radius: 8px; background: #5a84c814; }
+.peekhead { display: flex; justify-content: space-between; font-size: 13px; }
