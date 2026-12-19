@@ -1,4 +1,100 @@
 {
  "_about": "Reviews of mesh labels: does the mesh drawn for a dataset structure really show it? Keyed by dataset node id. status 'verified' (the mesh is right) or 'wrong' (with a note on what is wrong). Made by a person in the app's Mesh review panel and pasted to Claude, never guessed.",
- "reviews": {}
+ "reviews": {
+  "ag:olfactory_nerve": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:lacrimal_gland": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:optic_nerve": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:levator_palpebrae_superioris": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:lateral_rectus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:superior_rectus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:superior_oblique": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:medial_rectus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:inferior_rectus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:inferior_oblique": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:semicircular_canal": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:cochlea": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:malleus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:incus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:stapes": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:tympanic_membrane": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:septal_nasal_cartilage": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:ethmoidal_sinus": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  },
+  "ag:inferior_nasal_concha": {
+   "status": "verified",
+   "by": "nathan",
+   "on": "2026-12-19"
+  }
+ }
 }
