@@ -189,3 +189,4 @@ table.compare td:first-child { color: #9aa4b1; width: 26%; }
 .meshrev { font-size: 13px; margin: 6px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .meshrev button { font-size: 12px; padding: 2px 8px; }
 .meshrev input { flex: 1; min-width: 160px; font-size: 13px; }
+.undohide { position: absolute; left: 50%; transform: translateX(-50%); bottom: 12px; background: #000c; padding: 4px 10px; border-radius: 6px; font-size: 13px; z-index: 4; }

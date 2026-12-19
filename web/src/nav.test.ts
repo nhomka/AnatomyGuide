@@ -39,3 +39,18 @@ describe('back to where you were', () => {
     expect(useStore.getState()).toMatchObject({ mode: 'explore', context: { node: 'ag:masseter', compare: 'ag:temporalis' } });
   });
 });
+
+describe('undo a hide', () => {
+  it('brings back only the last structure hidden', () => {
+    useStore.setState({ hiddenMeshes: ['x'], hideUndo: [] });
+    useStore.getState().hideMeshes(['a']);
+    useStore.getState().hideMeshes(['b', 'c']);
+    useStore.getState().undoHide();
+    expect(useStore.getState().hiddenMeshes.sort()).toEqual(['a', 'x']);
+    useStore.setState({ hiddenMeshes: ['x'] }); // 'a' came back some other way
+    useStore.getState().hideMeshes(['d']);
+    useStore.getState().undoHide();
+    useStore.getState().undoHide();
+    expect(useStore.getState()).toMatchObject({ hiddenMeshes: ['x'], hideUndo: [] });
+  });
+});
