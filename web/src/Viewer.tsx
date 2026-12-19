@@ -117,6 +117,9 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
       const t = tint ? tint(id) : null;
       for (const [i, mat] of e.materials.entries()) {
         if (t) mat.color.copy(t); else if (e.base?.[i]) mat.color.copy(e.base[i]);
+        // A highlight tints the surface too, not just its glow, so pale structures (nerves) clearly take the colour.
+        // Nerves are thin and nearly white, so they take more of it.
+        if (emissive && emissive !== HL.hover) mat.color.lerp(emissive, e.layer === 'nerves' ? 0.8 : 0.5);
         if (behind === 'gray') { const l = 0.25 + 0.35 * (mat.color.r * 0.3 + mat.color.g * 0.59 + mat.color.b * 0.11); mat.color.setRGB(l, l, l); }
         mat.transparent = ghost || xray;
         mat.opacity = ghost ? 0.13 : xray ? 0.92 : 1;
@@ -126,7 +129,7 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
         mat.clippingPlanes = slice && !xray ? [plane] : null;
         mat.clipShadows = false;
         mat.emissive.copy(emissive ?? new THREE.Color(0));
-        mat.emissiveIntensity = emissive ? intensity : 0;
+        mat.emissiveIntensity = emissive ? (e.layer === 'nerves' && emissive !== HL.hover ? Math.max(intensity, 0.8) : intensity) : 0;
         mat.needsUpdate = true;
       }
       // The structure's cut face: its layer colour, tinted by any highlight; hidden while the whole structure is drawn through the cut.
