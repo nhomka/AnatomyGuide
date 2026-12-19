@@ -19,7 +19,7 @@ export function askFind(ds: Dataset, id: string, scope: Set<string> | null, keep
   exitContext();
   const st = useStore.getState();
   applyQuizView(ds, id, scope, true);
-  st.set({ related: [], relatedFocus: [], peek: null });
+  st.set({ related: [], relatedFocus: [], peek: null, wrongFlash: null });
   st.setQuiz({ target: id, verdict: null, revealed: false, recent: [...st.quiz.recent, id].slice(-Math.max(1, keep)), shownAt: Date.now() });
   if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
 }

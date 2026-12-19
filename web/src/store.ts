@@ -81,6 +81,7 @@ interface State {
   identify: IdentifyState;
   context: ContextView | null; // "Show in context", while it is on
   places: import('./nav').Place[]; // places left by a jump to another mode, for Back
+  wrongFlash: string | null; // Find: the mesh just clicked wrongly, tinted red for a moment
   peek: string | null; // a condition opened from a quiz question, shown beside it
   review: ReviewSession | null; // the daily review, while it runs: it drives the Find and Identify modes
   set: (p: Partial<State>) => void;
@@ -155,6 +156,7 @@ export const useStore = create<State>((set, get) => ({
   review: null,
   context: null,
   places: [],
+  wrongFlash: null,
   peek: null,
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),

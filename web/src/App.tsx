@@ -91,6 +91,11 @@ export function App({ ds: base }: { ds: Dataset }) {
     const { target, verdict, revealed, score } = st.quiz;
     if (!target || revealed || (verdict && verdict.kind !== 'wrong')) return;
     const v = grade(ds, target, meshId);
+    // A wrong click flashes red for a moment, then clears so it doesn't get in the way of the search.
+    if (v.kind === 'wrong') {
+      st.set({ wrongFlash: meshId });
+      window.setTimeout(() => { if (useStore.getState().wrongFlash === meshId) useStore.getState().set({ wrongFlash: null }); }, 2000);
+    }
     const first = !verdict; // only the first click of a question counts toward the score
     st.setQuiz({ verdict: v, score: first ? { right: score.right + (v.kind === 'wrong' ? 0 : 1), tries: score.tries + 1 } : score });
     if (first) useStudy.getState().record({
@@ -106,6 +111,7 @@ export function App({ ds: base }: { ds: Dataset }) {
       // Esc goes back to the view in use (a topic's or a preset's); with none, it shows everything.
       if (e.key === 'Escape') {
         if (st.placing) { st.set({ placing: null }); return; }
+        if (st.wrongFlash) { st.set({ wrongFlash: null }); return; }
         if (st.context) { if (st.context.returns) leaveContext(ds); else if (st.mode === 'explore') exitContext(); else clearShown(); return; }
         if (!restoreView(ds)) st.showAll();
       }
