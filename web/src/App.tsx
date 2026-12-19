@@ -316,7 +316,7 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
   const rev = reviewOf(ds, node);
-  const reviewed = links.every((l) => l.mapping_status === 'verified') || (rev?.r.status === 'verified' && !rev.mine);
+  const reviewed = links.every((l) => l.mapping_status === 'verified') || ds.meshReviews?.[node]?.status === 'verified' || (rev?.r.status === 'verified' && !rev.mine);
   const method = links[0].mapping_method;
   if (ds.derivedFromParts.has(node)) {
     const parts = [...new Set(links.map((l) => ds.nodes.get(l.node)!.name))];
