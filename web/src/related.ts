@@ -3,11 +3,13 @@
 import type { Dataset, Layer } from './data';
 import { onModel } from './identify';
 import { useStore } from './store';
+import { exitContext, walkContext } from './context';
 
 const layersOf = (ds: Dataset, meshes: string[]) => [...new Set(meshes.map((m) => ds.meshes.get(m)?.layer).filter((l): l is Layer => !!l))];
 
 /** Shows structures in green, makes sure they can be seen and frames the camera on them. */
 export function showOnModel(ds: Dataset, nodes: string[]) {
+  exitContext();
   const st = useStore.getState();
   const meshes = nodes.flatMap((n) => ds.meshesByNode.get(n) ?? []);
   st.revealLayers(layersOf(ds, meshes));
@@ -17,6 +19,7 @@ export function showOnModel(ds: Dataset, nodes: string[]) {
 
 /** Back to the structure being studied. */
 export function clearShown() {
+  exitContext();
   const st = useStore.getState();
   if (st.peek) st.set({ peek: null });
   if (!st.related.length && !st.relatedFocus.length) return;
@@ -42,6 +45,8 @@ export const canGo = (ds: Dataset, id: string) => !!onModel(ds, id) || ds.nodes.
  */
 export function goTo(ds: Dataset, id: string) {
   const st = useStore.getState();
+  // In the context view a link shows the linked structure's context.
+  if (st.context) { walkContext(ds, id); return; }
   const affected = affectedOnModel(ds, id);
   if (ds.nodes.get(id)?.kind === 'pathology') {
     // A condition opens in Explore (with Back) and shows what it affects in green.

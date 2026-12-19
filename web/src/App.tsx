@@ -4,7 +4,7 @@ import { search } from './search';
 import { LAYERS, datasetForSex, isWithin, sourceBase, type Layer, type MeshName, attrLabel, attrValue, edgePhrase, type Confidence, type Dataset, type GraphEdge, type GraphNode } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
 import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
-import { Viewer, resetCamera, viewWholeBody } from './Viewer';
+import { ContextOverlay, Viewer, resetCamera, viewWholeBody } from './Viewer';
 import { PRESETS, applyPreset, restoreView } from './presets';
 import { TOPICS } from './topics';
 import { LinkedText } from './Linked';
@@ -22,6 +22,8 @@ import { SlicePanel, SliceQuizOptions, hasBody, nudgeSlice } from './SlicePanel'
 import { sliceQuizActive } from './meshMode';
 import { askFind, reviewNext } from './reviewSession';
 import { Peek, ReviewBar, ReviewButton } from './Review';
+import { ContextBar, ContextButton } from './ContextPanel';
+import { exitContext, showContext, walkContext } from './context';
 
 /** Leaving the daily review for a quiz mode asks a fresh question from the topic, not the review's card. */
 function leaveReview(mode: 'quiz' | 'identify') {
@@ -58,6 +60,12 @@ export function App({ ds: base }: { ds: Dataset }) {
   const onPick = (meshId: string, alt: boolean, cap: boolean) => {
     const st = useStore.getState();
     if (alt) { st.hideMeshes([meshId]); return; } // Alt/Shift-click peels a structure away
+    if (st.mode === 'explore' && st.context) {
+      // In the context view a click shows the clicked structure's context.
+      const n = ds.meshLinks.get(meshId)?.node;
+      if (n) { walkContext(ds, n); return; }
+      exitContext();
+    }
     if (st.mode === 'explore' || st.mode === 'progress') {
       st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
       st.set({ history: [] });
@@ -82,10 +90,15 @@ export function App({ ds: base }: { ds: Dataset }) {
       if ((e.target instanceof HTMLInputElement && !['checkbox', 'radio', 'range', 'button'].includes(e.target.type)) || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
       const st = useStore.getState();
       // Esc goes back to the view in use (a topic's or a preset's); with none, it shows everything.
-      if (e.key === 'Escape') { if (st.placing) { st.set({ placing: null }); return; } if (!restoreView(ds)) st.showAll(); }
+      if (e.key === 'Escape') {
+        if (st.placing) { st.set({ placing: null }); return; }
+        if (st.context) { if (st.mode === 'explore') exitContext(); else clearShown(); return; }
+        if (!restoreView(ds)) st.showAll();
+      }
       if (e.key === '[' || e.key === '{') { nudgeSlice(ds, e.shiftKey ? -0.01 : -0.001); return; }
       if (e.key === ']' || e.key === '}') { nudgeSlice(ds, e.shiftKey ? 0.01 : 0.001); return; }
       if (st.mode !== 'explore') return;
+      if ((e.key === 'c' || e.key === 'C') && st.selectedNode && st.context?.node !== st.selectedNode) { showContext(ds, st.selectedNode); return; }
       const sel = selectionMeshes(ds);
       if (!sel.length) return;
       if (e.key === 'h' || e.key === 'H') st.hideMeshes(sel);
@@ -112,6 +125,7 @@ export function App({ ds: base }: { ds: Dataset }) {
         <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><SlicePanel ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} onPlace={onPlace} />
+          <ContextOverlay ds={ds} />
           <Loading />
           <HoverName ds={ds} />
           {clock.breakDue && <BreakBanner onDismiss={clock.dismissBreak} />}
@@ -368,8 +382,10 @@ export function selectionMeshes(ds: Dataset): string[] {
 }
 
 function SelectionActions({ ds }: { ds: Dataset }) {
+  const node = useStore((s) => s.selectedNode);
   return (
     <div className="actions">
+      {node && <ContextButton ds={ds} id={node} />}
       <button onClick={() => useStore.getState().hideMeshes(selectionMeshes(ds))}>Hide (H)</button>
       <button onClick={() => useStore.getState().set({ isolated: selectionMeshes(ds) })}>Isolate (I)</button>
       <button onClick={() => useStore.setState((s) => ({ focusToken: s.focusToken + 1 }))}>Zoom to it</button>
@@ -394,9 +410,10 @@ export function NodeInfo({ ds, node, nav = true }: { ds: Dataset; node: GraphNod
   for (const e of ds.out.get(node.id) ?? []) { const k = edgePhrase(e.type, true); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: true }]); }
   for (const e of ds.in.get(node.id) ?? []) { const k = edgePhrase(e.type, false); groups.set(k, [...(groups.get(k) ?? []), { e, outgoing: false }]); }
   const go = (id: string) => goTo(ds, id);
+  const ctxNode = useStore((s) => s.context?.node);
   return (
     <div className="info">
-      {nav && <LinkNav ds={ds} />}
+      {ctxNode === node.id ? <ContextBar ds={ds} /> : nav && <LinkNav ds={ds} />}
       <h3>{node.name}</h3>
       {node.synonyms?.length ? <p className="muted">Also: {node.synonyms.join(', ')}</p> : null}
       {ds.latinByNode.get(node.id)?.latin && <p className="latin">{ds.latinByNode.get(node.id)!.latin} <span className="muted">(TA98 {ds.latinByNode.get(node.id)!.ta98}, via the FMA)</span></p>}
@@ -491,6 +508,7 @@ function Quiz({ ds }: { ds: Dataset }) {
           <div className="actions">
             {!done && <button onClick={reveal}>Show me</button>}
             {done && <button onClick={() => useStore.setState((s) => ({ focusToken: s.focusToken + 1 }))}>Zoom to it</button>}
+            {done && <ContextButton ds={ds} id={target.id} />}
             <button className="primary" onClick={next}>{done ? 'Next' : 'Skip'}</button>
           </div>
           {done && <NodeInfo ds={ds} node={target} />}
@@ -528,6 +546,8 @@ function LinkNav({ ds }: { ds: Dataset }) {
   const from = useStore((s) => s.relatedFrom);
   const shownName = related.map((n) => ds.nodes.get(n)?.name ?? n).join(', ');
   const prev = history[history.length - 1];
+  const inContext = useStore((s) => !!s.context);
+  if (inContext) return null; // the context view has its own bar
   if (mode === 'explore') {
     if (!prev && !related.length) return null;
     return (

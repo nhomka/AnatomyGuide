@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Dataset } from './data';
 import { quizPool } from './quiz';
 import { applyQuizView } from './quizView';
+import { exitContext } from './context';
 import { buildCards, cardId, nextCard, plan, type ReviewPlan } from './review';
 import { useStore } from './store';
 import { useStudy } from './study';
@@ -15,6 +16,7 @@ export const canAsk = (ds: Dataset) => (node: string) => ds.nodes.has(node) && d
 
 /** Find: ask for `id`, after taking away what the last question added to the view. */
 export function askFind(ds: Dataset, id: string, scope: Set<string> | null, keep = 50) {
+  exitContext();
   const st = useStore.getState();
   applyQuizView(ds, id, scope, true);
   st.set({ related: [], relatedFocus: [], peek: null });
@@ -24,6 +26,7 @@ export function askFind(ds: Dataset, id: string, scope: Set<string> | null, keep
 
 /** Identify: show `id` to be named. On a cut face its layer must be solid to be capped; otherwise a ghost layer is enough. */
 export function askIdentify(ds: Dataset, id: string, scope: Set<string> | null, keep = 50) {
+  exitContext();
   const st = useStore.getState();
   st.set({ selectedNode: null, selectedMesh: null, related: [], relatedFocus: [], peek: null });
   applyQuizView(ds, id, scope, st.sliceQuiz.on);

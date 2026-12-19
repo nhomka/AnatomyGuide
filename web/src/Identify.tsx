@@ -12,6 +12,7 @@ import { clearShown, goTo, showOnModel } from './related';
 import { askIdentify, reviewNext } from './reviewSession';
 import { Peek, ReviewBar } from './Review';
 import { LinkedText } from './Linked';
+import { ContextButton } from './ContextPanel';
 import { SliceQuizOptions, hasBody } from './SlicePanel';
 
 export function Identify({ ds }: { ds: Dataset }) {
@@ -100,6 +101,7 @@ function Round({ ds, target, filter, onScore, onNext }: { ds: Dataset; target: G
       {named && finished && <p className="ok">{questions.length ? 'All questions done for this structure.' : 'The dataset has no follow-up facts for this structure yet.'}</p>}
       <div className="actions">
         {named && !finished && <button onClick={() => setFinished(true)}>Skip the rest</button>}
+        {finished && <ContextButton ds={ds} id={target.id} />}
         <button className={finished ? 'primary' : ''} onClick={onNext}>{named ? 'Next structure' : 'Skip'}</button>
       </div>
       {finished && <NodeInfo ds={ds} node={target} />}
