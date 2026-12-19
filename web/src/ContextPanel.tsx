@@ -4,6 +4,7 @@
 import type { Dataset } from './data';
 import { useStore } from './store';
 import { clearShown } from './related';
+import { CompareBar } from './Mixups';
 import { contextBack, exitContext, selfOnModel, shownNodes, showContext, standInNodes, walkContext } from './context';
 
 /** "Show in context" for a structure or condition, unless its context is already shown. */
@@ -18,6 +19,7 @@ export function ContextBar({ ds }: { ds: Dataset }) {
   const c = useStore((s) => s.context);
   const mode = useStore((s) => s.mode);
   if (!c) return null;
+  if (c.compare) return <CompareBar ds={ds} a={c.node} b={c.compare} />;
   const node = ds.nodes.get(c.node);
   const self = selfOnModel(ds, c.node);
   const green = shownNodes(ds, c.node, c.items);

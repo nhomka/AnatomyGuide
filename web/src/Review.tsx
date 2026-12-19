@@ -9,6 +9,7 @@ import { canAsk } from './reviewSession';
 import { useEffect, useMemo, useRef } from 'react';
 import { NodeInfo } from './App';
 import { clearShown } from './related';
+import { savePlace } from './nav';
 import { ContextButton } from './ContextPanel';
 import { studySetName } from './topics';
 
@@ -17,7 +18,7 @@ export function ReviewButton({ ds }: { ds: Dataset }) {
   const p = useReviewPlan(ds);
   const n = p.due.length + p.newLeft;
   return (
-    <button className={review ? 'on' : ''} title={`${p.due.length} due, ${p.newLeft} new`} onClick={() => (review ? undefined : startReview(ds))}>
+    <button className={review ? 'on' : ''} title={`${p.due.length} due, ${p.newLeft} new`} onClick={() => { if (!review) { savePlace(); startReview(ds); } }}>
       Daily review{n ? <span className="count">{n}</span> : null}
     </button>
   );

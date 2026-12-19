@@ -23,11 +23,24 @@ import { sliceQuizActive } from './meshMode';
 import { askFind, reviewNext } from './reviewSession';
 import { Peek, ReviewBar, ReviewButton } from './Review';
 import { ContextBar, ContextButton } from './ContextPanel';
+import { MixupLine } from './Mixups';
+import { MeshReviewPanel, ReviewControls, reviewOf } from './MeshReview';
 import { exitContext, showContext, walkContext } from './context';
+import { backPlace, leaveContext, placeLabel, savePlace, switchMode } from './nav';
+
+/** Back to the place the last jump left: shown while there is one. Alt+Left does the same. */
+function BackButton({ ds }: { ds: Dataset }) {
+  const places = useStore((s) => s.places);
+  const top = places[places.length - 1];
+  if (!top) return null;
+  return <button className="back" title="Back to where you were (Alt+Left)" onClick={() => backPlace(ds)}>← {placeLabel(ds, top)}</button>;
+}
 
 /** Leaving the daily review for a quiz mode asks a fresh question from the topic, not the review's card. */
 function leaveReview(mode: 'quiz' | 'identify') {
   const st = useStore.getState();
+  if (st.mode === mode && !st.review) return;
+  savePlace();
   if (st.review) st.set({ review: null, quiz: { ...st.quiz, target: null }, identify: { ...st.identify, target: null } });
   st.set({ mode });
 }
@@ -67,6 +80,7 @@ export function App({ ds: base }: { ds: Dataset }) {
       exitContext();
     }
     if (st.mode === 'explore' || st.mode === 'progress') {
+      if (st.mode === 'progress') savePlace();
       st.select(ds.meshLinks.get(meshId)?.node ?? null, meshId);
       st.set({ history: [] });
       if (st.mode === 'progress') st.set({ mode: 'explore' });
@@ -92,9 +106,10 @@ export function App({ ds: base }: { ds: Dataset }) {
       // Esc goes back to the view in use (a topic's or a preset's); with none, it shows everything.
       if (e.key === 'Escape') {
         if (st.placing) { st.set({ placing: null }); return; }
-        if (st.context) { if (st.mode === 'explore') exitContext(); else clearShown(); return; }
+        if (st.context) { if (st.context.returns) leaveContext(ds); else if (st.mode === 'explore') exitContext(); else clearShown(); return; }
         if (!restoreView(ds)) st.showAll();
       }
+      if (e.key === 'ArrowLeft' && e.altKey) { e.preventDefault(); backPlace(ds); return; }
       if (e.key === '[' || e.key === '{') { nudgeSlice(ds, e.shiftKey ? -0.01 : -0.001); return; }
       if (e.key === ']' || e.key === '}') { nudgeSlice(ds, e.shiftKey ? 0.01 : 0.001); return; }
       if (st.mode !== 'explore') return;
@@ -113,16 +128,17 @@ export function App({ ds: base }: { ds: Dataset }) {
       <header>
         <h1>AnatomyGuide <span>head and neck prototype</span></h1>
         <nav>
-          <button className={mode === 'explore' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'explore', review: null })}>Explore</button>
+          <BackButton ds={ds} />
+          <button className={mode === 'explore' ? 'on' : ''} onClick={() => switchMode('explore', { review: null })}>Explore</button>
           <button className={mode === 'quiz' && !review ? 'on' : ''} onClick={() => leaveReview('quiz')}>Find the structure</button>
           <button className={mode === 'identify' && !review ? 'on' : ''} onClick={() => leaveReview('identify')}>Identify</button>
           <ReviewButton ds={ds} />
-          <button className={mode === 'progress' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'progress', review: null })}>Progress</button>
+          <button className={mode === 'progress' ? 'on' : ''} onClick={() => switchMode('progress', { review: null })}>Progress</button>
           <TodayChip />
         </nav>
       </header>
       <main>
-        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><SlicePanel ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
+        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><SlicePanel ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><MeshReviewPanel ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} onPlace={onPlace} />
           <ContextOverlay ds={ds} />
@@ -131,7 +147,13 @@ export function App({ ds: base }: { ds: Dataset }) {
           {clock.breakDue && <BreakBanner onDismiss={clock.dismissBreak} />}
           <button className="reset" onClick={resetCamera}>Reset view</button>
         </section>
-        <aside className="right">{mode === 'explore' ? <Explore ds={ds} /> : mode === 'quiz' ? <Quiz ds={ds} /> : mode === 'identify' ? <Identify ds={ds} /> : <ProgressPanel ds={ds} />}</aside>
+        {/* Every mode's panel stays mounted, hidden when not in use, so its scroll and a half-answered question survive a trip elsewhere. */}
+        <aside className="right">
+          <div className="pane" hidden={mode !== 'explore'}><Explore ds={ds} /></div>
+          <div className="pane" hidden={mode !== 'quiz'}><Quiz ds={ds} active={mode === 'quiz'} /></div>
+          <div className="pane" hidden={mode !== 'identify'}><Identify ds={ds} active={mode === 'identify'} /></div>
+          <div className="pane" hidden={mode !== 'progress'}><ProgressPanel ds={ds} /></div>
+        </aside>
       </main>
       <footer>
         3D meshes: <a href="https://www.z-anatomy.com/" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from{' '}
@@ -293,7 +315,8 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   }
   if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
-  const reviewed = links.every((l) => l.mapping_status === 'verified');
+  const rev = reviewOf(ds, node);
+  const reviewed = links.every((l) => l.mapping_status === 'verified') || (rev?.r.status === 'verified' && !rev.mine);
   const method = links[0].mapping_method;
   if (ds.derivedFromParts.has(node)) {
     const parts = [...new Set(links.map((l) => ds.nodes.get(l.node)!.name))];
@@ -319,6 +342,7 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
       <span className={`badge ${reviewed ? 'high' : 'unreviewed'}`}>{reviewed ? 'Mesh label reviewed' : 'Mesh label not yet reviewed'}</span>
       <span className="muted"> Model: {how} ({[...new Set(meshes.map((m) => ds.meshes.get(m)?.parent ?? m))].map(prettyMesh).join(', ')}).</span>
       {links[0].note && <p className="note">{links[0].note}</p>}
+      {!reviewed && <ReviewControls ds={ds} node={node} />}
     </div>
   );
 }
@@ -450,7 +474,7 @@ export function NodeInfo({ ds, node, nav = true }: { ds: Dataset; node: GraphNod
   );
 }
 
-function Quiz({ ds }: { ds: Dataset }) {
+function Quiz({ ds, active }: { ds: Dataset; active: boolean }) {
   const quiz = useStore((s) => s.quiz);
   const filter = useStore((s) => s.filter);
   const studySet = useStore((s) => s.studySet);
@@ -469,13 +493,15 @@ function Quiz({ ds }: { ds: Dataset }) {
     askFind(ds, n.id, studySetNodes(ds, st.studySet), pool.length);
   };
   // A structure with no closed cut face anywhere (an open mesh) can't be asked on a cut face: skip it.
-  useEffect(() => { if (onCut && sliceMiss && sliceMiss === quiz.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (active && onCut && sliceMiss && sliceMiss === quiz.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
   // A new question when there is none, or when the topic changes and the current one isn't in it.
+  // Only while this mode is in use: the panel stays mounted, hidden, in the other modes.
   useEffect(() => {
+    if (!active) return;
     const st = useStore.getState();
     const t = st.quiz.target;
     if (st.review ? !t : (!t || !pool.some((n) => n.id === t))) next();
-  }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [pool, active]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const reveal = () => {
     const st = useStore.getState();
@@ -511,6 +537,7 @@ function Quiz({ ds }: { ds: Dataset }) {
             {done && <ContextButton ds={ds} id={target.id} />}
             <button className="primary" onClick={next}>{done ? 'Next' : 'Skip'}</button>
           </div>
+          {done && <MixupLine ds={ds} node={target.id} />}
           {done && <NodeInfo ds={ds} node={target} />}
         </>
       ) : <p>No structures match this filter.</p>}

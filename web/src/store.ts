@@ -36,6 +36,8 @@ export interface ContextView {
   saved: SavedView; // the view before it, for what isn't tracked in `added`
   added: { layers: Layer[]; groups: string[]; meshes: string[] }; // layers it made solid, groups and meshes it unhid: only these are undone
   trail: string[]; // structures whose context was shown before this one, for Back
+  returns?: boolean; // opened from another mode (Compare from Progress): leaving it goes back there
+  compare?: string; // set when this is a side-by-side with a structure it gets mixed up with
 }
 
 export type Mode = 'explore' | 'quiz' | 'identify' | 'progress';
@@ -62,6 +64,7 @@ interface State {
   preset: string | null;
   myLabels: Record<string, string>;
   myPins: Pins; // landmark pins placed in this browser; not yet in the repo
+  myMeshReviews: Record<string, import('./data').MeshReview>; // mesh label reviews made in this browser; not yet in the repo
   placing: string | null; // node id whose pin the next click on a bone places
   pinNotice: string | null; // feedback on the last pin placed // piece labels typed in this browser, by pieceKey; not yet in the repo
   filter: ConfidenceFilter;
@@ -77,6 +80,7 @@ interface State {
   quiz: QuizState;
   identify: IdentifyState;
   context: ContextView | null; // "Show in context", while it is on
+  places: import('./nav').Place[]; // places left by a jump to another mode, for Back
   peek: string | null; // a condition opened from a quiz question, shown beside it
   review: ReviewSession | null; // the daily review, while it runs: it drives the Find and Identify modes
   set: (p: Partial<State>) => void;
@@ -90,10 +94,15 @@ interface State {
   unhide: (id: string) => void;
   setMyLabel: (key: string, label: string) => void;
   setMyPin: (node: string, side: string, pin: Pin | null) => void;
+  setMyMeshReview: (node: string, r: import('./data').MeshReview | null) => void;
 }
 
 const LABELS_KEY = 'ag-piece-labels-v1';
 const PINS_KEY = 'ag-landmark-pins-v1';
+const REVIEWS_KEY = 'ag-mesh-reviews-v1';
+function loadMyReviews(): Record<string, import('./data').MeshReview> {
+  try { return JSON.parse(localStorage.getItem(REVIEWS_KEY) ?? '{}'); } catch { return {}; }
+}
 function loadMyPins(): Pins {
   try { return JSON.parse(localStorage.getItem(PINS_KEY) ?? '{}'); } catch { return {}; }
 }
@@ -129,6 +138,7 @@ export const useStore = create<State>((set, get) => ({
   preset: null,
   myLabels: loadMyLabels(),
   myPins: loadMyPins(),
+  myMeshReviews: loadMyReviews(),
   placing: null,
   pinNotice: null,
   filter: 'high+moderate',
@@ -144,6 +154,7 @@ export const useStore = create<State>((set, get) => ({
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
   review: null,
   context: null,
+  places: [],
   peek: null,
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
@@ -166,6 +177,12 @@ export const useStore = create<State>((set, get) => ({
     if (label.trim()) myLabels[key] = label.trim(); else delete myLabels[key];
     try { localStorage.setItem(LABELS_KEY, JSON.stringify(myLabels)); } catch { /* storage may be unavailable */ }
     set({ myLabels });
+  },
+  setMyMeshReview: (node, r) => {
+    const myMeshReviews = { ...get().myMeshReviews };
+    if (r) myMeshReviews[node] = r; else delete myMeshReviews[node];
+    try { localStorage.setItem(REVIEWS_KEY, JSON.stringify(myMeshReviews)); } catch { /* storage may be unavailable */ }
+    set({ myMeshReviews });
   },
   setMyPin: (node, side, pin) => {
     const myPins: Pins = { ...get().myPins, [node]: { ...get().myPins[node] } };
