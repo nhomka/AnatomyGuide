@@ -91,6 +91,8 @@ interface State {
   setIdentify: (p: Partial<IdentifyState>) => void;
   select: (node: string | null, mesh?: string | null, focus?: boolean) => void;
   hideMeshes: (ids: string[]) => void;
+  hideUndo: string[][]; // each hide, newest last, so Ctrl+Z can bring the last one back
+  undoHide: () => void;
   showAll: () => void;
   unhide: (id: string) => void;
   setMyLabel: (key: string, label: string) => void;
@@ -171,8 +173,20 @@ export const useStore = create<State>((set, get) => ({
     for (const l of layers) if (cur[l] === 'hidden') { cur[l] = 'ghost'; changed = true; }
     if (changed) set({ layers: cur });
   },
-  hideMeshes: (ids) => set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null }),
-  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, slice: null }),
+  hideMeshes: (ids) => {
+    const added = ids.filter((id) => !get().hiddenMeshes.includes(id));
+    set({ hiddenMeshes: [...new Set([...get().hiddenMeshes, ...ids])], selectedNode: null, selectedMesh: null,
+      hideUndo: added.length ? [...get().hideUndo, added].slice(-50) : get().hideUndo });
+  },
+  hideUndo: [],
+  undoHide: () => {
+    // Hides already undone some other way (Esc, a view) are skipped.
+    const stack = [...get().hideUndo];
+    while (stack.length && !stack[stack.length - 1].some((m) => get().hiddenMeshes.includes(m))) stack.pop();
+    const last = stack.pop();
+    set({ hideUndo: stack, ...(last ? { hiddenMeshes: get().hiddenMeshes.filter((m) => !last.includes(m)) } : {}) });
+  },
+  showAll: () => set({ hiddenMeshes: [], hiddenGroups: [], isolated: null, slice: null, hideUndo: [] }),
   unhide: (id) => set({ hiddenMeshes: get().hiddenMeshes.filter((m) => m !== id) }),
   setMyLabel: (key, label) => {
     const myLabels = { ...get().myLabels };
