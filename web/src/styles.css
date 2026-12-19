@@ -205,3 +205,4 @@ table.compare td:first-child { color: #9aa4b1; width: 26%; }
 .reviewareas { margin: 8px 0; padding: 8px; border: 1px solid var(--line); border-radius: 6px; max-height: 420px; overflow: auto; font-size: 13px; }
 .reviewbar .reviewareas { background: var(--bg, #111); }
 .areasline { margin-bottom: 4px; }
+.undohide { position: absolute; left: 50%; transform: translateX(-50%); bottom: 12px; background: #000c; padding: 4px 10px; border-radius: 6px; font-size: 13px; z-index: 4; }

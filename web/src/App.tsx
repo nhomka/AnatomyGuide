@@ -116,6 +116,11 @@ export function App({ ds: base }: { ds: Dataset }) {
         if (!restoreView(ds)) st.showAll();
       }
       if (e.key === 'ArrowLeft' && e.altKey) { e.preventDefault(); backPlace(ds); return; }
+      // Ctrl+Z (or U) brings back the last structure hidden, and only that one.
+      if (((e.key === 'z' || e.key === 'Z') && (e.ctrlKey || e.metaKey)) || ((e.key === 'u' || e.key === 'U') && !e.ctrlKey && !e.metaKey)) {
+        if (st.hideUndo.length) { e.preventDefault(); st.undoHide(); }
+        return;
+      }
       if (e.key === '[' || e.key === '{') { nudgeSlice(ds, e.shiftKey ? -0.01 : -0.001); return; }
       if (e.key === ']' || e.key === '}') { nudgeSlice(ds, e.shiftKey ? 0.01 : 0.001); return; }
       if (st.mode !== 'explore') return;
@@ -150,6 +155,7 @@ export function App({ ds: base }: { ds: Dataset }) {
           <ContextOverlay ds={ds} />
           <Loading />
           <HoverName ds={ds} />
+          <UndoHide />
           {clock.breakDue && <BreakBanner onDismiss={clock.dismissBreak} />}
           <button className="reset" onClick={resetCamera}>Reset view</button>
         </section>
@@ -190,6 +196,19 @@ function HoverName({ ds }: { ds: Dataset }) {
   const mine = useStore.getState().myLabels;
   const latin = ds.meshNames.get(sourceBase(hover))?.latin;
   return <div className="hovername">{link && !piece ? ds.nodes.get(link.node)!.name : meshName(ds, hover, mine)}{link ? '' : ' (not in dataset yet)'}{latin && <span className="latin"> · {latin}</span>}</div>;
+}
+
+/** After a hide: a way to bring it back. While quizzed it doesn't say what was hidden, which could give the answer away. */
+function UndoHide() {
+  const undo = useStore((s) => s.hideUndo);
+  const hidden = useStore((s) => s.hiddenMeshes);
+  const last = undo[undo.length - 1];
+  if (!last || !last.some((m) => hidden.includes(m))) return null;
+  return (
+    <div className="undohide">Hid {last.length === 1 ? 'a structure' : `${last.length} meshes`}{' '}
+      <button className="link" onClick={() => useStore.getState().undoHide()}>Undo (Ctrl+Z or U)</button>
+    </div>
+  );
 }
 
 export const layersOf = (ds: Dataset, meshes: string[]) => [...new Set(meshes.map((m) => ds.meshes.get(m)?.layer).filter((l): l is Layer => !!l))];
@@ -259,7 +278,7 @@ function LayerPanel({ ds }: { ds: Dataset }) {
           </ul>
         </details>
       )}
-      <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it. <b>Esc</b> goes back to the study topic's or chosen view, or shows everything when there is none.</p>
+      <p className="hint">Shortcuts: <b>Alt- or Shift-click</b> hides what you click. With something selected, <b>H</b> hides it, <b>I</b> isolates it. <b>Ctrl+Z</b> or <b>U</b> brings back the last thing hidden. <b>Esc</b> goes back to the study topic's or chosen view, or shows everything when there is none.</p>
     </div>
   );
 }
