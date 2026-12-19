@@ -160,3 +160,14 @@ describe('showing answers on the model', () => {
     expect(onModel(ds, 'ag:superior_orbital_fissure')).toMatchObject({ node: 'ag:sphenoid_bone', via: { id: 'ag:sphenoid_bone' } });
   });
 });
+
+describe('feedback batch 2026-12-18', () => {
+  const all = [...ds.nodes.values()];
+  it('accepts adjective and plural endings, e.g. ethmoid air cells', () => {
+    expect(matchAnswer('ethmoid air cells', [N('ag:ethmoidal_sinus')], all).kind).toBe('exact');
+    expect(matchAnswer('ethmoid air cell', [N('ag:ethmoidal_sinus')], all).kind).toBe('exact');
+  });
+  it('a part with no mesh shows the bone it belongs to, not a structure drawn from other parts', () => {
+    expect(onModel(ds, 'ag:perpendicular_plate_of_ethmoid')?.node).toBe('ag:ethmoid_bone');
+  });
+});

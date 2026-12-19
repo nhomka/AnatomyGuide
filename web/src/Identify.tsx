@@ -10,6 +10,7 @@ import { useStudy } from './study';
 import { studySetNodes } from './topics';
 import { clearShown, showOnModel } from './related';
 import { applyQuizView } from './quizView';
+import { LinkedText } from './Linked';
 import { SliceQuizOptions, hasBody } from './SlicePanel';
 
 export function Identify({ ds }: { ds: Dataset }) {
@@ -160,7 +161,7 @@ function QuestionStep({ ds, q, onDone }: { ds: Dataset; q: Question; onDone: (po
   if (q.kind === 'list') return <ListStep ds={ds} q={q} onDone={onDone} />;
   if (q.kind === 'choice') return <ChoiceStep q={q} onDone={onDone} />;
   if (q.kind === 'number') return <NumberStep q={q} onDone={onDone} />;
-  return <RecallStep q={q} onDone={onDone} />;
+  return <RecallStep ds={ds} q={q} onDone={onDone} />;
 }
 
 function FactRow({ ds, f, mark }: { ds: Dataset; f: Fact; mark: string }) {
@@ -306,7 +307,7 @@ function NumberStep({ q, onDone }: { q: Extract<Question, { kind: 'number' }>; o
   );
 }
 
-function RecallStep({ q, onDone }: { q: Extract<Question, { kind: 'recall' }>; onDone: (points: number) => void }) {
+function RecallStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind: 'recall' }>; onDone: (points: number) => void }) {
   const [shown, setShown] = useState(false);
   return (
     <>
@@ -318,7 +319,7 @@ function RecallStep({ q, onDone }: { q: Extract<Question, { kind: 'recall' }>; o
         </>
       ) : (
         <>
-          <p>{q.answer}<Confidence q={q} /></p>
+          <p><LinkedText ds={ds} text={q.answer} /><Confidence q={q} /></p>
           <div className="actions">
             <button className="primary" onClick={() => onDone(1)}>I had it</button>
             <button onClick={() => onDone(0.5)}>Partly</button>

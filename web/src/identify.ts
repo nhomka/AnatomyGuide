@@ -207,10 +207,17 @@ export function onModel(ds: Dataset, id: string): { node: string; via?: GraphNod
   let frontier = [id];
   while (frontier.length) {
     const next: string[] = [];
+    const found: string[] = [];
     for (const n of frontier) for (const e of ds.out.get(n) ?? []) {
       if ((e.type !== 'part_of' && e.type !== 'branch_of') || seen.has(e.to)) continue;
-      if (ds.meshesByNode.has(e.to)) return { node: e.to, via: ds.nodes.get(e.to) };
-      seen.add(e.to); next.push(e.to);
+      seen.add(e.to);
+      if (ds.meshesByNode.has(e.to)) found.push(e.to); else next.push(e.to);
+    }
+    // Among the nearest wholes, prefer one with a model of its own (the ethmoid bone for its
+    // perpendicular plate) over one drawn from its other parts (the nasal septum, drawn as the vomer).
+    if (found.length) {
+      const best = found.find((f) => !ds.derivedFromParts.has(f)) ?? found[0];
+      return { node: best, via: ds.nodes.get(best) };
     }
     frontier = next;
   }

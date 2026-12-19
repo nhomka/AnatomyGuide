@@ -7,6 +7,7 @@ import { grade, pickNext, quizPool, type ConfidenceFilter } from './quiz';
 import { Viewer, resetCamera, viewWholeBody } from './Viewer';
 import { PRESETS, applyPreset, restoreView } from './presets';
 import { TOPICS } from './topics';
+import { LinkedText } from './Linked';
 import { CopyLabels, PieceInfo, meshName } from './Pieces';
 import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
@@ -391,7 +392,7 @@ export function NodeInfo({ ds, node }: { ds: Dataset; node: GraphNode }) {
           {node.attributes.map((a, i) => (
             <div key={i}>
               <dt>{attrLabel(a.key)}</dt>
-              <dd>{attrValue(a.value)} <Badge c={a.confidence} />{a.confidence_note && <p className="note">{a.confidence_note}</p>}</dd>
+              <dd><LinkedText ds={ds} text={attrValue(a.value)} self={node.id} /> <Badge c={a.confidence} />{a.confidence_note && <p className="note">{a.confidence_note}</p>}</dd>
             </div>
           ))}
         </dl>
