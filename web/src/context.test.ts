@@ -44,8 +44,12 @@ describe('show in context', () => {
     expect(useStore.getState()).toMatchObject({ selectedNode: 'ag:genioglossus', context: { node: 'ag:genioglossus', trail: ['ag:hypoglossal_nerve'] } });
     contextBack(ds);
     expect(useStore.getState()).toMatchObject({ selectedNode: 'ag:hypoglossal_nerve', context: { node: 'ag:hypoglossal_nerve', trail: [] } });
+    // Something hidden meanwhile stays hidden: only what the view changed is undone.
+    const gg = ds.meshesByNode.get('ag:genioglossus')!;
+    useStore.getState().hideMeshes(gg);
     exitContext();
     expect(useStore.getState()).toMatchObject({ context: null, isolated: null, related: [], hiddenGroups: ['muscles/Tongue'], layers: before });
+    for (const m of gg) expect(useStore.getState().hiddenMeshes).toContain(m);
   });
   it('while quizzed, a linked structure opens beside the question', () => {
     useStore.setState({ mode: 'identify', context: null, peek: null });

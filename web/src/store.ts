@@ -33,7 +33,8 @@ export interface ContextView {
   node: string;
   self: string[]; // the structure's own meshes (or, for a feature with none, the bone it is on)
   items: import('./context').ContextItem[];
-  saved: SavedView;
+  saved: SavedView; // the view before it, for what isn't tracked in `added`
+  added: { layers: Layer[]; groups: string[]; meshes: string[] }; // layers it made solid, groups and meshes it unhid: only these are undone
   trail: string[]; // structures whose context was shown before this one, for Back
 }
 

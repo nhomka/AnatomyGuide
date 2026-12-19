@@ -88,6 +88,13 @@ export function showContext(ds: Dataset, id: string) {
   const groups = new Set<string>();
   for (const m of all) { const info = ds.meshes.get(m); if (!info) continue; layers[info.layer] = 'solid'; groups.add(`${info.layer}/${info.group}`); }
   const inView = new Set(all);
+  // What this view changes, so leaving undoes only that and keeps anything changed meanwhile.
+  const prev = st.context?.added ?? { layers: [], groups: [], meshes: [] };
+  const added = {
+    layers: [...new Set([...prev.layers, ...(Object.keys(layers) as Layer[]).filter((l) => layers[l] !== st.layers[l])])],
+    groups: [...new Set([...prev.groups, ...st.hiddenGroups.filter((g) => groups.has(g))])],
+    meshes: [...new Set([...prev.meshes, ...st.hiddenMeshes.filter((m) => inView.has(m))])],
+  };
   st.set({
     layers,
     hiddenGroups: st.hiddenGroups.filter((g) => !groups.has(g)),
@@ -97,18 +104,30 @@ export function showContext(ds: Dataset, id: string) {
     // The camera frames the structure and what is in green; whole bones standing in for a landmark only when nothing else is shown.
     relatedFocus: [...(selfAt ? [selfAt] : []), ...(green.length || selfAt ? green : standIns)],
     relatedFrom: null,
-    context: { node: id, self, items, saved, trail },
+    context: { node: id, self, items, saved, added, trail },
   });
   useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
 }
 
-/** Leaves the context view, back to the view it replaced. */
+/**
+ * Leaves the context view: undoes only what it changed (the layers it made solid, the groups
+ * and meshes it unhid, the see-through rest), so anything else changed meanwhile stays, and
+ * the camera stays where it is.
+ */
 export function exitContext() {
   const st = useStore.getState();
   const c = st.context;
   if (!c) return;
-  st.set({ ...c.saved, context: null, related: [], relatedFocus: [], relatedFrom: null });
-  useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+  const layers = { ...st.layers };
+  for (const l of c.added.layers) if (layers[l] === 'solid') layers[l] = c.saved.layers[l];
+  st.set({
+    layers,
+    hiddenGroups: [...new Set([...st.hiddenGroups, ...c.added.groups])],
+    hiddenMeshes: [...new Set([...st.hiddenMeshes, ...c.added.meshes])],
+    isolated: c.saved.isolated,
+    wholeBody: c.saved.wholeBody,
+    context: null, related: [], relatedFocus: [], relatedFrom: null,
+  });
 }
 
 /**

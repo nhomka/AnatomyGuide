@@ -5,7 +5,7 @@ import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
 import { FILES, baseFile, isBodyFile, isFemaleFile, type BaseFile, type Dataset, type Layer, type ModelFile } from './data';
 import { useStore } from './store';
-import { walkContext } from './context';
+import { exitContext, walkContext } from './context';
 import { meshMode, showSolid, sliceQuizActive } from './meshMode';
 import { isCutAway, planeOf } from './slice';
 import { SliceCaps, SliceFrame, aimThrough, capsBox, faceCut, type Caps } from './SliceScene';
@@ -256,7 +256,11 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
 
   return (
     <Canvas camera={{ position: [0.32, 1.6, 0.55], fov: 35, near: 0.005, far: 20 }} dpr={[1, 2]} gl={{ localClippingEnabled: true }}
-      onPointerMissed={() => { if (useStore.getState().mode === 'explore') useStore.getState().select(null); }}>
+      onPointerMissed={() => {
+        // A click on empty space leaves the context view, and in Explore clears the selection.
+        exitContext();
+        if (useStore.getState().mode === 'explore') useStore.getState().select(null);
+      }}>
       <color attach="background" args={['#14171c']} />
       <DepthFade />
       <hemisphereLight args={['#ffffff', '#3a3a44', 1.4]} />
