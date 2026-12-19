@@ -5,6 +5,7 @@ import { PIN_RADIUS, isPin, type Vec3 } from './pins';
 import * as THREE from 'three';
 import { FILES, baseFile, isBodyFile, isFemaleFile, type BaseFile, type Dataset, type Layer, type ModelFile } from './data';
 import { useStore } from './store';
+import { walkContext } from './context';
 import { meshMode, showSolid, sliceQuizActive } from './meshMode';
 import { isCutAway, planeOf } from './slice';
 import { SliceCaps, SliceFrame, aimThrough, capsBox, faceCut, type Caps } from './SliceScene';
@@ -68,7 +69,7 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps: Caps }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, masteryMap, modelsLoaded, related } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, masteryMap, modelsLoaded, related, context } = useStore();
   const log = useStudy((s) => s.log);
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   // Mastery map: each structure in its mastery colour, meshes outside the dataset dimmed. Never while being quizzed.
@@ -80,17 +81,19 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
     return (id: string) => { const node = ds.meshLinks.get(id)?.node; return node ? colors[(m.get(node)?.level ?? 'unseen') as Level] : dim; };
   }, [masteryMap, mode, log, ds]);
   useEffect(() => {
-    const answerMeshes = new Set(quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
-    const wrongMesh = mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
-    const selected = new Set(mode === 'explore' && selectedNode ? ds.meshesByNode.get(selectedNode) ?? [] : []);
-    if (mode === 'explore' && selectedMesh) selected.add(selectedMesh);
+    // Show in context: the structure in blue and what it links to in green, whatever the mode.
+    const ctx = !!context;
+    const answerMeshes = new Set(!ctx && quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
+    const wrongMesh = !ctx && mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
+    const selected = new Set(ctx ? context.self : mode === 'explore' && selectedNode ? ds.meshesByNode.get(selectedNode) ?? [] : []);
+    if (!ctx && mode === 'explore' && selectedMesh) selected.add(selectedMesh);
     // Identify: the structure to name is highlighted like a selection.
-    if (mode === 'identify' && identify.target) for (const id of ds.meshesByNode.get(identify.target) ?? []) selected.add(id);
+    if (!ctx && mode === 'identify' && identify.target) for (const id of ds.meshesByNode.get(identify.target) ?? []) selected.add(id);
     // Identify: answer structures asked to be shown on the model, in green.
     for (const n of related) for (const id of ds.meshesByNode.get(n) ?? []) answerMeshes.add(id);
     // A clicked piece of a split nerve stands out from the rest of its nerve.
-    const piece = mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
-    const goodMesh = mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
+    const piece = !ctx && mode === 'explore' && selectedMesh && ds.meshes.get(selectedMesh)?.parent ? selectedMesh : null;
+    const goodMesh = !ctx && mode === 'quiz' && quiz.verdict && quiz.verdict.kind !== 'wrong' ? new Set(ds.meshesByNode.get(quiz.verdict.clicked.id)) : new Set<string>();
     // On a cut face, highlights stay on the cut: nothing is drawn through it, which would give the answer away.
     const onCut = !!slice && sliceQuizActive();
     if (slice) { const p = planeOf(slice); plane.normal.set(...p.normal); plane.constant = p.constant; }
@@ -138,7 +141,7 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
         cap.mat.color.copy(c);
       }
     }
-  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, plane, tint, modelsLoaded, related]);
+  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, plane, tint, modelsLoaded, related, context]);
   return null;
 }
 
@@ -302,6 +305,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
       <Focus ds={ds} registry={registry} caps={caps} controls={controls} />
       <SliceAim ds={ds} registry={registry} caps={caps} controls={controls} />
       <BodyLoader ds={ds} />
+      <ContextLayout ds={ds} />
     </Canvas>
   );
 }
@@ -414,4 +418,101 @@ function DepthFade() {
     fog.far = d + sliceFade;
   });
   return null;
+}
+
+interface CtxLabel { key: string; pos: [number, number, number]; names: string[]; rels: string[]; go: string; on: string | null }
+
+/** Show in context: one label per place on the model, naming what is there and its link. */
+function useContextLabels(ds: Dataset): CtxLabel[] {
+  const context = useStore((s) => s.context);
+  const wholeBody = useStore((s) => s.wholeBody);
+  return useMemo(() => {
+    if (!context) return [];
+    // A feature shown as the whole it is part of (a foramen as its bone) is named on that whole.
+    const byAt = new Map<string, CtxLabel>();
+    for (const i of context.items) {
+      if (!i.at) continue;
+      const l = byAt.get(i.at) ?? { key: i.at, pos: [0, 0, 0], names: [], rels: [], go: i.id, on: null };
+      const name = ds.nodes.get(i.id)?.name ?? i.id;
+      if (!l.names.includes(name)) l.names.push(name);
+      if (!l.rels.includes(i.rel)) l.rels.push(i.rel);
+      if (i.at !== i.id && !context.items.some((x) => x.id === i.at)) l.on = ds.nodes.get(i.at)?.name ?? null;
+      byAt.set(i.at, l);
+    }
+    const out: CtxLabel[] = [];
+    for (const [at, l] of byAt) {
+      const ids = ds.meshesByNode.get(at) ?? [];
+      // Bilateral structures are labelled once, on the left.
+      const side = ids.filter((id) => /\.l$/i.test(id));
+      const use = (side.length ? side : ids).map((id) => ds.meshes.get(id)).filter((m) => !!m && (wholeBody || !isBodyFile(m.file)));
+      if (!use.length) continue;
+      const min = [0, 1, 2].map((k) => Math.min(...use.map((m) => m!.min[k])));
+      const max = [0, 1, 2].map((k) => Math.max(...use.map((m) => m!.max[k])));
+      out.push({ ...l, pos: [0, 1, 2].map((k) => (min[k] + max[k]) / 2) as [number, number, number] });
+      if (out.length >= 40) break;
+    }
+    return out;
+  }, [context, ds, wholeBody]);
+}
+
+// The label elements, drawn over the canvas by ContextOverlay and placed each frame by ContextLayout.
+const labelEls = { boxes: [] as (HTMLButtonElement | null)[], lines: [] as (SVGLineElement | null)[], dots: [] as (SVGCircleElement | null)[] };
+
+/** Places the context labels on screen every frame: each starts on its structure and moves down past any label already there, with a line back. */
+function ContextLayout({ ds }: { ds: Dataset }) {
+  const labels = useContextLabels(ds);
+  const { camera, size } = useThree();
+  const v = useMemo(() => new THREE.Vector3(), []);
+  useFrame(() => {
+    if (!labels.length) return;
+    const pts = labels.map((l, i) => {
+      v.set(...l.pos).project(camera);
+      return { i, x: ((v.x + 1) / 2) * size.width, y: ((1 - v.y) / 2) * size.height, off: v.z > 1 };
+    }).sort((a, b) => a.y - b.y);
+    const placed: { x: number; y: number; w: number; h: number }[] = [];
+    for (const p of pts) {
+      const el = labelEls.boxes[p.i];
+      const ln = labelEls.lines[p.i];
+      const dot = labelEls.dots[p.i];
+      if (!el || !ln || !dot) continue;
+      const vis = p.off ? 'hidden' : 'visible';
+      el.style.visibility = ln.style.visibility = dot.style.visibility = vis;
+      if (p.off) continue;
+      const w = el.offsetWidth;
+      const h = el.offsetHeight;
+      const x = Math.max(2, Math.min(size.width - w - 2, p.x - w / 2));
+      let y = p.y - h / 2;
+      for (let n = 0; n < 60; n++) {
+        const hit = placed.find((q) => x < q.x + q.w + 2 && q.x < x + w + 2 && y < q.y + q.h + 2 && q.y < y + h + 2);
+        if (!hit) break;
+        y = hit.y + hit.h + 3;
+      }
+      placed.push({ x, y, w, h });
+      el.style.transform = `translate(${x}px, ${y}px)`;
+      ln.setAttribute('x1', String(p.x)); ln.setAttribute('y1', String(p.y));
+      ln.setAttribute('x2', String(x + w / 2)); ln.setAttribute('y2', String(y + h / 2));
+      dot.setAttribute('cx', String(p.x)); dot.setAttribute('cy', String(p.y));
+    }
+  });
+  return null;
+}
+
+/** Show in context: each linked structure labelled on the model with its link. Click a label to see that structure's context. */
+export function ContextOverlay({ ds }: { ds: Dataset }) {
+  const labels = useContextLabels(ds);
+  if (!labels.length) return null;
+  return (
+    <div className="ctxlabels">
+      <svg>
+        {labels.map((l, i) => <line key={l.key} ref={(e) => { labelEls.lines[i] = e; }} style={{ visibility: 'hidden' }} />)}
+        {labels.map((l, i) => <circle key={l.key} r={2.5} ref={(e) => { labelEls.dots[i] = e; }} style={{ visibility: 'hidden' }} />)}
+      </svg>
+      {labels.map((l, i) => (
+        <button key={l.key} ref={(e) => { labelEls.boxes[i] = e; }} className="ctxlabel" style={{ visibility: 'hidden' }} onClick={() => walkContext(ds, l.go)} title="Show this structure in context">
+          <span className="rel">{l.rels.join(' · ')}</span>{l.names.slice(0, 3).join(', ')}{l.names.length > 3 ? ` +${l.names.length - 3}` : ''}
+          {l.on && <span className="on">on the {l.on.toLowerCase()}</span>}
+        </button>
+      ))}
+    </div>
+  );
 }

@@ -9,6 +9,7 @@ import { canAsk } from './reviewSession';
 import { useEffect, useMemo, useRef } from 'react';
 import { NodeInfo } from './App';
 import { clearShown } from './related';
+import { ContextButton } from './ContextPanel';
 import { studySetName } from './topics';
 
 export function ReviewButton({ ds }: { ds: Dataset }) {
@@ -80,7 +81,7 @@ export function Peek({ ds }: { ds: Dataset }) {
   if (!node) return null;
   return (
     <div className="peek" ref={ref}>
-      <div className="peekhead"><span className="muted">Condition · what it affects is in green</span> <button className="link" onClick={clearShown}>Back to the question</button></div>
+      <div className="peekhead"><span className="muted">{node.kind === 'pathology' ? 'Condition · what it affects is in green' : 'Linked structure'}</span> <ContextButton ds={ds} id={node.id} /> <button className="link" onClick={clearShown}>Back to the question</button></div>
       <NodeInfo ds={ds} node={node} nav={false} />
     </div>
   );

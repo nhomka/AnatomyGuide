@@ -25,6 +25,18 @@ export interface IdentifyState {
 
 export interface ReviewSession { last: string | null; done: boolean; isNew: boolean; count: number }
 
+/** The view a "Show in context" replaced, to go back to. */
+export interface SavedView { layers: Record<Layer, LayerMode>; hiddenGroups: string[]; hiddenMeshes: string[]; isolated: string[] | null; preset: string | null; wholeBody: boolean }
+
+/** "Show in context": a structure with everything the dataset links it to. */
+export interface ContextView {
+  node: string;
+  self: string[]; // the structure's own meshes (or, for a feature with none, the bone it is on)
+  items: import('./context').ContextItem[];
+  saved: SavedView;
+  trail: string[]; // structures whose context was shown before this one, for Back
+}
+
 export type Mode = 'explore' | 'quiz' | 'identify' | 'progress';
 
 interface State {
@@ -63,6 +75,7 @@ interface State {
   modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
+  context: ContextView | null; // "Show in context", while it is on
   peek: string | null; // a condition opened from a quiz question, shown beside it
   review: ReviewSession | null; // the daily review, while it runs: it drives the Find and Identify modes
   set: (p: Partial<State>) => void;
@@ -129,6 +142,7 @@ export const useStore = create<State>((set, get) => ({
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
   review: null,
+  context: null,
   peek: null,
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
