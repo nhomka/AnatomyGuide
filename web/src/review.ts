@@ -95,15 +95,18 @@ export interface ReviewPlan {
   fresh: { node: string; kind: CardKind }[]; // the new cards that would come next, in order
   newToday: number; // cards first answered today
   dueLater: number; // cards in review that come due later today (learning steps)
+  dueElsewhere: number; // due now but outside the chosen study areas, so not asked
 }
 
 /**
  * What the daily review asks now. `pool` is where new cards come from (the current topic, or
  * everything); `available` says whether a structure can still be asked (it has a model).
  */
-export function plan(cards: Map<string, ReviewCard>, pool: string[], newPerDay: number, now: number, available: (node: string) => boolean): ReviewPlan {
+export function plan(cards: Map<string, ReviewCard>, pool: string[], newPerDay: number, now: number, available: (node: string) => boolean,
+  inScope: (node: string) => boolean = () => true): ReviewPlan {
   const all = [...cards.values()].filter((c) => available(c.node));
-  const due = all.filter((c) => isDue(c, now)).sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
+  const dueElsewhere = all.filter((c) => isDue(c, now) && !inScope(c.node)).length;
+  const due = all.filter((c) => isDue(c, now) && inScope(c.node)).sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
   const today = startOfDay(now);
   const newToday = all.filter((c) => c.first >= today).length;
   const newLeft = Math.max(0, newPerDay - newToday);
@@ -118,8 +121,8 @@ export function plan(cards: Map<string, ReviewCard>, pool: string[], newPerDay: 
     else if (!cards.has(cardId(node, 'identify')) && startedBefore(node, 'find')) fresh.push({ node, kind: 'identify' });
     else if (!cards.has(cardId(node, 'find')) && startedBefore(node, 'identify')) fresh.push({ node, kind: 'find' });
   }
-  const dueLater = all.filter((c) => !isDue(c, now) && c.card.due.getTime() <= endOfDay(now)).length;
-  return { due, newLeft: fresh.length, fresh, newToday, dueLater };
+  const dueLater = all.filter((c) => !isDue(c, now) && inScope(c.node) && c.card.due.getTime() <= endOfDay(now)).length;
+  return { due, newLeft: fresh.length, fresh, newToday, dueLater, dueElsewhere };
 }
 
 /** The next card to ask: what is due (not the one just asked, if there is another), then something new. */
@@ -134,11 +137,12 @@ export function nextCard(p: ReviewPlan, last: string | null): { node: string; ki
 }
 
 /** Cards coming due on each of the next `days` days (today first, counting what is due now). */
-export function forecast(cards: Map<string, ReviewCard>, now: number, days: number, available: (node: string) => boolean): number[] {
+export function forecast(cards: Map<string, ReviewCard>, now: number, days: number, available: (node: string) => boolean,
+  inScope: (node: string) => boolean = () => true): number[] {
   const out = new Array(days).fill(0);
   const today = startOfDay(now);
   for (const c of cards.values()) {
-    if (!available(c.node)) continue;
+    if (!available(c.node) || !inScope(c.node)) continue;
     const d = Math.max(0, Math.floor((startOfDay(c.card.due.getTime()) - today) / 86400000));
     if (d < days) out[d]++;
   }

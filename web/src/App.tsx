@@ -274,7 +274,7 @@ function Presets({ ds }: { ds: Dataset }) {
       <h2>Study views</h2>
       <select value={preset ?? ''} onChange={(e) => { const x = PRESETS.find((q) => q.id === e.target.value); if (x) applyPreset(ds, x); }}>
         <option value="" disabled>Choose a view…</option>
-        {PRESETS.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
+        {PRESETS.filter((x) => !x.topicOnly || x.id === preset).map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
       </select>
       {p && <p className="hint">{p.note}</p>}
       <label className="clip">

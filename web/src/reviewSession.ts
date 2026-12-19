@@ -8,7 +8,7 @@ import { exitContext } from './context';
 import { buildCards, cardId, nextCard, plan, type ReviewPlan } from './review';
 import { useStore } from './store';
 import { useStudy } from './study';
-import { studySetNodes } from './topics';
+import { areaNodes } from './topics';
 import type { Answer } from './progress';
 
 /** A structure can be reviewed while it is in the dataset and on the model. */
@@ -35,14 +35,25 @@ export function askIdentify(ds: Dataset, id: string, scope: Set<string> | null, 
   else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
 }
 
-/** Where new cards come from: the current topic (or everything), with the quiz modes' confidence filter. */
+/**
+ * Where new cards come from: the chosen study areas, with the quiz modes' confidence filter.
+ * With no areas chosen, everything on the model (the rest of the body only while it is shown).
+ */
 export function reviewPool(ds: Dataset): string[] {
   const st = useStore.getState();
-  return quizPool(ds, st.filter, studySetNodes(ds, st.studySet), st.wholeBody).map((n) => n.id);
+  const areas = areaNodes(ds, useStudy.getState().settings.areas);
+  return quizPool(ds, st.filter, areas, st.wholeBody).map((n) => n.id);
+}
+
+/** Which due cards are asked: those in the chosen areas, unless cards from elsewhere are let in. */
+export function reviewScope(ds: Dataset): (node: string) => boolean {
+  const { areas, reviewOutside } = useStudy.getState().settings;
+  const only = reviewOutside ? null : areaNodes(ds, areas);
+  return only ? (n) => only.has(n) : () => true;
 }
 
 export function reviewPlan(ds: Dataset, log: Answer[], now = Date.now()): ReviewPlan {
-  return plan(buildCards(log), reviewPool(ds), useStudy.getState().settings.newPerDay, now, canAsk(ds));
+  return plan(buildCards(log), reviewPool(ds), useStudy.getState().settings.newPerDay, now, canAsk(ds), reviewScope(ds));
 }
 
 /** Asks the next card of the daily review, or marks the review done. */
@@ -51,7 +62,7 @@ export function reviewNext(ds: Dataset) {
   const r = st.review ?? { last: null, done: false, isNew: false, count: 0 };
   const c = nextCard(reviewPlan(ds, useStudy.getState().log), r.last);
   if (!c) { st.set({ review: { ...r, done: true } }); return; }
-  // Due cards can come from outside the current topic, so the view isn't limited to it.
+  // Cards can come from several topics, so the view isn't limited to one.
   if (c.kind === 'find') askFind(ds, c.node, null); else askIdentify(ds, c.node, null);
   st.set({ review: { last: cardId(c.node, c.kind), done: false, isNew: c.isNew, count: r.count + 1 }, mode: c.kind === 'find' ? 'quiz' : 'identify' });
 }
@@ -69,10 +80,11 @@ export function endReview() {
 export function useReviewPlan(ds: Dataset): ReviewPlan {
   const log = useStudy((s) => s.log);
   const newPerDay = useStudy((s) => s.settings.newPerDay);
+  const areas = useStudy((s) => s.settings.areas);
+  const outside = useStudy((s) => s.settings.reviewOutside);
   const filter = useStore((s) => s.filter);
-  const studySet = useStore((s) => s.studySet);
   const wholeBody = useStore((s) => s.wholeBody);
   const [tick, setTick] = useState(0);
   useEffect(() => { const t = setInterval(() => setTick((x) => x + 1), 60_000); return () => clearInterval(t); }, []);
-  return useMemo(() => reviewPlan(ds, log), [ds, log, newPerDay, filter, studySet, wholeBody, tick]); // eslint-disable-line react-hooks/exhaustive-deps
+  return useMemo(() => reviewPlan(ds, log), [ds, log, newPerDay, areas, outside, filter, wholeBody, tick]); // eslint-disable-line react-hooks/exhaustive-deps
 }

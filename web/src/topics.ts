@@ -2,18 +2,41 @@
 // sets up the model and limits both quiz modes to it. A topic is defined by rules, so new
 // dataset structures join it automatically when they fall in one of its viewer groups or
 // branch trees. Topics are app configuration for navigation, not dataset facts.
-import { isWithin, type Dataset } from './data';
+import { isWithin, type Dataset, type Layer } from './data';
 import { branchesOf } from './identify';
 
 export interface Topic {
   id: string;
   name: string;
+  short?: string; // name inside its area ("Bones" under Upper limb)
   view: string; // a preset id from presets.ts
   groups?: string[]; // "layer/group" from scripts/mesh-groups.json: structures with a mesh there
   trees?: string[]; // a node, its branches at any depth and its parts
   nodes?: string[]; // single structures
   exclude?: string[];
 }
+
+/**
+ * The rest of the body, region by region, one topic per layer. Body meshes are grouped into
+ * regions by where their bounding box sits (scripts/extract-head-neck.mjs, regionOf), so a long
+ * structure such as the aorta falls in one region only. A first cut until the dataset carries
+ * region tags.
+ */
+export const BODY_REGIONS = [
+  { id: 'thorax', name: 'Thorax and upper back', groups: ['Thorax and upper back'] },
+  { id: 'abdomen', name: 'Abdomen and lower back', groups: ['Abdomen and lower back'] },
+  // The external genitalia sit below the pelvis's cut-off height, so they land in "Lower limb".
+  { id: 'pelvis', name: 'Pelvis', groups: ['Pelvis', 'Female pelvis'], organs: ['Pelvis', 'Female pelvis', 'Lower limb'] },
+  { id: 'upper-limb', name: 'Upper limb', groups: ['Upper limb'] },
+  { id: 'lower-limb', name: 'Lower limb', groups: ['Lower limb'], organs: [] },
+] as { id: string; name: string; groups: string[]; organs?: string[] }[];
+export const BODY_LAYERS: { layer: Layer; name: string }[] = [
+  { layer: 'bones', name: 'Bones' }, { layer: 'muscles', name: 'Muscles' }, { layer: 'nerves', name: 'Nerves' },
+  { layer: 'vessels', name: 'Vessels' }, { layer: 'lymphatics', name: 'Lymphatics' }, { layer: 'organs', name: 'Organs' },
+  { layer: 'ligaments', name: 'Joints, ligaments and fasciae' },
+];
+export const regionGroups = (r: (typeof BODY_REGIONS)[number], layer: Layer) => (layer === 'organs' && r.organs) || r.groups;
+export const bodyTopicId = (region: string, layer: string) => `body-${region}-${layer}`;
 
 const CN = (n: string) => `ag:${n}_nerve`;
 
@@ -49,7 +72,72 @@ export const TOPICS: Topic[] = [
     groups: ['bones/Ear ossicles', 'senses/Ear'],
     nodes: ['ag:nasal_cavity', 'ag:nasal_septum', 'ag:septal_nasal_cartilage', 'ag:inferior_nasal_concha', 'ag:ethmoidal_sinus', 'ag:nasopharynx', CN('olfactory'), CN('vestibulocochlear')] },
   { id: 'glands', name: 'Glands of the head and neck', view: 'glands', groups: ['organs/Glands'] },
+  ...BODY_TOPICS(),
 ];
+
+function BODY_TOPICS(): Topic[] {
+  return BODY_REGIONS.flatMap((r) => BODY_LAYERS.map((l) => ({
+    id: bodyTopicId(r.id, l.layer), name: `${r.name}: ${l.name.toLowerCase()}`, short: l.name,
+    view: bodyTopicId(r.id, l.layer), groups: regionGroups(r, l.layer).map((g) => `${l.layer}/${g}`),
+  })));
+}
+
+/**
+ * Areas group topics for choosing what to study: a tree of areas whose leaves are topic ids.
+ * Navigation only, like the topics themselves.
+ */
+export interface Area { id: string; name: string; children: (Area | string)[] }
+export const AREAS: Area[] = [
+  { id: 'head-neck', name: 'Head and neck', children: [
+    { id: 'hn-bones', name: 'Skull', children: ['skull'] },
+    { id: 'hn-nerves', name: 'Cranial nerves', children: ['cranial-nerves', 'trigeminal', 'facial'] },
+    { id: 'hn-senses', name: 'Eye, ear and nose', children: ['orbit', 'nose-ear'] },
+    { id: 'hn-mouth', name: 'Mouth, pharynx and larynx', children: ['mastication', 'tongue', 'pharynx', 'larynx'] },
+    { id: 'hn-neck', name: 'Neck and glands', children: ['neck', 'glands'] },
+    { id: 'hn-vessels', name: 'Vessels and lymph', children: ['arteries', 'veins', 'lymph'] },
+  ] },
+  ...BODY_REGIONS.map((r) => ({ id: r.id, name: r.name, children: BODY_LAYERS.map((l) => bodyTopicId(r.id, l.layer)) })),
+];
+
+/** The topic ids under an area (or the topic itself). */
+export function topicsUnder(a: Area | string): string[] {
+  return typeof a === 'string' ? [a] : a.children.flatMap(topicsUnder);
+}
+
+/** Areas and topics with no structures on the model in this dataset are left out. */
+export function liveAreas(ds: Dataset, areas: (Area | string)[] = AREAS): (Area | string)[] {
+  const out: (Area | string)[] = [];
+  for (const a of areas) {
+    if (typeof a === 'string') { const t = topicById(a); if (t && topicNodes(ds, t).length) out.push(a); continue; }
+    const children = liveAreas(ds, a.children);
+    if (children.length) out.push({ ...a, children });
+  }
+  return out;
+}
+
+export const topicById = (id: string) => TOPICS.find((t) => t.id === id);
+
+/** Every structure in the chosen topics; null when nothing is chosen (everything). */
+export function areaNodes(ds: Dataset, topicIds: string[]): Set<string> | null {
+  if (!topicIds.length) return null;
+  const out = new Set<string>();
+  for (const id of topicIds) { const t = topicById(id); if (t) for (const n of topicNodes(ds, t)) out.add(n); }
+  return out;
+}
+
+/** "Orbit and eye, Larynx and thyroid and 3 more", naming whole areas where every topic in them is chosen. */
+export function areasLabel(ds: Dataset, topicIds: string[], max = 3): string {
+  if (!topicIds.length) return 'Everything';
+  const chosen = new Set(topicIds);
+  const names: string[] = [];
+  const walk = (a: Area | string) => {
+    if (typeof a === 'string') { if (chosen.has(a)) names.push(topicById(a)!.name); return; }
+    const all = topicsUnder(a);
+    if (all.every((t) => chosen.has(t))) names.push(a.name); else a.children.forEach(walk);
+  };
+  liveAreas(ds).forEach(walk);
+  return names.length <= max ? names.join(', ') : `${names.slice(0, max).join(', ')} and ${names.length - max} more`;
+}
 
 /** The topic's structures that are on the model (so they can be asked), sorted by name. */
 const cache = new WeakMap<Dataset, Map<string, string[]>>();

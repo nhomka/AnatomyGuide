@@ -2,7 +2,7 @@
 // and where the camera looks from. These only set up the viewer; they are not data.
 import type { Dataset, Layer } from './data';
 import { DEFAULT_LAYERS, useStore, type LayerMode } from './store';
-import { TOPICS, topicMeshes, topicNodes } from './topics';
+import { BODY_LAYERS, BODY_REGIONS, TOPICS, bodyTopicId, regionGroups, topicMeshes, topicNodes } from './topics';
 
 export interface Preset {
   id: string;
@@ -16,6 +16,8 @@ export interface Preset {
   zoom?: number; // distance multiplier, default 1
   isolate?: RegExp; // these meshes stay solid; everything else shown is see-through
   only?: Layer[]; // in these layers, show only the structures of the topic that uses this view
+  wholeBody?: boolean; // needs the rest of the body loaded
+  topicOnly?: boolean; // a topic's own view, left out of the view menu
 }
 
 const CN = ['Cranial nerves', 'Trigeminal divisions and branches'];
@@ -128,7 +130,19 @@ export const PRESETS: Preset[] = [
     groups: { organs: ['Glands'] },
     dir: [1, 0.1, 0.7], focus: /^(Parotid gland\.l|Submandibular gland\.l|Thyroid gland)$/, zoom: 1,
   },
+  ...BODY_PRESETS(),
 ];
+
+/** One view per whole-body topic: its region's bones see-through around the layer studied. */
+function BODY_PRESETS(): Preset[] {
+  return BODY_REGIONS.flatMap((r) => BODY_LAYERS.map((l): Preset => ({
+    id: bodyTopicId(r.id, l.layer), name: `${r.name}: ${l.name.toLowerCase()}`, topicOnly: true, wholeBody: true,
+    note: `${l.name} of the ${r.name.toLowerCase()}${l.layer === 'bones' ? '' : ', with its bones see-through'}.`,
+    layers: { bones: l.layer === 'bones' ? 'solid' : 'ghost', [l.layer]: 'solid' },
+    groups: { bones: [...r.groups], [l.layer]: [...regionGroups(r, l.layer)] },
+    dir: r.id === 'upper-limb' || r.id === 'lower-limb' ? [0.6, 0.1, 1] : [0.35, 0.1, 1], zoom: 0.95,
+  })));
+}
 
 /** Sets up a view. `frame` is what the camera looks at when the preset names no focus of its own. */
 export function applyPreset(ds: Dataset, p: Preset, frame: string[] = []) {
@@ -143,11 +157,23 @@ export function applyPreset(ds: Dataset, p: Preset, frame: string[] = []) {
   }
   useStore.getState().set({
     layers, hiddenGroups, hiddenMeshes, slice: p.clipY != null ? { axis: 'axial', pos: p.clipY, remove: 1 } : null,
-    selectedNode: null, selectedMesh: null, preset: p.id, quizDelta: null,
+    selectedNode: null, selectedMesh: null, preset: p.id, quizDelta: null, ...(p.wholeBody ? { wholeBody: true } : {}),
     isolated: p.isolate ? [...ds.meshes.keys()].filter((id) => p.isolate!.test(id)) : null,
   });
   const ids = p.focus ? [...ds.meshes.keys()].filter((id) => p.focus!.test(id)) : frame;
-  if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('ag-view', { detail: { ids, dir: p.dir, zoom: p.zoom ?? 1 } }));
+  // The box the meshes will fill, for when they haven't loaded yet (the rest of the body loads on demand).
+  const box = boundsOf(ds, ids);
+  if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('ag-view', { detail: { ids, dir: p.dir, zoom: p.zoom ?? 1, box } }));
+}
+
+function boundsOf(ds: Dataset, ids: string[]): { min: number[]; max: number[] } | null {
+  const min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
+  for (const id of ids) {
+    const m = ds.meshes.get(id);
+    if (!m) continue;
+    for (let i = 0; i < 3; i++) { min[i] = Math.min(min[i], m.min[i]); max[i] = Math.max(max[i], m.max[i]); }
+  }
+  return min[0] <= max[0] ? { min, max } : null;
 }
 
 /**
