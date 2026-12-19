@@ -14,16 +14,25 @@ import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
 import { affectedOnModel, canGo, clearShown, goBack, goTo } from './related';
-import { applyQuizView } from './quizView';
 import { onModel } from './identify';
 import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
 import { useStudy } from './study';
 import { studySetName, studySetNodes } from './topics';
 import { SlicePanel, SliceQuizOptions, hasBody, nudgeSlice } from './SlicePanel';
 import { sliceQuizActive } from './meshMode';
+import { askFind, reviewNext } from './reviewSession';
+import { ReviewBar, ReviewButton } from './Review';
+
+/** Leaving the daily review for a quiz mode asks a fresh question from the topic, not the review's card. */
+function leaveReview(mode: 'quiz' | 'identify') {
+  const st = useStore.getState();
+  if (st.review) st.set({ review: null, quiz: { ...st.quiz, target: null }, identify: { ...st.identify, target: null } });
+  st.set({ mode });
+}
 
 export function App({ ds: base }: { ds: Dataset }) {
   const mode = useStore((s) => s.mode);
+  const review = useStore((s) => s.review);
   const myPins = useStore((s) => s.myPins);
   const sex = useStore((s) => s.sex);
   // Landmark pins become marker meshes: the repo's pins, then any placed in this browser.
@@ -91,10 +100,11 @@ export function App({ ds: base }: { ds: Dataset }) {
       <header>
         <h1>AnatomyGuide <span>head and neck prototype</span></h1>
         <nav>
-          <button className={mode === 'explore' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'explore' })}>Explore</button>
-          <button className={mode === 'quiz' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'quiz' })}>Find the structure</button>
-          <button className={mode === 'identify' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'identify' })}>Identify</button>
-          <button className={mode === 'progress' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'progress' })}>Progress</button>
+          <button className={mode === 'explore' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'explore', review: null })}>Explore</button>
+          <button className={mode === 'quiz' && !review ? 'on' : ''} onClick={() => leaveReview('quiz')}>Find the structure</button>
+          <button className={mode === 'identify' && !review ? 'on' : ''} onClick={() => leaveReview('identify')}>Identify</button>
+          <ReviewButton ds={ds} />
+          <button className={mode === 'progress' ? 'on' : ''} onClick={() => useStore.getState().set({ mode: 'progress', review: null })}>Progress</button>
           <TodayChip />
         </nav>
       </header>
@@ -435,21 +445,19 @@ function Quiz({ ds }: { ds: Dataset }) {
 
   const next = () => {
     const st = useStore.getState();
+    if (st.review) { reviewNext(ds); return; }
     const n = pickNext(pool, st.quiz.recent);
     if (!n) return;
     // Make the target clickable (its layer solid, its group shown), after taking away what the last question added.
-    applyQuizView(ds, n.id, studySetNodes(ds, st.studySet), true);
-    st.set({ related: [], relatedFocus: [] });
-    st.setQuiz({ target: n.id, verdict: null, revealed: false, recent: [...st.quiz.recent, n.id].slice(-pool.length), shownAt: Date.now() });
-    // On a cut face: move the plane through the new structure.
-    if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
+    askFind(ds, n.id, studySetNodes(ds, st.studySet), pool.length);
   };
   // A structure with no closed cut face anywhere (an open mesh) can't be asked on a cut face: skip it.
   useEffect(() => { if (onCut && sliceMiss && sliceMiss === quiz.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
   // A new question when there is none, or when the topic changes and the current one isn't in it.
   useEffect(() => {
-    const t = useStore.getState().quiz.target;
-    if (!t || !pool.some((n) => n.id === t)) next();
+    const st = useStore.getState();
+    const t = st.quiz.target;
+    if (st.review ? !t : (!t || !pool.some((n) => n.id === t))) next();
   }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const reveal = () => {
@@ -465,6 +473,7 @@ function Quiz({ ds }: { ds: Dataset }) {
   return (
     <div className="panel">
       <h2>Find the structure</h2>
+      <ReviewBar ds={ds} />
       <div className="score">Score: {quiz.score.right} / {quiz.score.tries}
         <button className="link" onClick={() => useStore.getState().setQuiz({ score: { right: 0, tries: 0 } })}>reset</button>
       </div>

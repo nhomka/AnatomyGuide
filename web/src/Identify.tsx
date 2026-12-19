@@ -9,7 +9,8 @@ import { Badge, NodeInfo, StudySetLine } from './App';
 import { useStudy } from './study';
 import { studySetNodes } from './topics';
 import { clearShown, showOnModel } from './related';
-import { applyQuizView } from './quizView';
+import { askIdentify, reviewNext } from './reviewSession';
+import { ReviewBar } from './Review';
 import { LinkedText } from './Linked';
 import { SliceQuizOptions, hasBody } from './SlicePanel';
 
@@ -25,20 +26,17 @@ export function Identify({ ds }: { ds: Dataset }) {
 
   const next = () => {
     const st = useStore.getState();
+    if (st.review) { reviewNext(ds); return; }
     const n = pickNext(pool, st.identify.recent);
     if (!n) return;
-    st.set({ selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
-    // On a cut face the structure's layer must be solid to be capped; otherwise a ghost layer is enough to see it.
     // What the last question added to the view is taken away first.
-    applyQuizView(ds, n.id, studySetNodes(ds, st.studySet), st.sliceQuiz.on);
-    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length), shownAt: Date.now() });
-    if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
-    else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+    askIdentify(ds, n.id, studySetNodes(ds, st.studySet), pool.length);
   };
   useEffect(() => { if (onCut && sliceMiss && sliceMiss === identify.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
-    const t = useStore.getState().identify.target;
-    if (!t || !pool.some((n) => n.id === t)) next();
+    const st = useStore.getState();
+    const t = st.identify.target;
+    if (st.review ? !t : (!t || !pool.some((n) => n.id === t))) next();
     else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -55,6 +53,7 @@ export function Identify({ ds }: { ds: Dataset }) {
   return (
     <div className="panel">
       <h2>Identify</h2>
+      <ReviewBar ds={ds} />
       <div className="score">Score: {Math.round(points * 10) / 10} / {max}
         <button className="link" onClick={() => useStore.getState().setIdentify({ score: { points: 0, max: 0 } })}>reset</button>
       </div>

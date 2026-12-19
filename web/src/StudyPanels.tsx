@@ -1,6 +1,7 @@
 // Study topics, progress, the study clock and export/import of progress.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset } from './data';
+import { ReviewSection } from './Review';
 import { useStore, type Mode } from './store';
 import { useStudy } from './study';
 import { PRESETS, applyPreset, restoreView } from './presets';
@@ -175,6 +176,8 @@ export function ProgressPanel({ ds }: { ds: Dataset }) {
           <label><input type="checkbox" checked={settings.breakReminder} onChange={(e) => useStudy.getState().setSettings({ breakReminder: e.target.checked })} /> Remind me to take a break every 25 minutes</label>
         </div>
       </section>
+
+      <ReviewSection ds={ds} />
 
       <section>
         <h3>Mastery map</h3>

@@ -23,6 +23,8 @@ export interface IdentifyState {
   score: { points: number; max: number };
 }
 
+export interface ReviewSession { last: string | null; done: boolean; isNew: boolean; count: number }
+
 export type Mode = 'explore' | 'quiz' | 'identify' | 'progress';
 
 interface State {
@@ -61,6 +63,7 @@ interface State {
   modelsLoaded: number; // bumped when a model file finishes loading, so it gets styled
   quiz: QuizState;
   identify: IdentifyState;
+  review: ReviewSession | null; // the daily review, while it runs: it drives the Find and Identify modes
   set: (p: Partial<State>) => void;
   setLayer: (l: Layer, m: LayerMode) => void;
   revealLayers: (layers: Layer[]) => void;
@@ -124,6 +127,7 @@ export const useStore = create<State>((set, get) => ({
   modelsLoaded: 0,
   quiz: { target: null, verdict: null, revealed: false, score: { right: 0, tries: 0 }, recent: [], shownAt: 0 },
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
+  review: null,
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),
   setQuiz: (p) => set({ quiz: { ...get().quiz, ...p } }),
