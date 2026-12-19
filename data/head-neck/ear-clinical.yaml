@@ -1,0 +1,598 @@
+# Generated 2026-12-19 from source checks (see docs/verification.md), then hand-reviewed. Edit by hand from now on.
+file_notes: 'Ear clinical batch (2026-12-19): vertigo and hearing loss conditions linked to the ear structures. Meniere
+  and BPPV Radiopaedia/StatPearls main pages were robots-blocked; StatPearls 31138/143691 and OpenStax used instead.'
+nodes:
+- id: ag:meniere_disease
+  kind: pathology
+  name: Meniere disease
+  synonyms:
+  - Ménière disease
+  - Meniere's disease
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Repeated attacks of vertigo with fluctuating hearing loss, tinnitus and a feeling of fullness or pressure
+      in the affected ear.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-nursing
+      locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: 'Thought to come from endolymphatic hydrops: too much endolymph builds up and distends the membranous labyrinth
+      of the inner ear.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: The hearing loss is sensorineural and affects low (to middle) frequencies first; vertigo attacks last from
+      about 30 minutes to 12 hours, not seconds.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: First-line care is a low-salt diet and avoiding triggers such as caffeine and alcohol; refractory cases may
+      get intratympanic steroids or gentamicin, or surgery.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+- id: ag:benign_paroxysmal_positional_vertigo
+  kind: pathology
+  name: Benign paroxysmal positional vertigo
+  synonyms:
+  - BPPV
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Benign Paroxysmal Positional Vertigo, StatPearls article 38044
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+    checked_on: '2026-12-19'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Brief spells of vertigo, usually under a minute, set off by changing head position, such as rolling over in
+      bed, lying down or looking up.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Benign Paroxysmal Positional Vertigo, StatPearls article 38044
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Otoconia (calcium carbonate crystals) come loose from the utricle and float in a semicircular canal, most
+      often the posterior canal.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Benign Paroxysmal Positional Vertigo, StatPearls article 38044
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_test
+    value: 'Dix-Hallpike manoeuvre: brings on vertigo with torsional, upbeating nystagmus after a short delay. A canalith
+      repositioning manoeuvre (such as the Epley manoeuvre) is first-line treatment for posterior canal BPPV.'
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Benign Paroxysmal Positional Vertigo, StatPearls article 38044
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+      checked_on: '2026-12-19'
+      checked_by: claude
+- id: ag:otosclerosis
+  kind: pathology
+  name: Otosclerosis
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Otosclerosis, StatPearls article 26432
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: otosclerosis'
+    checked_on: '2026-12-19'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Slowly progressive conductive hearing loss, often in both ears, starting in young to middle adulthood, about
+      twice as common in women, often with a family history; the eardrum usually looks normal.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Otosclerosis, StatPearls article 26432
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: otosclerosis'
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Abnormal spongy bone grows in the otic capsule, usually starting at the fissula ante fenestram just in front
+      of the oval window, and fixes the stapes footplate. Cochlear involvement can add sensorineural or mixed loss.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Otosclerosis, StatPearls article 26432
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: otosclerosis'
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: 'Schwartze sign: a reddish blush of the cochlear promontory seen through the eardrum.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Otosclerosis, StatPearls article 26432
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: otosclerosis'
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_test
+    value: Weber lateralizes to the affected ear and Rinne is negative (bone conduction louder than air) once the loss
+      passes about 30 dB; audiograms often show a Carhart notch at 2 kHz.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Otosclerosis, StatPearls article 26432
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Treated with stapedotomy or stapedectomy with a prosthesis, or with hearing aids; pregnancy can worsen the
+      hearing loss.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Otosclerosis, StatPearls article 26432
+      checked_on: '2026-12-19'
+      checked_by: claude
+- id: ag:labyrinthitis
+  kind: pathology
+  name: Labyrinthitis
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Labyrinthitis, StatPearls article 36027
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: labyrinthitis'
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Sudden severe spinning vertigo with nausea and vomiting, nystagmus, and sensorineural hearing loss or tinnitus.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Labyrinthitis, StatPearls article 36027
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: labyrinthitis'
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Usually viral, after an upper respiratory infection; bacterial labyrinthitis spreads from otitis media (or
+      mastoiditis) or meningitis.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Labyrinthitis, StatPearls article 36027
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: radiopaedia
+      locator: 'Radiopaedia article: labyrinthitis'
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: note_for_learners
+    value: Hearing loss is what separates labyrinthitis from vestibular neuritis, which affects balance only.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Labyrinthitis, StatPearls article 36027
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+      checked_on: '2026-12-19'
+      checked_by: claude
+- id: ag:vestibular_neuritis
+  kind: pathology
+  name: Vestibular neuritis
+  synonyms:
+  - Vestibular neuronitis
+  - Acute unilateral vestibulopathy
+  depth: boards
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+    checked_on: '2026-12-19'
+    checked_by: claude
+  review_note: One checked source group so far; needs a second (Gray's for Students or First Aid).
+  attributes:
+  - key: classic_presentation
+    value: Sudden vertigo lasting a day or more, with nausea and a tendency to fall, but no hearing loss and no other
+      neurological signs.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Thought to be a viral or post-viral inflammation of the vestibular division of the vestibulocochlear nerve.
+    status: provisional
+    citations:
+    - source: statpearls
+      locator: Vestibular Dysfunction, StatPearls article 31138
+      checked_on: '2026-12-19'
+      checked_by: claude
+- id: ag:conductive_hearing_loss
+  kind: pathology
+  name: Conductive hearing loss
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hearing Loss, StatPearls article 22649
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+    checked_on: '2026-12-19'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: Sound is blocked on its way through the external or middle ear, before it reaches the cochlea.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Hearing Loss, StatPearls article 22649
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-nursing
+      locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_test
+    value: Weber lateralizes to the affected ear; Rinne is negative in that ear (bone conduction equal to or louder than
+      air conduction).
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Weber Test, StatPearls article 31314
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Rinne Test, StatPearls article 34009
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Causes include cerumen impaction, middle ear effusion, eardrum perforation, otosclerosis and cholesteatoma.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Hearing Loss, StatPearls article 22649
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-nursing
+      locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+      checked_on: '2026-12-19'
+      checked_by: claude
+    note: Cerumen impaction is in both sources; effusion, otosclerosis and cholesteatoma are from StatPearls, and perforation
+      from OpenStax.
+- id: ag:sensorineural_hearing_loss
+  kind: pathology
+  name: Sensorineural hearing loss
+  synonyms:
+  - SNHL
+  depth: boards
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hearing Loss, StatPearls article 22649
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+    checked_on: '2026-12-19'
+    checked_by: claude
+  attributes:
+  - key: classic_presentation
+    value: 'Hearing loss from damage at or beyond the cochlea: the hair cells, the vestibulocochlear nerve or the central
+      auditory pathway.'
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Hearing Loss, StatPearls article 22649
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-nursing
+      locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_test
+    value: Weber lateralizes to the unaffected ear; Rinne stays positive (air louder than bone) but both are reduced.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Weber Test, StatPearls article 31314
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: statpearls
+      locator: Rinne Test, StatPearls article 34009
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-ap2e
+      locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+      checked_on: '2026-12-19'
+      checked_by: claude
+  - key: clinical_pearl
+    value: Common causes include ageing (presbycusis, with hair cell loss) and noise exposure; others include genetic
+      causes, infections and ototoxic drugs.
+    status: verified
+    citations:
+    - source: statpearls
+      locator: Hearing Loss, StatPearls article 22649
+      checked_on: '2026-12-19'
+      checked_by: claude
+    - source: openstax-nursing
+      locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+      checked_on: '2026-12-19'
+      checked_by: claude
+    note: Ageing and noise are in both sources; genetics, infections and ototoxic drugs are from OpenStax only.
+edges:
+- type: affects
+  from: ag:meniere_disease
+  to: ag:internal_ear
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-ap2e
+    locator: 16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:benign_paroxysmal_positional_vertigo
+  to: ag:semicircular_canal
+  qualifiers:
+    relation: loose otoconia in
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Benign Paroxysmal Positional Vertigo, StatPearls article 38044
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:otosclerosis
+  to: ag:stapes
+  qualifiers:
+    relation: fixes
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Otosclerosis, StatPearls article 26432
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: otosclerosis'
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:otosclerosis
+  to: ag:oval_window
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Otosclerosis, StatPearls article 26432
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: otosclerosis'
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:otosclerosis
+  to: ag:cochlea
+  qualifiers:
+    relation: can involve (cochlear otosclerosis)
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Otosclerosis, StatPearls article 26432
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: otosclerosis'
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:labyrinthitis
+  to: ag:internal_ear
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Labyrinthitis, StatPearls article 36027
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: radiopaedia
+    locator: 'Radiopaedia article: labyrinthitis'
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:vestibular_neuritis
+  to: ag:vestibulocochlear_nerve
+  qualifiers:
+    relation: inflames the vestibular division of
+  status: provisional
+  citations:
+  - source: statpearls
+    locator: Vestibular Dysfunction, StatPearls article 31138
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: statpearls
+    locator: Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691
+    checked_on: '2026-12-19'
+    checked_by: claude
+  review_note: Only one checked source group.
+- type: affects
+  from: ag:conductive_hearing_loss
+  to: ag:external_ear
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hearing Loss, StatPearls article 22649
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:conductive_hearing_loss
+  to: ag:middle_ear
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hearing Loss, StatPearls article 22649
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:sensorineural_hearing_loss
+  to: ag:cochlea
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hearing Loss, StatPearls article 22649
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude
+- type: affects
+  from: ag:sensorineural_hearing_loss
+  to: ag:vestibulocochlear_nerve
+  status: verified
+  citations:
+  - source: statpearls
+    locator: Hearing Loss, StatPearls article 22649
+    checked_on: '2026-12-19'
+    checked_by: claude
+  - source: openstax-nursing
+    locator: 22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)
+    checked_on: '2026-12-19'
+    checked_by: claude

@@ -112,6 +112,16 @@ sources:
     independence_group: openstax
     access: open
     notes: Same independence group as the 2nd edition. Used where the 1st-edition page was the one read (Ch. 11.3 muscle tables).
+  - id: openstax-nursing
+    title: Clinical Nursing Skills
+    publisher: OpenStax, Rice University
+    year: 2024
+    url: https://openstax.org/details/books/clinical-nursing-skills
+    license: CC BY 4.0
+    kind: open_textbook
+    independence_group: openstax
+    access: open
+    notes: Same independence group as the OpenStax A&P books (same publisher). Used for the ear exam and hearing loss (22.3 Ears).
   - id: radiopaedia
     title: Radiopaedia.org
     publisher: Radiopaedia Australia Pty Ltd
