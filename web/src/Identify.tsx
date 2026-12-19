@@ -8,8 +8,9 @@ import { buildQuestions, checkName, onModel, gradeAttempt, parseCnNumber, relati
 import { Badge, NodeInfo, StudySetLine } from './App';
 import { useStudy } from './study';
 import { studySetNodes } from './topics';
-import { clearShown, showOnModel } from './related';
-import { applyQuizView } from './quizView';
+import { clearShown, goTo, showOnModel } from './related';
+import { askIdentify, reviewNext } from './reviewSession';
+import { Peek, ReviewBar } from './Review';
 import { LinkedText } from './Linked';
 import { SliceQuizOptions, hasBody } from './SlicePanel';
 
@@ -25,20 +26,17 @@ export function Identify({ ds }: { ds: Dataset }) {
 
   const next = () => {
     const st = useStore.getState();
+    if (st.review) { reviewNext(ds); return; }
     const n = pickNext(pool, st.identify.recent);
     if (!n) return;
-    st.set({ selectedNode: null, selectedMesh: null, related: [], relatedFocus: [] });
-    // On a cut face the structure's layer must be solid to be capped; otherwise a ghost layer is enough to see it.
     // What the last question added to the view is taken away first.
-    applyQuizView(ds, n.id, studySetNodes(ds, st.studySet), st.sliceQuiz.on);
-    st.setIdentify({ target: n.id, recent: [...st.identify.recent, n.id].slice(-pool.length), shownAt: Date.now() });
-    if (st.sliceQuiz.on) useStore.setState((s) => ({ aimToken: s.aimToken + 1, sliceMiss: null }));
-    else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
+    askIdentify(ds, n.id, studySetNodes(ds, st.studySet), pool.length);
   };
   useEffect(() => { if (onCut && sliceMiss && sliceMiss === identify.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
-    const t = useStore.getState().identify.target;
-    if (!t || !pool.some((n) => n.id === t)) next();
+    const st = useStore.getState();
+    const t = st.identify.target;
+    if (st.review ? !t : (!t || !pool.some((n) => n.id === t))) next();
     else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
   }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -55,6 +53,8 @@ export function Identify({ ds }: { ds: Dataset }) {
   return (
     <div className="panel">
       <h2>Identify</h2>
+      <ReviewBar ds={ds} />
+      <Peek ds={ds} />
       <div className="score">Score: {Math.round(points * 10) / 10} / {max}
         <button className="link" onClick={() => useStore.getState().setIdentify({ score: { points: 0, max: 0 } })}>reset</button>
       </div>
@@ -165,6 +165,9 @@ function QuestionStep({ ds, q, onDone }: { ds: Dataset; q: Question; onDone: (po
 }
 
 function FactRow({ ds, f, mark }: { ds: Dataset; f: Fact; mark: string }) {
+  if (f.node.kind === 'pathology') {
+    return <li>{mark} <button className="link" title="Open this condition" onClick={() => goTo(ds, f.node.id)}>{f.node.name}</button> <Badge c={f.confidence} />{f.confidence_note && <p className="note">{f.confidence_note}</p>}</li>;
+  }
   const where = onModel(ds, f.node.id);
   const shown = useStore((s) => s.relatedFocus.length === 1 && s.relatedFocus[0] === where?.node);
   return (
@@ -213,7 +216,9 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
   };
   const total = Object.values(credit).reduce((a, b) => a + b, 0);
   const many = q.expected.length > 1;
-  const shownFeedback = finished ? last.filter((f) => f.kind !== 'hit' && !(f.kind === 'close' && credit[f.node.id] != null)) : last;
+  // Right answers so far stay listed, in the order named; the last try's remarks show beneath them.
+  const named = Object.keys(credit).map((id) => q.expected.find((f) => f.node.id === id)!.node);
+  const shownFeedback = last.filter((f) => f.kind !== 'hit' && !(f.kind === 'close' && credit[f.node.id] != null));
   // Long lists the dataset doesn't hold in full: full credit for any three.
   const goal = q.openEnded ? Math.min(3, q.expected.length) : q.expected.length;
   return (
@@ -221,6 +226,9 @@ function ListStep({ ds, q, onDone }: { ds: Dataset; q: Extract<Question, { kind:
       <p className="prompt">{q.prompt}</p>
       {(many || q.openEnded) && <p className="muted">The dataset lists {q.expected.length}{q.openEnded ? ' so far' : ''}.{goal < q.expected.length ? ` Name at least ${goal} for full credit.` : many ? ' Name as many as you can.' : ''}</p>}
       {/* Once the answer list is shown it carries the ticks, so only the remarks stay here. */}
+      {!finished && named.length > 0 && (
+        <ul className="feedback">{named.map((n) => <li key={n.id} className="ok">✓ {n.name}{credit[n.id] < 1 ? <span className="muted"> (half credit)</span> : null}</li>)}</ul>
+      )}
       {shownFeedback.length > 0 && (
         <ul className="feedback">{shownFeedback.map((f, i) => <FeedbackLine key={i} f={f} accepted={f.kind === 'close' && credit[f.node.id] != null} onAccept={(n) => award([n.id], attempt - 1)} />)}</ul>
       )}

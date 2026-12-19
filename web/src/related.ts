@@ -18,6 +18,7 @@ export function showOnModel(ds: Dataset, nodes: string[]) {
 /** Back to the structure being studied. */
 export function clearShown() {
   const st = useStore.getState();
+  if (st.peek) st.set({ peek: null });
   if (!st.related.length && !st.relatedFocus.length) return;
   st.set({ related: [], relatedFocus: [], relatedFrom: null });
   useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
@@ -48,7 +49,7 @@ export function goTo(ds: Dataset, id: string) {
       const from = st.selectedNode;
       st.select(id, null, false);
       if (from && from !== id) st.set({ history: [...st.history, from].slice(-30) });
-    }
+    } else st.set({ peek: id }); // while quizzed it opens beside the question
     if (affected.length) showOnModel(ds, affected);
     return;
   }
