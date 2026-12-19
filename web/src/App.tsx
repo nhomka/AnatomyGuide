@@ -13,7 +13,7 @@ import { Identify } from './Identify';
 import { Landmarks } from './Landmarks';
 import { pinId, sideOf, withPins } from './pins';
 import type { PlaceHandler } from './Viewer';
-import { clearShown, goBack, goTo } from './related';
+import { affectedOnModel, canGo, clearShown, goBack, goTo } from './related';
 import { applyQuizView } from './quizView';
 import { onModel } from './identify';
 import { BreakBanner, ProgressPanel, TodayChip, TopicPanel, useStudyClock } from './StudyPanels';
@@ -263,6 +263,10 @@ export function Badge({ c }: { c: Confidence }) {
 
 export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   const meshes = ds.meshesByNode.get(node) ?? [];
+  if (ds.nodes.get(node)?.kind === 'pathology') {
+    const shown = affectedOnModel(ds, node);
+    return shown.length ? null : <p className="muted">A condition. None of the structures it affects is on the model yet.</p>;
+  }
   if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
   const reviewed = links.every((l) => l.mapping_status === 'verified');
@@ -321,8 +325,8 @@ function Explore({ ds }: { ds: Dataset }) {
       {results.length > 0 && (
         <ul className="results">
           {results.map((r) => r.kind === 'node' ? (
-            <li key={r.node.id}><button onClick={() => { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(r.node.id) ?? [])); useStore.getState().select(r.node.id, null, true); setQ(''); }}>
-              {r.node.name}{r.latin && <span className="latin"> {r.latin}</span>}</button></li>
+            <li key={r.node.id}><button onClick={() => { if (r.node.kind === 'pathology') goTo(ds, r.node.id); else { useStore.getState().revealLayers(layersOf(ds, ds.meshesByNode.get(r.node.id) ?? [])); useStore.getState().select(r.node.id, null, true); } setQ(''); }}>
+              {r.node.name}{r.latin && <span className="latin"> {r.latin}</span>}{r.node.kind === 'pathology' && <span className="badge none">condition</span>}</button></li>
           ) : (
             <li key={r.base}><button onClick={() => { useStore.getState().revealLayers(layersOf(ds, [r.mesh])); useStore.getState().select(null, r.mesh, true); setQ(''); }}>
               {r.base}{r.official?.latin && <span className="latin"> {r.official.latin}</span>} <span className="badge none">not in dataset</span></button></li>
@@ -348,6 +352,7 @@ function Explore({ ds }: { ds: Dataset }) {
 export function selectionMeshes(ds: Dataset): string[] {
   const { selectedNode, selectedMesh } = useStore.getState();
   if (selectedMesh && ds.meshes.get(selectedMesh)?.parent) return [selectedMesh]; // a single nerve piece
+  if (selectedNode && ds.nodes.get(selectedNode)?.kind === 'pathology') return affectedOnModel(ds, selectedNode).flatMap((n) => ds.meshesByNode.get(n) ?? []);
   if (selectedNode) return ds.meshesByNode.get(selectedNode) ?? [];
   return selectedMesh ? [selectedMesh] : [];
 }
@@ -367,7 +372,7 @@ function EdgeRow({ ds, e, outgoing, onGo }: { ds: Dataset; e: GraphEdge; outgoin
   const q = e.qualifiers ? Object.entries(e.qualifiers).map(([k, v]) => `${k}: ${attrValue(v)}`).join(', ') : '';
   return (
     <li>
-      {other && onModel(ds, other.id) ? <button className="link" title={ds.meshesByNode.has(other.id) ? 'Show it on the model' : `Not on the model itself: shows the ${onModel(ds, other.id)!.via?.name}`} onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
+      {other && canGo(ds, other.id) ? <button className="link" title={other.kind === 'pathology' ? 'Open this condition and show what it affects' : ds.meshesByNode.has(other.id) ? 'Show it on the model' : `Not on the model itself: shows the ${onModel(ds, other.id)!.via?.name}`} onClick={() => onGo(other.id)}>{other.name}</button> : <span>{other?.name ?? (outgoing ? e.to : e.from)}</span>}
       {q && <span className="muted"> ({q})</span>} <Badge c={e.confidence} />
       {e.confidence_note && <p className="note">{e.confidence_note}</p>}
     </li>
@@ -518,7 +523,9 @@ function LinkNav({ ds }: { ds: Dataset }) {
     return (
       <div className="linknav">
         {prev && <button className="link" onClick={() => goBack(ds)}>← Back to {ds.nodes.get(prev)?.name ?? prev}</button>}
-        {related.length > 0 && <span className="muted"> No model of its own yet: the {shownName}, which it is part of, is shown in green.</span>}
+        {related.length > 0 && (ds.nodes.get(useStore.getState().selectedNode ?? '')?.kind === 'pathology'
+          ? <span className="muted"> What it affects is shown in green: {shownName}.</span>
+          : <span className="muted"> No model of its own yet: the {shownName}, which it is part of, is shown in green.</span>)}
       </div>
     );
   }

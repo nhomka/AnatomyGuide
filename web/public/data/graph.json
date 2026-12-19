@@ -119,6 +119,18 @@
    "notes": "Same independence group as the 2nd edition. Used where the 1st-edition page was the one read (Ch. 11.3 muscle tables)."
   },
   {
+   "id": "openstax-nursing",
+   "title": "Clinical Nursing Skills",
+   "publisher": "OpenStax, Rice University",
+   "year": 2024,
+   "url": "https://openstax.org/details/books/clinical-nursing-skills",
+   "license": "CC BY 4.0",
+   "kind": "open_textbook",
+   "independence_group": "openstax",
+   "access": "open",
+   "notes": "Same independence group as the OpenStax A&P books (same publisher). Used for the ear exam and hearing loss (22.3 Ears)."
+  },
+  {
    "id": "radiopaedia",
    "title": "Radiopaedia.org",
    "publisher": "Radiopaedia Australia Pty Ltd",
@@ -283,9 +295,91 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "The eye cannot abduct, causing horizontal double vision.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:abducens_nerve_palsy",
+   "kind": "pathology",
+   "name": "Abducens nerve palsy",
+   "synonyms": [
+    "CN VI palsy",
+    "Sixth nerve palsy"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Abducens Nerve Palsy, StatPearls article 17031",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 6 (Abducens), StatPearls article 17030",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Horizontal double vision that is worst looking toward the affected side, with the eye unable to abduct and turned inward (esotropia).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Abducens Nerve Palsy, StatPearls article 17031",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Its long intracranial course along the clivus lets raised (or low) intracranial pressure stretch the nerve, so a sixth nerve palsy can be a false localizing sign.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Abducens Nerve Palsy, StatPearls article 17031",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Neuroanatomy, Cranial Nerve 6 (Abducens), StatPearls article 17030",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:accessory_nerve",
@@ -382,6 +476,68 @@
      ],
      "note": "One source so far.",
      "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Weak shoulder shrug on the side of the lesion (trapezius).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Weakness turning the head to the opposite side (sternocleidomastoid).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Drooping shoulder and scapular winging; most often iatrogenic, for example after lymph node biopsy in the posterior triangle.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Accessory Nerve Injury, StatPearls article 17060",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Lateral scapular winging (trapezius weakness): the scapula drops and its inferior angle rotates laterally.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Winging of the Scapula, StatPearls article 31373",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -445,6 +601,52 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:acute_cholecystitis",
+   "kind": "pathology",
+   "name": "Acute cholecystitis",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: acute cholecystitis",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Constant right upper quadrant pain lasting more than 6 hours that can radiate to the right shoulder, with nausea, vomiting and fever.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: acute cholecystitis",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Usually caused by a gallstone obstructing the neck of the gallbladder or the cystic duct.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: acute cholecystitis",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:adductor_brevis",
@@ -1163,8 +1365,23 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "supply_territory",
+     "value": "Anterolateral left ventricle, the apex and the anterior two-thirds of the interventricular septum.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: left anterior descending artery",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:anterior_longitudinal_ligament",
@@ -1424,6 +1641,90 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:aortic_dissection",
+   "kind": "pathology",
+   "name": "Aortic dissection",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Aortic Dissection, StatPearls article 20603",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: aortic dissection",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Sudden, severe tearing chest or back pain; a blood pressure difference between the arms is a red flag.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Aortic Dissection, StatPearls article 20603",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: aortic dissection",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "An intimal tear lets blood track into the media, creating a false lumen. Stanford type A involves the ascending aorta; type B does not.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Aortic Dissection, StatPearls article 20603",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: aortic dissection",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Hypertension is the main risk factor; inherited connective tissue disorders such as Marfan syndrome cause it in younger patients.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Aortic Dissection, StatPearls article 20603",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: aortic dissection",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:aortic_hiatus",
@@ -2312,6 +2613,187 @@
    ],
    "confidence": "moderate",
    "attributes": []
+  },
+  {
+   "id": "ag:benign_paroxysmal_positional_vertigo",
+   "kind": "pathology",
+   "name": "Benign paroxysmal positional vertigo",
+   "synonyms": [
+    "BPPV"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Benign Paroxysmal Positional Vertigo, StatPearls article 38044",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Brief spells of vertigo, usually under a minute, set off by changing head position, such as rolling over in bed, lying down or looking up.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Benign Paroxysmal Positional Vertigo, StatPearls article 38044",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Otoconia (calcium carbonate crystals) come loose from the utricle and float in a semicircular canal, most often the posterior canal.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Benign Paroxysmal Positional Vertigo, StatPearls article 38044",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Dix-Hallpike manoeuvre: brings on vertigo with torsional, upbeating nystagmus after a short delay. A canalith repositioning manoeuvre (such as the Epley manoeuvre) is first-line treatment for posterior canal BPPV.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Benign Paroxysmal Positional Vertigo, StatPearls article 38044",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "id": "ag:benign_prostatic_hyperplasia",
+   "kind": "pathology",
+   "name": "Benign prostatic hyperplasia",
+   "synonyms": [
+    "BPH"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Benign Prostatic Hyperplasia, StatPearls article 18212",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Lower urinary tract symptoms: nocturia, weak stream, hesitancy and incomplete emptying.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Benign Prostatic Hyperplasia, StatPearls article 18212",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The enlarging gland compresses the urethra as it runs through the prostate.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Benign Prostatic Hyperplasia, StatPearls article 18212",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Arises in the central (transition and periurethral) prostate, whereas cancer usually arises in the peripheral prostate; BPH does not raise cancer risk.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Benign Prostatic Hyperplasia, StatPearls article 18212",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "OpenStax 27.1 also says BPH and prostate cancer are not linked but names no zone.",
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:biceps_brachii",
@@ -3280,6 +3762,52 @@
    "attributes": []
   },
   {
+   "id": "ag:cardiac_tamponade",
+   "kind": "pathology",
+   "name": "Cardiac tamponade",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Fluid in the pericardial space presses on the heart so it cannot fill fully, and less blood is ejected with each beat.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 19.1 Heart Anatomy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Causes include trauma, myocardial rupture, pericarditis, cancer and cardiac surgery; treated by draining the fluid.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 19.1 Heart Anatomy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "id": "ag:cardiovascular_system",
    "kind": "system",
    "name": "Cardiovascular system",
@@ -3594,6 +4122,72 @@
    "attributes": []
   },
   {
+   "id": "ag:carpal_tunnel_syndrome",
+   "kind": "pathology",
+   "name": "Carpal tunnel syndrome",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Median Nerve Injury, StatPearls article 24838",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Numbness and tingling in the thumb, index, middle and radial half of the ring finger, often worse at night; thenar wasting when chronic.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Median Nerve Injury, StatPearls article 24838",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Phalen manoeuvre (sustained wrist flexion) and Tinel sign at the wrist.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Median Nerve Injury, StatPearls article 24838",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Treated surgically by releasing the transverse carpal ligament (flexor retinaculum).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Median Nerve Injury, StatPearls article 24838",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:cauda_equina",
    "kind": "structure",
    "subtype": "nerve",
@@ -3636,6 +4230,52 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:cauda_equina_syndrome",
+   "kind": "pathology",
+   "name": "Cauda equina syndrome",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cauda equina syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Saddle (perianal) numbness with bladder, bowel or sexual dysfunction, often with back pain, sciatica and leg weakness.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: cauda equina syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "A surgical emergency; decompression within 24 hours gives the best outcomes.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: cauda equina syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:caudate_lobe_of_liver",
@@ -3736,6 +4376,50 @@
       }
      ],
      "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:cavernous_sinus_syndrome",
+   "kind": "pathology",
+   "name": "Cavernous sinus syndrome",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Several cranial neuropathies on one side: ophthalmoplegia with double vision (III, IV, VI), facial numbness (V1, V2) and Horner syndrome (sympathetic fibres); chemosis and proptosis can occur.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: cavernous sinus syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
     }
    ],
    "confidence": "high"
@@ -3955,6 +4639,38 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:cervical_cancer",
+   "kind": "pathology",
+   "name": "Cervical cancer",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Most often caused by human papillomavirus (HPV) infection; smoking doubles the risk.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:cervical_plexus",
@@ -4418,6 +5134,110 @@
    "attributes": []
   },
   {
+   "id": "ag:coarctation_of_the_aorta",
+   "kind": "pathology",
+   "name": "Coarctation of the aorta",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Coarctation of the Aorta, StatPearls article 37463",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: coarctation of the aorta",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "location",
+     "value": "Usually just distal to the left subclavian artery, at the ligamentum arteriosum (ductus).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Coarctation of the Aorta, StatPearls article 37463",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: coarctation of the aorta",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 19.1 Heart Anatomy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "classic_presentation",
+     "value": "High blood pressure in the arms with weak or delayed femoral pulses.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Coarctation of the Aorta, StatPearls article 37463",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Enlarged intercostal collaterals notch the lower margins of the ribs (rib notching) in older children and adults.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Coarctation of the Aorta, StatPearls article 37463",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: coarctation of the aorta",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Associated with Turner syndrome and bicuspid aortic valve.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Coarctation of the Aorta, StatPearls article 37463",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:coccygeus",
    "kind": "structure",
    "subtype": "muscle",
@@ -4672,6 +5492,20 @@
       }
      ],
      "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Weak dorsiflexion and eversion with a high steppage gait; numbness of the lateral leg and dorsum of the foot. Knee dislocation, proximal fibula fracture and habitual leg crossing are causes.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Peroneal Nerve Injury, StatPearls article 27038",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -4793,6 +5627,103 @@
    "attributes": []
   },
   {
+   "id": "ag:conductive_hearing_loss",
+   "kind": "pathology",
+   "name": "Conductive hearing loss",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hearing Loss, StatPearls article 22649",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Sound is blocked on its way through the external or middle ear, before it reaches the cochlea.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Hearing Loss, StatPearls article 22649",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-nursing",
+       "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Weber lateralizes to the affected ear; Rinne is negative in that ear (bone conduction equal to or louder than air conduction).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Weber Test, StatPearls article 31314",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Rinne Test, StatPearls article 34009",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Causes include cerumen impaction, middle ear effusion, eardrum perforation, otosclerosis and cholesteatoma.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Hearing Loss, StatPearls article 22649",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-nursing",
+       "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "Cerumen impaction is in both sources; effusion, otosclerosis and cholesteatoma are from StatPearls, and perforation from OpenStax.",
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:condylar_process_of_mandible",
    "kind": "structure",
    "subtype": "bone_feature",
@@ -4865,6 +5796,20 @@
       {
        "source": "radiopaedia",
        "locator": "Radiopaedia: Conus medullaris",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Lumbar puncture is done at L3-L4 or L4-L5, below the end of the conus (about L1), to avoid injuring the cord.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Lumbar Puncture, StatPearls article 24460",
        "checked_on": "2026-12-18",
        "checked_by": "claude"
       }
@@ -5453,6 +6398,41 @@
    "attributes": []
   },
   {
+   "id": "ag:cryptorchidism",
+   "kind": "pathology",
+   "name": "Cryptorchidism",
+   "synonyms": [
+    "Undescended testis"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "note_for_learners",
+     "value": "One or both testes fail to descend into the scrotum before birth.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "id": "ag:cubital_fossa",
    "kind": "structure",
    "subtype": "space",
@@ -5479,6 +6459,87 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:cubital_tunnel_syndrome",
+   "kind": "pathology",
+   "name": "Cubital tunnel syndrome",
+   "synonyms": [
+    "Ulnar neuropathy at the elbow"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ulnar Neuropathy, StatPearls article 30739",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cubital tunnel syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Numbness and tingling of the little finger and ulnar half of the ring finger, worse with the elbow flexed; later clumsiness and wasting of the hand muscles.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ulnar Neuropathy, StatPearls article 30739",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: cubital tunnel syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The elbow is the most common site of ulnar nerve compression.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ulnar Neuropathy, StatPearls article 30739",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: cubital tunnel syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Froment sign: weak pinch, compensated by flexing the thumb tip.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ulnar Neuropathy, StatPearls article 30739",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:cuboid",
@@ -5784,6 +6845,20 @@
       {
        "source": "statpearls",
        "locator": "Anatomy, Bony Pelvis and Lower Limb: Nerves, StatPearls article 24170",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Weak dorsiflexion and great toe extension with numbness in the first dorsal web space.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Peroneal Nerve Injury, StatPearls article 27038",
        "checked_on": "2026-12-18",
        "checked_by": "claude"
       }
@@ -6189,6 +7264,58 @@
    "attributes": []
   },
   {
+   "id": "ag:direct_inguinal_hernia",
+   "kind": "pathology",
+   "name": "Direct inguinal hernia",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Open Inguinal Hernia Repair, StatPearls article 22822",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: inguinal hernia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Pushes through weakened transversalis fascia in the area bounded by the rectus abdominis, the inguinal ligament and the inferior epigastric vessels (medial to those vessels).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Open Inguinal Hernia Repair, StatPearls article 22822",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Results from weakened abdominal wall muscle, with older age, straining or previous surgery.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: inguinal hernia",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:distal_convoluted_tubule",
    "kind": "structure",
    "subtype": "tissue",
@@ -6296,6 +7423,20 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Rhomboid paralysis, which can cause scapular winging.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Winging of the Scapula, StatPearls article 31373",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -6615,6 +7756,95 @@
    "confidence": "high"
   },
   {
+   "id": "ag:epidural_hematoma",
+   "kind": "pathology",
+   "name": "Epidural hematoma",
+   "synonyms": [
+    "Extradural haemorrhage",
+    "Extradural hematoma"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Epidural Hematoma, StatPearls article 21228",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: extradural haemorrhage",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Lucid interval: brief loss of consciousness, recovery, then rapid deterioration.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Epidural Hematoma, StatPearls article 21228",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: extradural haemorrhage",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "location",
+     "value": "Between the inner table of the skull and the dura, most often beneath the squamous temporal bone.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Epidural Hematoma, StatPearls article 21228",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: extradural haemorrhage",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Biconvex (lens-shaped) on CT and usually limited by the cranial sutures.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Epidural Hematoma, StatPearls article 21228",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: extradural haemorrhage",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence_note": "Radiopaedia notes a minority, especially in children, cross sutures.",
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:epiglottis",
    "kind": "structure",
    "subtype": "cartilage",
@@ -6712,6 +7942,56 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:erb_palsy",
+   "kind": "pathology",
+   "name": "Erb palsy",
+   "synonyms": [
+    "Erb-Duchenne palsy",
+    "Upper brachial plexus palsy"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Erb Palsy, StatPearls article 21278",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "'Waiter's tip' posture: arm adducted and internally rotated, elbow extended, forearm pronated, wrist flexed.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Erb Palsy, StatPearls article 21278",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "C5-C6 roots (upper trunk) are stretched when the angle between neck and shoulder is forced wider, classically in shoulder dystocia at birth.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Erb Palsy, StatPearls article 21278",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:erector_spinae",
@@ -7305,8 +8585,23 @@
      "note": "external branch of the superior laryngeal nerve"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "lesion_sign",
+     "value": "Difficulty raising vocal pitch (cricothyroid weakness); at risk in thyroidectomy.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Anatomy, Head and Neck: Laryngeal Nerves, StatPearls article 21480",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:external_oblique",
@@ -7581,6 +8876,26 @@
       }
      ],
      "note": "OpenStax supports motor, taste and autonomic components in general terms; gland targets are from StatPearls.",
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Ask the patient to raise the eyebrows, close the eyes tightly and smile, and compare the two sides.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
      "confidence": "high"
     }
    ],
@@ -8360,6 +9675,87 @@
    "attributes": []
   },
   {
+   "id": "ag:frey_syndrome",
+   "kind": "pathology",
+   "name": "Frey syndrome",
+   "synonyms": [
+    "Gustatory sweating"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Frey Syndrome, StatPearls article 21967",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Frey syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Sweating and flushing of the skin over the parotid gland when eating.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Frey Syndrome, StatPearls article 21967",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: Frey syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Usually follows parotid surgery: cut parasympathetic fibres of the auriculotemporal nerve regrow into the sweat glands of the skin.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Frey Syndrome, StatPearls article 21967",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: Frey syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Minor starch-iodine test shows the sweating area.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Frey Syndrome, StatPearls article 21967",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:frontal_bone",
    "kind": "structure",
    "subtype": "bone",
@@ -9013,7 +10409,7 @@
     {
      "key": "lesion_sign",
      "value": "Absent gag reflex.",
-     "status": "provisional",
+     "status": "verified",
      "citations": [
       {
        "source": "statpearls",
@@ -9021,9 +10417,36 @@
        "checked_on": "2026-12-17",
        "checked_by": "claude",
        "note": "palsy sign: 'Absent gag reflex'"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "damage gives loss of the gag reflex"
       }
      ],
-     "confidence": "moderate"
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Touch the back of the throat on each side and compare the gag reflexes.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
     }
    ],
    "confidence": "high"
@@ -10239,6 +11662,67 @@
    "confidence": "high"
   },
   {
+   "id": "ag:hiatal_hernia",
+   "kind": "pathology",
+   "name": "Hiatal hernia",
+   "synonyms": [
+    "Hiatus hernia"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hiatal Hernia, StatPearls article 22859",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: hiatus hernia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Sliding hernias (over 90%) carry the gastroesophageal junction up through the hiatus; in a paraesophageal hernia the junction stays in place and part of the stomach rolls up beside it.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Hiatal Hernia, StatPearls article 22859",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: hiatus hernia",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "classic_presentation",
+     "value": "Heartburn and regurgitation from reflux; large hernias can cause dysphagia and chest pain.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Hiatal Hernia, StatPearls article 22859",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:hip_bone",
    "kind": "structure",
    "subtype": "bone",
@@ -10410,6 +11894,52 @@
    "confidence": "high"
   },
   {
+   "id": "ag:horseshoe_kidney",
+   "kind": "pathology",
+   "name": "Horseshoe kidney",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Horseshoe Kidney, StatPearls article 23001",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "embryology",
+     "value": "The lower poles fuse across the midline, and the inferior mesenteric artery stops the fused kidney from ascending.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Horseshoe Kidney, StatPearls article 23001",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Associated with Turner syndrome and trisomy 18; ureteropelvic junction obstruction, stones and infection are common complications.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Horseshoe Kidney, StatPearls article 23001",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "id": "ag:humerus",
    "kind": "structure",
    "subtype": "bone",
@@ -10511,6 +12041,55 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:hypertrophic_pyloric_stenosis",
+   "kind": "pathology",
+   "name": "Hypertrophic pyloric stenosis",
+   "synonyms": [
+    "Pyloric stenosis"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Pyloric Stenosis, StatPearls article 28099",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Projectile non-bilious vomiting at 3 to 6 weeks of age, often with a palpable olive-shaped pylorus.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Pyloric Stenosis, StatPearls article 28099",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Vomiting causes hypochloremic, hypokalemic metabolic alkalosis; more common in boys and first-born infants. Treated by pyloromyotomy.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Pyloric Stenosis, StatPearls article 28099",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:hypoglossal_canal",
@@ -10663,6 +12242,20 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "With an upper motor neuron lesion the tongue deviates away from the lesion, without atrophy or fasciculations.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -10782,8 +12375,23 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "The line joining the iliac crests (Tuffier line) usually crosses the L4 spinous process, a landmark for lumbar puncture.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Lumbar Puncture, StatPearls article 24460",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:iliacus",
@@ -10945,6 +12553,38 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:indirect_inguinal_hernia",
+   "kind": "pathology",
+   "name": "Indirect inguinal hernia",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Open Inguinal Hernia Repair, StatPearls article 22822",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Passes through the deep (internal) inguinal ring, lateral to the inferior epigastric vessels.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Open Inguinal Hernia Repair, StatPearls article 22822",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:inferior_alveolar_nerve",
@@ -12886,6 +14526,88 @@
    "confidence": "high"
   },
   {
+   "id": "ag:klumpke_palsy",
+   "kind": "pathology",
+   "name": "Klumpke palsy",
+   "synonyms": [
+    "Lower brachial plexus palsy"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Klumpke Palsy, StatPearls article 23909",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Klumpke palsy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Claw hand with weak hand muscles and numbness of the medial forearm and hand.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Klumpke Palsy, StatPearls article 23909",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: Klumpke palsy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "C8-T1 injury from traction on a hyperabducted arm (birth injury, grabbing a branch to break a fall) or from an apical lung (Pancoast) tumour.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Klumpke Palsy, StatPearls article 23909",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: Klumpke palsy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Involvement of the T1 sympathetic fibres can add Horner syndrome on the same side.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Klumpke Palsy, StatPearls article 23909",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence_note": "Radiopaedia says contralateral; StatPearls says ipsilateral, which matches the sympathetic pathway. Treated as a Radiopaedia error until a primary text is checked.",
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:knee_joint",
    "kind": "structure",
    "subtype": "joint",
@@ -12921,6 +14643,102 @@
        "source": "openstax-ap2e",
        "locator": "Ch. 9.6 Anatomy of Selected Synovial Joints",
        "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:labyrinthitis",
+   "kind": "pathology",
+   "name": "Labyrinthitis",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Labyrinthitis, StatPearls article 36027",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: labyrinthitis",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Sudden severe spinning vertigo with nausea and vomiting, nystagmus, and sensorineural hearing loss or tinnitus.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Labyrinthitis, StatPearls article 36027",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: labyrinthitis",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Usually viral, after an upper respiratory infection; bacterial labyrinthitis spreads from otitis media (or mastoiditis) or meningitis.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Labyrinthitis, StatPearls article 36027",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: labyrinthitis",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "note_for_learners",
+     "value": "Hearing loss is what separates labyrinthitis from vestibular neuritis, which affects balance only.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Labyrinthitis, StatPearls article 36027",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+       "checked_on": "2026-12-19",
        "checked_by": "claude"
       }
      ],
@@ -14746,16 +16564,23 @@
     {
      "key": "note_for_learners",
      "value": "Remnant of the fetal ductus arteriosus, running from the underside of the aortic arch to the pulmonary trunk.",
-     "status": "provisional",
+     "status": "verified",
      "citations": [
       {
        "source": "radiopaedia",
        "locator": "Radiopaedia: Aortic arch",
        "checked_on": "2026-12-18",
        "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 19.1 Heart Anatomy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "remnant of the fetal shunt called the ductus arteriosus"
       }
      ],
-     "confidence": "moderate"
+     "confidence": "high"
     }
    ],
    "confidence": "high"
@@ -14785,8 +16610,23 @@
      "checked_by": "claude-machine"
     }
    ],
-   "confidence": "high",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "In lumbar puncture the needle passes skin, supraspinous and interspinous ligaments, then the ligamentum flavum (a felt \"pop\"), the epidural space, dura and arachnoid into the subarachnoid space.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Lumbar Puncture, StatPearls article 24460",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:ligamentum_nuchae",
@@ -15100,6 +16940,20 @@
       }
      ],
      "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Medial winging: the scapula moves up and its inferior angle rotates medially.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Winging of the Scapula, StatPearls article 31373",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -15370,6 +17224,69 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "ag:lumbar_disc_herniation",
+   "kind": "pathology",
+   "name": "Lumbar disc herniation",
+   "synonyms": [
+    "Herniated lumbar disc"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Lumbar Disc Herniation, StatPearls article 24453",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "About 95% occur at L4-L5 or L5-S1.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Lumbar Disc Herniation, StatPearls article 24453",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Herniation is usually posterolateral, where the anulus fibrosus is thinner and the posterior longitudinal ligament gives no support. A posterolateral L4-L5 herniation compresses the traversing L5 root; a far lateral one compresses the exiting L4 root.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Lumbar Disc Herniation, StatPearls article 24453",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "classic_presentation",
+     "value": "Low back pain with radicular pain, numbness or weakness in the affected root's distribution, worse with coughing, straining or sitting.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Lumbar Disc Herniation, StatPearls article 24453",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:lumbar_plexus",
@@ -16303,6 +18220,79 @@
    "attributes": []
   },
   {
+   "id": "ag:meckel_diverticulum",
+   "kind": "pathology",
+   "name": "Meckel diverticulum",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Meckel Diverticulum, StatPearls article 24816",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: rule of 2s in Meckel diverticulum",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Rule of 2s: about 2% of people, about 2 inches long, about 2 feet from the ileocecal valve, and two common ectopic tissues (gastric and pancreatic).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Meckel Diverticulum, StatPearls article 24816",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: rule of 2s in Meckel diverticulum",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence_note": "Sources differ on how often ectopic tissue is present (StatPearls about 15%, Radiopaedia about two-thirds).",
+     "confidence": "high"
+    },
+    {
+     "key": "classic_presentation",
+     "value": "Usually silent; in young children, painless rectal bleeding from ulceration caused by acid from ectopic gastric mucosa.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Meckel Diverticulum, StatPearls article 24816",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "embryology",
+     "value": "Remnant of the omphalomesenteric (vitelline) duct that failed to obliterate; a true diverticulum containing all layers of the bowel wall.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Meckel Diverticulum, StatPearls article 24816",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:medial_condyle_of_femur",
    "kind": "structure",
    "subtype": "bone_feature",
@@ -16774,6 +18764,20 @@
       }
      ],
      "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Phalen manoeuvre and Tinel sign for compression in the carpal tunnel.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Median Nerve Injury, StatPearls article 24838",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -16813,6 +18817,120 @@
        "source": "statpearls",
        "locator": "Anatomy, Thorax, StatPearls article 30085",
        "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:meniere_disease",
+   "kind": "pathology",
+   "name": "Meniere disease",
+   "synonyms": [
+    "Ménière disease",
+    "Meniere's disease"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Repeated attacks of vertigo with fluctuating hearing loss, tinnitus and a feeling of fullness or pressure in the affected ear.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-nursing",
+       "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Thought to come from endolymphatic hydrops: too much endolymph builds up and distends the membranous labyrinth of the inner ear.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The hearing loss is sensorineural and affects low (to middle) frequencies first; vertigo attacks last from about 30 minutes to 12 hours, not seconds.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "First-line care is a low-salt diet and avoiding triggers such as caffeine and alcohol; refractory cases may get intratympanic steroids or gentamicin, or surgery.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
        "checked_by": "claude"
       }
      ],
@@ -16885,6 +19003,64 @@
       {
        "source": "statpearls",
        "locator": "Anatomy, Head and Neck, Mandibular Nerve, StatPearls article 36576",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:meralgia_paresthetica",
+   "kind": "pathology",
+   "name": "Meralgia paresthetica",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Meralgia Paresthetica, StatPearls article 76580",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: meralgia paraesthetica",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Burning pain, tingling and numbness over the front and outer thigh, with no weakness.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Meralgia Paresthetica, StatPearls article 76580",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: meralgia paraesthetica",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The lateral femoral cutaneous nerve is compressed at the inguinal ligament near the anterior superior iliac spine; tight belts, obesity and pregnancy are risk factors.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Meralgia Paresthetica, StatPearls article 76580",
        "checked_on": "2026-12-18",
        "checked_by": "claude"
       }
@@ -18623,6 +20799,26 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "The eye rests down and out with ptosis; a complete palsy also leaves a dilated pupil that does not react.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: oculomotor nerve palsy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
     }
    ],
    "confidence": "high"
@@ -18636,7 +20832,7 @@
     "Third nerve palsy"
    ],
    "depth": "boards",
-   "status": "provisional",
+   "status": "verified",
    "citations": [
     {
      "source": "statpearls",
@@ -18647,39 +20843,59 @@
     {
      "source": "first-aid-step1-2026",
      "locator": "Neurology and Special Senses (section-level pointer; Nathan owns a copy)"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: oculomotor nerve palsy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
    "attributes": [
     {
      "key": "classic_presentation",
      "value": "Eye 'down and out', ptosis (levator palpebrae paralysis), dilated pupil (loss of parasympathetic supply), diplopia.",
-     "status": "provisional",
+     "status": "verified",
      "citations": [
       {
        "source": "statpearls",
        "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
        "checked_on": "2026-12-17",
        "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: oculomotor nerve palsy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "down and out, complete ptosis, +/- enlarged unreactive pupil"
       }
      ],
-     "confidence": "moderate"
+     "confidence": "high"
     },
     {
      "key": "clinical_pearl",
      "value": "If the pupil is involved, suspect external compression (e.g. aneurysm) and image urgently.",
-     "status": "provisional",
+     "status": "verified",
      "citations": [
       {
        "source": "statpearls",
        "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
        "checked_on": "2026-12-17",
        "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: oculomotor nerve palsy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "enlarged unreactive pupil suggests compression; pupillary fibres lie on the outside of the nerve"
       }
      ],
-     "confidence": "moderate"
+     "confidence": "high"
     }
    ],
-   "confidence": "moderate"
+   "confidence": "high"
   },
   {
    "id": "ag:olecranon",
@@ -18815,6 +21031,60 @@
        "checked_on": "2026-12-15",
        "checked_by": "claude",
        "note": "function code (S)"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Anosmia (loss of smell).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Anosmia can follow blunt head trauma.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Ask the patient to identify familiar odours, one nostril at a time.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
       }
      ],
      "confidence": "high"
@@ -19069,6 +21339,60 @@
        "checked_on": "2026-12-15",
        "checked_by": "claude",
        "note": "function code (S)"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "A lesion in front of the optic chiasm blinds that eye.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Afferent pupillary defect: shining light in the affected eye constricts both pupils poorly, while light in the other eye constricts both normally (Marcus Gunn pupil).",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Visual acuity with a Snellen chart and visual fields by confrontation.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
       }
      ],
      "confidence": "high"
@@ -19352,6 +21676,65 @@
    "confidence": "high"
   },
   {
+   "id": "ag:orbital_apex_syndrome",
+   "kind": "pathology",
+   "name": "Orbital apex syndrome",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "describes orbital apex syndrome as superior orbital fissure syndrome plus optic nerve compression"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Painful ophthalmoplegia with vision loss.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The optic nerve is what separates it from superior orbital fissure syndrome; it can threaten sight.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: superior orbital fissure syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:orbital_floor_fracture",
    "kind": "pathology",
    "name": "Orbital floor fracture",
@@ -19509,6 +21892,118 @@
        "source": "statpearls",
        "locator": "Neuroanatomy, Otic Ganglion, StatPearls article 36267",
        "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:otosclerosis",
+   "kind": "pathology",
+   "name": "Otosclerosis",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Otosclerosis, StatPearls article 26432",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: otosclerosis",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Slowly progressive conductive hearing loss, often in both ears, starting in young to middle adulthood, about twice as common in women, often with a family history; the eardrum usually looks normal.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Otosclerosis, StatPearls article 26432",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: otosclerosis",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Abnormal spongy bone grows in the otic capsule, usually starting at the fissula ante fenestram just in front of the oval window, and fixes the stapes footplate. Cochlear involvement can add sensorineural or mixed loss.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Otosclerosis, StatPearls article 26432",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: otosclerosis",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Schwartze sign: a reddish blush of the cochlear promontory seen through the eardrum.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Otosclerosis, StatPearls article 26432",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: otosclerosis",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Weber lateralizes to the affected ear and Rinne is negative (bone conduction louder than air) once the loss passes about 30 dB; audiograms often show a Carhart notch at 2 kHz.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Otosclerosis, StatPearls article 26432",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Treated with stapedotomy or stapedectomy with a prosthesis, or with hearing aids; pregnancy can worsen the hearing loss.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Otosclerosis, StatPearls article 26432",
+       "checked_on": "2026-12-19",
        "checked_by": "claude"
       }
      ],
@@ -20399,6 +22894,120 @@
    "attributes": []
   },
   {
+   "id": "ag:patent_ductus_arteriosus",
+   "kind": "pathology",
+   "name": "Patent ductus arteriosus",
+   "synonyms": [
+    "PDA"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Patent Ductus Arteriosus, StatPearls article 26735",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: patent ductus arteriosus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Continuous \"machinery\" murmur.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Patent Ductus Arteriosus, StatPearls article 26735",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: patent ductus arteriosus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Blood shunts left to right, from the higher-pressure aorta into the pulmonary trunk.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Patent Ductus Arteriosus, StatPearls article 26735",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 19.1 Heart Anatomy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "NSAIDs such as indomethacin close the ductus; prostaglandin keeps it open.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Patent Ductus Arteriosus, StatPearls article 26735",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: patent ductus arteriosus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "note_for_learners",
+     "value": "The ductus normally closes after birth and becomes the ligamentum arteriosum.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 19.1 Heart Anatomy",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: patent ductus arteriosus",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "normal fetal connection that closes about 48 hours after birth"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:pectoralis_major",
    "kind": "structure",
    "subtype": "muscle",
@@ -20500,6 +23109,41 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:pelvic_inflammatory_disease",
+   "kind": "pathology",
+   "name": "Pelvic inflammatory disease",
+   "synonyms": [
+    "PID"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Infection of the uterine tubes or other reproductive organs; scarring of the tubes can cause infertility.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:pelvic_inlet",
@@ -20680,6 +23324,41 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:peptic_ulcer",
+   "kind": "pathology",
+   "name": "Peptic ulcer",
+   "synonyms": [
+    "Gastric ulcer"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.4 The Stomach",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Caused mainly by NSAIDs (including aspirin) or Helicobacter pylori infection; a perforated ulcer causes peritonitis.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 23.4 The Stomach",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:pericardium",
@@ -21620,6 +24299,86 @@
        "checked_by": "claude"
       }
      ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:portal_hypertension",
+   "kind": "pathology",
+   "name": "Portal hypertension",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Portal Hypertension, StatPearls article 27450",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: portal hypertension",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Cirrhosis is the most common cause in Western countries.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Portal Hypertension, StatPearls article 27450",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: portal hypertension",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Splenomegaly is a dependable sign.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Portal Hypertension, StatPearls article 27450",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: portal hypertension",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "congestive splenomegaly and hypersplenism"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Portosystemic collaterals open at the gastroesophageal junction (varices), around the umbilicus (caput medusae) and in the anorectal region.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Portal Hypertension, StatPearls article 27450",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "Radiopaedia names paraumbilical and splenorenal collaterals only.",
      "confidence": "moderate"
     }
    ],
@@ -23046,6 +25805,20 @@
       }
      ],
      "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Injury at the radial groove (midshaft humerus fracture, \"Saturday night palsy\") gives wrist drop with numbness of the back of the hand but spares the triceps; triceps weakness means a more proximal lesion, e.g. from crutches in the axilla.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Wrist Drop, StatPearls article 31414",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -23077,6 +25850,74 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:ramsay_hunt_syndrome",
+   "kind": "pathology",
+   "name": "Ramsay Hunt syndrome",
+   "synonyms": [
+    "Herpes zoster oticus"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ramsay Hunt Syndrome, StatPearls article 22843",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Ramsay Hunt syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Facial paralysis on one side with ear pain and a vesicular rash in the ear canal or auricle; hearing loss, tinnitus and vertigo if CN VIII is involved.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ramsay Hunt Syndrome, StatPearls article 22843",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: Ramsay Hunt syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Shingles of the facial nerve: varicella-zoster virus reactivates from the geniculate ganglion.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ramsay Hunt Syndrome, StatPearls article 22843",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: Ramsay Hunt syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "says latent infection in the geniculate ganglion; does not name the virus"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:ramus_of_mandible",
@@ -23351,6 +26192,20 @@
      ],
      "confidence_note": "StatPearls (Laryngeal Nerves) says unilateral injury does not usually cause hoarseness. First Aid says unilateral compression causes hoarseness; this dataset follows First Aid (Nathan's review, 2026-12-18).",
      "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Hoarseness with a normal gag reflex and symmetric palate suggests compression of the recurrent laryngeal nerve rather than the vagus higher up.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -25529,6 +28384,106 @@
       }
      ],
      "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:sensorineural_hearing_loss",
+   "kind": "pathology",
+   "name": "Sensorineural hearing loss",
+   "synonyms": [
+    "SNHL"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hearing Loss, StatPearls article 22649",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Hearing loss from damage at or beyond the cochlea: the hair cells, the vestibulocochlear nerve or the central auditory pathway.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Hearing Loss, StatPearls article 22649",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-nursing",
+       "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Weber lateralizes to the unaffected ear; Rinne stays positive (air louder than bone) but both are reduced.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Weber Test, StatPearls article 31314",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Rinne Test, StatPearls article 34009",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Common causes include ageing (presbycusis, with hair cell loss) and noise exposure; others include genetic causes, infections and ototoxic drugs.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Hearing Loss, StatPearls article 22649",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-nursing",
+       "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "note": "Ageing and noise are in both sources; genetics, infections and ototoxic drugs are from OpenStax only.",
+     "confidence": "high"
     }
    ],
    "confidence": "high"
@@ -28223,6 +31178,50 @@
    "attributes": []
   },
   {
+   "id": "ag:superior_orbital_fissure_syndrome",
+   "kind": "pathology",
+   "name": "Superior orbital fissure syndrome",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Involves III, IV, V1 and VI but spares the optic nerve; adding optic nerve involvement (vision loss) makes it orbital apex syndrome.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: superior orbital fissure syndrome",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:superior_petrosal_sinus",
    "kind": "structure",
    "subtype": "venous_sinus",
@@ -28500,6 +31499,52 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:superior_vena_cava_syndrome",
+   "kind": "pathology",
+   "name": "Superior vena cava syndrome",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Superior Vena Cava Syndrome, StatPearls article 29718",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Swelling of the face, neck and arms with distended neck and chest wall veins, cough and breathlessness.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Superior Vena Cava Syndrome, StatPearls article 29718",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Most often caused by a mediastinal malignancy, chiefly small-cell lung cancer, then non-Hodgkin lymphoma.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Superior Vena Cava Syndrome, StatPearls article 29718",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "id": "ag:supraclavicular_nerves",
@@ -29141,6 +32186,70 @@
    "attributes": []
   },
   {
+   "id": "ag:tension_pneumothorax",
+   "kind": "pathology",
+   "name": "Tension pneumothorax",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Tension Pneumothorax, StatPearls article 27373",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: tension pneumothorax",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Breathlessness, low blood pressure and distended neck veins, with the trachea and mediastinum pushed away from the affected side.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Tension Pneumothorax, StatPearls article 27373",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: tension pneumothorax",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Emergency needle decompression in the second intercostal space at the midclavicular line, followed by a chest drain.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Tension Pneumothorax, StatPearls article 27373",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: tension pneumothorax",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "id": "ag:tensor_fasciae_latae",
    "kind": "structure",
    "subtype": "muscle",
@@ -29368,6 +32477,111 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:testicular_torsion",
+   "kind": "pathology",
+   "name": "Testicular torsion",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Testicular Torsion, StatPearls article 29993",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: testicular torsion",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Sudden, severe one-sided scrotal pain, often with nausea and vomiting; the testis may lie high.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Testicular Torsion, StatPearls article 29993",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: testicular torsion",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Bell clapper deformity: a high attachment of the tunica vaginalis lets the testis twist on its cord.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Testicular Torsion, StatPearls article 29993",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: testicular torsion",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Salvage is close to 100% within about 6 hours and falls steeply after 12 hours.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Testicular Torsion, StatPearls article 29993",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: testicular torsion",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Absent cremasteric reflex on the affected side.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Testicular Torsion, StatPearls article 29993",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: testicular torsion",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence_note": "StatPearls notes the reflex is not as sensitive as once thought and is unreliable under age one.",
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:testis",
@@ -29704,6 +32918,90 @@
    ],
    "confidence": "high",
    "attributes": []
+  },
+  {
+   "id": "ag:thyroglossal_duct_cyst",
+   "kind": "pathology",
+   "name": "Thyroglossal duct cyst",
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Thyroglossal Duct Cyst, StatPearls article 30134",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: thyroglossal duct cyst",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Midline neck mass near the hyoid bone that moves up when the tongue is protruded or on swallowing.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Thyroglossal Duct Cyst, StatPearls article 30134",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: thyroglossal duct cyst",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "embryology",
+     "value": "A remnant of the thyroglossal duct, the path of the thyroid from the foramen cecum of the tongue to the neck.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Thyroglossal Duct Cyst, StatPearls article 30134",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: thyroglossal duct cyst",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Sistrunk operation: the cyst and duct are removed together with the central part of the hyoid bone to prevent recurrence.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Thyroglossal Duct Cyst, StatPearls article 30134",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: thyroglossal duct cyst",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:thyrohyoid",
@@ -30858,6 +34156,68 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "On opening, the jaw deviates toward the side of the weak pterygoid muscles.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Facial numbness in the affected division; sparing of the angle of the jaw (C2) points to a trigeminal cause.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Test sharp and dull touch in each division with the eyes closed.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Corneal reflex: the afferent limb is V1 and the efferent limb is the facial nerve to orbicularis oculi.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -30867,7 +34227,7 @@
    "kind": "pathology",
    "name": "Trigeminal neuralgia",
    "depth": "boards",
-   "status": "provisional",
+   "status": "verified",
    "citations": [
     {
      "source": "statpearls",
@@ -30878,10 +34238,45 @@
     {
      "source": "first-aid-step1-2026",
      "locator": "Neurology and Special Senses > Anatomy and Physiology > Cranial nerves (section-level; confirm page)"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: trigeminal neuralgia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
-   "confidence": "moderate",
-   "attributes": []
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Brief attacks of sudden, shock-like facial pain, most often in the maxillary division, triggered by talking, chewing or touching the face.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: trigeminal neuralgia",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Most often caused by a vessel compressing the nerve root, usually the superior cerebellar artery; multiple sclerosis is another cause.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: trigeminal neuralgia",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
   },
   {
    "id": "ag:trigone_of_urinary_bladder",
@@ -31069,6 +34464,20 @@
       }
      ],
      "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Vertical double vision; the head tilts away from the affected side.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -31370,6 +34779,20 @@
       }
      ],
      "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Froment sign tests the pinch (adductor pollicis).",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ulnar Neuropathy, StatPearls article 30739",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
     }
    ],
    "confidence": "high"
@@ -31624,6 +35047,82 @@
       {
        "source": "radiopaedia",
        "locator": "Radiopaedia: Ureter",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:ureteric_calculus",
+   "kind": "pathology",
+   "name": "Ureteric calculus",
+   "synonyms": [
+    "Ureteral stone",
+    "Kidney stone in the ureter"
+   ],
+   "depth": "boards",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ureteroscopy, StatPearls article 23688",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: urolithiasis",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "clinical_pearl",
+     "value": "Stones lodge at the ureter's narrow points: the ureteropelvic junction, where it crosses the iliac vessels, and the ureterovesical junction, which is the narrowest.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ureteroscopy, StatPearls article 23688",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The vesicoureteric junction is one of the commonest places for a stone to lodge.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ureteroscopy, StatPearls article 23688",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "radiopaedia",
+       "locator": "Radiopaedia article: urolithiasis",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "classic_presentation",
+     "value": "Colicky pain that can be referred to the flank, groin and scrotum or labia.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Ureteroscopy, StatPearls article 23688",
        "checked_on": "2026-12-18",
        "checked_by": "claude"
       }
@@ -31993,12 +35492,100 @@
        "locator": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve), StatPearls article 30952",
        "checked_on": "2026-12-17",
        "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude",
+       "note": "says the uvula lifts away from the paretic side, but elsewhere that the palate deviates toward the affected side"
+      }
+     ],
+     "confidence_note": "One StatPearls article states both directions; the away-from-the-weak-side reading is the one two StatPearls articles agree on. Needs Gray's or First Aid.",
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Ask the patient to say \"ah\" and watch the soft palate and uvula rise.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ag:varicocele",
+   "kind": "pathology",
+   "name": "Varicocele",
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Varicocele, StatPearls article 30986",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Dilated veins of the pampiniform plexus felt as a \"bag of worms\" in the scrotum.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Varicocele, StatPearls article 30986",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "80-90% are left-sided: the left testicular vein drains into the higher-pressure left renal vein, while the right drains straight into the inferior vena cava.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Varicocele, StatPearls article 30986",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "The most commonly identified cause of an abnormal semen analysis.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Varicocele, StatPearls article 30986",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
       }
      ],
      "confidence": "moderate"
     }
    ],
-   "confidence": "high"
+   "confidence": "moderate"
   },
   {
    "id": "ag:vastus_intermedius",
@@ -32326,6 +35913,117 @@
    "attributes": []
   },
   {
+   "id": "ag:vestibular_neuritis",
+   "kind": "pathology",
+   "name": "Vestibular neuritis",
+   "synonyms": [
+    "Vestibular neuronitis",
+    "Acute unilateral vestibulopathy"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Sudden vertigo lasting a day or more, with nausea and a tendency to fall, but no hearing loss and no other neurological signs.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      },
+      {
+       "source": "statpearls",
+       "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Thought to be a viral or post-viral inflammation of the vestibular division of the vestibulocochlear nerve.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Vestibular Dysfunction, StatPearls article 31138",
+       "checked_on": "2026-12-19",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "id": "ag:vestibular_schwannoma",
+   "kind": "pathology",
+   "name": "Vestibular schwannoma",
+   "synonyms": [
+    "Acoustic neuroma"
+   ],
+   "depth": "boards",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Acoustic Neuroma, StatPearls article 17104",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "attributes": [
+    {
+     "key": "classic_presentation",
+     "value": "Slowly progressive one-sided sensorineural hearing loss, often with tinnitus and unsteadiness.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Acoustic Neuroma, StatPearls article 17104",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    },
+    {
+     "key": "clinical_pearl",
+     "value": "Arises in the cerebellopontine angle and internal acoustic meatus; large tumours can compress the facial and trigeminal nerves (reduced corneal reflex). Bilateral tumours are the hallmark of neurofibromatosis type 2.",
+     "status": "provisional",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Acoustic Neuroma, StatPearls article 17104",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "moderate"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "id": "ag:vestibulocochlear_nerve",
    "kind": "structure",
    "subtype": "cranial_nerve",
@@ -32403,6 +36101,46 @@
        "checked_on": "2026-12-15",
        "checked_by": "claude",
        "note": "function code (S)"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "lesion_sign",
+     "value": "Hearing loss and vertigo.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "key": "clinical_test",
+     "value": "Weber test lateralizes to the affected ear in conductive loss and to the opposite ear in sensorineural loss; Rinne compares air and bone conduction.",
+     "status": "verified",
+     "citations": [
+      {
+       "source": "statpearls",
+       "locator": "Cranial Nerve Testing, StatPearls article 143433",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
+      },
+      {
+       "source": "openstax-ap2e",
+       "locator": "Ch. 16.3 The Cranial Nerve Exam",
+       "checked_on": "2026-12-18",
+       "checked_by": "claude"
       }
      ],
      "confidence": "high"
@@ -32954,6 +36692,145 @@
   }
  ],
  "edges": [
+  {
+   "type": "affects",
+   "from": "ag:meckel_diverticulum",
+   "to": "ag:ileum",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Meckel Diverticulum, StatPearls article 24816",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: rule of 2s in Meckel diverticulum",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:hypertrophic_pyloric_stenosis",
+   "to": "ag:pylorus",
+   "qualifiers": {
+    "relation": "muscle layers thicken"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Pyloric Stenosis, StatPearls article 28099",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:acute_cholecystitis",
+   "to": "ag:gallbladder",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: acute cholecystitis",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:acute_cholecystitis",
+   "to": "ag:cystic_duct",
+   "qualifiers": {
+    "relation": "obstructed by a gallstone"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: acute cholecystitis",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:portal_hypertension",
+   "to": "ag:hepatic_portal_vein",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Portal Hypertension, StatPearls article 27450",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: portal hypertension",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:indirect_inguinal_hernia",
+   "to": "ag:inguinal_canal",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Open Inguinal Hernia Repair, StatPearls article 22822",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:direct_inguinal_hernia",
+   "to": "ag:inguinal_canal",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: inguinal hernia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "inguinal hernias occur above the inguinal ligament and through the inguinal canal"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:peptic_ulcer",
+   "to": "ag:stomach",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 23.4 The Stomach",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
   {
    "type": "part_of",
    "from": "ag:duodenum",
@@ -35690,6 +39567,96 @@
      "locator": "UBERON:0001191 -> UBERON:0004535: is_a iliac artery > is_a systemic artery > part_of systemic arterial system > is_a vascular system > part_of cardiovascular system",
      "checked_on": "2026-12-18",
      "checked_by": "claude-machine"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:lumbar_disc_herniation",
+   "to": "ag:intervertebral_disc",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Lumbar Disc Herniation, StatPearls article 24453",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:lumbar_disc_herniation",
+   "to": "ag:nucleus_pulposus",
+   "qualifiers": {
+    "relation": "herniates through the anulus fibrosus"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Lumbar Disc Herniation, StatPearls article 24453",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cauda_equina_syndrome",
+   "to": "ag:cauda_equina",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cauda equina syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:hiatal_hernia",
+   "to": "ag:esophageal_hiatus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hiatal Hernia, StatPearls article 22859",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: hiatus hernia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:hiatal_hernia",
+   "to": "ag:stomach",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hiatal Hernia, StatPearls article 22859",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: hiatus hernia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
    "confidence": "high"
@@ -38882,6 +42849,207 @@
    "confidence": "moderate"
   },
   {
+   "type": "affects",
+   "from": "ag:erb_palsy",
+   "to": "ag:upper_trunk_of_brachial_plexus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Erb Palsy, StatPearls article 21278",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:erb_palsy",
+   "to": "ag:deltoid",
+   "qualifiers": {
+    "relation": "weakens"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Erb Palsy, StatPearls article 21278",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:erb_palsy",
+   "to": "ag:biceps_brachii",
+   "qualifiers": {
+    "relation": "weakens"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Erb Palsy, StatPearls article 21278",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:klumpke_palsy",
+   "to": "ag:lower_trunk_of_brachial_plexus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Klumpke Palsy, StatPearls article 23909",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "C8-T1 roots"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Klumpke palsy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "C8 and T1, the lower trunk"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:carpal_tunnel_syndrome",
+   "to": "ag:median_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Median Nerve Injury, StatPearls article 24838",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude",
+     "note": "tendons irritated at the wrist can pinch the median nerve"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:carpal_tunnel_syndrome",
+   "to": "ag:carpal_tunnel",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Median Nerve Injury, StatPearls article 24838",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cubital_tunnel_syndrome",
+   "to": "ag:ulnar_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ulnar Neuropathy, StatPearls article 30739",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cubital tunnel syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cubital_tunnel_syndrome",
+   "to": "ag:medial_epicondyle_of_humerus",
+   "qualifiers": {
+    "relation": "compression behind"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ulnar Neuropathy, StatPearls article 30739",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:meralgia_paresthetica",
+   "to": "ag:lateral_femoral_cutaneous_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Meralgia Paresthetica, StatPearls article 76580",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: meralgia paraesthetica",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:meralgia_paresthetica",
+   "to": "ag:inguinal_ligament",
+   "qualifiers": {
+    "relation": "compression at"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Meralgia Paresthetica, StatPearls article 76580",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: meralgia paraesthetica",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "type": "part_of",
    "from": "ag:talus",
    "to": "ag:tarsal_bones",
@@ -41531,6 +45699,210 @@
    "confidence": "moderate"
   },
   {
+   "type": "affects",
+   "from": "ag:testicular_torsion",
+   "to": "ag:spermatic_cord",
+   "qualifiers": {
+    "relation": "twists"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Testicular Torsion, StatPearls article 29993",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: testicular torsion",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:testicular_torsion",
+   "to": "ag:testis",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Testicular Torsion, StatPearls article 29993",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: testicular torsion",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:varicocele",
+   "to": "ag:left_testicular_vein",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Varicocele, StatPearls article 30986",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:horseshoe_kidney",
+   "to": "ag:kidney",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Horseshoe Kidney, StatPearls article 23001",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:horseshoe_kidney",
+   "to": "ag:inferior_mesenteric_artery",
+   "qualifiers": {
+    "relation": "blocks ascent"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Horseshoe Kidney, StatPearls article 23001",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:benign_prostatic_hyperplasia",
+   "to": "ag:prostate",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Benign Prostatic Hyperplasia, StatPearls article 18212",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:benign_prostatic_hyperplasia",
+   "to": "ag:urethra",
+   "qualifiers": {
+    "relation": "compresses"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Benign Prostatic Hyperplasia, StatPearls article 18212",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cryptorchidism",
+   "to": "ag:testis",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.1 Anatomy and Physiology of the Testicular Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:ureteric_calculus",
+   "to": "ag:ureter",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ureteroscopy, StatPearls article 23688",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: urolithiasis",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:pelvic_inflammatory_disease",
+   "to": "ag:uterine_tube",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cervical_cancer",
+   "to": "ag:cervix",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
    "type": "part_of",
    "from": "ag:thorax",
    "to": "ag:trunk",
@@ -41667,6 +46039,165 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cardiac_tamponade",
+   "to": "ag:pericardium",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:tension_pneumothorax",
+   "to": "ag:pleural_cavity",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Tension Pneumothorax, StatPearls article 27373",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: tension pneumothorax",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:coarctation_of_the_aorta",
+   "to": "ag:aorta",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Coarctation of the Aorta, StatPearls article 37463",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: coarctation of the aorta",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:patent_ductus_arteriosus",
+   "to": "ag:aorta",
+   "qualifiers": {
+    "relation": "abnormal open connection"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Patent Ductus Arteriosus, StatPearls article 26735",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: patent ductus arteriosus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:patent_ductus_arteriosus",
+   "to": "ag:pulmonary_trunk",
+   "qualifiers": {
+    "relation": "abnormal open connection"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Patent Ductus Arteriosus, StatPearls article 26735",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: patent ductus arteriosus",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "Ch. 19.1 Heart Anatomy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:aortic_dissection",
+   "to": "ag:aorta",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Aortic Dissection, StatPearls article 20603",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: aortic dissection",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:superior_vena_cava_syndrome",
+   "to": "ag:superior_vena_cava",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Superior Vena Cava Syndrome, StatPearls article 29718",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
   },
   {
    "type": "part_of",
@@ -47072,6 +51603,567 @@
    "confidence": "moderate"
   },
   {
+   "type": "affects",
+   "from": "ag:abducens_nerve_palsy",
+   "to": "ag:abducens_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Abducens Nerve Palsy, StatPearls article 17031",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:abducens_nerve_palsy",
+   "to": "ag:lateral_rectus",
+   "qualifiers": {
+    "relation": "paralyzes"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Neuroanatomy, Cranial Nerve 6 (Abducens), StatPearls article 17030",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cavernous_sinus_syndrome",
+   "to": "ag:cavernous_sinus",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cavernous_sinus_syndrome",
+   "to": "ag:oculomotor_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cavernous_sinus_syndrome",
+   "to": "ag:trochlear_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cavernous_sinus_syndrome",
+   "to": "ag:abducens_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cavernous_sinus_syndrome",
+   "to": "ag:ophthalmic_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:cavernous_sinus_syndrome",
+   "to": "ag:maxillary_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Cavernous Sinus Syndromes, StatPearls article 19034",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: cavernous sinus syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:superior_orbital_fissure_syndrome",
+   "to": "ag:superior_orbital_fissure",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:superior_orbital_fissure_syndrome",
+   "to": "ag:oculomotor_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:superior_orbital_fissure_syndrome",
+   "to": "ag:trochlear_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:superior_orbital_fissure_syndrome",
+   "to": "ag:abducens_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:superior_orbital_fissure_syndrome",
+   "to": "ag:ophthalmic_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:orbital_apex_syndrome",
+   "to": "ag:optic_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: superior orbital fissure syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:orbital_apex_syndrome",
+   "to": "ag:optic_canal",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:orbital_apex_syndrome",
+   "to": "ag:oculomotor_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:orbital_apex_syndrome",
+   "to": "ag:trochlear_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:orbital_apex_syndrome",
+   "to": "ag:abducens_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:orbital_apex_syndrome",
+   "to": "ag:ophthalmic_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Orbital Apex Syndrome, StatPearls article 151529",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:vestibular_schwannoma",
+   "to": "ag:vestibulocochlear_nerve",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Acoustic Neuroma, StatPearls article 17104",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:vestibular_schwannoma",
+   "to": "ag:internal_acoustic_meatus",
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Acoustic Neuroma, StatPearls article 17104",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:vestibular_schwannoma",
+   "to": "ag:facial_nerve",
+   "qualifiers": {
+    "relation": "compresses when large"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Acoustic Neuroma, StatPearls article 17104",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:vestibular_schwannoma",
+   "to": "ag:trigeminal_nerve",
+   "qualifiers": {
+    "relation": "compresses when large"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Acoustic Neuroma, StatPearls article 17104",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:ramsay_hunt_syndrome",
+   "to": "ag:facial_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ramsay Hunt Syndrome, StatPearls article 22843",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Ramsay Hunt syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:ramsay_hunt_syndrome",
+   "to": "ag:vestibulocochlear_nerve",
+   "qualifiers": {
+    "relation": "sometimes involves"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Ramsay Hunt Syndrome, StatPearls article 22843",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Ramsay Hunt syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:frey_syndrome",
+   "to": "ag:auriculotemporal_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Frey Syndrome, StatPearls article 21967",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: Frey syndrome",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:epidural_hematoma",
+   "to": "ag:middle_meningeal_artery",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Epidural Hematoma, StatPearls article 21228",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: extradural haemorrhage",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:thyroglossal_duct_cyst",
+   "to": "ag:hyoid_bone",
+   "qualifiers": {
+    "relation": "closely associated with"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Thyroglossal Duct Cyst, StatPearls article 30134",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: thyroglossal duct cyst",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:thyroglossal_duct_cyst",
+   "to": "ag:thyroid_gland",
+   "qualifiers": {
+    "relation": "developmental remnant of"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Thyroglossal Duct Cyst, StatPearls article 30134",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: thyroglossal duct cyst",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
    "type": "innervated_by",
    "from": "ag:superior_rectus",
    "to": "ag:oculomotor_nerve",
@@ -47568,16 +52660,22 @@
    "type": "affects",
    "from": "ag:trigeminal_neuralgia",
    "to": "ag:trigeminal_nerve",
-   "status": "provisional",
+   "status": "verified",
    "citations": [
     {
      "source": "statpearls",
      "locator": "Neuroanatomy, Cranial Nerve 5 (Trigeminal), StatPearls article 30602",
      "checked_on": "2026-12-15",
      "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: trigeminal neuralgia",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
-   "confidence": "moderate"
+   "confidence": "high"
   },
   {
    "type": "affects",
@@ -47599,16 +52697,22 @@
    "type": "affects",
    "from": "ag:oculomotor_nerve_palsy",
    "to": "ag:oculomotor_nerve",
-   "status": "provisional",
+   "status": "verified",
    "citations": [
     {
      "source": "statpearls",
      "locator": "Oculomotor (CN III) palsy article, StatPearls article 32867",
      "checked_on": "2026-12-17",
      "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: oculomotor nerve palsy",
+     "checked_on": "2026-12-18",
+     "checked_by": "claude"
     }
    ],
-   "confidence": "moderate"
+   "confidence": "high"
   },
   {
    "type": "affects",
@@ -48415,6 +53519,249 @@
      "checked_on": "2026-12-15",
      "checked_by": "claude",
      "note": "canal provides 'passage for an important nerve to the tongue' (described, not named)"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:meniere_disease",
+   "to": "ag:internal_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-ap2e",
+     "locator": "16.3 The Cranial Nerve Exam (vestibulocochlear nerve; Rinne and Weber tests; Meniere disease)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:benign_paroxysmal_positional_vertigo",
+   "to": "ag:semicircular_canal",
+   "qualifiers": {
+    "relation": "loose otoconia in"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Benign Paroxysmal Positional Vertigo, StatPearls article 38044",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:otosclerosis",
+   "to": "ag:stapes",
+   "qualifiers": {
+    "relation": "fixes"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Otosclerosis, StatPearls article 26432",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: otosclerosis",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:otosclerosis",
+   "to": "ag:oval_window",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Otosclerosis, StatPearls article 26432",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: otosclerosis",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:otosclerosis",
+   "to": "ag:cochlea",
+   "qualifiers": {
+    "relation": "can involve (cochlear otosclerosis)"
+   },
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Otosclerosis, StatPearls article 26432",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: otosclerosis",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:labyrinthitis",
+   "to": "ag:internal_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Labyrinthitis, StatPearls article 36027",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "radiopaedia",
+     "locator": "Radiopaedia article: labyrinthitis",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:vestibular_neuritis",
+   "to": "ag:vestibulocochlear_nerve",
+   "qualifiers": {
+    "relation": "inflames the vestibular division of"
+   },
+   "status": "provisional",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Vestibular Dysfunction, StatPearls article 31138",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "statpearls",
+     "locator": "Evaluation of the Dizzy and Unbalanced Patient, StatPearls article 143691",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "moderate"
+  },
+  {
+   "type": "affects",
+   "from": "ag:conductive_hearing_loss",
+   "to": "ag:external_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hearing Loss, StatPearls article 22649",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:conductive_hearing_loss",
+   "to": "ag:middle_ear",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hearing Loss, StatPearls article 22649",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:sensorineural_hearing_loss",
+   "to": "ag:cochlea",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hearing Loss, StatPearls article 22649",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "type": "affects",
+   "from": "ag:sensorineural_hearing_loss",
+   "to": "ag:vestibulocochlear_nerve",
+   "status": "verified",
+   "citations": [
+    {
+     "source": "statpearls",
+     "locator": "Hearing Loss, StatPearls article 22649",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
+    },
+    {
+     "source": "openstax-nursing",
+     "locator": "22.3 Ears (hearing loss types; Meniere disease; Weber and Rinne)",
+     "checked_on": "2026-12-19",
+     "checked_by": "claude"
     }
    ],
    "confidence": "high"

@@ -13,4 +13,8 @@ describe('names in notes', () => {
     expect(ids).toEqual(['ag:superior_orbital_fissure', 'ag:lateral_rectus', 'ag:facial_nerve']);
     expect(namedIn(ds, 'The abducens nerve', 'ag:abducens_nerve')).toEqual([]);
   });
+  it('links condition names too', () => {
+    const ids = namedIn(ds, 'Causes include cerumen impaction, otosclerosis and cholesteatoma.').map((h) => h.id);
+    expect(ids).toContain('ag:otosclerosis');
+  });
 });

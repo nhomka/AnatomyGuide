@@ -1,4 +1,4 @@
-// Structure names inside free text (notes for learners, clinical pearls, courses) become links,
+// Structure and condition names inside free text (notes for learners, clinical pearls, courses) become links,
 // like the names in the relation lists: they select or show the structure on the model.
 import { Fragment, type ReactNode } from 'react';
 import type { Dataset } from './data';
@@ -19,7 +19,7 @@ function matcher(ds: Dataset): Matcher {
   if (hit) return hit;
   const byName = new Map<string, string>();
   for (const n of ds.nodes.values()) {
-    if (n.kind !== 'structure' || !onModel(ds, n.id)) continue;
+    if (!(n.kind === 'structure' && onModel(ds, n.id)) && n.kind !== 'pathology') continue;
     for (const name of [n.name, ...(n.synonyms ?? [])]) {
       const k = name.toLowerCase();
       // Short abbreviations ("V1", "CNS") read as ordinary text too often to link.

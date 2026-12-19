@@ -24,4 +24,14 @@ describe('links between structures', () => {
     goTo(ds, 'ag:superior_orbital_fissure'); // no mesh: shown as its bone
     expect(useStore.getState()).toMatchObject({ related: ['ag:sphenoid_bone'], relatedFrom: 'ag:superior_orbital_fissure' });
   });
+  it('a condition opens in Explore and shows what it affects in green', () => {
+    useStore.setState({ mode: 'explore', history: [] });
+    useStore.getState().select('ag:stapes');
+    goTo(ds, 'ag:otosclerosis');
+    const st = useStore.getState();
+    expect(st).toMatchObject({ selectedNode: 'ag:otosclerosis', history: ['ag:stapes'] });
+    expect(st.related).toEqual(expect.arrayContaining(['ag:stapes', 'ag:cochlea']));
+    goBack(ds);
+    expect(useStore.getState()).toMatchObject({ selectedNode: 'ag:stapes', related: [] });
+  });
 });
