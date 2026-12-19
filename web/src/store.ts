@@ -36,6 +36,7 @@ export interface ContextView {
   saved: SavedView; // the view before it, for what isn't tracked in `added`
   added: { layers: Layer[]; groups: string[]; meshes: string[] }; // layers it made solid, groups and meshes it unhid: only these are undone
   trail: string[]; // structures whose context was shown before this one, for Back
+  returns?: boolean; // opened from another mode (Compare from Progress): leaving it goes back there
   compare?: string; // set when this is a side-by-side with a structure it gets mixed up with
 }
 
@@ -78,6 +79,7 @@ interface State {
   quiz: QuizState;
   identify: IdentifyState;
   context: ContextView | null; // "Show in context", while it is on
+  places: import('./nav').Place[]; // places left by a jump to another mode, for Back
   peek: string | null; // a condition opened from a quiz question, shown beside it
   review: ReviewSession | null; // the daily review, while it runs: it drives the Find and Identify modes
   set: (p: Partial<State>) => void;
@@ -145,6 +147,7 @@ export const useStore = create<State>((set, get) => ({
   identify: { target: null, recent: [], score: { points: 0, max: 0 }, shownAt: 0 },
   review: null,
   context: null,
+  places: [],
   peek: null,
   set: (p) => set(p),
   setLayer: (l, m) => set({ layers: { ...get().layers, [l]: m } }),

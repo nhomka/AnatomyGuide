@@ -7,6 +7,7 @@ import { useStudy } from './study';
 import { compareRows, confusions, mixupsOf, wrongNode, CLEAR_AFTER, type Confusion } from './confusions';
 import { exitContext, showContext } from './context';
 import { clearShown } from './related';
+import { leaveContext, placeLabel, savePlace } from './nav';
 
 export function useConfusions(ds: Dataset): Confusion[] {
   const log = useStudy((s) => s.log);
@@ -21,18 +22,24 @@ const ago = (t: number) => {
 /** Opens the side-by-side of two structures: in Explore from Progress, in place while quizzed. */
 export function openCompare(ds: Dataset, a: string, b: string) {
   const st = useStore.getState();
-  if (st.mode === 'progress') {
+  const from = st.mode === 'progress';
+  if (from) {
+    savePlace();
     st.set({ mode: 'explore' });
     st.select(a, null, false);
     st.set({ history: [] });
   }
   showContext(ds, a, b);
+  // Leaving the comparison goes back to Progress, where it was opened.
+  const c = useStore.getState().context;
+  if (from && c) useStore.getState().set({ context: { ...c, returns: true } });
 }
 
 /** Drill one pair: Find or Identify asks only these two, so they come up one after the other. */
 export function drillPair(ds: Dataset, c: Confusion, mode: Mode, name: (id: string) => string) {
   void ds;
   const st = useStore.getState();
+  savePlace();
   st.set({ studySet: { kind: 'drill', name: `${name(c.a)} vs ${name(c.b)}`, ids: [c.a, c.b] }, mode, review: null });
   st.setQuiz({ target: null, verdict: null, revealed: false });
   st.setIdentify({ target: null });
@@ -57,6 +64,8 @@ export function MixupLine({ ds, node }: { ds: Dataset; node: string }) {
 /** Above the info panel while two structures are compared: the colours, and what tells them apart. */
 export function CompareBar({ ds, a, b }: { ds: Dataset; a: string; b: string }) {
   const mode = useStore((s) => s.mode);
+  const returns = useStore((s) => s.context?.returns);
+  const back = useStore((s) => s.places[s.places.length - 1]);
   const rows = useMemo(() => compareRows(ds, a, b), [ds, a, b]);
   const name = (id: string) => ds.nodes.get(id)?.name ?? id;
   const diff = rows.filter((r) => !r.same);
@@ -75,7 +84,9 @@ export function CompareBar({ ds, a, b }: { ds: Dataset; a: string; b: string }) 
       {same.length > 0 && <p className="muted">Both: {same.map((r) => `${r.label.toLowerCase()} ${r.a.join(', ')}`).join('; ')}.</p>}
       {!rows.length && <p className="muted">The dataset has no facts on either yet to set them apart.</p>}
       <div className="actions">
-        <button className="link" onClick={mode === 'explore' ? exitContext : clearShown}>{mode === 'explore' ? 'Back to the view' : 'Back to the question'} (Esc)</button>
+        {returns && back
+          ? <button className="link" onClick={() => leaveContext(ds)}>Back to {placeLabel(ds, back)} (Esc)</button>
+          : <button className="link" onClick={mode === 'explore' ? exitContext : clearShown}>{mode === 'explore' ? 'Back to the view' : 'Back to the question'} (Esc)</button>}
       </div>
     </div>
   );

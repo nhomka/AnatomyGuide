@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset } from './data';
 import { ReviewSection } from './Review';
 import { MixupSection } from './Mixups';
+import { savePlace, switchMode } from './nav';
 import { useStore, type Mode } from './store';
 import { useStudy } from './study';
 import { PRESETS, applyPreset, restoreView } from './presets';
@@ -62,7 +63,7 @@ export function TodayChip() {
   const goal = useStudy((s) => s.settings.goalMinutes);
   const pct = Math.min(1, secs / (goal * 60));
   return (
-    <button className="today" title="Active study time today. It pauses when you are idle for two minutes." onClick={() => useStore.getState().set({ mode: 'progress' })}>
+    <button className="today" title="Active study time today. It pauses when you are idle for two minutes." onClick={() => switchMode('progress')}>
       <span className="ring" style={{ background: `conic-gradient(var(--ok) ${pct * 360}deg, var(--line) 0)` }} />
       Today {minutes(secs)} / {goal} min
     </button>
@@ -81,6 +82,7 @@ export function BreakBanner({ onDismiss }: { onDismiss: () => void }) {
 /** Picks a study set, switches to a quiz mode and frames it. */
 export function startStudy(ds: Dataset, set: StudySet, mode?: Mode) {
   const st = useStore.getState();
+  if (mode && mode !== st.mode) savePlace();
   st.set({ studySet: set, ...(mode ? { mode } : {}) });
   st.setQuiz({ target: null, verdict: null, revealed: false });
   st.setIdentify({ target: null });

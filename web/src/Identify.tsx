@@ -16,7 +16,7 @@ import { ContextButton } from './ContextPanel';
 import { MixupLine } from './Mixups';
 import { SliceQuizOptions, hasBody } from './SlicePanel';
 
-export function Identify({ ds }: { ds: Dataset }) {
+export function Identify({ ds, active }: { ds: Dataset; active: boolean }) {
   const identify = useStore((s) => s.identify);
   const filter = useStore((s) => s.filter);
   const studySet = useStore((s) => s.studySet);
@@ -34,13 +34,15 @@ export function Identify({ ds }: { ds: Dataset }) {
     // What the last question added to the view is taken away first.
     askIdentify(ds, n.id, studySetNodes(ds, st.studySet), pool.length);
   };
-  useEffect(() => { if (onCut && sliceMiss && sliceMiss === identify.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (active && onCut && sliceMiss && sliceMiss === identify.target) next(); }, [sliceMiss]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Only while this mode is in use: the panel stays mounted, hidden, in the other modes.
   useEffect(() => {
+    if (!active) return;
     const st = useStore.getState();
     const t = st.identify.target;
     if (st.review ? !t : (!t || !pool.some((n) => n.id === t))) next();
     else useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
-  }, [pool]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [pool, active]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** Scores one step and saves it: the name step (q undefined) or a follow-up question. */
   const score = (points: number, q?: string, wrong?: string) => {
