@@ -5,13 +5,14 @@ import { useStore } from './store';
 import { useStudy } from './study';
 import { endReview, startReview, useReviewPlan } from './reviewSession';
 import { buildCards, forecast } from './review';
-import { canAsk } from './reviewSession';
-import { useEffect, useMemo, useRef } from 'react';
+import { canAsk, reviewScope } from './reviewSession';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { NodeInfo } from './App';
 import { clearShown } from './related';
 import { savePlace } from './nav';
 import { ContextButton } from './ContextPanel';
-import { studySetName } from './topics';
+import { areasLabel } from './topics';
+import { AreaTree, areaCount } from './Areas';
 
 export function ReviewButton({ ds }: { ds: Dataset }) {
   const review = useStore((s) => s.review);
@@ -27,7 +28,8 @@ export function ReviewButton({ ds }: { ds: Dataset }) {
 /** Above the question while the review runs: how much is left, and a way out. */
 export function ReviewBar({ ds }: { ds: Dataset }) {
   const review = useStore((s) => s.review);
-  const studySet = useStore((s) => s.studySet);
+  const areas = useStudy((s) => s.settings.areas);
+  const [choosing, setChoosing] = useState(false);
   const p = useReviewPlan(ds);
   if (!review) return null;
   if (review.done) {
@@ -41,8 +43,10 @@ export function ReviewBar({ ds }: { ds: Dataset }) {
   return (
     <div className="reviewbar">
       <b>Daily review</b>{review.isNew ? <span className="badge none">new</span> : null} · {p.due.length} due · {p.newLeft} new left
-      {studySet ? <span className="muted"> (new cards from {studySetName(studySet)})</span> : null}{' '}
+      <span className="muted"> · from {areasLabel(ds, areas, 2)}</span>{' '}
+      <button className="link" onClick={() => setChoosing((x) => !x)}>{choosing ? 'Done choosing' : 'Choose areas'}</button>{' '}
       <button className="link" onClick={endReview}>End review</button>
+      {choosing && <ReviewAreas ds={ds} elsewhere={p.dueElsewhere} />}
     </div>
   );
 }
@@ -51,15 +55,21 @@ export function ReviewBar({ ds }: { ds: Dataset }) {
 export function ReviewSection({ ds }: { ds: Dataset }) {
   const log = useStudy((s) => s.log);
   const newPerDay = useStudy((s) => s.settings.newPerDay);
+  const areas = useStudy((s) => s.settings.areas);
+  const outside = useStudy((s) => s.settings.reviewOutside);
+  const [choosing, setChoosing] = useState(false);
   const p = useReviewPlan(ds);
   const cards = useMemo(() => buildCards(log), [log]);
-  const ahead = useMemo(() => forecast(cards, Date.now(), 7, canAsk(ds)), [cards, ds]);
+  const ahead = useMemo(() => forecast(cards, Date.now(), 7, canAsk(ds), reviewScope(ds)), [cards, ds, areas, outside]); // eslint-disable-line react-hooks/exhaustive-deps
   const learned = [...cards.values()].filter((c) => canAsk(ds)(c.node)).length;
   const max = Math.max(1, ...ahead);
   return (
     <section>
       <h3>Daily review</h3>
-      <p><b>{p.due.length}</b> due now · <b>{p.newLeft}</b> new left today · {learned} cards started</p>
+      <p className="areasline">From <b>{areasLabel(ds, areas)}</b>{areas.length ? <span className="muted"> ({areaCount(ds, areas)} structures)</span> : null}{' '}
+        <button className="link" onClick={() => setChoosing((x) => !x)}>{choosing ? 'Done choosing' : 'Choose areas'}</button></p>
+      {choosing && <ReviewAreas ds={ds} elsewhere={p.dueElsewhere} />}
+      <p><b>{p.due.length}</b> due now · <b>{p.newLeft}</b> new left today · {learned} cards started{p.dueElsewhere ? <span className="muted"> · {p.dueElsewhere} due in other areas</span> : null}</p>
       <div className="days forecast" aria-label="Cards due, next 7 days">
         {ahead.map((n, i) => <div key={i} className="day" title={`${i === 0 ? 'Today' : `In ${i} day${i === 1 ? '' : 's'}`}: ${n}`}><span style={{ height: `${(n / max) * 100}%` }} /></div>)}
       </div>
@@ -70,6 +80,29 @@ export function ReviewSection({ ds }: { ds: Dataset }) {
         <button className="primary" onClick={() => startReview(ds)} disabled={!p.due.length && !p.newLeft}>Start review</button>
       </div>
     </section>
+  );
+}
+
+/** Choosing the areas the daily review asks from. */
+function ReviewAreas({ ds, elsewhere }: { ds: Dataset; elsewhere: number }) {
+  const areas = useStudy((s) => s.settings.areas);
+  const outside = useStudy((s) => s.settings.reviewOutside);
+  const studySet = useStore((s) => s.studySet);
+  const setAreas = (ids: string[]) => useStudy.getState().setSettings({ areas: ids });
+  return (
+    <div className="reviewareas">
+      <p className="hint">New cards come only from the areas you tick, and only their due cards are asked. Tick nothing to review everything. Your choice is saved in this browser.</p>
+      <AreaTree ds={ds} chosen={areas} onChoose={setAreas} />
+      <div className="actions">
+        {studySet?.kind === 'topic' && !(areas.length === 1 && areas[0] === studySet.id) && <button onClick={() => setAreas([studySet.id])}>Just the topic I'm studying</button>}
+        {areas.length > 0 && <button onClick={() => setAreas([])}>Clear (review everything)</button>}
+      </div>
+      {areas.length > 0 && (
+        <label><input type="checkbox" checked={outside} onChange={(e) => useStudy.getState().setSettings({ reviewOutside: e.target.checked })} />
+          {' '}Also ask cards that come due in other areas{!outside && elsewhere ? ` (${elsewhere} due now)` : ''}</label>
+      )}
+      <p className="hint">Cards left out wait for you; FSRS schedules them from when you next answer them, so a long gap just means a harder first review.</p>
+    </div>
   );
 }
 

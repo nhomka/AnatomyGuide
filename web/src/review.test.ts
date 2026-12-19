@@ -57,3 +57,19 @@ describe('daily review', () => {
     expect(plan(cards, [], 10, T0 + DAY, (n) => n !== 'ag:gone').due).toEqual([]);
   });
 });
+
+describe('review areas', () => {
+  it('asks due cards only inside the chosen areas, and counts the rest', async () => {
+    const { plan } = await import('./review');
+    const { buildCards } = await import('./review');
+    const day = 864e5, t0 = Date.UTC(2026, 0, 1, 12);
+    const log = ['ag:a', 'ag:b'].map((node) => ({ t: t0, kind: 'find', node, score: 1 }));
+    const cards = buildCards(log as never);
+    const later = t0 + 30 * day;
+    const all = plan(cards, [], 10, later, () => true);
+    expect(all.due.length).toBe(2);
+    const some = plan(cards, [], 10, later, () => true, (n) => n === 'ag:a');
+    expect(some.due.map((c) => c.node)).toEqual(['ag:a']);
+    expect(some.dueElsewhere).toBe(1);
+  });
+});

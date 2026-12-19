@@ -44,8 +44,12 @@ function idbBackend(db: IDBDatabase): Backend {
 
 let backend: Backend = lsBackend;
 
-export interface StudySettings { goalMinutes: number; breakReminder: boolean; newPerDay: number }
-const DEFAULT_SETTINGS: StudySettings = { goalMinutes: 30, breakReminder: false, newPerDay: 10 };
+export interface StudySettings {
+  goalMinutes: number; breakReminder: boolean; newPerDay: number;
+  areas: string[]; // topic ids the daily review asks from; empty = everything
+  reviewOutside: boolean; // also ask cards that come due outside those areas
+}
+const DEFAULT_SETTINGS: StudySettings = { goalMinutes: 30, breakReminder: false, newPerDay: 10, areas: [], reviewOutside: false };
 const readLS = <T,>(key: string, fallback: T): T => { try { const v = localStorage.getItem(key); return v ? { ...fallback, ...JSON.parse(v) } : fallback; } catch { return fallback; } };
 const writeLS = (key: string, v: unknown) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* storage may be unavailable */ } };
 

@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset } from './data';
 import { ReviewSection } from './Review';
+import { AreaTree, TopicOptions } from './Areas';
 import { MixupSection } from './Mixups';
 import { savePlace, switchMode } from './nav';
 import { useStore, type Mode } from './store';
@@ -111,7 +112,7 @@ export function TopicPanel({ ds }: { ds: Dataset }) {
         onChange={(e) => startStudy(ds, e.target.value ? { kind: 'topic', id: e.target.value } : null)}>
         <option value="">All structures</option>
         {studySet?.kind === 'drill' && <option value="_drill" disabled>{studySet.name}</option>}
-        {TOPICS.map((t) => <option key={t.id} value={t.id}>{t.name} ({topicNodes(ds, t).length})</option>)}
+        <TopicOptions ds={ds} />
       </select>
       {stats ? (
         <>
@@ -126,12 +127,12 @@ export function TopicPanel({ ds }: { ds: Dataset }) {
 
 const LEVEL_LABEL: Record<Level, string> = { strong: 'Strong', shaky: 'Shaky', weak: 'Weak', unseen: 'Not asked yet' };
 
-function StatBar({ s }: { s: TopicStats }) {
+export function StatBar({ s, compact }: { s: TopicStats; compact?: boolean }) {
   const w = (n: number) => `${(n / Math.max(1, s.total)) * 100}%`;
   return (
-    <div className="statbar" title={`${s.strong} strong, ${s.shaky} shaky, ${s.weak} weak, ${s.total - s.seen} not asked yet`}>
+    <div className={`statbar ${compact ? 'compact' : ''}`} title={`${s.strong} strong, ${s.shaky} shaky, ${s.weak} weak, ${s.total - s.seen} not asked yet${s.avg != null ? ` · ${Math.round(s.avg * 100)}% recent` : ''}`}>
       <div className="bar"><span className="strong" style={{ width: w(s.strong) }} /><span className="shaky" style={{ width: w(s.shaky) }} /><span className="weak" style={{ width: w(s.weak) }} /></div>
-      <span className="muted">{s.seen} of {s.total} seen{s.avg != null ? ` · ${Math.round(s.avg * 100)}% recent` : ''}</span>
+      <span className="muted">{compact ? `${s.seen}/${s.total}` : `${s.seen} of ${s.total} seen${s.avg != null ? ` · ${Math.round(s.avg * 100)}% recent` : ''}`}</span>
     </div>
   );
 }
@@ -191,20 +192,8 @@ export function ProgressPanel({ ds }: { ds: Dataset }) {
 
       <section>
         <h3>Topics</h3>
-        <table className="topics">
-          <tbody>
-            {TOPICS.map((t) => {
-              const ids = topicNodes(ds, t);
-              const s = topicStats(ids, mastery);
-              return (
-                <tr key={t.id} className={studySet?.kind === 'topic' && studySet.id === t.id ? 'on' : ''}>
-                  <td><button className="link" onClick={() => startStudy(ds, { kind: 'topic', id: t.id })}>{t.name}</button></td>
-                  <td><StatBar s={s} /></td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+        <AreaTree ds={ds} onOpen={(id) => startStudy(ds, { kind: 'topic', id })} current={studySet?.kind === 'topic' ? studySet.id : null} />
+        <p className="hint">Click a topic to study it in Find and Identify. Bars show how many of its structures you've been asked and how well you know them.</p>
       </section>
 
       <section>

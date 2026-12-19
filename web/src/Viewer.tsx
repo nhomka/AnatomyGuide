@@ -328,9 +328,11 @@ function SetTarget({ controls, registry }: { controls: React.RefObject<CameraCon
     const reset = () => { controls.current?.setLookAt(0.32, 1.6, 0.55, 0, 1.55, 0, true); controls.current?.normalizeRotations(); };
     // Preset views: look at the focus meshes from a direction.
     const view = (e: Event) => {
-      const { ids, dir, zoom } = (e as CustomEvent<{ ids: string[]; dir: [number, number, number]; zoom: number }>).detail;
+      const { ids, dir, zoom, box: known } = (e as CustomEvent<{ ids: string[]; dir: [number, number, number]; zoom: number; box?: { min: number[]; max: number[] } | null }>).detail;
       const box = new THREE.Box3();
       for (const id of ids) for (const m of registry.get(id)?.meshes ?? []) box.expandByObject(m);
+      // Not loaded yet: frame the box the mesh list gives.
+      if (box.isEmpty() && known) box.set(new THREE.Vector3(...known.min), new THREE.Vector3(...known.max));
       if (box.isEmpty() || !controls.current) return;
       const c = box.getCenter(new THREE.Vector3());
       const r = Math.max(0.03, box.getSize(new THREE.Vector3()).length() / 2);
