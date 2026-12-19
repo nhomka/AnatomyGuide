@@ -69,7 +69,7 @@ function FileModel({ file, ds, registry }: { file: ModelFile; ds: Dataset; regis
 
 /** Applies layer modes and highlight colours to every registered mesh. */
 function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps: Caps }) {
-  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, masteryMap, modelsLoaded, related, context } = useStore();
+  const { layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, masteryMap, modelsLoaded, related, context, wrongFlash } = useStore();
   const log = useStudy((s) => s.log);
   const plane = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
   // Mastery map: each structure in its mastery colour, meshes outside the dataset dimmed. Never while being quizzed.
@@ -84,7 +84,7 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
     // Show in context: the structure in blue and what it links to in green, whatever the mode.
     const ctx = !!context;
     const answerMeshes = new Set(!ctx && quiz.revealed && quiz.target ? ds.meshesByNode.get(quiz.target) ?? [] : []);
-    const wrongMesh = !ctx && mode === 'quiz' && quiz.verdict?.kind === 'wrong' ? quiz.verdict.meshId : null;
+    const wrongMesh = !ctx && mode === 'quiz' ? wrongFlash : null;
     const selected = new Set(ctx ? context.self : mode === 'explore' && selectedNode ? ds.meshesByNode.get(selectedNode) ?? [] : []);
     if (!ctx && mode === 'explore' && selectedMesh) selected.add(selectedMesh);
     // Identify: the structure to name is highlighted like a selection.
@@ -106,7 +106,9 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
       else if (id === piece) { emissive = HL.piece; intensity = 0.8; }
       else if (selected.has(id)) emissive = HL.selected;
       else if (id === hoverMesh && lm === 'solid') { emissive = HL.hover; intensity = 0.4; }
-      const forceShow = emissive && emissive !== HL.hover; // highlighted meshes show even on a ghost or hidden layer
+      // Highlighted meshes show even on a ghost or hidden layer, drawn over what covers them; a wrong click
+      // is only tinted where it is, so it never hides the structure being looked for.
+      const forceShow = emissive && emissive !== HL.hover && emissive !== HL.wrong;
       const visible = lm !== 'hidden' || !!forceShow;
       const ghost = lm === 'ghost' && !forceShow;
       // Highlighted structures are drawn "x-ray" style, on top of whatever covers them.
@@ -144,7 +146,7 @@ function Styler({ ds, registry, caps }: { ds: Dataset; registry: Registry; caps:
         cap.mat.color.copy(c);
       }
     }
-  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, plane, tint, modelsLoaded, related, context]);
+  }, [ds, registry, caps, layers, selectedNode, selectedMesh, hoverMesh, mode, quiz, identify, hiddenGroups, hiddenMeshes, isolated, slice, sliceQuiz, sliceBehind, capsVersion, plane, tint, modelsLoaded, related, context, wrongFlash]);
   return null;
 }
 
@@ -262,6 +264,7 @@ export function Viewer({ ds, onPick, onPlace }: { ds: Dataset; onPick: (meshId: 
       onPointerMissed={() => {
         // A click on empty space leaves the context view, and in Explore clears the selection.
         exitContext();
+        useStore.getState().set({ wrongFlash: null });
         if (useStore.getState().mode === 'explore') useStore.getState().select(null);
       }}>
       <color attach="background" args={['#14171c']} />
