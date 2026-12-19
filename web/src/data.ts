@@ -125,6 +125,7 @@ export interface Dataset {
   unmapped: { node: string; name: string; subtype: string | null }[];
   pins: import('./pins').Pins; // landmark pins in use, by node and side
   pinFile: import('./pins').Pins; // the repo's pins (data/landmarks.json)
+  meshReviews: Record<string, MeshReview>; // the repo's mesh label reviews (data/mesh-reviews.json)
   meshSource: { repo: string; commit: string };
   sex: Sex; // which body the meshes are for
   hiddenBySex: Set<string>; // meshes of the other body, left out of this one
@@ -211,6 +212,7 @@ export function buildDataset(
     unmapped: gaps.unmapped.filter((u) => !meshesByNode.has(u.node) && !otherSexNodes.has(u.node)),
     pins: {},
     pinFile: {},
+    meshReviews: {},
     meshSource: meshMap.source,
     sex, hiddenBySex, otherSexNodes, raw,
   };
@@ -244,7 +246,7 @@ function groupsByLayer(meshes: MeshInfo[]) {
 
 export async function loadDataset(): Promise<Dataset> {
   const base = import.meta.env.BASE_URL;
-  const [graph, meshMap, meshes, gaps, labels, names, pinFile] = await Promise.all([
+  const [graph, meshMap, meshes, gaps, labels, names, pinFile, reviews] = await Promise.all([
     getJSON<Parameters<typeof buildDataset>[0]>(`${base}data/graph.json`),
     getJSON<Parameters<typeof buildDataset>[1]>(`${base}data/mesh-map.json`),
     getJSON<MeshInfo[]>(`${base}models/head-neck/meshes.json`),
@@ -252,13 +254,17 @@ export async function loadDataset(): Promise<Dataset> {
     getJSON<PartLabels>(`${base}data/part-labels.json`),
     getJSON<MeshNames>(`${base}data/mesh-names.json`).catch(() => ({ names: {} })),
     getJSON<import('./pins').PinFile>(`${base}data/landmarks.json`).catch(() => ({ pins: {} })),
+    getJSON<{ reviews: Record<string, MeshReview> }>(`${base}data/mesh-reviews.json`).catch(() => ({ reviews: {} })),
   ]);
   // The female pelvis set: its own meshes and mesh links, and the Z-Anatomy meshes only the male body has.
   const female = await getJSON<FemaleMap>(`${base}data/female-mesh-map.json`).catch(() => null);
   const femaleMeshes = female ? await getJSON<MeshInfo[]>(`${base}models/female/meshes.json`).catch(() => []) : [];
   const merged = female ? mergeFemale(meshMap, meshes, female, femaleMeshes) : { meshMap, meshes };
-  return { ...buildDataset(graph, merged.meshMap, merged.meshes, gaps, labels, names), pinFile: pinFile.pins };
+  return { ...buildDataset(graph, merged.meshMap, merged.meshes, gaps, labels, names), pinFile: pinFile.pins, meshReviews: reviews.reviews };
 }
+
+/** A person's check of the mesh drawn for a structure: right, or wrong with a note. */
+export interface MeshReview { status: 'verified' | 'wrong'; by?: string; on?: string; note?: string }
 
 export interface FemaleMap { source: unknown; male_only: string[]; meshes: Record<string, MeshLink> }
 
@@ -279,7 +285,7 @@ export function datasetForSex(ds: Dataset, sex: Sex): Dataset {
   if (ds.sex === sex) return ds;
   const r = [...ds.raw] as Parameters<typeof buildDataset>;
   r[6] = sex;
-  return { ...buildDataset(...r), pinFile: ds.pinFile };
+  return { ...buildDataset(...r), pinFile: ds.pinFile, meshReviews: ds.meshReviews };
 }
 
 /** Is `node` the target, or a branch or part of it (directly or further down)? */

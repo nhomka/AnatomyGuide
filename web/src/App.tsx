@@ -24,6 +24,7 @@ import { askFind, reviewNext } from './reviewSession';
 import { Peek, ReviewBar, ReviewButton } from './Review';
 import { ContextBar, ContextButton } from './ContextPanel';
 import { MixupLine } from './Mixups';
+import { MeshReviewPanel, ReviewControls, reviewOf } from './MeshReview';
 import { exitContext, showContext, walkContext } from './context';
 import { backPlace, leaveContext, placeLabel, savePlace, switchMode } from './nav';
 
@@ -137,7 +138,7 @@ export function App({ ds: base }: { ds: Dataset }) {
         </nav>
       </header>
       <main>
-        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><SlicePanel ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><Gaps ds={ds} /></aside>
+        <aside className="left"><TopicPanel ds={ds} /><Presets ds={ds} /><SlicePanel ds={ds} /><LayerPanel ds={ds} /><CopyLabels /><Landmarks ds={ds} /><MeshReviewPanel ds={ds} /><Gaps ds={ds} /></aside>
         <section className="stage">
           <Viewer ds={ds} onPick={onPick} onPlace={onPlace} />
           <ContextOverlay ds={ds} />
@@ -314,7 +315,8 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
   }
   if (!meshes.length) return <span className="badge none">No mesh on the model</span>;
   const links = meshes.map((m) => ds.meshLinks.get(m)!);
-  const reviewed = links.every((l) => l.mapping_status === 'verified');
+  const rev = reviewOf(ds, node);
+  const reviewed = links.every((l) => l.mapping_status === 'verified') || (rev?.r.status === 'verified' && !rev.mine);
   const method = links[0].mapping_method;
   if (ds.derivedFromParts.has(node)) {
     const parts = [...new Set(links.map((l) => ds.nodes.get(l.node)!.name))];
@@ -340,6 +342,7 @@ export function MappingBadge({ ds, node }: { ds: Dataset; node: string }) {
       <span className={`badge ${reviewed ? 'high' : 'unreviewed'}`}>{reviewed ? 'Mesh label reviewed' : 'Mesh label not yet reviewed'}</span>
       <span className="muted"> Model: {how} ({[...new Set(meshes.map((m) => ds.meshes.get(m)?.parent ?? m))].map(prettyMesh).join(', ')}).</span>
       {links[0].note && <p className="note">{links[0].note}</p>}
+      {!reviewed && <ReviewControls ds={ds} node={node} />}
     </div>
   );
 }

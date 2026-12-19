@@ -1,0 +1,4 @@
+{
+ "_about": "Reviews of mesh labels: does the mesh drawn for a dataset structure really show it? Keyed by dataset node id. status 'verified' (the mesh is right) or 'wrong' (with a note on what is wrong). Made by a person in the app's Mesh review panel and pasted to Claude, never guessed.",
+ "reviews": {}
+}

@@ -64,6 +64,7 @@ interface State {
   preset: string | null;
   myLabels: Record<string, string>;
   myPins: Pins; // landmark pins placed in this browser; not yet in the repo
+  myMeshReviews: Record<string, import('./data').MeshReview>; // mesh label reviews made in this browser; not yet in the repo
   placing: string | null; // node id whose pin the next click on a bone places
   pinNotice: string | null; // feedback on the last pin placed // piece labels typed in this browser, by pieceKey; not yet in the repo
   filter: ConfidenceFilter;
@@ -93,10 +94,15 @@ interface State {
   unhide: (id: string) => void;
   setMyLabel: (key: string, label: string) => void;
   setMyPin: (node: string, side: string, pin: Pin | null) => void;
+  setMyMeshReview: (node: string, r: import('./data').MeshReview | null) => void;
 }
 
 const LABELS_KEY = 'ag-piece-labels-v1';
 const PINS_KEY = 'ag-landmark-pins-v1';
+const REVIEWS_KEY = 'ag-mesh-reviews-v1';
+function loadMyReviews(): Record<string, import('./data').MeshReview> {
+  try { return JSON.parse(localStorage.getItem(REVIEWS_KEY) ?? '{}'); } catch { return {}; }
+}
 function loadMyPins(): Pins {
   try { return JSON.parse(localStorage.getItem(PINS_KEY) ?? '{}'); } catch { return {}; }
 }
@@ -132,6 +138,7 @@ export const useStore = create<State>((set, get) => ({
   preset: null,
   myLabels: loadMyLabels(),
   myPins: loadMyPins(),
+  myMeshReviews: loadMyReviews(),
   placing: null,
   pinNotice: null,
   filter: 'high+moderate',
@@ -170,6 +177,12 @@ export const useStore = create<State>((set, get) => ({
     if (label.trim()) myLabels[key] = label.trim(); else delete myLabels[key];
     try { localStorage.setItem(LABELS_KEY, JSON.stringify(myLabels)); } catch { /* storage may be unavailable */ }
     set({ myLabels });
+  },
+  setMyMeshReview: (node, r) => {
+    const myMeshReviews = { ...get().myMeshReviews };
+    if (r) myMeshReviews[node] = r; else delete myMeshReviews[node];
+    try { localStorage.setItem(REVIEWS_KEY, JSON.stringify(myMeshReviews)); } catch { /* storage may be unavailable */ }
+    set({ myMeshReviews });
   },
   setMyPin: (node, side, pin) => {
     const myPins: Pins = { ...get().myPins, [node]: { ...get().myPins[node] } };

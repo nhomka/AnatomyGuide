@@ -184,3 +184,8 @@ table.compare td:first-child { color: #9aa4b1; width: 26%; }
 .swatch { display: inline-block; width: 9px; height: 9px; border-radius: 2px; vertical-align: middle; }
 .swatch.blue { background: #2f7dff; }
 .swatch.green { background: #18c964; }
+
+/* Mesh label review */
+.meshrev { font-size: 13px; margin: 6px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.meshrev button { font-size: 12px; padding: 2px 8px; }
+.meshrev input { flex: 1; min-width: 160px; font-size: 13px; }
