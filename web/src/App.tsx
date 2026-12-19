@@ -115,6 +115,7 @@ export function App({ ds: base }: { ds: Dataset }) {
         University of Dundee CAHID (CC BY 4.0); GLB export by{' '}
         <a href={`https://github.com/${ds.meshSource.repo}`} target="_blank" rel="noreferrer">{ds.meshSource.repo}</a>. Head and neck subset, recompressed.
         Female pelvis: <a href="https://humanatlas.io/3d-reference-library" target="_blank" rel="noreferrer">HuBMAP Human Reference Atlas</a> Visible Human Female reference organs (K. Browne, H. Schlehlein et al., NIH OT2OD026671; CC BY 4.0), moved and scaled to fit this body.
+        Inner ear: bony labyrinth of specimen F01 from <a href="https://doi.org/10.5281/zenodo.3355272" target="_blank" rel="noreferrer">Wimmer et al. 2019</a> (micro-CT, CC BY 4.0), split into cochlea, vestibule and canals, placed and mirrored to fit this body.
         Latin and official names: <a href="https://bioportal.bioontology.org/ontologies/FMA" target="_blank" rel="noreferrer">Foundational Model of Anatomy</a> (University of Washington, CC BY 3.0), matched by name.
         Study aid only, not for clinical use.
       </footer>

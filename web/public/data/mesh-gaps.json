@@ -271,11 +271,6 @@
    "subtype": "lymphatic_vessel"
   },
   {
-   "node": "ag:cochlea",
-   "name": "Cochlea",
-   "subtype": "organ"
-  },
-  {
    "node": "ag:colon",
    "name": "Colon",
    "subtype": "organ"
@@ -1553,11 +1548,6 @@
   {
    "node": "ag:scrotum",
    "name": "Scrotum",
-   "subtype": "organ"
-  },
-  {
-   "node": "ag:semicircular_canal",
-   "name": "Semicircular canal",
    "subtype": "organ"
   },
   {

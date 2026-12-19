@@ -173,10 +173,34 @@ const graph = JSON.parse(fs.readFileSync(path.join(outData, 'graph.json'), 'utf8
 const parts = JSON.parse(fs.readFileSync(path.join(here, 'mesh-parts.json'), 'utf8'));
 delete parts._about;
 
+// The inner ear (bony labyrinth) from an openly licensed micro-CT dataset, placed in the
+// model by scripts/inner-ear.py (CC BY 4.0; see LICENSE-ASSETS.md). It replaces the excluded
+// Dundee inner ear and goes into the nerves file next to the other ear meshes.
+function addInnerEar(doc, src) {
+  const buffer = doc.getRoot().listBuffers()[0];
+  const scene = doc.getRoot().listScenes()[0];
+  const copy = (acc) => doc.createAccessor().setType(acc.getType()).setArray(acc.getArray().slice()).setBuffer(buffer);
+  for (const n of src.getRoot().listNodes()) {
+    const m = n.getMesh(); if (!m) continue;
+    const name = n.getName();
+    const mesh = doc.createMesh(name);
+    for (const p of m.listPrimitives()) {
+      const sm = p.getMaterial();
+      const mat = doc.createMaterial(name).setBaseColorFactor(sm?.getBaseColorFactor() ?? [0.86, 0.75, 0.66, 1])
+        .setRoughnessFactor(0.65).setMetallicFactor(0);
+      const p2 = doc.createPrimitive().setMaterial(mat).setIndices(copy(p.getIndices()));
+      for (const sem of ['POSITION', 'NORMAL']) if (p.getAttribute(sem)) p2.setAttribute(sem, copy(p.getAttribute(sem)));
+      mesh.addPrimitive(p2);
+    }
+    scene.addChild(doc.createNode(name).setMesh(mesh).setMatrix(n.getWorldMatrix()).setExtras({ za_name: name }));
+  }
+}
+
 const docs = {};
 const allNames = [];
 for (const sys of Object.keys(LAYERS)) {
   docs[sys] = await io.read(path.join(cache, `${sys}.glb`));
+  if (sys === 'nervous') addInnerEar(docs[sys], await io.read(path.join(here, 'sources', 'inner-ear.glb')));
   for (const n of docs[sys].getRoot().listNodes()) if (n.getMesh()) allNames.push(n.getExtras()?.za_name ?? n.getName());
 }
 const fullMap = matchNodes(graph, parts, allNames);

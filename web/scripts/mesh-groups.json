@@ -17,7 +17,7 @@
       "file": "nerves",
       "layer": "senses",
       "group": "Ear",
-      "match": "auditory tube|tympanic"
+      "match": "auditory tube|tympanic|^bony (cochlea|vestibule|semicircular)"
     },
     {
       "file": "nerves",
