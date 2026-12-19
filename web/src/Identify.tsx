@@ -13,6 +13,7 @@ import { askIdentify, reviewNext } from './reviewSession';
 import { Peek, ReviewBar } from './Review';
 import { LinkedText } from './Linked';
 import { ContextButton } from './ContextPanel';
+import { MixupLine } from './Mixups';
 import { SliceQuizOptions, hasBody } from './SlicePanel';
 
 export function Identify({ ds }: { ds: Dataset }) {
@@ -104,6 +105,7 @@ function Round({ ds, target, filter, onScore, onNext }: { ds: Dataset; target: G
         {finished && <ContextButton ds={ds} id={target.id} />}
         <button className={finished ? 'primary' : ''} onClick={onNext}>{named ? 'Next structure' : 'Skip'}</button>
       </div>
+      {finished && <MixupLine ds={ds} node={target.id} />}
       {finished && <NodeInfo ds={ds} node={target} />}
     </>
   );

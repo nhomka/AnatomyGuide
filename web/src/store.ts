@@ -36,6 +36,7 @@ export interface ContextView {
   saved: SavedView; // the view before it, for what isn't tracked in `added`
   added: { layers: Layer[]; groups: string[]; meshes: string[] }; // layers it made solid, groups and meshes it unhid: only these are undone
   trail: string[]; // structures whose context was shown before this one, for Back
+  compare?: string; // set when this is a side-by-side with a structure it gets mixed up with
 }
 
 export type Mode = 'explore' | 'quiz' | 'identify' | 'progress';

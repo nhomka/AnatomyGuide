@@ -45,7 +45,8 @@ export function selfOnModel(ds: Dataset, id: string): string | null {
 /** Linked structures with a model of their own, shown in green: each once, and not the structure itself. */
 export function shownNodes(ds: Dataset, id: string, items: ContextItem[]): string[] {
   const self = selfOnModel(ds, id);
-  return [...new Set(items.filter((i) => i.at === i.id && i.at !== self).map((i) => i.id))];
+  // A structure compared with this one is green even when drawn as its whole.
+  return [...new Set(items.filter((i) => (i.at === i.id || i.type === 'compare') && i.at && i.at !== self).map((i) => i.at!))];
 }
 
 /**
@@ -71,18 +72,21 @@ function snapshot(): SavedView {
   return { layers: { ...layers }, hiddenGroups, hiddenMeshes, isolated, preset, wholeBody };
 }
 
-/** Sets up the view for `id` in context. Showing another structure's context from one keeps the first view to return to. */
-export function showContext(ds: Dataset, id: string) {
+/**
+ * Sets up the view for `id` in context. Showing another structure's context from one keeps the
+ * first view to return to. With `compare`, the view is the structure beside one it gets mixed up with.
+ */
+export function showContext(ds: Dataset, id: string, compare?: string) {
   const st = useStore.getState();
   if (!ds.nodes.has(id)) return;
-  const items = contextOf(ds, id);
+  const items: ContextItem[] = compare ? [{ id: compare, at: onModel(ds, compare)?.node ?? null, rel: 'Mixed up with', type: 'compare' }] : contextOf(ds, id);
   const selfAt = selfOnModel(ds, id);
   const green = shownNodes(ds, id, items);
   const standIns = standInNodes(ds, id, items);
   const self = selfAt ? ds.meshesByNode.get(selfAt) ?? [] : [];
   const all = [...new Set([...self, ...[...green, ...standIns].flatMap((n) => ds.meshesByNode.get(n) ?? [])])];
   const saved = st.context?.saved ?? snapshot();
-  const trail = st.context && st.context.node !== id ? [...st.context.trail, st.context.node].slice(-30) : st.context?.trail ?? [];
+  const trail = st.context && (st.context.node !== id || st.context.compare) && !compare ? [...st.context.trail, st.context.node].slice(-30) : st.context?.trail ?? [];
   // Every layer something in the view is on is drawn solid; isolation makes the rest see-through.
   const layers: Record<Layer, LayerMode> = { ...st.layers };
   const groups = new Set<string>();
@@ -104,7 +108,7 @@ export function showContext(ds: Dataset, id: string) {
     // The camera frames the structure and what is in green; whole bones standing in for a landmark only when nothing else is shown.
     relatedFocus: [...(selfAt ? [selfAt] : []), ...(green.length || selfAt ? green : standIns)],
     relatedFrom: null,
-    context: { node: id, self, items, saved, added, trail },
+    context: { node: id, self, items, saved, added, trail, ...(compare ? { compare } : {}) },
   });
   useStore.setState((s) => ({ focusToken: s.focusToken + 1 }));
 }

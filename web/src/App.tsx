@@ -23,6 +23,7 @@ import { sliceQuizActive } from './meshMode';
 import { askFind, reviewNext } from './reviewSession';
 import { Peek, ReviewBar, ReviewButton } from './Review';
 import { ContextBar, ContextButton } from './ContextPanel';
+import { MixupLine } from './Mixups';
 import { exitContext, showContext, walkContext } from './context';
 
 /** Leaving the daily review for a quiz mode asks a fresh question from the topic, not the review's card. */
@@ -511,6 +512,7 @@ function Quiz({ ds }: { ds: Dataset }) {
             {done && <ContextButton ds={ds} id={target.id} />}
             <button className="primary" onClick={next}>{done ? 'Next' : 'Skip'}</button>
           </div>
+          {done && <MixupLine ds={ds} node={target.id} />}
           {done && <NodeInfo ds={ds} node={target} />}
         </>
       ) : <p>No structures match this filter.</p>}

@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset } from './data';
 import { ReviewSection } from './Review';
+import { MixupSection } from './Mixups';
 import { useStore, type Mode } from './store';
 import { useStudy } from './study';
 import { PRESETS, applyPreset, restoreView } from './presets';
@@ -216,6 +217,8 @@ export function ProgressPanel({ ds }: { ds: Dataset }) {
           </>
         ) : <p className="muted">Nothing weak yet. Answer a few questions and the structures you miss show up here.</p>}
       </section>
+
+      <MixupSection ds={ds} />
 
       <section>
         <h3>Missed <select value={range} onChange={(e) => setRange(e.target.value as 'today' | 'week')}><option value="today">today</option><option value="week">in the last 7 days</option></select></h3>

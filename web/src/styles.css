@@ -166,3 +166,17 @@ nav .count { display: inline-block; margin-left: 6px; min-width: 18px; padding: 
 .ctxlabels line { stroke: #18c964aa; stroke-width: 1; }
 .ctxlabels circle { fill: #18c964; }
 .ctxlabels .ctxlabel { position: absolute; left: 0; top: 0; pointer-events: auto; }
+
+/* Confusion pairs */
+.mixup { font-size: 13px; margin: 6px 0; padding: 5px 8px; border-left: 3px solid #f0b429; background: #f0b42912; }
+.mixups { list-style: none; padding: 0; margin: 4px 0; }
+.mixups li { display: flex; flex-direction: column; gap: 3px; padding: 5px 0; border-bottom: 1px solid #ffffff14; font-size: 13px; }
+.mixups .actions { display: flex; gap: 4px; flex-wrap: wrap; }
+.mixups .actions button { font-size: 12px; padding: 2px 7px; }
+table.compare { width: 100%; border-collapse: collapse; font-size: 12px; margin: 6px 0; }
+table.compare th, table.compare td { text-align: left; vertical-align: top; padding: 3px 4px; border-bottom: 1px solid #ffffff14; }
+table.compare th { color: #9aa4b1; font-weight: 600; }
+table.compare td:first-child { color: #9aa4b1; width: 26%; }
+.swatch { display: inline-block; width: 9px; height: 9px; border-radius: 2px; vertical-align: middle; }
+.swatch.blue { background: #2f7dff; }
+.swatch.green { background: #18c964; }
