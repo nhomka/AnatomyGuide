@@ -2,7 +2,7 @@
 // Every mesh link was matched by name, so each stays "not yet reviewed" until a person
 // checks it. Reviews made here are kept in this browser and copied out to Claude, who adds
 // them to data/mesh-reviews.json for everyone (the same way as landmark pins).
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { Dataset, Layer, MeshReview } from './data';
 import { useStore } from './store';
 import { studySetName, studySetNodes } from './topics';
@@ -77,6 +77,10 @@ export function MeshReviewPanel({ ds }: { ds: Dataset }) {
   const all = useMemo(() => reviewable(ds, scope), [ds, scope]); // eslint-disable-line react-hooks/exhaustive-deps
   const done = all.filter((id) => mine[id] || ds.meshReviews?.[id]);
   const left = all.filter((id) => !mine[id] && !ds.meshReviews?.[id]);
+  // Reviews already added to the repo no longer need copying: drop them from this browser's list.
+  useEffect(() => {
+    for (const [id, r] of Object.entries(mine)) if (ds.meshReviews?.[id]?.status === r.status) useStore.getState().setMyMeshReview(id, null);
+  }, [ds, mine]);
   const n = Object.keys(mine).length;
   const next = () => {
     const id = left.find((x) => x !== useStore.getState().selectedNode) ?? left[0];
